@@ -108,7 +108,8 @@ Files:
 - `build/word-lemmas.tsv`: `n`, `word`, `status`, `lemma`, `rule`, `reason`
 - `judgements/word-info-check.tsv`: `round`, `word`, `item`, `finding`
 - `judgements/kaikki-review.tsv`: `finding`, `item`, `text`, `verdict`, `reason`
-- `judgements/form-words.tsv`: `word`, `pointer`, `decision`, `reason`
+- `judgements/form-words.tsv`: `n`, `word`, `pointer`, `decision`, `reason`,
+  `check`, `check_reason`, `final`, `final_reason`
 - `judgements/no-entry-words.jsonl`: one object per word without an entry,
   with the fields of an entry
 - `judgements/patterns.tsv`: one row per pattern (its columns depend on O3)
@@ -196,18 +197,27 @@ from a page is checked again where it is used (D3.5).
 has a source sense of its own, is a form of one or more entries (with pointers
 to all of them), has no entry. A derivation that a source files as a form
 counts as a source sense of its own (S3.1) (`python3 code/word_lemmas.py`)
-- [ ] every word that is a form of another entry is decided by a strong
+- [x] every word that is a form of another entry is decided by a strong
 model, one row of `judgements/form-words.tsv` per word and pointer: whether
 the word is replaced by that lemma (rules 2 and 4 of S3.1) or not (rule 3, or
 a wrong pointer), with the reason. A second worker, also Opus 5.5, checks
-every row. The user then reads the table
-- [ ] every word that has no entry has the same fields as the others, in
+every row. Where the two differ, or where their answer cannot be carried
+out, the assistant decides and gives the reason
+(`judgements/form-words-resolution.tsv`, three words); the column `final` is
+what the build uses (`code/form_words.py`; prompts
+`code/prompts/form-words.md` and `form-words-check.md`)
+- [ ] the user has read `judgements/form-words.tsv`. 273 words; 27 are
+replaced by a lemma (their rows: `awk -F'\t' '$8!="-"'
+judgements/form-words.tsv`), one goes to the words without entry (`letzt`)
+- [x] every word that has no entry has the same fields as the others, in
 `judgements/no-entry-words.jsonl`, written by a strong model and checked, all
 of them, by a Fable 5.2 worker: the content is written from knowledge, so the
-check is made by another model
-- [ ] `build/word-lemmas.tsv` gives the lemmas of every word by the rules of
+check is made by another model. 16 words; the findings of the check and what
+was done about each are in `judgements/no-entry-words-check.tsv` (prompts
+`code/prompts/no-entry.md` and `no-entry-check.md`)
+- [x] `build/word-lemmas.tsv` gives the lemmas of every word by the rules of
 S3.1, with the rule that was applied; it is reproducible from the marks and
-the two judgement tables
+the two judgement tables (`python3 code/word_lemmas.py`)
 
 ### D3.5 forms for each source sense
 

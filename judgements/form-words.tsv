@@ -1,0 +1,574 @@
+n	word	pointer	decision	reason	check	check_reason	final	final_reason
+9	heißen	heiß	keep	A verb of its own (to be called), not chiefly a form of the adjective heiß.	agree	-	-	
+10	du	deiner	keep	A personal pronoun and headword of its own.	agree	-	-	
+10	du	dich	keep	A personal pronoun and headword of its own.	agree	-	-	
+10	du	dir	keep	A personal pronoun and headword of its own.	agree	-	-	
+10	du	euch	keep	A personal pronoun and headword of its own.	agree	-	-	
+10	du	euer	keep	A personal pronoun and headword of its own.	agree	-	-	
+10	du	ihr	keep	A personal pronoun and headword of its own.	agree	-	-	
+11	sein	Du	keep	The verb "to be" and the possessive determiner "his/its" are lexemes of their own.	agree	-	-	
+11	sein	Ihr	keep	The verb "to be" and the possessive determiner "his/its" are lexemes of their own.	agree	-	-	
+11	sein	Sie	keep	The verb "to be" and the possessive determiner "his/its" are lexemes of their own.	agree	-	-	
+11	sein	du	keep	The verb "to be" and the possessive determiner "his/its" are lexemes of their own.	agree	-	-	
+11	sein	er	keep	The verb "to be" and the possessive determiner "his/its" are lexemes of their own.	agree	-	-	
+11	sein	es	keep	The verb "to be" and the possessive determiner "his/its" are lexemes of their own.	agree	-	-	
+11	sein	ich	keep	The verb "to be" and the possessive determiner "his/its" are lexemes of their own.	agree	-	-	
+11	sein	ihr	keep	The verb "to be" and the possessive determiner "his/its" are lexemes of their own.	agree	-	-	
+11	sein	sie	keep	The verb "to be" and the possessive determiner "his/its" are lexemes of their own.	agree	-	-	
+11	sein	uns	keep	The verb "to be" and the possessive determiner "his/its" are lexemes of their own.	agree	-	-	
+11	sein	wir	keep	The verb "to be" and the possessive determiner "his/its" are lexemes of their own.	agree	-	-	
+12	dein	du	keep	The possessive determiner "your" is a lexeme of its own, not only the genitive of du.	agree	-	-	
+16	ich	Du	keep	A personal pronoun and headword of its own.	agree	-	-	
+16	ich	Ihr	keep	A personal pronoun and headword of its own.	agree	-	-	
+16	ich	Sie	keep	A personal pronoun and headword of its own.	agree	-	-	
+16	ich	du	keep	A personal pronoun and headword of its own.	agree	-	-	
+16	ich	er	keep	A personal pronoun and headword of its own.	agree	-	-	
+16	ich	es	keep	A personal pronoun and headword of its own.	agree	-	-	
+16	ich	ihr	keep	A personal pronoun and headword of its own.	agree	-	-	
+16	ich	meiner	keep	A personal pronoun and headword of its own.	agree	-	-	
+16	ich	mich	keep	A personal pronoun and headword of its own.	agree	-	-	
+16	ich	mir	keep	A personal pronoun and headword of its own.	agree	-	-	
+16	ich	sie	keep	A personal pronoun and headword of its own.	agree	-	-	
+16	ich	uns	keep	A personal pronoun and headword of its own.	agree	-	-	
+16	ich	unser	keep	A personal pronoun and headword of its own.	agree	-	-	
+16	ich	wir	keep	A personal pronoun and headword of its own.	agree	-	-	
+22	das	abgeschrägtes Dodekaeder	keep	Neuter form of the definite article and pronoun der.	agree	-	der	
+22	das	dem	keep	Neuter form of the definite article and pronoun der.	agree	-	der	
+22	das	den	keep	Neuter form of the definite article and pronoun der.	agree	-	der	
+22	das	der	replace	Neuter form of the definite article and pronoun der.	agree	-	der	
+22	das	des	keep	Neuter form of the definite article and pronoun der.	agree	-	der	
+22	das	dessen	keep	Neuter form of the definite article and pronoun der.	agree	-	der	
+22	das	die	keep	Neuter form of the definite article and pronoun der.	agree	-	der	
+25	mich	Du	keep	Accusative and reflexive form of ich.	agree	-	ich	
+25	mich	Ihr	keep	Accusative and reflexive form of ich.	agree	-	ich	
+25	mich	Sie	keep	Accusative and reflexive form of ich.	agree	-	ich	
+25	mich	du	keep	Accusative and reflexive form of ich.	agree	-	ich	
+25	mich	er	keep	Accusative and reflexive form of ich.	agree	-	ich	
+25	mich	es	keep	Accusative and reflexive form of ich.	agree	-	ich	
+25	mich	ich	replace	Accusative and reflexive form of ich.	agree	-	ich	
+25	mich	ihr	keep	Accusative and reflexive form of ich.	agree	-	ich	
+25	mich	meiner	keep	Accusative and reflexive form of ich.	agree	-	ich	
+25	mich	mir	keep	Accusative and reflexive form of ich.	agree	-	ich	
+25	mich	sie	keep	Accusative and reflexive form of ich.	agree	-	ich	
+25	mich	uns	keep	Accusative and reflexive form of ich.	agree	-	ich	
+25	mich	unser	keep	Accusative and reflexive form of ich.	agree	-	ich	
+25	mich	wir	keep	Accusative and reflexive form of ich.	agree	-	ich	
+26	es	Du	keep	A personal pronoun of its own (and the note E flat).	agree	-	-	
+26	es	Ihr	keep	A personal pronoun of its own (and the note E flat).	agree	-	-	
+26	es	Sie	keep	A personal pronoun of its own (and the note E flat).	agree	-	-	
+26	es	du	keep	A personal pronoun of its own (and the note E flat).	agree	-	-	
+26	es	e	keep	A personal pronoun of its own (and the note E flat).	agree	-	-	
+26	es	er	keep	A personal pronoun of its own (and the note E flat).	agree	-	-	
+26	es	ich	keep	A personal pronoun of its own (and the note E flat).	agree	-	-	
+26	es	ihm	keep	A personal pronoun of its own (and the note E flat).	agree	-	-	
+26	es	ihn	keep	A personal pronoun of its own (and the note E flat).	agree	-	-	
+26	es	ihnen	keep	A personal pronoun of its own (and the note E flat).	agree	-	-	
+26	es	ihr	keep	A personal pronoun of its own (and the note E flat).	agree	-	-	
+26	es	ihrer	keep	A personal pronoun of its own (and the note E flat).	agree	-	-	
+26	es	sie	keep	A personal pronoun of its own (and the note E flat).	agree	-	-	
+26	es	uns	keep	A personal pronoun of its own (and the note E flat).	agree	-	-	
+26	es	wir	keep	A personal pronoun of its own (and the note E flat).	agree	-	-	
+27	dich	deiner	keep	Accusative and reflexive form of du.	agree	-	du	
+27	dich	dir	keep	Accusative and reflexive form of du.	agree	-	du	
+27	dich	du	replace	Accusative and reflexive form of du.	agree	-	du	
+27	dich	euch	keep	Accusative and reflexive form of du.	agree	-	du	
+27	dich	euer	keep	Accusative and reflexive form of du.	agree	-	du	
+27	dich	ihr	keep	Accusative and reflexive form of du.	agree	-	du	
+30	danke	danken	keep	The interjection "thanks" is a word of its own, not just a form of danken.	agree	-	-	
+31	bitte	bitten	keep	The particle "please / you're welcome" is a lexeme of its own, not just a form of bitten.	agree	-	-	
+34	mir	Du	keep	Dative of the personal pronoun ich.	agree	-	ich	
+34	mir	Ihr	keep	Dative of the personal pronoun ich.	agree	-	ich	
+34	mir	Sie	keep	Dative of the personal pronoun ich.	agree	-	ich	
+34	mir	du	keep	Dative of the personal pronoun ich.	agree	-	ich	
+34	mir	er	keep	Dative of the personal pronoun ich.	agree	-	ich	
+34	mir	es	keep	Dative of the personal pronoun ich.	agree	-	ich	
+34	mir	ich	replace	Dative of the personal pronoun ich.	agree	-	ich	
+34	mir	ihr	keep	Dative of the personal pronoun ich.	agree	-	ich	
+34	mir	meiner	keep	Dative of the personal pronoun ich.	agree	-	ich	
+34	mir	mich	keep	Dative of the personal pronoun ich.	agree	-	ich	
+34	mir	sie	keep	Dative of the personal pronoun ich.	agree	-	ich	
+34	mir	uns	keep	Dative of the personal pronoun ich.	agree	-	ich	
+34	mir	unser	keep	Dative of the personal pronoun ich.	agree	-	ich	
+34	mir	wir	keep	Dative of the personal pronoun ich.	agree	-	ich	
+36	nein	neinen	keep	The answer particle "no" is a word of its own; the neinen form is a coincidence.	agree	-	-	
+42	Ihnen	Sie	replace	Dative of the polite pronoun Sie.	agree	-	Sie	
+46	er	Du	keep	The masculine third-person pronoun is a headword; the table listings are coincidences.	agree	-	-	
+46	er	Ihr	keep	The masculine third-person pronoun is a headword; the table listings are coincidences.	agree	-	-	
+46	er	Sie	keep	The masculine third-person pronoun is a headword; the table listings are coincidences.	agree	-	-	
+46	er	du	keep	The masculine third-person pronoun is a headword; the table listings are coincidences.	agree	-	-	
+46	er	es	keep	The masculine third-person pronoun is a headword; the table listings are coincidences.	agree	-	-	
+46	er	ich	keep	The masculine third-person pronoun is a headword; the table listings are coincidences.	agree	-	-	
+46	er	ihm	keep	The masculine third-person pronoun is a headword; the table listings are coincidences.	agree	-	-	
+46	er	ihn	keep	The masculine third-person pronoun is a headword; the table listings are coincidences.	agree	-	-	
+46	er	ihnen	keep	The masculine third-person pronoun is a headword; the table listings are coincidences.	agree	-	-	
+46	er	ihr	keep	The masculine third-person pronoun is a headword; the table listings are coincidences.	agree	-	-	
+46	er	ihrer	keep	The masculine third-person pronoun is a headword; the table listings are coincidences.	agree	-	-	
+46	er	sie	keep	The masculine third-person pronoun is a headword; the table listings are coincidences.	agree	-	-	
+46	er	uns	keep	The masculine third-person pronoun is a headword; the table listings are coincidences.	agree	-	-	
+46	er	wir	keep	The masculine third-person pronoun is a headword; the table listings are coincidences.	agree	-	-	
+48	sie	Du	keep	The pronoun "she/they" is a headword; the table listings are coincidences.	agree	-	-	
+48	sie	Ihr	keep	The pronoun "she/they" is a headword; the table listings are coincidences.	agree	-	-	
+48	sie	Sie	keep	The pronoun "she/they" is a headword; the table listings are coincidences.	agree	-	-	
+48	sie	du	keep	The pronoun "she/they" is a headword; the table listings are coincidences.	agree	-	-	
+48	sie	er	keep	The pronoun "she/they" is a headword; the table listings are coincidences.	agree	-	-	
+48	sie	es	keep	The pronoun "she/they" is a headword; the table listings are coincidences.	agree	-	-	
+48	sie	ich	keep	The pronoun "she/they" is a headword; the table listings are coincidences.	agree	-	-	
+48	sie	ihm	keep	The pronoun "she/they" is a headword; the table listings are coincidences.	agree	-	-	
+48	sie	ihn	keep	The pronoun "she/they" is a headword; the table listings are coincidences.	agree	-	-	
+48	sie	ihnen	keep	The pronoun "she/they" is a headword; the table listings are coincidences.	agree	-	-	
+48	sie	ihr	keep	The pronoun "she/they" is a headword; the table listings are coincidences.	agree	-	-	
+48	sie	ihrer	keep	The pronoun "she/they" is a headword; the table listings are coincidences.	agree	-	-	
+48	sie	uns	keep	The pronoun "she/they" is a headword; the table listings are coincidences.	agree	-	-	
+48	sie	wir	keep	The pronoun "she/they" is a headword; the table listings are coincidences.	agree	-	-	
+50	der	Algarve	keep	The definite article and pronoun der is itself the headword.	agree	-	-	
+50	der	CIA	keep	The definite article and pronoun der is itself the headword.	agree	-	-	
+50	der	Stutz	keep	The definite article and pronoun der is itself the headword.	agree	-	-	
+50	der	das	keep	The definite article and pronoun der is itself the headword.	agree	-	-	
+50	der	dem	keep	The definite article and pronoun der is itself the headword.	agree	-	-	
+50	der	den	keep	The definite article and pronoun der is itself the headword.	agree	-	-	
+50	der	des	keep	The definite article and pronoun der is itself the headword.	agree	-	-	
+50	der	dessen	keep	The definite article and pronoun der is itself the headword.	agree	-	-	
+50	der	die	keep	The definite article and pronoun der is itself the headword.	agree	-	-	
+53	welcher	welche	keep	The masculine nominative is the citation form of the interrogative welcher.	agree	-	-	
+55	mein	Du	keep	The possessive "my" is a lexeme of its own; the meinen and ich listings are coincidences.	agree	-	-	
+55	mein	Ihr	keep	The possessive "my" is a lexeme of its own; the meinen and ich listings are coincidences.	agree	-	-	
+55	mein	Sie	keep	The possessive "my" is a lexeme of its own; the meinen and ich listings are coincidences.	agree	-	-	
+55	mein	du	keep	The possessive "my" is a lexeme of its own; the meinen and ich listings are coincidences.	agree	-	-	
+55	mein	er	keep	The possessive "my" is a lexeme of its own; the meinen and ich listings are coincidences.	agree	-	-	
+55	mein	es	keep	The possessive "my" is a lexeme of its own; the meinen and ich listings are coincidences.	agree	-	-	
+55	mein	ich	keep	The possessive "my" is a lexeme of its own; the meinen and ich listings are coincidences.	agree	-	-	
+55	mein	ihr	keep	The possessive "my" is a lexeme of its own; the meinen and ich listings are coincidences.	agree	-	-	
+55	mein	meinen	keep	The possessive "my" is a lexeme of its own; the meinen and ich listings are coincidences.	agree	-	-	
+55	mein	sie	keep	The possessive "my" is a lexeme of its own; the meinen and ich listings are coincidences.	agree	-	-	
+55	mein	uns	keep	The possessive "my" is a lexeme of its own; the meinen and ich listings are coincidences.	agree	-	-	
+55	mein	wir	keep	The possessive "my" is a lexeme of its own; the meinen and ich listings are coincidences.	agree	-	-	
+56	ein	eine	keep	The indefinite article and numeral ein is itself the headword.	agree	-	-	
+56	ein	einem	keep	The indefinite article and numeral ein is itself the headword.	agree	-	-	
+56	ein	einen	keep	The indefinite article and numeral ein is itself the headword.	agree	-	-	
+56	ein	einer	keep	The indefinite article and numeral ein is itself the headword.	agree	-	-	
+56	ein	eines	keep	The indefinite article and numeral ein is itself the headword.	agree	-	-	
+58	wir	Du	keep	Personal pronoun "we" in its own right, the headword of its paradigm.	agree	-	-	
+58	wir	Ihr	keep	Personal pronoun "we" in its own right, the headword of its paradigm.	agree	-	-	
+58	wir	Sie	keep	Personal pronoun "we" in its own right, the headword of its paradigm.	agree	-	-	
+58	wir	du	keep	Personal pronoun "we" in its own right, the headword of its paradigm.	agree	-	-	
+58	wir	er	keep	Personal pronoun "we" in its own right, the headword of its paradigm.	agree	-	-	
+58	wir	es	keep	Personal pronoun "we" in its own right, the headword of its paradigm.	agree	-	-	
+58	wir	ich	keep	Personal pronoun "we" in its own right, the headword of its paradigm.	agree	-	-	
+58	wir	ihr	keep	Personal pronoun "we" in its own right, the headword of its paradigm.	agree	-	-	
+58	wir	meiner	keep	Personal pronoun "we" in its own right, the headword of its paradigm.	agree	-	-	
+58	wir	mich	keep	Personal pronoun "we" in its own right, the headword of its paradigm.	agree	-	-	
+58	wir	mir	keep	Personal pronoun "we" in its own right, the headword of its paradigm.	agree	-	-	
+58	wir	sie	keep	Personal pronoun "we" in its own right, the headword of its paradigm.	agree	-	-	
+58	wir	uns	keep	Personal pronoun "we" in its own right, the headword of its paradigm.	agree	-	-	
+58	wir	unser	keep	Personal pronoun "we" in its own right, the headword of its paradigm.	agree	-	-	
+62	uns	Du	keep	Accusative, dative and reflexive form of "wir".	agree	-	wir	
+62	uns	Ihr	keep	Accusative, dative and reflexive form of "wir".	agree	-	wir	
+62	uns	Sie	keep	Accusative, dative and reflexive form of "wir".	agree	-	wir	
+62	uns	du	keep	Accusative, dative and reflexive form of "wir".	agree	-	wir	
+62	uns	er	keep	Accusative, dative and reflexive form of "wir".	agree	-	wir	
+62	uns	es	keep	Accusative, dative and reflexive form of "wir".	agree	-	wir	
+62	uns	ich	keep	Accusative, dative and reflexive form of "wir".	agree	-	wir	
+62	uns	ihr	keep	Accusative, dative and reflexive form of "wir".	agree	-	wir	
+62	uns	meiner	keep	Accusative, dative and reflexive form of "wir".	agree	-	wir	
+62	uns	mich	keep	Accusative, dative and reflexive form of "wir".	agree	-	wir	
+62	uns	mir	keep	Accusative, dative and reflexive form of "wir".	agree	-	wir	
+62	uns	sie	keep	Accusative, dative and reflexive form of "wir".	agree	-	wir	
+62	uns	unser	keep	Accusative, dative and reflexive form of "wir".	agree	-	wir	
+62	uns	wir	replace	Accusative, dative and reflexive form of "wir".	agree	-	wir	
+64	ihr	Du	keep	Pronoun "you (plural)" and possessive "her/their" in its own right, not only the dative of "sie".	agree	-	-	
+64	ihr	Ihr	keep	Pronoun "you (plural)" and possessive "her/their" in its own right, not only the dative of "sie".	agree	-	-	
+64	ihr	Sie	keep	Pronoun "you (plural)" and possessive "her/their" in its own right, not only the dative of "sie".	agree	-	-	
+64	ihr	deiner	keep	Pronoun "you (plural)" and possessive "her/their" in its own right, not only the dative of "sie".	agree	-	-	
+64	ihr	dich	keep	Pronoun "you (plural)" and possessive "her/their" in its own right, not only the dative of "sie".	agree	-	-	
+64	ihr	dir	keep	Pronoun "you (plural)" and possessive "her/their" in its own right, not only the dative of "sie".	agree	-	-	
+64	ihr	du	keep	Pronoun "you (plural)" and possessive "her/their" in its own right, not only the dative of "sie".	agree	-	-	
+64	ihr	er	keep	Pronoun "you (plural)" and possessive "her/their" in its own right, not only the dative of "sie".	agree	-	-	
+64	ihr	es	keep	Pronoun "you (plural)" and possessive "her/their" in its own right, not only the dative of "sie".	agree	-	-	
+64	ihr	euch	keep	Pronoun "you (plural)" and possessive "her/their" in its own right, not only the dative of "sie".	agree	-	-	
+64	ihr	euer	keep	Pronoun "you (plural)" and possessive "her/their" in its own right, not only the dative of "sie".	agree	-	-	
+64	ihr	ich	keep	Pronoun "you (plural)" and possessive "her/their" in its own right, not only the dative of "sie".	agree	-	-	
+64	ihr	ihm	keep	Pronoun "you (plural)" and possessive "her/their" in its own right, not only the dative of "sie".	agree	-	-	
+64	ihr	ihn	keep	Pronoun "you (plural)" and possessive "her/their" in its own right, not only the dative of "sie".	agree	-	-	
+64	ihr	ihnen	keep	Pronoun "you (plural)" and possessive "her/their" in its own right, not only the dative of "sie".	agree	-	-	
+64	ihr	ihrer	keep	Pronoun "you (plural)" and possessive "her/their" in its own right, not only the dative of "sie".	agree	-	-	
+64	ihr	sie	keep	Pronoun "you (plural)" and possessive "her/their" in its own right, not only the dative of "sie".	agree	-	-	
+64	ihr	uns	keep	Pronoun "you (plural)" and possessive "her/their" in its own right, not only the dative of "sie".	agree	-	-	
+64	ihr	wir	keep	Pronoun "you (plural)" and possessive "her/their" in its own right, not only the dative of "sie".	agree	-	-	
+80	schon	schonen	keep	Adverb and particle "already", unrelated to the imperative of "schonen".	agree	-	-	
+82	etwas	etwer	keep	Indefinite pronoun "something" in its own right, not a form of the archaic "etwer".	agree	-	-	
+86	kein	keine	keep	Headword of the negative determiner "no, not a".	agree	-	-	
+86	kein	keinen	keep	Headword of the negative determiner "no, not a".	agree	-	-	
+86	kein	keiner	keep	Headword of the negative determiner "no, not a".	agree	-	-	
+89	dir	deiner	keep	Dative of "du".	agree	-	du	
+89	dir	dich	keep	Dative of "du".	agree	-	du	
+89	dir	du	replace	Dative of "du".	agree	-	du	
+89	dir	euch	keep	Dative of "du".	agree	-	du	
+89	dir	euer	keep	Dative of "du".	agree	-	du	
+89	dir	ihr	keep	Dative of "du".	agree	-	du	
+91	möchten	mögen	replace	Subjunctive form of "mögen", the same lexeme as "would like".	agree	-	mögen	
+93	tun	tunen	keep	Verb "to do" in its own right, unrelated to "tunen".	agree	-	-	
+97	leider	leid	keep	Adverb "unfortunately" in its own right, not the comparative of "leid".	agree	-	-	
+98	aber	abern	keep	A conjunction and particle ("but") of its own; it is not a form of the rare verb abern.	agree	-	-	
+104	ihm	Du	keep	It is the dative of both er and es.	agree	-	er, es	
+104	ihm	Ihr	keep	It is the dative of both er and es.	agree	-	er, es	
+104	ihm	Sie	keep	It is the dative of both er and es.	agree	-	er, es	
+104	ihm	du	keep	It is the dative of both er and es.	agree	-	er, es	
+104	ihm	er	replace	It is the dative of both er and es.	agree	-	er, es	
+104	ihm	es	replace	It is the dative of both er and es.	agree	-	er, es	
+104	ihm	ich	keep	It is the dative of both er and es.	agree	-	er, es	
+104	ihm	ihn	keep	It is the dative of both er and es.	agree	-	er, es	
+104	ihm	ihnen	keep	It is the dative of both er and es.	agree	-	er, es	
+104	ihm	ihr	keep	It is the dative of both er and es.	agree	-	er, es	
+104	ihm	ihrer	keep	It is the dative of both er and es.	agree	-	er, es	
+104	ihm	sie	keep	It is the dative of both er and es.	agree	-	er, es	
+104	ihm	uns	keep	It is the dative of both er and es.	agree	-	er, es	
+104	ihm	wir	keep	It is the dative of both er and es.	agree	-	er, es	
+107	ihn	Du	keep	It is the accusative of er.	agree	-	er	
+107	ihn	Ihr	keep	It is the accusative of er.	agree	-	er	
+107	ihn	Sie	keep	It is the accusative of er.	agree	-	er	
+107	ihn	du	keep	It is the accusative of er.	agree	-	er	
+107	ihn	er	replace	It is the accusative of er.	agree	-	er	
+107	ihn	es	keep	It is the accusative of er.	agree	-	er	
+107	ihn	ich	keep	It is the accusative of er.	agree	-	er	
+107	ihn	ihm	keep	It is the accusative of er.	agree	-	er	
+107	ihn	ihnen	keep	It is the accusative of er.	agree	-	er	
+107	ihn	ihr	keep	It is the accusative of er.	agree	-	er	
+107	ihn	ihrer	keep	It is the accusative of er.	agree	-	er	
+107	ihn	sie	keep	It is the accusative of er.	agree	-	er	
+107	ihn	uns	keep	It is the accusative of er.	agree	-	er	
+107	ihn	wir	keep	It is the accusative of er.	agree	-	er	
+109	unser	Du	keep	The possessive determiner "our" is a word of its own, beside its use as the genitive of wir.	agree	-	-	
+109	unser	Ihr	keep	The possessive determiner "our" is a word of its own, beside its use as the genitive of wir.	agree	-	-	
+109	unser	Sie	keep	The possessive determiner "our" is a word of its own, beside its use as the genitive of wir.	agree	-	-	
+109	unser	du	keep	The possessive determiner "our" is a word of its own, beside its use as the genitive of wir.	agree	-	-	
+109	unser	er	keep	The possessive determiner "our" is a word of its own, beside its use as the genitive of wir.	agree	-	-	
+109	unser	es	keep	The possessive determiner "our" is a word of its own, beside its use as the genitive of wir.	agree	-	-	
+109	unser	ich	keep	The possessive determiner "our" is a word of its own, beside its use as the genitive of wir.	agree	-	-	
+109	unser	ihr	keep	The possessive determiner "our" is a word of its own, beside its use as the genitive of wir.	agree	-	-	
+109	unser	meiner	keep	The possessive determiner "our" is a word of its own, beside its use as the genitive of wir.	agree	-	-	
+109	unser	mich	keep	The possessive determiner "our" is a word of its own, beside its use as the genitive of wir.	agree	-	-	
+109	unser	mir	keep	The possessive determiner "our" is a word of its own, beside its use as the genitive of wir.	agree	-	-	
+109	unser	sie	keep	The possessive determiner "our" is a word of its own, beside its use as the genitive of wir.	agree	-	-	
+109	unser	uns	keep	The possessive determiner "our" is a word of its own, beside its use as the genitive of wir.	agree	-	-	
+109	unser	wir	keep	The possessive determiner "our" is a word of its own, beside its use as the genitive of wir.	agree	-	-	
+123	null	nullen	keep	The numeral "zero" is a word of its own; it is not a form of nullen.	agree	-	-	
+124	eins	ein	keep	The counting numeral "one" is a word of its own, beyond being a form of ein.	agree	-	-	
+124	eins	eine	keep	The counting numeral "one" is a word of its own, beyond being a form of ein.	agree	-	-	
+124	eins	einem	keep	The counting numeral "one" is a word of its own, beyond being a form of ein.	agree	-	-	
+124	eins	einen	keep	The counting numeral "one" is a word of its own, beyond being a form of ein.	agree	-	-	
+124	eins	einer	keep	The counting numeral "one" is a word of its own, beyond being a form of ein.	agree	-	-	
+124	eins	eines	keep	The counting numeral "one" is a word of its own, beyond being a form of ein.	agree	-	-	
+125	zwei	zween	keep	The numeral "two" is a headword; the link to zween is a coincidence.	agree	-	-	
+131	acht	achten	keep	The numeral "eight" is a headword; it is not a form of achten.	agree	-	-	
+161	Juli	Julia	keep	The month "July" is a noun of its own; the link to Julia is a coincidence.	agree	-	-	
+170	mehr	mehren	keep	A word of its own with senses like "more" and "nicht mehr" (no longer), beyond being the comparative of viel.	agree	-	-	
+170	mehr	sehr	keep	A word of its own with senses like "more" and "nicht mehr" (no longer), beyond being the comparative of viel.	agree	-	-	
+170	mehr	viel	keep	A word of its own with senses like "more" and "nicht mehr" (no longer), beyond being the comparative of viel.	agree	-	-	
+180	lang	langen	keep	Own adjective "long" and not merely the imperative of langen.	agree	-	-	
+193	später	spät	keep	Lexicalised adverb "later, in the future" beside its role as the comparative of spät.	agree	-	-	
+199	siebt	sieben	keep	Own numeral word used in "zu siebt" (as a group of seven), not just a form of the verb sieben.	agree	-	-	
+202	heute	heuen	keep	Own adverb "today", unrelated to the verb heuen.	agree	-	-	
+230	Deutsche	Deutsch	keep	Own noun as the female equivalent of Deutscher and as the nominalised "the German language".	agree	-	-	
+230	Deutsche	Deutscher	keep	Own noun as the female equivalent of Deutscher and as the nominalised "the German language".	agree	-	-	
+233	müde	müd	keep	Own adjective "tired", of which müd is only a variant.	agree	-	-	
+238	Eltern	Elter	keep	Plural noun "parents", whose meaning the rare singular Elter does not carry.	agree	-	-	
+242	lieben	lieb	keep	Own verb "to love", not merely a declined form of lieb.	agree	-	-	
+245	Leute	Leut	keep	Plural noun "people", whose meaning the archaic singular Leut does not carry.	agree	-	-	
+253	Geschwister	Geschwist	keep	Own noun "siblings", used mostly in the plural, not a form of the rare Geschwist.	agree	-	-	
+265	Junge	Junges	keep	Noun of its own meaning "boy"; the forms of Junges are a coincidence.	agree	-	-	
+287	verheiratet	verheiraten	keep	Adjective of its own meaning "married", grown out of the participle of verheiraten.	agree	-	-	
+288	geboren	gebären	keep	Used as an adjective of its own ("born as", "a born talent"), beyond the participle of gebären.	agree	-	-	
+292	Haus	Hau	keep	Noun of its own meaning "house"; the genitive of Hau is a coincidence.	agree	-	-	
+321	Eis	Ei	keep	Noun of its own meaning "ice" or "ice cream"; the genitive of Ei is a coincidence.	agree	-	-	
+321	Eis	eislaufen	keep	Noun of its own meaning "ice" or "ice cream"; the genitive of Ei is a coincidence.	agree	-	-	
+330	Käse	Käs	keep	Standard headword for "cheese"; Käs is only a variant of it.	agree	-	-	
+333	Essen	Esse	keep	Nominalised infinitive of essen meaning "food" or "meal"; the plural of Esse is a coincidence.	agree	-	-	
+361	lecker	leck	keep	Adjective of its own meaning "tasty"; the forms of leck are a coincidence.	agree	-	-	
+364	Reis	Real	keep	Noun of its own meaning "rice"; the plural of Real is a coincidence.	agree	-	-	
+365	Wurst	wurst	keep	Noun of its own meaning "sausage"; the adjective wurst is a separate word.	agree	-	-	
+372	blau	blauen	keep	Adjective "blue" in its own right; the imperative of blauen is a coincidence.	agree	-	-	
+378	kosten	kosen	keep	Verb "to cost / to taste" in its own right; the preterite of kosen is a coincidence.	agree	-	-	
+381	grün	grünen	keep	Adjective "green" in its own right; the imperative of grünen is a coincidence.	agree	-	-	
+384	weiß	weißen	keep	Adjective "white" in its own right, though it is also a form of wissen.	agree	-	-	
+384	weiß	wissen	keep	Adjective "white" in its own right, though it is also a form of wissen.	agree	-	-	
+395	billig	billigen	keep	Adjective "cheap" in its own right; the imperative of billigen is a coincidence.	agree	-	-	
+414	laufen	eislaufen	keep	Verb "to run, to walk" in its own right; the listing under eislaufen is a coincidence.	agree	-	-	
+420	schnell	schnellen	keep	Adjective "fast" in its own right; the imperative of schnellen is a coincidence.	agree	-	-	
+441	krank	kranken	keep	Adjective "ill" in its own right; the imperative of kranken is a coincidence.	agree	-	-	
+448	gesund	gesunden	keep	Adjective "healthy" in its own right; the imperative of gesunden is a coincidence.	agree	-	-	
+452	Auge	Aug	keep	Noun "eye" in its own right; Aug is only a nonstandard variant of it.	agree	-	-	
+455	weh	wehen	keep	Adjective "sore, painful" and interjection "woe" in their own right, not just the imperative of wehen.	agree	-	-	
+466	Tablette	Tablett	keep	Noun "tablet, pill" of its own, not only the plural of Tablett.	agree	-	-	
+480	schön	schönen	keep	Adjective "beautiful" of its own, not a form of the verb schönen.	agree	-	-	
+486	toll	tollen	keep	Adjective "great, crazy" of its own, not a form of the verb tollen.	agree	-	-	
+497	gefallen	fallen	keep	Verb "to please" of its own, besides the participle of fallen.	agree	-	-	
+518	heiß	heißen	keep	Adjective "hot" of its own, not the imperative of heißen.	agree	-	-	
+522	ihnen	Du	keep	Dative plural of the personal pronoun sie.	agree	-	sie	
+522	ihnen	Ihr	keep	Dative plural of the personal pronoun sie.	agree	-	sie	
+522	ihnen	Sie	keep	Dative plural of the personal pronoun sie.	agree	-	sie	
+522	ihnen	du	keep	Dative plural of the personal pronoun sie.	agree	-	sie	
+522	ihnen	er	keep	Dative plural of the personal pronoun sie.	agree	-	sie	
+522	ihnen	es	keep	Dative plural of the personal pronoun sie.	agree	-	sie	
+522	ihnen	ich	keep	Dative plural of the personal pronoun sie.	agree	-	sie	
+522	ihnen	ihm	keep	Dative plural of the personal pronoun sie.	agree	-	sie	
+522	ihnen	ihn	keep	Dative plural of the personal pronoun sie.	agree	-	sie	
+522	ihnen	ihr	keep	Dative plural of the personal pronoun sie.	agree	-	sie	
+522	ihnen	ihrer	keep	Dative plural of the personal pronoun sie.	agree	-	sie	
+522	ihnen	sie	replace	Dative plural of the personal pronoun sie.	agree	-	sie	
+522	ihnen	uns	keep	Dative plural of the personal pronoun sie.	agree	-	sie	
+522	ihnen	wir	keep	Dative plural of the personal pronoun sie.	agree	-	sie	
+527	los	losen	keep	Adverb, adjective and interjection "off, go, loose" of its own, not the imperative of losen.	agree	-	-	
+528	euch	deiner	keep	Dative and accusative of the personal pronoun ihr.	agree	-	ihr	
+528	euch	dich	keep	Dative and accusative of the personal pronoun ihr.	agree	-	ihr	
+528	euch	dir	keep	Dative and accusative of the personal pronoun ihr.	agree	-	ihr	
+528	euch	du	keep	Dative and accusative of the personal pronoun ihr.	agree	-	ihr	
+528	euch	euer	keep	Dative and accusative of the personal pronoun ihr.	agree	-	ihr	
+528	euch	ihr	replace	Dative and accusative of the personal pronoun ihr.	agree	-	ihr	
+533	euer	deiner	keep	Possessive determiner "your (plural)" with a meaning of its own.	agree	-	-	
+533	euer	dich	keep	Possessive determiner "your (plural)" with a meaning of its own.	agree	-	-	
+533	euer	dir	keep	Possessive determiner "your (plural)" with a meaning of its own.	agree	-	-	
+533	euer	du	keep	Possessive determiner "your (plural)" with a meaning of its own.	agree	-	-	
+533	euer	euch	keep	Possessive determiner "your (plural)" with a meaning of its own.	agree	-	-	
+533	euer	ihr	keep	Possessive determiner "your (plural)" with a meaning of its own.	agree	-	-	
+548	letzt	letzen	keep	The adjective "letzt" (last) is a lemma of its own; the listing under the verb letzen is a coincidence.	disagree	letzte, because the uninflected word is only a form of the verb letzen, and the adjective "last" has its headword under the inflected citation form letzte (Duden letzte, de.wiktionary letzte), which is not listed.	no entry	Both workers reject the pointer to the verb letzen, and they differ on the lemma (letzt or letzte). Neither source has an entry with a sense under the spelling letzt, so the word is treated as a word without entry.
+553	jeder	jedes	keep	The pronoun and determiner "each, every" is the citation form, not a form of jedes.	agree	-	-	
+580	frei	freien	keep	The adjective "free" is a lexeme of its own; the imperative of freien is a coincidence.	agree	-	-	
+584	gleich	gleichen	keep	The adjective "same, equal" and the adverb "right away" are lexemes of their own, not forms of gleichen.	agree	-	-	
+590	fast	fasen	keep	The adverb "almost" is a lexeme of its own; the verb forms of fasten and fasen are coincidences.	agree	-	-	
+590	fast	fasten	keep	The adverb "almost" is a lexeme of its own; the verb forms of fasten and fasen are coincidences.	agree	-	-	
+604	früher	früh	keep	The adjective "former" and the adverb "formerly" have meanings of their own beyond the comparative of früh.	agree	-	-	
+607	einige	einig	keep	The numeral "some, several" is a lexeme of its own; the forms of einig and einigen are coincidences.	agree	-	-	
+607	einige	einigen	keep	The numeral "some, several" is a lexeme of its own; the forms of einig and einigen are coincidences.	agree	-	-	
+612	paar	paaren	keep	"ein paar" (a few) is a determiner of its own, not the imperative of paaren.	agree	-	-	
+620	dieser	dies	keep	The demonstrative "this" is the citation form, not a form of dies.	agree	-	-	
+620	dieser	diese	keep	The demonstrative "this" is the citation form, not a form of dies.	agree	-	-	
+620	dieser	dieses	keep	The demonstrative "this" is the citation form, not a form of dies.	agree	-	-	
+624	weil	weilen	keep	The conjunction "because" is a lexeme of its own; the imperative of weilen is a coincidence.	agree	-	-	
+630	Niederlande	Niederland	keep	The Netherlands is a country name in its own right, used only in the plural, not a plural of Niederland "lowland".	agree	-	-	
+645	schwer	schweren	keep	Basic adjective "heavy, difficult" in its own right, not a form of the verb schweren.	agree	-	-	
+656	Polen	Pol	keep	The country name Poland is a lexeme of its own beside the forms of Pole and Pol.	agree	-	-	
+656	Polen	Pole	keep	The country name Poland is a lexeme of its own beside the forms of Pole and Pol.	agree	-	-	
+670	kompliziert	komplizieren	keep	Established adjective "complicated", used as an adjective beyond being the participle of komplizieren.	agree	-	-	
+672	gar	garen	keep	Adjective "cooked, done" and particle "at all, even" in its own right, not an imperative of garen.	agree	-	-	
+680	mal	malen	keep	Adverb and particle "once, just" and "times" in its own right, not an imperative of malen.	agree	-	-	
+687	lassen	lass	keep	Basic verb "to let, to leave", a headword in its own right.	agree	-	-	
+719	einer	ein	replace	Mostly the genitive or dative feminine of the article, numeral and pronoun ein.	agree	-	ein	
+719	einer	eine	keep	Mostly the genitive or dative feminine of the article, numeral and pronoun ein.	agree	-	ein	
+719	einer	einem	keep	Mostly the genitive or dative feminine of the article, numeral and pronoun ein.	agree	-	ein	
+719	einer	einen	keep	Mostly the genitive or dative feminine of the article, numeral and pronoun ein.	agree	-	ein	
+719	einer	eines	keep	Mostly the genitive or dative feminine of the article, numeral and pronoun ein.	agree	-	ein	
+723	Liebe	Lieber	keep	Noun "love" in its own right, not a form of Lieber.	agree	-	-	
+725	lieb	lieben	keep	Adjective "dear, kind" in its own right, not just an imperative of lieben.	agree	-	-	
+730	bekannt	bekennen	keep	Adjective of its own meaning "known, familiar", not just the participle of bekennen.	agree	-	-	
+732	Bekannte	Bekannter	keep	Noun of its own, the female equivalent of Bekannter (female acquaintance).	agree	-	-	
+735	meinen	mein	keep	Verb of its own, "to think, to mean"; the forms of mein are a coincidence.	agree	-	-	
+735	meinen	meiner	keep	Verb of its own, "to think, to mean"; the forms of mein are a coincidence.	agree	-	-	
+741	schade	schaden	keep	Adjective of its own, "a pity", not just a form of schaden.	agree	-	-	
+744	dick	dicken	keep	Adjective of its own, "thick, fat"; the imperative of dicken is a coincidence.	agree	-	-	
+747	jemand	jemandem	keep	Headword itself, the pronoun "someone"; the listed entries are its own inflected forms.	agree	-	-	
+747	jemand	jemanden	keep	Headword itself, the pronoun "someone"; the listed entries are its own inflected forms.	agree	-	-	
+747	jemand	jemandes	keep	Headword itself, the pronoun "someone"; the listed entries are its own inflected forms.	agree	-	-	
+747	jemand	jemands	keep	Headword itself, the pronoun "someone"; the listed entries are its own inflected forms.	agree	-	-	
+749	Erwachsene	Erwachsener	keep	Noun of its own, the female equivalent of Erwachsener (female adult).	agree	-	-	
+749	Erwachsene	Erwachsenes	keep	Noun of its own, the female equivalent of Erwachsener (female adult).	agree	-	-	
+752	bestimmt	bestimmen	keep	Adjective and adverb of its own, "certain, definitely", beyond the participle of bestimmen.	agree	-	-	
+758	Jugendliche	Jugendlicher	keep	Noun of its own, the female equivalent of Jugendlicher (female teenager).	agree	-	-	
+767	Verwandte	Verwandter	keep	Noun of its own, the female equivalent of Verwandter (female relative).	agree	-	-	
+797	niemand	niemandem	keep	It is the headword of the pronoun "nobody"; its declined forms point to it.	agree	-	-	
+797	niemand	niemanden	keep	It is the headword of the pronoun "nobody"; its declined forms point to it.	agree	-	-	
+797	niemand	niemandes	keep	It is the headword of the pronoun "nobody"; its declined forms point to it.	agree	-	-	
+797	niemand	niemands	keep	It is the headword of the pronoun "nobody"; its declined forms point to it.	agree	-	-	
+800	sicher	sichern	keep	It is the adjective "safe, sure" in its own right, not just a form of sichern.	agree	-	-	
+805	Alter	Alte	keep	It is the noun "age" (and "old man"), a lexeme of its own, not only a form of Alte.	agree	-	-	
+805	Alter	Altes	keep	It is the noun "age" (and "old man"), a lexeme of its own, not only a form of Alte.	agree	-	-	
+805	Alter	Mama	keep	It is the noun "age" (and "old man"), a lexeme of its own, not only a form of Alte.	agree	-	-	
+805	Alter	Mami	keep	It is the noun "age" (and "old man"), a lexeme of its own, not only a form of Alte.	agree	-	-	
+808	Unterlagen	Unterlage	replace	It is the plural of Unterlage, whose singular already has the "documents" sense.	agree	-	Unterlage	
+818	geschieden	scheiden	keep	It is an adjective in its own right, "divorced", used as such beyond the participle of scheiden.	agree	-	-	
+847	leer	leeren	keep	It is the adjective "empty", not merely the imperative of leeren.	agree	-	-	
+849	ziehen	zeihen	keep	It is the common verb "to pull, to move", not the rare past form of zeihen.	agree	-	-	
+862	fertig	fertigen	keep	It is the adjective "finished, ready", not merely the imperative of fertigen.	agree	-	-	
+887	Decke	Deck	keep	It is the noun "blanket, ceiling", not just a rare plural of Deck.	agree	-	-	
+889	rund	runden	keep	It is the adjective "round" and the adverb "about", not a form of runden.	agree	-	-	
+890	breit	breiten	keep	Adjective "broad, wide" in its own right, not a learner's form of the verb breiten.	agree	-	-	
+892	bequem	bequemen	keep	Adjective "comfortable" in its own right, not a learner's form of the verb bequemen.	agree	-	-	
+910	laut	lauten	keep	Adjective "loud" and preposition "according to" in their own right, not a form of lauten.	agree	-	-	
+953	weich	weichen	keep	Adjective "soft" in its own right, not a learner's form of the verb weichen.	agree	-	-	
+975	frisch	frischen	keep	Adjective "fresh" in its own right, not a learner's form of the verb frischen.	agree	-	-	
+987	süß	süßen	keep	Adjective "sweet, cute" in its own right, not a learner's form of the verb süßen.	agree	-	-	
+991	grau	grauen	keep	Adjective "grey" in its own right, not a learner's form of the verb grauen.	agree	-	-	
+995	hell	hellen	keep	Adjective "bright, light" in its own right, not a learner's form of the verb hellen.	agree	-	-	
+996	dunkel	dunkeln	keep	Adjective "dark" in its own right, not a learner's form of the verb dunkeln.	agree	-	-	
+1023	Laden	Lade	keep	Noun "shop, store" in its own right, not the plural of Lade.	agree	-	-	
+1029	Jeans	Jean	keep	Jeans is a noun of its own for the denim trousers, not the plural of the name Jean.	agree	-	-	
+1046	geschlossen	schliessen	keep	It is an established adjective meaning "closed" or "unanimous", grown out of the participle of schließen.	agree	-	-	
+1046	geschlossen	schließen	keep	It is an established adjective meaning "closed" or "unanimous", grown out of the participle of schließen.	agree	-	-	
+1059	weiter	weit	keep	It is an adverb and adjective of its own meaning "further, on, additional", beyond the comparative of weit.	agree	-	-	
+1059	weiter	weitern	keep	It is an adverb and adjective of its own meaning "further, on, additional", beyond the comparative of weit.	agree	-	-	
+1078	nah	nahen	keep	It is the adjective "near", not the imperative of nahen.	agree	-	-	
+1084	Reise	Reis	keep	It is the noun "journey", unrelated to Reis.	agree	-	-	
+1089	weit	weiten	keep	It is the adjective "wide, far", not the imperative of weiten.	agree	-	-	
+1115	Ecke	Eck	keep	It is the noun "corner" in its own right, not a plural form of Eck.	agree	-	-	
+1147	rauchen	rauch	keep	It is the verb "to smoke", not a declined form of the adjective rauch.	agree	-	-	
+1153	erkältet	erkälten	replace	It is the participle of erkälten, used in "erkältet sein" for having a cold.	agree	-	erkälten	
+1154	Magen	Mage	keep	It is the noun "stomach" and has its own headword.	agree	-	-	
+1182	beschäftigt	beschäftigen	keep	It is an adjective of its own meaning "busy" or "employed", beyond the participle of beschäftigen.	agree	-	-	
+1188	Angestellte	Angestellter	keep	It is the female equivalent of Angestellter (female employee), a noun of its own.	agree	-	-	
+1232	entspannen	entspinnen	keep	It is the verb "to relax"; the form of entspinnen is a coincidence.	agree	-	-	
+1241	schauen	schau	keep	It is the verb "to look, to watch"; the form of the adjective schau is a coincidence.	agree	-	-	
+1275	schicken	schick	keep	It is the verb "to send"; the form of the adjective schick is a coincidence.	agree	-	-	
+1283	Katze	Kater	keep	It is the noun "cat"; its listing in the table of Kater is only a cross-reference.	agree	-	-	
+1289	kühl	kühlen	keep	It is the adjective "cool"; the imperative of kühlen is a coincidence.	agree	-	-	
+1322	ausgezeichnet	auszeichnen	keep	It is an adjective of its own meaning "excellent", beyond the participle of auszeichnen.	agree	-	-	
+1351	wach	wachen	keep	It is the adjective "awake"; the imperative of wachen is a coincidence.	agree	-	-	
+1356	meist	viel	keep	It is the adverb "mostly, usually", a word of its own beyond the superlative of viel.	agree	-	-	
+1365	öfter	oft	replace	Comparative of the adverb oft; "from time to time" is only the absolute use of that comparative.	agree	-	oft	
+1382	mehrere	viel	keep	Independent indefinite pronoun "several"; its listing in the table of viel is a coincidence.	agree	-	-	
+1383	vergangen	vergehen	keep	An adjective ("past, bygone") that has grown out of the participle of vergehen.	agree	-	-	
+1399	Ungarn	Ungar	keep	The country name Hungary, a lexeme of its own beside the plural of Ungar.	agree	-	-	
+1403	Schweden	Schwede	keep	The country name Sweden, a lexeme of its own beside the plural of Schwede.	agree	-	-	
+1425	während	währen	keep	Preposition and conjunction "during/while", not just the present participle of währen.	agree	-	-	
+1433	mancher	manch	replace	Only an inflected form of the indefinite pronoun manch.	agree	-	manch	
+1440	solcher	solch	replace	Only an inflected form of the demonstrative solch.	agree	-	solch	
+1450	beides	beide	replace	Neuter singular form of beide ("both"), the same lexeme.	agree	-	beide	
+1456	eher	bald	keep	Adverb with its own meanings ("rather, sooner"), beyond being the comparative of bald.	agree	-	-	
+1456	eher	früh	keep	Adverb with its own meanings ("rather, sooner"), beyond being the comparative of bald.	agree	-	-	
+1469	statt	statten	keep	Preposition and conjunction "instead of" in its own right, not the imperative of the rare verb statten.	agree	-	-	
+1471	trotz	trotzen	keep	Preposition "despite" in its own right, not just a form of trotzen.	agree	-	-	
+1513	Pronomen	Pronom	keep	Standard noun "pronoun" with its own entry; Pronom is only a rare variant.	agree	-	-	
+1570	faul	faulen	keep	Adjective "lazy, rotten" in its own right, not just the imperative of faulen.	agree	-	-	
+1584	verrückt	verrücken	keep	Adjective "crazy" that grew out of the participle of verrücken and has its own meaning.	agree	-	-	
+1606	böse	bös	keep	Standard adjective "evil, angry"; bös is only a short variant of it.	agree	-	-	
+1618	sauer	sauern	keep	Adjective "sour, annoyed" in its own right, not just a form of sauern.	agree	-	-	
+1640	recht	rechen	keep	Adjective and adverb "right, quite" in its own right, unrelated to rechen and rechten.	agree	-	-	
+1640	recht	rechten	keep	Adjective and adverb "right, quite" in its own right, unrelated to rechen and rechten.	agree	-	-	
+1655	halt	halten	keep	Particle "just" and interjection "stop!" that have their own meanings beyond the imperative of halten.	agree	-	-	
+1659	verliebt	verlieben	keep	Adjective "in love" used in its own right, beyond the participle of verlieben.	agree	-	-	
+1674	wahr	wahren	keep	Adjective of its own meaning "true"; the imperative of wahren is a coincidence.	agree	-	-	
+1685	wütend	wüten	keep	Established adjective "furious" that has grown out of the participle of wüten.	agree	-	-	
+1687	schuld	schulden	keep	Adjective of its own, used in "schuld sein"; the imperative of schulden is a coincidence.	agree	-	-	
+1691	lauten	laut	keep	Verb of its own meaning "to read, to sound"; the forms of laut are a coincidence.	agree	-	-	
+1702	beachten	beachen	keep	Verb of its own meaning "to notice, to heed"; the preterite of beachen is a coincidence.	agree	-	-	
+1706	Beamte	Beamter	replace	"Der Beamte" and plural "die Beamten" are forms of the adjectival noun Beamter, and the rare feminine "die Beamte" belongs to the same lexeme.	agree	-	Beamter	
+1722	folgend	folgen	keep	Established adjective "following, subsequent" used beyond the participle of folgen.	agree	-	-	
+1737	gelten	gelen	keep	Verb of its own meaning "to be valid"; the forms of gelt and gelen are coincidences.	agree	-	-	
+1737	gelten	gelt	keep	Verb of its own meaning "to be valid"; the forms of gelt and gelen are coincidences.	agree	-	-	
+1743	Daten	Datum	keep	Plural noun meaning "data", a sense the singular Datum ("date") does not usually carry.	agree	-	-	
+1747	Schaden	Schade	keep	Noun of its own meaning "damage"; Schade is only its archaic variant.	agree	-	-	
+1767	nötig	nötigen	keep	Adjective "necessary" with its own meaning; the imperative of nötigen is a coincidence.	agree	-	-	
+1775	einschalten	einschalen	keep	Verb "to switch on" in its own right; the einschalen form is a coincidence.	agree	-	-	
+1776	ausschalten	ausschalen	keep	Verb "to switch off" in its own right; the ausschalen and ausschelten forms are coincidences.	agree	-	-	
+1776	ausschalten	ausschelten	keep	Verb "to switch off" in its own right; the ausschalen and ausschelten forms are coincidences.	agree	-	-	
+1796	Regel	Regina	keep	Noun "rule" in its own right; the listing under Regina is a coincidence.	agree	-	-	
+1799	fest	festen	keep	Adjective "firm, solid" in its own right; the imperative of festen is a coincidence.	agree	-	-	
+1827	selber	selbe	keep	Pronoun "oneself" (a variant of selbst) in its own right; the selbe forms are a coincidence.	agree	-	-	
+1830	still	stillen	keep	Adjective "quiet, still" in its own right; the imperative of stillen is a coincidence.	agree	-	-	
+1838	Gas	Ga	keep	Noun "gas" in its own right; the listing under Ga is a coincidence.	agree	-	-	
+1854	spitz	spitzen	keep	Adjective "pointed, sharp" in its own right; the forms of spitzen are a coincidence.	agree	-	-	
+1870	getrennt	trennen	keep	It is used as an adjective and adverb meaning "separate, separately" (getrennt zahlen), beyond being the participle of trennen.	disagree	trennen, because "getrennt" in "getrennt zahlen" or "getrennt leben" keeps the plain sense "separated" of the participle, unlike `verrückt`, so it is the same lexeme as trennen.	-	The workers differ. The English Wiktionary gives getrennt senses of its own as an adjective and as an adverb, so rule 3 of S3.1 holds.
+1873	belegt	belegen	keep	It is an adjective of its own meaning "occupied, coated, hoarse, attested", not just the participle of belegen.	agree	-	-	
+1875	Chips	Chip	replace	It is only the genitive singular and plural of Chip, which already carries the meanings "crisps" and "microchip".	agree	-	Chip	
+1890	Schulden	Schuld	keep	It is used mostly in the plural with the everyday meaning "debts", while the singular Schuld chiefly means guilt or fault.	agree	-	-	
+1900	verschieden	verscheiden	keep	It is an adjective of its own meaning "different, various", not just a form of verscheiden.	agree	-	-	
+1908	Marke	Mark	keep	It is a noun of its own meaning "brand, stamp", not a form of Mark or Markus.	agree	-	-	
+1908	Marke	Markus	keep	It is a noun of its own meaning "brand, stamp", not a form of Mark or Markus.	agree	-	-	
+1911	Wolle	Wolfgang	keep	It is a noun of its own meaning "wool", and the Wolfgang listing is a coincidence.	agree	-	-	
+1920	schick	schicken	keep	It is an adjective of its own meaning "chic, elegant", not just the imperative of schicken.	agree	-	-	
+1929	eng	engen	keep	It is an adjective of its own meaning "narrow, tight, close", not just the imperative of engen.	agree	-	-	
+1930	reichen	reich	keep	It is a verb of its own meaning "to hand, to suffice, to reach", not just an inflected form of reich.	agree	-	-	
+1930	reichen	weich	keep	It is a verb of its own meaning "to hand, to suffice, to reach", not just an inflected form of reich.	agree	-	-	
+1931	Klamotten	Klamotte	keep	It is used chiefly in the plural with the colloquial meaning "clothes", which the singular Klamotte does not have in everyday use.	agree	-	Klamotte	Both workers keep the word because it is used in the plural. But no source has a sense under Klamotten; the sense "clothes" stands under Klamotte, so the word takes that entry.
+1934	passend	passen	keep	Adjective of its own meaning "suitable, fitting", grown out of the participle of passen.	agree	-	-	
+1978	achten	acht	keep	Verb of its own meaning "to pay attention to, to respect"; the numeral forms are coincidences.	agree	-	-	
+1978	achten	achte	keep	Verb of its own meaning "to pay attention to, to respect"; the numeral forms are coincidences.	agree	-	-	
+1998	Norden	Nord	keep	Noun of its own meaning "north", not a form of Nord (north wind).	agree	-	-	
+2001	Westen	West	keep	Noun of its own meaning "west"; the forms of West and Weste are coincidences.	agree	-	-	
+2001	Westen	Weste	keep	Noun of its own meaning "west"; the forms of West and Weste are coincidences.	agree	-	-	
+2029	behindert	behindern	keep	Adjective of its own meaning "disabled", grown out of the participle of behindern.	agree	-	-	
+2045	dringend	dringen	keep	Adjective of its own meaning "urgent", grown out of the participle of dringen.	agree	-	-	
+2099	geeignet	eignen	keep	Adjective of its own meaning "suitable", grown out of the participle of eignen.	agree	-	-	
+2102	anstrengend	anstrengen	keep	Adjective of its own meaning "strenuous, exhausting", grown out of the participle of anstrengen.	agree	-	-	
+2104	führen	fahren	keep	Verb of its own meaning "to lead"; the subjunctive form of fahren is führen only as a coincidence (properly führen/führe).	agree	-	-	
+2148	Arbeitslose	Arbeitsloser	keep	Female equivalent "unemployed woman", a derivation of its own beside Arbeitsloser.	agree	-	-	
+2161	Auszubildende	Auszubildender	keep	Female equivalent of Auszubildender, a noun of its own.	agree	-	-	
+2221	spannend	spannen	keep	Adjective of its own meaning "exciting, thrilling", not just the participle of spannen.	agree	-	-	
+2225	beliebt	beleiben	keep	Adjective of its own meaning "popular", not just the participle of belieben.	agree	-	-	
+2225	beliebt	belieben	keep	Adjective of its own meaning "popular", not just the participle of belieben.	agree	-	-	
+2226	berühmt	berühmen	keep	Adjective of its own meaning "famous", not just the participle of berühmen.	agree	-	-	
+2249	planen	plan	keep	Verb "to plan" in its own right; the forms of the adjective plan are a coincidence.	agree	-	-	
+2251	aufregend	aufregen	keep	Adjective of its own meaning "exciting", not just the participle of aufregen.	agree	-	-	
+2302	flach	flachen	keep	Adjective "flat, shallow" in its own right; the imperative of flachen is a coincidence.	agree	-	-	
+2305	Stern	Ster	keep	Noun "star" in its own right; the form of Ster is a coincidence.	agree	-	-	
+2308	bewölkt	bewölken	keep	Adjective of its own meaning "cloudy", not just the participle of bewölken.	agree	-	-	
+2353	heilig	heiligen	keep	Adjective "holy" in its own right; the imperative of heiligen is a coincidence.	agree	-	-	
+2355	Bayern	Bayer	keep	A toponym of its own (Bavaria), not just a form of Bayer.	agree	-	-	
+2364	Nordrhein-Westfalen	Nordrhein-Westfale	keep	A toponym of its own (North Rhine-Westphalia), not just a form of Nordrhein-Westfale.	agree	-	-	
+2368	Mecklenburg-Vorpommern	Mecklenburg-Vorpommer	keep	A toponym of its own (Mecklenburg-Western Pomerania), not just a plural of Mecklenburg-Vorpommer.	agree	-	-	
+2409	Frieden	Fried	keep	The standard headword for "peace"; Friede is only an alternative form.	agree	-	-	
+2409	Frieden	Frieda	keep	The standard headword for "peace"; Friede is only an alternative form.	agree	-	-	
+2409	Frieden	Friede	keep	The standard headword for "peace"; Friede is only an alternative form.	agree	-	-	
+2436	reich	reichen	keep	An adjective of its own ("rich"), not merely the imperative of reichen.	agree	-	-	
+2443	Sachsen	Sachs	keep	A toponym of its own (Saxony), not just a form of Sachse.	agree	-	-	
+2443	Sachsen	Sachse	keep	A toponym of its own (Saxony), not just a form of Sachse.	agree	-	-	
+2445	Abgeordnete	Abgeordneter	keep	A female equivalent noun of its own ("female Member of Parliament").	agree	-	-	
+2457	erneut	erneuen	keep	Used as an adjective and adverb of its own ("renewed, again"), not as the participle of the rare erneuen.	agree	-	-	
+2461	gesamt	samen	keep	An adjective of its own ("total, whole"); the samen listing is a coincidence.	agree	-	-	
+2492	wessen	was	replace	It is the genitive of both wer and was.	agree	-	wer, was	
+2492	wessen	wer	replace	It is the genitive of both wer and was.	agree	-	wer, was	
+2519	entsprechend	entsprechen	keep	It is an adjective, adverb and preposition ("corresponding, according to") in its own right, beyond being the participle of entsprechen.	agree	-	-	
+2531	umgekehrt	umkehren	keep	It is an established adjective and adverb ("reverse, the other way round"), not just the participle of umkehren.	agree	-	-	
+2555	deren	das	keep	It is only the genitive feminine singular and genitive plural of the relative or demonstrative pronoun der.	agree	-	der	
+2555	deren	dem	keep	It is only the genitive feminine singular and genitive plural of the relative or demonstrative pronoun der.	agree	-	der	
+2555	deren	den	keep	It is only the genitive feminine singular and genitive plural of the relative or demonstrative pronoun der.	agree	-	der	
+2555	deren	der	replace	It is only the genitive feminine singular and genitive plural of the relative or demonstrative pronoun der.	agree	-	der	
+2555	deren	der, die, das	keep	It is only the genitive feminine singular and genitive plural of the relative or demonstrative pronoun der.	agree	-	der	
+2555	deren	dessen	keep	It is only the genitive feminine singular and genitive plural of the relative or demonstrative pronoun der.	agree	-	der	
+2555	deren	die	keep	It is only the genitive feminine singular and genitive plural of the relative or demonstrative pronoun der.	agree	-	der	
+2565	dessen	das	keep	It is only the genitive masculine and neuter singular of the relative or demonstrative pronoun der.	agree	-	der	
+2565	dessen	dem	keep	It is only the genitive masculine and neuter singular of the relative or demonstrative pronoun der.	agree	-	der	
+2565	dessen	den	keep	It is only the genitive masculine and neuter singular of the relative or demonstrative pronoun der.	agree	-	der	
+2565	dessen	der	replace	It is only the genitive masculine and neuter singular of the relative or demonstrative pronoun der.	agree	-	der	
+2565	dessen	deren	keep	It is only the genitive masculine and neuter singular of the relative or demonstrative pronoun der.	agree	-	der	
+2565	dessen	die	keep	It is only the genitive masculine and neuter singular of the relative or demonstrative pronoun der.	agree	-	der	
+2570	Weise	Weiser	keep	It is a noun of its own, "way, manner", unrelated to Weiser.	agree	-	-	
+2581	schreien	geschrieen	keep	It is the infinitive headword "to shout, to scream".	agree	-	-	
+2581	schreien	geschrien	keep	It is the infinitive headword "to shout, to scream".	agree	-	-	
+2601	Wille	Will	keep	It is a noun headword, "will", and the link to the first name Will is a coincidence.	agree	-	-	
+2612	Verlobte	Verlobter	keep	It is the female equivalent of Verlobter ("fiancée"), a derivation with its own meaning.	agree	-	-	
+2620	klasse	klass	keep	It is the common invariable adjective "great, awesome", and klass is only a rare variant of it.	agree	-	-	
+2624	deprimierend	deprimieren	keep	It is an adjective of its own, "depressing", grown out of the participle of deprimieren.	agree	-	-	
+2625	verwirrt	verwirren	keep	Used as an adjective of its own meaning "confused", beyond the participle of verwirren.	agree	-	-	
+2629	eingebildet	einbilden	keep	Adjective of its own meaning "conceited" or "imaginary", beyond the participle of einbilden.	agree	-	-	
+2652	Verhalten	Verhalt	keep	Noun of its own ("behaviour"), the nominalised verhalten, not a form of the rare Verhalt.	agree	-	-	
+2655	Angehörige	Angehöriger	keep	Female equivalent of Angehöriger, which is a derivation of its own.	agree	-	-	
+2656	überraschend	überraschen	keep	Adjective and adverb of its own ("surprising", "unexpectedly"), beyond the participle.	agree	-	-	
+2677	zutreffend	zutreffen	keep	Adjective of its own ("applicable, correct"), beyond the participle of zutreffen.	agree	-	-	
+2685	Versicherte	Versicherter	keep	Female equivalent of Versicherter, which is a derivation of its own.	agree	-	-	
+2737	Speise	Speis	keep	Noun of its own ("dish, food"), not a form of the dialectal Speis "mortar".	agree	-	-	
+2741	Kirsche	Kirsch	keep	Noun of its own ("cherry"), not a form of Kirsch "cherry brandy".	agree	-	-	
+2752	Mais	Mai	keep	Noun of its own ("maize, corn"); the genitive of Mai is a coincidence.	agree	-	-	
+2764	Keks	Kek	keep	Noun of its own meaning cookie/biscuit, not a form of the slang noun Kek.	agree	-	-	
+2779	reif	reifen	keep	Adjective of its own meaning ripe or mature; the imperative of reifen is a coincidence.	agree	-	-	
+2789	beige	beigen	keep	Colour adjective of its own; the forms of beigen (to stack) are a coincidence.	agree	-	-	
+2802	Pulli	Pullus	keep	Noun of its own meaning pullover; the plural of Pullus (chick) is a coincidence.	agree	-	-	
+2819	wert	werten	keep	Adjective of its own meaning worth; the imperative of werten is a coincidence.	agree	-	-	
+2831	Reisende	Reisender	keep	Female equivalent of Reisender, a derivation with its own place.	agree	-	-	
+2857	beruhigend	beruhigen	keep	Participle that has become an adjective meaning reassuring or soothing.	agree	-	-	
+2883	Verletzte	Verletzter	keep	Female equivalent of Verletzter, a derivation with its own place.	agree	-	-	
+2920	hervorragend	hervorragen	keep	Participle that has become an adjective meaning outstanding.	agree	-	-	
+2937	entscheidend	entscheiden	keep	Participle that has become an adjective meaning decisive or crucial.	agree	-	-	
+2957	befriedigend	befriedigen	keep	It is an adjective of its own meaning "satisfying" and is also the school grade 3.	agree	-	-	
+2958	ausreichend	ausreichen	keep	It is an adjective of its own meaning "sufficient" and is also the school grade 4.	agree	-	-	
+2972	weiterführend	weiterführen	keep	It is an established adjective, as in "weiterführende Schule", with a meaning beyond the participle.	agree	-	-	
+2979	faszinierend	faszinieren	keep	It is a lexicalised adjective meaning "fascinating".	agree	-	-	
+2986	entspannend	entspannen	replace	Its only entries call it the present participle of entspannen, with no adjective sense of its own.	agree	-	entspannen	
+3085	Alpen	Alp	keep	It is the name of the Alps, a plural-only toponym, not just the plural of Alp or Alpe.	agree	-	-	
+3085	Alpen	Alpe	keep	It is the name of the Alps, a plural-only toponym, not just the plural of Alp or Alpe.	agree	-	-	
+3087	Spitze	Spitz	keep	It is a noun of its own (tip, peak, lace, jibe), not a form of the dog noun Spitz.	agree	-	-	
+3089	Samen	Sam	keep	It is the standard noun for "seed" or "semen"; Same is a rare variant or the Sami person.	agree	-	-	
+3089	Samen	Same	keep	It is the standard noun for "seed" or "semen"; Same is a rare variant or the Sami person.	agree	-	-	
+3152	Bremen	Breme	keep	It is the name of the city and state, not the plural of the rare Breme.	agree	-	-	
+3153	einführen	einfahren	keep	It is a verb of its own meaning "to introduce" or "to import"; the einfahren form is a coincidence.	agree	-	-	
+3159	Niedersachsen	Niedersachse	keep	It is the name of the German state Lower Saxony, a toponym in its own right and not just a form of Niedersachse.	agree	-	-	
+3161	Hessen	Hesse	keep	It is the name of the German state Hesse, a toponym in its own right and not just a form of Hesse.	agree	-	-	
+3206	Alliierte	Alliierter	replace	It is a declined form (weak singular, strong plural) of the adjectival noun Alliierter, and the female sense belongs to the same lexeme.	agree	-	Alliierter	

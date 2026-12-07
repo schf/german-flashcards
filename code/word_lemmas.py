@@ -3,9 +3,10 @@
 lemmas, no entry) and apply rules 1 to 3 of S3.1.
 
 Reads build/items.jsonl (kaikki items only: they carry `form_of` and the form
-tables). Writes build/word-marks.tsv and build/word-lemmas.tsv. Rule 4 is not
-applied: a word with a sense of its own that is also a form gets rule 3 with
-the status `own+form`, and waits for judgements/form-words.tsv.
+tables) and judgements/form-words.tsv (made by code/form_words.py from the
+marks). Writes build/word-marks.tsv and build/word-lemmas.tsv. A word that
+is a form of another entry gets its lemmas from the judgement table; while
+that table does not exist, such a word has the status `undecided`.
 """
 import csv
 import json
@@ -76,24 +77,39 @@ with open(BUILD / "word-marks.tsv", "w") as f:
                       for lem, ev in sorted(ptr[word].items())) or "-",
         ]) + "\n")
 
+# the judgement table, when it exists: word -> (final, reason)
+final = {}
+fw = ROOT / "judgements/form-words.tsv"
+if fw.exists():
+    for r in csv.DictReader(open(fw), delimiter="\t"):
+        final[r["word"]] = (r["final"], r["final_reason"] or r["reason"])
+
 count = defaultdict(int)
 with open(BUILD / "word-lemmas.tsv", "w") as f:
     f.write("n\tword\tstatus\tlemma\trule\treason\n")
     for n, word in words:
         lemmas = sorted(ptr[word])
-        if own[word] and not lemmas:
+        if lemmas and word in final:
+            fin, why = final[word]
+            if fin == "-":
+                rows = [("own", word, "3", why)]
+            elif fin == "no entry":
+                rows = [("no entry", word, "1", why)]
+            else:
+                rule = "4" if own[word] else "2"
+                rows = [("form", lem.strip(), rule, why)
+                        for lem in fin.split(",")]
+                for _, lem, _, _ in rows:
+                    if lem not in ptr[word]:
+                        raise SystemExit(f"{word}: {lem} is not a pointer")
+        elif lemmas:
+            rows = [("undecided", word, "-", "form of " + ", ".join(lemmas)
+                     + "; not in judgements/form-words.tsv")]
+        elif own[word]:
             rows = [("own", spelled.get(word, word), "3",
                      "sense of its own, no pointer"
                      + (", found with the other capital"
                         if word in spelled else ""))]
-        elif own[word]:
-            rows = [("own+form", word, "3",
-                     "sense of its own; rule 4 not decided for: "
-                     + ", ".join(lemmas))]
-        elif lemmas:
-            rows = [("form", lem, "2", "form of " + lem + " ("
-                     + ",".join(sorted(ptr[word][lem])) + ")")
-                    for lem in lemmas]
         elif entry[word]:
             rows = [("entry without sense", word, "-",
                      "an entry exists but gives no sense and no lemma")]
