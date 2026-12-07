@@ -1,0 +1,911 @@
+message	line	entry	senses	slot	forms	check	check_reason	evidence
+001	1	de-kaikki:doof#1	1,2,3	comparative	doofer	ok	-	The entry lists doofer first; döfer is rare and regional, so it is left out.
+001	2	en-kaikki:braun#1	1,2,4	comparative	brauner	ok	-	The en entry marks bräuner as colloquial, and the de entry gives only brauner.
+001	3	en-kaikki:braun#1	3	comparative	-	wrong	sense 3: brauner; the political sense is gradable in normal use ("noch brauner als …"), both sources list brauner for the entry, and "-" is only provided for nouns without a plural, not for comparatives	Own knowledge: as the name for Nazi organisations the sense only classifies and is not compared.
+001	4	en-kaikki:doof#1	1,2	comparative	doofer	ok	-	Own knowledge: doofer is the standard form; döfer is rare and regional and dööfer is marked nonstandard.
+001	5	de-kaikki:dunkel#1	1,2,3,4,5,6,7,8	comparative	dunkler	ok	-	The en entry marks dünkler as Austrian or regional, so only dunkler is in standard use.
+001	6	en-kaikki:dunkel#1	1,2,3	comparative	dunkler	ok	-	The entry marks dünkler as Austrian or regional.
+001	7	en-kaikki:eben#1	1	comparative	ebener	ok	-	The de entry gives only ebener, and own knowledge says ebner is rare.
+001	8	en-kaikki:eigen#1	1	comparative	eigener	ok	-	The de entry lists eigener without a mark, and own knowledge says it is the usual form for the "peculiar" sense; eigner is less common.
+002	1	de-kaikki:ergeben#1	1	comparative	ergebener	ok	-	Both entries list ergebener; the syncopated ergebner is poetic or rare.
+002	2	de-kaikki:geschlossen#1	1	comparative	-	ok	-	Own knowledge: in the literal sense "nicht geöffnet" the adjective is absolute and has no comparative in normal use.
+002	3	de-kaikki:geschlossen#1	2,3	comparative	geschlossener	ok	-	Both entries list geschlossener; the figurative senses are gradable ("geschlossener auftreten"), and geschlossner is poetic.
+002	4	de-kaikki:gesund#1	1,2,3	comparative	gesünder | gesunder	wrong	Senses 1, 2, 3: gesünder. The form gesunder is rare (Duden marks it "seltener") and is hardly used today as a comparative, so rule 1 leaves it out.	The de entry lists both and the en entry gives gesünder; Duden has gesünder with gesunder as a less usual variant.
+002	5	de-kaikki:glatt#1	1,2,3,4	comparative	glatter	ok	-	The en entry lists only glatter; glätter is rare or regional.
+002	6	de-kaikki:glatt#1	5,6,7,8	comparative	-	ok	-	Own knowledge: the mathematical, adverbial, "unliniert" and "fein gemahlen" senses are absolute and not compared.
+002	7	de-kaikki:krank#1	1,2	comparative	kränker	ok	-	Both entries list kränker first; kranker is rare.
+002	8	de-kaikki:krank#1	3	comparative	-	ok	-	Own knowledge: the hunting term "angeschossen" is absolute and not compared.
+002	9	en-kaikki:krank#1	1,2,3	comparative	kränker	ok	-	The entry lists kränker first; kranker is rare, and the figurative and slang senses also take kränker ("noch kränker").
+003	1	de-kaikki:lecker#1	1,2,3,4,5	comparative	leckerer	ok	-	The entry lists leckerer first; leckrer is a rare contracted variant, and all senses are gradable.
+003	2	de-kaikki:nass#1	1,2	comparative	nasser | nässer	ok	-	Both entries list nasser and nässer, and in today's usage nasser is the more usual (own knowledge).
+003	3	en-kaikki:nass#1	1,2	comparative	nasser | nässer	ok	-	The entry lists nasser and nässer, and both are current with nasser more usual (own knowledge).
+003	4	en-kaikki:orange#1	1	comparative	oranger	ok	-	The entry marks oranger as standard and orangener as colloquial, so only the standard form is given.
+003	5	de-kaikki:rot#1	1,2,3	comparative	röter | roter	ok	-	The entry lists röter and roter, and both are current for colour, hair and political leaning, with röter more usual (own knowledge).
+003	6	de-kaikki:rot#1	4	comparative	-	ok	-	Own knowledge: as an ethnic classification this archaic sense is not graded.
+003	7	en-kaikki:rot#1	1,2,4	comparative	röter | roter	ok	-	The entry lists röter and roter, and colour, degree of leftness and hair colour are gradable (own knowledge).
+003	8	en-kaikki:rot#1	3,5	comparative	-	ok	-	Own knowledge: party affiliation and ethnic classification are relational and not graded.
+003	9	de-kaikki:sauber#1	1,2,4,5,7	comparative	sauberer	ok	-	Both entries give sauberer; saubrer is a rare contracted variant.
+003	10	de-kaikki:sauber#1	3,6	comparative	-	ok	-	Own knowledge: being toilet-trained is not graded, and the exclamation "gut gemacht!" takes no comparative.
+004	1	de-kaikki:schmal#1	1,2	comparative	schmaler | schmäler	ok	-	The entry lists both forms; both are standard today and schmaler is the more usual one.
+004	2	de-kaikki:schmal#1	3	comparative	-	ok	-	Own knowledge: this hunting-language sense ("in its second year") is a classifying term and is not compared.
+004	3	en-kaikki:schmal#1	1,2	comparative	schmaler | schmäler	ok	-	The entry lists both forms; both are standard today and schmaler is the more usual one.
+004	4	en-kaikki:schwarz#1	1,2,3,4,5,6	comparative	schwärzer	ok	-	The de-kaikki entry gives only schwärzer; own knowledge: schwarzer is non-standard.
+004	5	en-kaikki:schwarz#1	7,8	comparative	-	ok	-	Own knowledge: "having won no trick" and the relational Goth sense are not gradable.
+004	6	de-kaikki:sicher#1	1,2,3,4	comparative	sicherer	ok	-	Own knowledge: sicherer is the normal form; sichrer is a rare contracted variant.
+004	7	en-kaikki:sicher#1	1,2	comparative	sicherer	ok	-	Own knowledge: sicherer is the normal form; sichrer is a rare contracted variant.
+004	8	de-kaikki:ungesund#1	1,2,3	comparative	ungesünder | ungesunder	ok	-	The entry lists both forms; own knowledge: both are in standard use and ungesünder is more usual.
+004	9	en-kaikki:ungesund#1	1,2,3	comparative	ungesünder | ungesunder	ok	-	The entry lists both forms; own knowledge: both are in standard use and ungesünder is more usual.
+004	10	de-kaikki:unsicher#1	1,2,3,4	comparative	unsicherer	ok	-	Own knowledge: unsicherer is the normal form; unsichrer is a rare contracted variant.
+004	11	en-kaikki:unsicher#1	1,2,3	comparative	unsicherer	ok	-	Own knowledge: unsicherer is the normal form; unsichrer is a rare contracted variant.
+005	1	de-kaikki:vergessen#1	1	comparative	-	ok	-	The entry marks this sense {kStg.}, meaning it has no comparison.
+005	2	de-kaikki:vergessen#1	2	comparative	vergessener	ok	-	The entry lists vergessener; the contracted vergessner is a rare variant (own knowledge), and the sense is gradable ("noch vergessener").
+005	3	de-kaikki:verlassen#2	1	comparative	verlassener	ok	-	The entry and en-kaikki list verlassener; vergessener-style contraction verlassner is rare (own knowledge).
+005	4	de-kaikki:verlassen#2	2	comparative	verlassener	ok	-	Own knowledge: "leer, unbewohnt" for places is gradable in use ("die verlassensten Orte der Welt"), despite en-kaikki marking "deserted" not-comparable.
+005	5	de-kaikki:verschieden#1	1	comparative	verschiedener	ok	-	The entry lists verschiedener; "nicht gleich" is gradable ("verschiedener könnten sie nicht sein"), and verschiedner is rare (own knowledge).
+005	6	de-kaikki:verschieden#1	2,3	comparative	-	ok	-	Own knowledge: "nicht identisch" and the plural "mehrere" sense are not gradable.
+005	7	en-kaikki:verschieden#2	1	comparative	-	ok	-	Own knowledge: "deceased" is not gradable.
+005	8	en-kaikki:verschieden#2	2	comparative	verschiedener	ok	-	The entry lists verschiedener; "different" is gradable, and verschiedner is rare (own knowledge).
+005	9	en-kaikki:verschieden#2	3	comparative	-	ok	-	Own knowledge: "several, various" is not gradable.
+005	10	en-kaikki:wenig#1	1	comparative	weniger	ok	-	The entry lists weniger | minder; minder is formal or dated outside fixed phrases (own knowledge).
+005	11	de-kaikki:willkommen#1	1	comparative	willkommener	ok	-	The entry lists willkommener first; the contracted willkommner is rare (own knowledge).
+005	12	en-kaikki:willkommen#1	1	comparative	willkommener	ok	-	The entry lists willkommener (marked uncommon), which is still the normal form when compared ("umso willkommener"); willkommner is rare (own knowledge).
+006	1	en-kaikki:übel#1	1,2	comparative	übler	ok	-	The entry gives "übler", and "übeler" is marked archaic and rare; the impersonal sense also takes "übler" ("mir wurde immer übler").
+006	2	de-kaikki:überlegen#1	1	comparative	überlegener	ok	-	Own knowledge: the entry lists "überlegner" first, but "überlegener" is the usual standard form and "überlegner" is a rare contraction.
+006	3	en-kaikki:überlegen#1	1	comparative	überlegener	ok	-	The entry lists "überlegener" first; "überlegner" is a rare contracted form.
+007	1	de-kaikki:wohl#1	1	comparative	wohler | besser	ok	-	The entry lists "wohler | besser"; own knowledge confirms both are in use for this sense ("sich wohler fühlen", "besser" as the general comparative of "gut/wohl").
+008	1	de-kaikki:Großmutter#2	1	class	strong	ok	-	The genitive "Großmutters" (strong) is the usual one; "Großmutterns" is colloquial and old-fashioned.
+008	2	de-kaikki:Irak#1	1	gender	m | n	ok	-	The entry lists m and n; own knowledge: "der Irak" is usual, and the article-less neuter use ("Irak hat …") also occurs.
+008	3	en-kaikki:Irak#1	1	gender	m | n	ok	-	The entry lists m and n; own knowledge: "der Irak" is usual, with neuter use without an article.
+008	4	de-kaikki:Iran#1	1	gender	m | n	ok	-	The entry lists m and n; own knowledge: "der Iran" is usual, and "Iran" without an article (neuter) is also common.
+008	5	de-kaikki:Mund#4	1	plural	-	ok	-	Own knowledge: the name of a single village has no plural.
+008	6	de-kaikki:Mutter#3	1	plural	-	ok	-	Own knowledge: "Mutter" used as a name for one's own mother has no plural.
+008	7	en-kaikki:Mutter#2	1	plural	-	ok	-	Own knowledge: "Mutter" used as a name for one's own mother has no plural.
+009	1	en-kaikki:Pakistan#1	1	plural	-	ok	-	Both listed plurals (Pakistans, Pakistan) are marked [rare], and a country name has no plural in normal use.
+009	2	en-kaikki:See#3	1	gender	n	ok	-	The entry gives gender n, and names of towns and municipalities are neuter.
+009	3	en-kaikki:See#3	1	plural	-	ok	-	Own knowledge: the name of a single municipality has no plural in normal use.
+009	4	de-kaikki:Steuer#4	1	gender	n	ok	-	The entry gives gender n, and names of villages and localities are neuter.
+010	1	de-kaikki:Abgeordnete#1	1	plural	Abgeordnete | Abgeordneten | keine Abgeordneten	wrong	Sense 1: `Abgeordnete | Abgeordneten`. "keine Abgeordneten" is not a separate plural form; it is only the weak form "Abgeordneten" shown after an article word, so it should be dropped.	Entry lists these as the strong, weak and mixed plural of an adjectival noun; all are standard, depending on the article.
+010	2	de-kaikki:Adverb#1	1	plural	Adverbien	ok	-	Own knowledge: "Adverbien" is the standard plural; "Adverben" is uncommon (the en entry marks it so).
+010	3	en-kaikki:Adverb#1	1	plural	Adverbien	ok	-	Own knowledge: "Adverbien" is standard; the entry marks "Adverben" uncommon, and "Adverbe" is rare.
+010	4	de-kaikki:Alliierter#1	1,2,3	plural	Alliierte | Alliierten | keine Alliierten	wrong	Senses 1, 2, 3: `Alliierte | Alliierten`. "keine Alliierten" is not a separate plural form; it is only the weak form "Alliierten" shown after "keine", so it should be dropped.	Entry lists the plural of an adjectival noun by article type; the senses are mostly used in the plural.
+010	5	de-kaikki:Alter#1	1,2,3,4,5,7	plural	Alte | Alten | keine Alten	wrong	Senses 1, 2, 3, 4, 5, 7: `Alte | Alten`. "keine Alten" is not a separate plural form; it is only the weak form "Alten" shown after "keine", so it should be dropped.	Entry lists the adjectival-noun plural, which is usable for these person senses.
+010	6	de-kaikki:Alter#1	6	plural	-	ok	-	Own knowledge: the vocative address "Alter!" is not normally used in the plural.
+010	7	de-kaikki:Ananas#1	1,2	plural	Ananas | Ananasse	ok	-	Own knowledge (as in Duden): both plurals are standard, with the unchanged "Ananas" more frequent.
+010	8	de-kaikki:Ananas#1	3	plural	Ananas	ok	-	Own knowledge: in the Austrian/Bavarian strawberry sense the plural is the unchanged "Ananas".
+010	9	de-kaikki:Ananas#1	4	plural	-	ok	-	Own knowledge: a genus name has no plural in normal use.
+010	10	en-kaikki:Ananas#1	1	plural	Ananas | Ananasse	ok	-	Own knowledge: both plurals are standard, with "Ananas" more frequent.
+010	11	en-kaikki:Ananas#1	2	plural	Ananas	ok	-	Own knowledge: in the Austrian strawberry sense the plural is the unchanged "Ananas".
+011	1	de-kaikki:Angehörige#1	1,2	plural	Angehörige | Angehörigen	ok	-	Own knowledge: an adjectival noun takes "Angehörige" without an article and "(die/keine) Angehörigen" with one; both are standard, and "keine Angehörigen" is a phrase, not a separate form.
+011	2	de-kaikki:Angestellte#1	1	plural	Angestellte | Angestellten	ok	-	Own knowledge: an adjectival noun takes "Angestellte" without an article and "(die/keine) Angestellten" with one; both are standard, and "keine Angestellten" is a phrase, not a separate form.
+011	3	en-kaikki:Anteil#2	1	gender	n | m	ok	-	The entry lists "n | m" for this regional variant of "Antal", and the sense takes both genders.
+011	4	de-kaikki:Apfelschorle#1	1	gender	f	ok	-	Own knowledge: standard German uses "die Apfelschorle", the neuter is regional (southern), and en-kaikki gives only f.
+011	5	de-kaikki:Apfelschorle#1	1	plural	Apfelschorlen	ok	-	en-kaikki gives only "Apfelschorlen"; "Apfelschorles" goes with the regional neuter.
+011	6	de-kaikki:App#1	1	gender	f	ok	-	en-kaikki gives only f; own knowledge: "das App" is regional (southern German, Austrian).
+012	1	de-kaikki:Arbeitslose#1	1	plural	Arbeitslosen | Arbeitslose	ok	-	Entry lists both: "die Arbeitslosen" (with article, weak) is the usual citation form and "Arbeitslose" (without article, strong) is equally normal.
+012	2	de-kaikki:Arbeitslose#1	2	plural	-	ok	-	Own knowledge: the Austrian colloquial sense "unemployment benefit" (die Arbeitslose beziehen) is a mass noun with no plural in use.
+012	3	de-kaikki:Aula#1	1	plural	Aulen | Aulas	ok	-	Entry lists both, and Duden gives "Aulen, auch Aulas" for the school or university hall.
+012	4	de-kaikki:Aula#1	2,3,4	plural	Aulen	ok	-	Own knowledge: in historical and architectural uses (antique house, imperial palace, basilica forecourt) the Latin-type plural Aulen is the form used.
+012	5	en-kaikki:Aula#1	1	plural	Aulen | Aulas	ok	-	Entry lists both, and Aulen is the more usual form for school or university halls.
+012	6	de-kaikki:Auszubildende#1	1	plural	Auszubildenden | Auszubildende	ok	-	Entry lists both: "die Auszubildenden" (weak) and "Auszubildende" (strong, without article) are both normal adjectival-noun plurals.
+012	7	en-kaikki:Autor#1	1	class	strong	ok	-	The weak declension (genitive Autoren) is marked proscribed and rare, so only strong (des Autors) holds.
+012	8	en-kaikki:Azubi#1	1	plural	Azubis	ok	-	The de-kaikki entry gives only Azubis, and own knowledge confirms the unchanged plural "Azubi" is not standard.
+012	9	en-kaikki:Azubi#2	1	plural	Azubis	ok	-	The de-kaikki feminine entry gives only Azubis, and own knowledge confirms the unchanged plural "Azubi" is not standard.
+013	1	de-kaikki:Band#1	2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20	plural	Bänder	ok	-	The heading "Plural »Bänder«:" covers senses [1]–[17].
+013	2	de-kaikki:Band#1	22,23,24,25	plural	Bande	ok	-	The heading "Plural »Bande«:" covers senses [18]–[21].
+013	3	en-kaikki:BH#1	1	plural	BHs | BH	ok	-	Own knowledge: "die BHs" is the usual plural and the uninflected "die BH" is also in use, as the entry lists.
+013	4	en-kaikki:Baby#1	1,2	plural	Babys	ok	-	The entry lists Babys and marks "Babies" as proscribed.
+013	5	de-kaikki:Balkon#1	1,2,3,4	plural	Balkons | Balkone	ok	-	Both plurals are listed and both are in common use for every sense; Balkons is the more usual in Germany.
+013	6	en-kaikki:Balkon#1	1	plural	Balkons | Balkone	ok	-	Both are listed; own knowledge: Balkons is the more usual, Balkone is also widely used.
+013	7	en-kaikki:Band#1	1,2,3,4,5	plural	Bänder	ok	-	The entry lists Bänder as the main plural for the concrete senses.
+013	8	en-kaikki:Band#1	6,7,8	plural	Bande	ok	-	These senses are marked "[plural: Bande]".
+013	9	de-kaikki:Bank#1	1,2,3,4,5,6	plural	Bänke	ok	-	The entry lists Bänke, which own knowledge confirms for the seat, sandbank, geological and counter senses alike.
+013	10	de-kaikki:Bank#2	1,2	plural	Banken	ok	-	The entry lists Banken, which own knowledge confirms for the financial and gambling senses.
+013	11	en-kaikki:Bank#1	1,2,3,4	plural	Bänke	ok	-	The entry lists Bänke, which agrees with de-kaikki:Bank#1.
+013	12	en-kaikki:Bank#2	1,2	plural	Banken	ok	-	The entry lists Banken, which own knowledge confirms also for compounds (Datenbanken, Blutbanken).
+014	1	de-kaikki:Bauer#1	1,2,3,4,5	class	weak	ok	-	Own knowledge: in every sense the standard forms are "des Bauern" and "die Bauern", and the strong genitive "Bauers" is rare, so it is left out.
+014	2	de-kaikki:Bauer#3	1	gender	n | m	ok	-	Own knowledge: "das Bauer" is the usual gender for the birdcage and "der Bauer" also occurs; en-kaikki lists the order n | m.
+014	3	en-kaikki:Bauer#3	1	gender	n | m	ok	-	Own knowledge: "das Bauer" is the usual gender for the birdcage and "der Bauer" also occurs, as the entry lists in the order n | m.
+014	4	de-kaikki:Beamter#1	1,2,3	plural	Beamte | Beamten	ok	-	Own knowledge: as an adjectival noun it takes "Beamte" without an article and "Beamten" after an article, in every sense; "keine Beamten" is only the mixed declension form.
+014	5	de-kaikki:Bekannte#1	1,2	plural	Bekannte | Bekannten	ok	-	Own knowledge: as an adjectival noun it takes "Bekannte" without an article and "die Bekannten" with one; the archaic sense declines the same way.
+014	6	de-kaikki:Bereich#1	1,2,3,4	gender	m	ok	-	Own knowledge: "der Bereich" is standard in every sense and "das Bereich" is rare; en-kaikki gives only m.
+014	7	en-kaikki:Bier#1	1	plural	Biere | Bier	ok	-	Own knowledge: "Biere" is used for kinds or servings, and the uninflected "Bier" is used after numerals for servings ("zwei Bier, bitte").
+014	8	en-kaikki:Bier#1	2	plural	-	ok	-	Own knowledge: the idiom "das ist nicht mein Bier" (business, personal affairs) has no plural.
+015	1	de-kaikki:Boot#1	1,2	plural	Boote	ok	-	The entry lists Boote first; Böte is a regional northern German form, so it is left out.
+015	2	de-kaikki:Brezel#1	1,2,3	gender	f	ok	-	Own knowledge: die Brezel is standard; das Brezel is regional (Bavarian/Austrian), and en-kaikki gives only f.
+015	3	de-kaikki:Brezel#1	1,2,3	plural	Brezeln	ok	-	Own knowledge: Brezeln is standard; the uninflected plural Brezel is southern regional.
+015	4	en-kaikki:Brezel#1	1	plural	Brezeln	ok	-	Own knowledge: Brezeln is standard; the plural Brezel is southern regional.
+015	5	de-kaikki:Briefkasten#1	1,2	plural	Briefkästen	ok	-	en-kaikki marks Briefkasten as archaic, leaving Briefkästen.
+015	6	en-kaikki:Briefkasten#1	1	plural	Briefkästen	ok	-	The entry marks the plural Briefkasten [archaic].
+015	7	de-kaikki:Brokkoli#1	1	plural	Brokkoli | Brokkolis	ok	-	The entry lists both, and both are in normal use; Brokkoli is the more usual.
+015	8	de-kaikki:Bund#1	1,2,3,4,5,6,7,8,9,12,13	gender	m	ok	-	The entry gives m, and en-kaikki confirms m for the alliance, federation, waistband, fret and Bundeswehr senses.
+015	9	de-kaikki:Bund#1	10,11	gender	n	ok	-	Own knowledge: in the sense "bundle" and as a unit of measure the word is das Bund, matching en-kaikki:Bund#2 (n, "bunch").
+015	10	de-kaikki:Bund#1	1,3,4,5,6,7,8,9,13	plural	Bünde	ok	-	The entry lists Bünde, the normal plural of masculine der Bund.
+015	11	de-kaikki:Bund#1	2,12	plural	-	ok	-	en-kaikki:Bund#3 marks the federal-level sense and the Bundeswehr sense {no-plural}.
+015	12	de-kaikki:Bund#1	10	plural	Bunde	ok	-	The neuter "bundle" sense has the plural Bunde, as de-kaikki:Bund#2 states.
+015	13	de-kaikki:Bund#1	11	plural	Bund	wrong	Sense 11: Bunde. The plural of das Bund is Bunde; "drei Bund" is only the uninflected use of a measure noun after a numeral, not a separate plural form, and it applies equally to the bundle sense 10, which was given Bunde.	Own knowledge: as a unit of measure, the neuter Bund stays uninflected after numerals ("drei Bund").
+015	14	de-kaikki:Bund#2	1	gender	n	ok	-	The entry gives n, which en-kaikki:Bund#2 confirms.
+015	15	de-kaikki:Bund#2	1	plural	Bunde	ok	-	The entry gives Bunde, which en-kaikki:Bund#2 confirms.
+015	16	en-kaikki:Bund#1	1,2,3,4	gender	m	ok	-	The entry gives m, matching de-kaikki:Bund#1.
+015	17	en-kaikki:Bund#1	1,2,3,4	plural	Bünde	ok	-	The entry lists Bünde, which is the normal plural for alliance, covenant, fret and waistband.
+015	18	en-kaikki:Bund#2	1	gender	n	ok	-	The entry gives n, matching de-kaikki:Bund#2.
+015	19	en-kaikki:Bund#2	1	plural	Bunde	ok	-	The entry gives Bunde, matching de-kaikki:Bund#2.
+015	20	en-kaikki:Bund#3	1,2	gender	m	ok	-	The entry gives m, matching senses 2 and 12 of de-kaikki:Bund#1.
+015	21	en-kaikki:Bund#3	1,2	plural	-	ok	-	Both senses carry the label {no-plural}.
+016	1	de-kaikki:Bus#2	2,3	gender	f | m	ok	-	The entry lists f | m; in KwaZulu-Natal German "die Bus" is the usual form and "der Bus" also occurs.
+016	2	de-kaikki:Butter#1	1	gender	f	ok	-	Own knowledge: standard German has "die Butter"; m and n occur only in dialects.
+016	3	de-kaikki:Cent#1	1,2	plural	Cent | Cents	ok	-	The entry lists Cent | Cents; "Cent" is usual after numbers and "Cents" is also used, especially for coins.
+016	4	de-kaikki:Cent#1	3	plural	Cent	ok	-	Own knowledge: the music unit takes the plural "Cent", as in "100 Cent".
+016	5	en-kaikki:Cent#1	1,2	plural	Cent | Cents	ok	-	The entry lists both; own knowledge puts "Cent" first because it is more usual after numbers.
+016	6	de-kaikki:Cola#1	1	gender	f | n	ok	-	The entry lists f | n; "das Cola" is normal in southern Germany, Austria and Switzerland.
+016	7	en-kaikki:Cola#1	1	plural	Colas | Cola	ok	-	The entry lists Colas | Cola; "Cola" is common after numbers, as in "zwei Cola".
+016	8	de-kaikki:Couch#1	1	gender	f | m	wrong	Sense 1: f. "der Couch" is only Swiss usage, so it is regional and must be left out; standard German has "die Couch".	The entry lists f | m; "der Couch" is Swiss standard usage.
+016	9	de-kaikki:Couch#1	1	plural	Couches | Couchs	wrong	Sense 1: Couchs | Couches | Couchen. "Couchen" is neither Swiss nor rare: Duden gives "die Couchs, auch Couchen", and it is in normal use in Germany, so it is missing here.	Own knowledge (Duden): "Couches", also "Couchs"; "Couchen" is Swiss and rare.
+016	10	en-kaikki:Couch#1	1	plural	Couches | Couchs	wrong	Sense 1: Couchs | Couches | Couchen. "Couchen" is neither Swiss nor rare: Duden gives "die Couchs, auch Couchen", and it is in normal use in Germany, so it is missing here.	Own knowledge (Duden): "Couches", also "Couchs"; "Couchen" is Swiss and rare.
+017	1	de-kaikki:Creme#1	1,2	plural	Cremes	ok	-	The entry lists Cremes and Cremen; own knowledge: Cremen is Austrian/Swiss and regional, so only Cremes is in general standard use.
+017	2	de-kaikki:Creme#1	3	plural	Cremes	ok	-	Own knowledge: this rare coffee-creamer sense is countable for kinds and takes the standard plural Cremes.
+017	3	de-kaikki:Creme#1	4	plural	-	ok	-	Own knowledge: "die Creme der Gesellschaft" is a collective sense used only in the singular.
+017	4	en-kaikki:Creme#1	1,2	plural	Cremes	ok	-	The entry lists Cremes and Cremen; own knowledge: Cremen is regional (Austria/Switzerland).
+017	5	en-kaikki:Creme#1	3	plural	-	ok	-	Own knowledge: as a colour name, Creme has no plural in normal use.
+017	6	de-kaikki:Datum#1	1	plural	Daten	ok	-	The entry lists the plural Daten for the calendar-date sense.
+017	7	en-kaikki:Datum#1	1	plural	Daten	ok	-	The entry lists the plural Daten; the sense is a calendar date.
+017	8	en-kaikki:Datum#1	2	plural	Daten	ok	-	The entry marks the sense as "chiefly in the plural", and that plural is Daten.
+017	9	de-kaikki:Deutsche#2	1,2	plural	Deutschen | Deutsche	ok	-	Own knowledge: as an adjectival noun it takes "die/keine Deutschen" with an article and "Deutsche" without one, and both are standard.
+017	10	de-kaikki:Ding#1	1	plural	Dinge | Dinger	ok	-	The general sense covers subsenses 1a (Plural 1) and 1b (Plural 2), so both plurals hold.
+017	11	de-kaikki:Ding#1	2	plural	Dinge	ok	-	Marked {Plural 1}.
+017	12	de-kaikki:Ding#1	3	plural	Dinger	ok	-	Marked {Plural 2}.
+017	13	de-kaikki:Ding#1	4	plural	Dinge	ok	-	Marked {Plural 1}.
+017	14	de-kaikki:Ding#1	5	plural	Dinger	ok	-	Marked {Plural 2}.
+017	15	de-kaikki:Ding#1	6	plural	Dinger	ok	-	Marked {Plural 2}.
+017	16	de-kaikki:Ding#2	1	gender	n	ok	-	The entry lists m | n; own knowledge: standard usage is "das Ding/Thing" for the assembly, and the masculine is rare.
+017	17	en-kaikki:Ding#1	1	plural	Dinge | Dinger	ok	-	Own knowledge, matching de-kaikki:Ding#1 [1]: the general sense "thing" takes both plurals.
+017	18	en-kaikki:Ding#1	2	plural	Dinger	ok	-	de-kaikki:Ding#1 [3] gives "junges Mädchen" with {Plural 2}.
+017	19	en-kaikki:Ding#1	3	plural	Dinge	ok	-	de-kaikki:Ding#2, the historical assembly, lists only the plural Dinge.
+017	20	en-kaikki:Ding#1	4	plural	Dinger	ok	-	Own knowledge: the pejorative or euphemistic slang uses take Dinger, as de-kaikki:Ding#1 [1b] and [4] do.
+017	21	de-kaikki:Doktor#1	1,2	plural	Doktoren	ok	-	The entry lists Doktoren and Doktores; en-kaikki marks Doktores as archaic.
+017	22	en-kaikki:Doktor#1	1,2	plural	Doktoren	ok	-	The entry marks Doktor as colloquial and Doktores as archaic, leaving Doktoren as the standard plural.
+018	1	de-kaikki:Drittel#1	1	gender	n	ok	-	Own knowledge: standard German uses "das Drittel", and the en entry marks the masculine as Swiss/regional only.
+018	2	de-kaikki:Duschgel#1	1	plural	Duschgels | Duschgele	ok	-	Both entries list both plurals, and both are in normal use; own knowledge says "Duschgels" is the more common one.
+018	3	en-kaikki:Duschgel#1	1	plural	Duschgels | Duschgele	ok	-	The entry lists both plurals, and both are in normal use; "Duschgels" is the more common one.
+018	4	de-kaikki:E-Mail#1	1,2	gender	f	ok	-	Own knowledge: "die E-Mail" is standard; neuter "das E-Mail" is regional (Austria, Switzerland, southern Germany), so it is left out.
+018	5	en-kaikki:Ehemann#1	1	plural	Ehemänner	ok	-	The entry marks "Ehemannen" as obsolete, which leaves "Ehemänner".
+018	6	en-kaikki:Eis#1	1	plural	-	ok	-	The entry marks sense 1 "ice" as uncountable.
+018	7	en-kaikki:Eis#1	2	plural	Eis	ok	-	The entry marks the ice-cream sense as countable; own knowledge: the usual plural is "Eis" (zwei Eis), and "Eise" is rare.
+019	1	de-kaikki:Erwachsene#1	1	plural	Erwachsene | Erwachsenen	ok	-	The entry lists both, and own knowledge: an adjectival noun takes "Erwachsene" without an article and "die/keine Erwachsenen" after an article, both standard.
+019	2	de-kaikki:Espresso#1	1	plural	Espressos | Espressi	ok	-	The entry lists both; own knowledge: Espressos is the usual plural, and the Italian Espressi is also in normal use.
+019	3	de-kaikki:Euro#1	1	plural	Euros | Euro	ok	-	The entry lists both; own knowledge: "Euro" stands after numbers ("zehn Euro"), and "Euros" is used otherwise.
+019	4	en-kaikki:Euro#1	1	plural	Euros | Euro	ok	-	The entry lists both; own knowledge: "Euro" stands after numbers, and "Euros" is used otherwise.
+019	5	de-kaikki:Faden#1	1,3,4,5,6,7,8,9	plural	Fäden	ok	-	The sense is marked {Plural 1}.
+019	6	de-kaikki:Faden#1	2	plural	Faden | Fäden	wrong	Sense 2: `Faden`. As a nautical unit of depth the plural is unchanged ("fünf Faden tief"); "Fäden" is not in normal use for the measure, even though the entry marks both plurals.	The sense is marked {Plural 1, Plural 2}; own knowledge: as a unit of depth, the unchanged "Faden" is usual after numbers.
+019	7	en-kaikki:Faden#1	1,3	plural	Fäden	ok	-	Own knowledge: thread and suture take the plural Fäden (matching Plural 1 of the de entry).
+019	8	en-kaikki:Faden#1	2	plural	Faden | Fäden	wrong	Sense 2: `Faden`. The fathom takes only the unchanged plural ("zehn Faden"); "Fäden" belongs to the thread and suture senses, not to the unit.	The de entry gives both plurals for the unit of depth; own knowledge: "Faden" is usual after numbers.
+019	9	de-kaikki:Fasching#1	1	plural	Faschinge | Faschings	ok	-	The entry lists both; own knowledge: both are standard (Duden gives Faschinge first).
+019	10	en-kaikki:Fasching#1	1	plural	Faschinge | Faschings	ok	-	The entry lists both; own knowledge: both are standard, and Faschinge is the more common.
+020	1	de-kaikki:Feld#2	1	plural	Felder	ok	-	Own knowledge: in Namibian and South African German, Feld in this sense takes the normal plural Felder, and Felde and Felden are not in normal use.
+020	2	de-kaikki:Fleck#1	1,2	plural	Flecken | Flecke	ok	-	The entry lists Flecke and Flecken; for stains and marks both are standard, and Flecken is the more frequent in use.
+020	3	de-kaikki:Fleck#1	3	plural	Flecken | Flecke	ok	-	Own knowledge: for "place, spot" the plural is mostly Flecken (schöne Flecken), and Flecke is also possible.
+020	4	de-kaikki:Fleck#1	4	plural	Flecke	ok	-	Own knowledge: tripe strips (Kuttelflecke) take the plural Flecke.
+020	5	de-kaikki:Fleck#1	5	plural	Fleck	ok	-	The sense label says "mit Plural „Fleck“".
+020	6	de-kaikki:Fleck#1	6	plural	Flecken | Flecke	ok	-	Own knowledge: patches of material are usually Flecken, and Flecke is also standard.
+020	7	en-kaikki:Fleck#1	1	plural	Flecken | Flecke	ok	-	The entry lists Flecke and Flecken; for stains both are standard, and Flecken is the more frequent.
+020	8	en-kaikki:Fleck#1	2	plural	Flecken | Flecke	ok	-	Own knowledge: for "spot, corner" the plural is mostly Flecken, and Flecke is also possible.
+020	9	en-kaikki:Fleck#1	3	plural	Flecken | Flecke	ok	-	Own knowledge: for "shred, flap" the plural follows the patch sense, Flecken or Flecke.
+020	10	en-kaikki:Fleck#1	4	plural	Flecke	ok	-	Own knowledge: tripe (Kuttelflecke) takes the plural Flecke.
+020	11	de-kaikki:Foto#1	1	gender	n	ok	-	The en-kaikki entry gives n only; die Foto is Swiss or dated (own knowledge).
+020	12	de-kaikki:Fragebogen#1	1	plural	Fragebögen | Fragebogen	ok	-	Both are listed and both are in common use; own knowledge says Fragebögen is now the more frequent.
+020	13	en-kaikki:Fragebogen#1	1	plural	Fragebögen | Fragebogen	ok	-	Both are listed and both are in common use; own knowledge says Fragebögen is now the more frequent.
+020	14	de-kaikki:Gehalt#2	1	gender	n	ok	-	The en-kaikki entry gives n for "salary"; der Gehalt in this sense is Austrian colloquial or dated (own knowledge).
+021	1	de-kaikki:Geschmack#1	1,3,5	plural	-	ok	-	Own knowledge: the sense of taste, aesthetic judgement and the standard of an era are uncountable and have no plural in normal use.
+021	2	de-kaikki:Geschmack#1	2,4	plural	Geschmäcker	ok	-	Own knowledge: "Geschmäcker" is the usual plural for flavours and personal tastes ("Die Geschmäcker sind verschieden"); en-kaikki marks Geschmäcke archaic.
+021	3	en-kaikki:Geschlecht#1	1,2,3,4,5,6	plural	Geschlechter	ok	-	The entry lists Geschlechter and marks Geschlechte obsolete; Geschlechter holds for every sense.
+021	4	en-kaikki:Geschmack#1	1,2,3	plural	Geschmäcker	ok	-	The entry lists Geschmäcker and marks Geschmäcke archaic; the plural is used for flavours and tastes.
+021	5	de-kaikki:Geschäftsmann#1	1	plural	Geschäftsleute | Geschäftsmänner	ok	-	Both sources list both forms; own knowledge: Geschäftsleute is the more usual one.
+021	6	en-kaikki:Geschäftsmann#1	1	plural	Geschäftsleute | Geschäftsmänner	ok	-	The entry lists both forms; own knowledge: Geschäftsleute is the more usual one.
+021	7	de-kaikki:Gesicht#1	1,2,3,4,6	plural	Gesichter	ok	-	en-kaikki:Gesicht#1 gives Gesichter for face, expression, aspect and person ("neue Gesichter").
+021	8	de-kaikki:Gesicht#1	5	plural	-	ok	-	Own knowledge: "Gesicht" in the sense of reputation ("das Gesicht wahren") has no plural in use.
+021	9	de-kaikki:Gesicht#1	7	plural	Gesichte	ok	-	The sense is marked {Plural 2}, and en-kaikki:Gesicht#2 gives Gesichte for vision.
+021	10	de-kaikki:Girokonto#1	1	plural	Girokonten | Girokontos	wrong	Sense 1: Girokonten. Girokontos is rare (en-kaikki marks it uncommon; Duden gives Kontos only as a seldom-used plural), so rule 1 leaves it out; only Girokonten is in normal use.	en-kaikki marks Girokonti as Swiss, so it is left out; Girokonten is standard and Girokontos is less common.
+021	11	en-kaikki:Girokonto#1	1	plural	Girokonten | Girokontos	wrong	Sense 1: Girokonten. The entry itself marks Girokontos uncommon; a rare form is left out under rule 1, so only Girokonten holds.	The entry marks Girokonti as Swiss, so it is left out; Girokontos is marked uncommon but is still in use.
+022	1	en-kaikki:Glas#1	1	plural	-	ok	-	de-kaikki:Glas#1 marks the material sense [1] {no-plural}.
+022	2	en-kaikki:Glas#1	2,3	plural	Gläser	ok	-	de-kaikki:Glas#1 lists plural Gläser for the object, drinking-vessel and food-jar senses [2]–[4].
+022	3	en-kaikki:Glas#1	4	plural	Gläser | Glas	ok	-	Own knowledge: the measure sense takes "drei Gläser Wein" or "drei Glas Wein", with Glas uninflected after numerals.
+022	4	de-kaikki:Grad#2	1,2,3,4	gender	m	wrong	Senses 1–3: m | n; sense 4: m. Neuter "das Grad" is not dated or regional but current technical usage for the unit ("das Grad Celsius"), with masculine the more usual; the colloquial Härtegrad sense is masculine only.	Own knowledge: "der Grad" is the standard gender today, and neuter "das Grad" is dated or regional.
+022	5	en-kaikki:Grad#1	1	plural	Grade | Grad	ok	-	The entry lists Grade and Grad, and de-kaikki gives Grade; own knowledge adds that the unit stays uninflected after numerals ("20 Grad").
+022	6	en-kaikki:Hammer#1	1,2,3,4	plural	Hämmer	ok	-	de-kaikki:Hammer#1 gives only Hämmer for all senses; the plural "Hammer" is nonstandard, and as a standard plural it belongs to Hammer#2 (people from Hamm).
+022	7	en-kaikki:Hand#2	1	gender	f	wrong	Sense 1: n | f. Where the football clipping takes an article or adjective it is neuter in ordinary German usage ("ein klares Hand", "das war kein Hand"), not only in Austria or Switzerland (the regional form there is "Hands"); feminine follows the dictionary placement under "die Hand" and comes second.	de-kaikki:Hand#1 lists "kurz für Handspiel" [3] under feminine Hand; own knowledge: neuter "das Hand" is Austrian/Swiss regional.
+022	8	en-kaikki:Handschuh#1	1	plural	Handschuhe	ok	-	de-kaikki gives only Handschuhe, and en-kaikki marks "Handschuh" archaic/regional.
+023	1	de-kaikki:Herr#1	1,2,3	plural	Herren	ok	-	The entry lists Herren and Herrn, and the English entry marks the plural Herrn as archaic.
+023	2	de-kaikki:Herr#1	4	plural	-	ok	-	Own knowledge: "der Herr" meaning God is used only in the singular.
+023	3	en-kaikki:Herr#1	1,2,3,4,5	plural	Herren	ok	-	The entry marks Herrn as archaic, so Herren is the plural for every non-divine sense.
+023	4	en-kaikki:Herr#1	6	plural	-	ok	-	Own knowledge: "der Herr" meaning God has no plural.
+023	5	de-kaikki:Herz#1	1	class	weak | strong	ok	-	Own knowledge: the usual forms are weak (des Herzens, dem Herzen), and medical usage also has the strong dative "dem Herz".
+023	6	de-kaikki:Herz#1	2,3,5,6	class	weak	ok	-	Own knowledge: the senses of soul, symbol, offal and centre take des Herzens and dem Herzen.
+023	7	de-kaikki:Herz#1	4	class	strong	ok	-	Own knowledge: the card suit is declined strong (des Herz/Herzes, dem Herz, "Herz ist Trumpf").
+023	8	en-kaikki:Handy#1	1	plural	Handys	ok	-	The entry marks Handies as nonstandard, and the German entry gives only Handys.
+023	9	en-kaikki:Hobby#1	1	plural	Hobbys	ok	-	Own knowledge: Hobbies is a spelling invalid since the 1996 reform, and the German entry gives only Hobbys.
+023	10	de-kaikki:Holocaust#2	1	gender	m | n	ok	-	The entry gives m | n, and dictionaries give "der, auch das" for the sense Brandopfer.
+023	11	de-kaikki:Holocaust#2	1	plural	Holocauste	ok	-	Own knowledge: the plural of the sense Brandopfer is Holocauste (Holokauste), and Holocausten is rare.
+024	2	en-kaikki:Hund#1	1,2,3	plural	Hunde	ok	-	Both entries list Hunde; Hünde is marked as an error and is dialectal, and the castored board (Möbelhund) also takes Hunde.
+024	3	en-kaikki:Jahr#1	1,2,3,4	plural	Jahre	ok	-	de-kaikki lists only Jahre; the uninflected plural "Jahr" after numbers is dialectal or archaic, not standard (own knowledge).
+024	4	de-kaikki:Joghurt#1	1	gender	m | n	ok	-	Own knowledge: der Joghurt is most usual in Germany and das Joghurt is also common; die Joghurt is regional (Austria) and is left out.
+024	5	de-kaikki:Jugendliche#1	1	plural	Jugendliche | Jugendlichen	ok	-	Adjectival noun: the entry lists strong Jugendliche and weak/mixed Jugendlichen; "keine Jugendlichen" is a phrase with a determiner, not a separate form.
+024	6	de-kaikki:Junge#1	1	plural	Jungen | Jungs	ok	-	The entry lists Jungen, Jungs and Jungens; own knowledge: Jungs is common colloquially for children, while Jungens is regional or dated.
+024	7	de-kaikki:Junge#1	2	plural	Jungs | Jungen	ok	-	The sense is colloquial "young men or team", where Jungs is the usual plural (own knowledge); the note also names Jungen, but Jungens is regional or dated.
+024	8	de-kaikki:Junge#1	3	plural	Jungen	ok	-	Own knowledge: an apprentice boy takes the standard weak plural Jungen.
+024	9	de-kaikki:Junge#1	4	plural	Jungen	ok	-	Own knowledge: the card "Bube" is counted as Jungen (zwei Jungen); Jungs is not used for cards.
+024	10	en-kaikki:Junge#1	1	plural	Jungen | Jungs	ok	-	The entry lists Jungen, Jungs and Jungens; own knowledge: Jungen is standard, Jungs common colloquially, and Jungens regional or dated.
+024	11	en-kaikki:Junge#1	2	plural	Jungen	ok	-	Own knowledge: the jack in cards takes the standard plural Jungen only.
+025	1	de-kaikki:Karneval#1	1	plural	Karnevale | Karnevals	ok	-	The entry lists both plurals; the en-kaikki {no-plural} only says the plural is uncommon, and both forms are standard (Duden), with Karnevale given first.
+025	2	de-kaikki:Keks#1	1,2,3	gender	m	ok	-	Own knowledge: der Keks is standard in Germany; das Keks is the Austrian regional variant (sense labels "Österr."), so it is left out.
+025	3	de-kaikki:Keks#1	1	plural	-	ok	-	The sense is marked {no-plural} (mass noun for the baked goods).
+025	4	de-kaikki:Keks#1	2,3	plural	Kekse	ok	-	Own knowledge: Kekse is the standard plural; uninflected "die Keks" is Austrian regional usage.
+025	5	en-kaikki:Keks#1	1	gender	m	ok	-	Own knowledge: der Keks is standard; neuter is Austrian regional, so it is left out.
+025	6	de-kaikki:Kilo#1	1	gender	n	ok	-	Own knowledge: das Kilo is standard (en-kaikki gives only n); der Kilo is regional.
+025	7	de-kaikki:Kilo#1	1	plural	Kilo | Kilos	ok	-	Both forms are listed and in normal use; uninflected Kilo is usual after numerals ("zwei Kilo"), and Kilos is common otherwise ("ein paar Kilos").
+025	8	en-kaikki:Kilo#1	1	plural	Kilo | Kilos	ok	-	Both forms are listed and in normal use; Kilo is usual after numerals, so it comes first.
+025	9	de-kaikki:Kilometer#1	1	gender	m	ok	-	Own knowledge: der Kilometer is standard (en-kaikki gives m); das Kilometer is colloquial or regional.
+025	10	de-kaikki:Kinderwagen#1	1	plural	Kinderwagen	ok	-	Own knowledge: Kinderwagen is the standard plural; Kinderwägen is southern German and Austrian regional.
+025	11	en-kaikki:Kinderwagen#1	1	plural	Kinderwagen	ok	-	Own knowledge: Kinderwagen is standard; Kinderwägen is a southern regional form.
+026	1	de-kaikki:Klima#1	1	plural	Klimas | Klimate	ok	-	own knowledge: Duden gives Klimas and Klimate as the standard plurals; Klimata is technical or learned.
+026	2	de-kaikki:Klima#1	2	plural	-	ok	-	The source marks this sense {no-plural}.
+026	3	de-kaikki:Komma#1	1,2,3,4	plural	Kommas | Kommata	ok	-	The entry lists Kommas and Kommata; both are standard for every sense, and Kommas is the more usual.
+026	4	en-kaikki:Kita#1	1	plural	Kitas	ok	-	own knowledge: Kitas is the standard plural; Kiten is rare (de-kaikki lists only Kitas).
+026	5	en-kaikki:Kiwi#1	1	plural	Kiwis	ok	-	The de-kaikki entry for the fruit (Kiwi#2) gives only Kiwis; an unchanged plural "Kiwi" is not standard.
+026	6	en-kaikki:Klima#1	1	plural	Klimas | Klimate	ok	-	own knowledge: Klimas and Klimate are standard; Klimata is technical or learned.
+026	7	en-kaikki:Knie#1	1	plural	Knie	ok	-	The de-kaikki entry gives only Knie; Kniee is archaic.
+026	8	en-kaikki:Komma#1	1	plural	Kommas | Kommata	ok	-	The entry lists both; both are standard, and Kommas is the more usual.
+027	1	de-kaikki:Kondom#1	1	gender	n | m	ok	-	Own knowledge: "das Kondom" is the usual gender and "der Kondom" is a less common but still current variant; en-kaikki gives only n.
+027	2	de-kaikki:Konto#1	1,2,3	plural	Konten | Kontos	wrong	Senses 1, 2, 3: Konten. Kontos is rare in today's standard German (en-kaikki marks it "uncommon") and Konti is Swiss/Austrian, so only Konten is in normal use.	Own knowledge: Konten is standard and Kontos is common for every sense; en-kaikki marks Konti as Swiss, so it is left out.
+027	3	en-kaikki:Konto#1	1,2,3	plural	Konten | Kontos	wrong	Senses 1, 2, 3: Konten. The source itself marks Kontos as uncommon and that is right; it is a rare variant, and Konti is Swiss, so only Konten should be given.	Own knowledge: Konten is standard and Kontos is in normal (colloquial) use despite the "uncommon" mark; Konti is marked [Switzerland], so it is left out.
+027	4	de-kaikki:Krankenwagen#1	1	plural	Krankenwagen	ok	-	en-kaikki lists only Krankenwagen; Krankenwägen is southern regional usage.
+027	5	de-kaikki:Kumpel#1	1	plural	Kumpels | Kumpel	ok	-	Own knowledge: in the sense "friend" the colloquial plural Kumpels is most usual; Kumpeln is regional.
+027	6	de-kaikki:Kumpel#1	2	plural	Kumpel | Kumpels	ok	-	Own knowledge: miners' language usually says "die Kumpel" for miners; Kumpeln is regional.
+027	7	de-kaikki:Kumpel#1	3	plural	Kumpels | Kumpel	ok	-	Own knowledge: in the colloquial sense "colleague" Kumpels is most usual, as for "friend".
+027	8	en-kaikki:Kumpel#1	1	plural	Kumpel | Kumpels	ok	-	Own knowledge: in the mining sense the plural is usually "die Kumpel"; Kumpeln is regional.
+027	9	en-kaikki:Kumpel#1	2	plural	Kumpels | Kumpel	ok	-	Own knowledge: in the colloquial sense "buddy" Kumpels is most usual; Kumpeln is regional.
+027	10	en-kaikki:Körperteil#1	1	gender	m | n	ok	-	de-kaikki gives m; own knowledge: "das Körperteil" is also in common use ("der, auch: das").
+028	1	de-kaikki:Laden#1	1,2	plural	Läden	ok	-	Entry lists Läden first. The plural "Laden" is dated today, for both shops and shutters (Fensterläden).
+028	2	de-kaikki:Laden#1	3	plural	-	ok	-	Own knowledge: the colloquial sense "affair" ("den Laden schmeißen") is used only in the singular.
+028	3	de-kaikki:Land#1	1,5,6,7	plural	-	ok	-	Source marks these senses {no-plural}.
+028	4	de-kaikki:Land#1	2,3,4,8	plural	Länder	ok	-	Länder is the normal plural for countries and regions. "Lande" is poetic or elevated (en-kaikki marks it [honorific,poetic]).
+028	5	en-kaikki:Land#1	1,2	plural	Länder	ok	-	Länder is the normal plural for countries and federal states. Lande is marked poetic.
+028	6	en-kaikki:Land#1	3,4,5	plural	-	ok	-	Own knowledge: land as property, as dry ground and as countryside is uncountable (de-kaikki marks the matching senses {no-plural}).
+028	7	de-kaikki:Laptop#1	1	gender	m | n	ok	-	Entry lists m | n. Own knowledge: "der Laptop" is the more usual form.
+028	8	en-kaikki:Laptop#1	1	gender	m | n	ok	-	Entry lists m | n. Own knowledge: "der Laptop" is the more usual form.
+028	9	de-kaikki:Licht#1	1,2,3,7,9	plural	-	ok	-	Sense 1 is marked {no-plural}. Own knowledge: brightness, general lighting, "electricity" and light as radiation are uncountable.
+028	10	de-kaikki:Licht#1	4,6,8,10	plural	Lichter	ok	-	Own knowledge: countable light sources, bright people and the eyes of game take Lichter ("die Lichter der Stadt", "kein großes Licht").
+028	11	de-kaikki:Licht#1	5	plural	Lichter	ok	-	The source notes "manchmal mit Plural 2" (Lichte), but Lichte for candles is dated or regional. Lichter is the usual plural.
+028	12	en-kaikki:Licht#1	1	plural	-	ok	-	Own knowledge: light as radiation is uncountable (de-kaikki sense 1 is {no-plural}).
+028	13	en-kaikki:Licht#1	2,3,4	plural	Lichter	ok	-	Own knowledge: light sources, candles and the eyes of game take Lichter. Lichte is dated.
+028	14	de-kaikki:Lieferservice#1	1,2	gender	m | n	wrong	Senses 1,2: m. "Service" in the sense of a service is masculine in standard German; neuter "das (Liefer)service" is regional (Austrian) and should be left out, as en-kaikki's m-only entry suggests.	Entry lists m | n. Own knowledge: masculine is the more usual gender (en-kaikki gives only m).
+029	1	de-kaikki:Link#1	1,2,3,4	gender	m	ok	-	Own knowledge: "der Link" is the standard gender for all senses (en-kaikki gives only m); "das Link" is rare or regional.
+029	2	de-kaikki:Liter#1	1	gender	m | n	ok	-	Both sources list m | n; "der Liter" is standard and "das Liter" is common in everyday speech.
+029	3	en-kaikki:Liter#1	1	gender	m | n	ok	-	Both sources list m | n; "der Liter" is standard and "das Liter" is common in everyday speech.
+029	4	en-kaikki:Lkw#1	1	plural	Lkws | Lkw	ok	-	Both sources list Lkws and Lkw; both are in normal use, and Lkws is more usual in speech.
+029	5	de-kaikki:Magen#1	1	plural	Mägen	ok	-	en-kaikki marks the plural "Magen" as archaic, so only "Mägen" is in normal use.
+029	6	en-kaikki:Magen#1	1	plural	Mägen	ok	-	The entry itself marks "Magen" as archaic, so only "Mägen" is in normal use.
+029	7	de-kaikki:Mai#1	1	class	strong	ok	-	en-kaikki gives only strong (genitive Mai/Mais); the weak genitive "Maien" is poetic or archaic.
+030	1	de-kaikki:Mann#1	1,2	plural	Männer	ok	-	The entry lists Männer first, and the en entry gives Männer for "man" and "husband".
+030	2	de-kaikki:Mann#1	3	plural	Mann	ok	-	The label says this sense takes the uninflected plural, as in ›zwei Mann‹.
+030	3	de-kaikki:Mann#1	4,6	plural	-	ok	-	Both senses are marked {no-plural}.
+030	4	de-kaikki:Mann#1	5	plural	Mannen	ok	-	Marked {Plural 2}; this sense-specific form is still current ("der Trainer und seine Mannen").
+030	5	en-kaikki:Mann#1	1,2	plural	Männer	ok	-	Mannen is marked poetic/rare and Mann obsolete for these senses, so only Männer remains.
+030	6	en-kaikki:Mal#1	1	plural	Male | Mal	ok	-	Own knowledge: "viele Male" is usual, and uninflected Mal is standard after numerals ("zwei Mal").
+030	7	en-kaikki:Mal#1	2	plural	Male	ok	-	Own knowledge: for the sense "occasion" the noun plural is Male ("die letzten Male").
+030	8	en-kaikki:Mal#2	1,2,3	plural	Male	ok	-	The de entry Mal#2 gives only Male; Mäler survives mainly in compounds (Denkmäler) and is elevated for the simple word.
+030	9	de-kaikki:Maß#2	1,2	plural	Maß | Maßen	ok	-	The entry lists Maß, used after numerals ("zwei Maß"), and Maßen otherwise; the en entry agrees.
+030	10	en-kaikki:Maß#2	1	plural	Maß | Maßen	ok	-	The entry lists Maß and Maßen; uninflected Maß is the usual form after numerals.
+030	11	de-kaikki:Meter#1	1	gender	m | n	wrong	Sense 1: m. "das Meter" is a dated, formerly technical usage (Duden: "früher fachsprachlich auch das") and is not in normal use today; Swiss usage is "der Meter" only, so the evidence given is mistaken.	The entry gives m | n; own knowledge: "der Meter" is more usual, and "das Meter" is also standard (e.g. in Switzerland).
+030	12	de-kaikki:Mietwagen#1	1	plural	Mietwagen	ok	-	Own knowledge: Mietwägen is southern German/Austrian (regional), so it is left out.
+030	13	en-kaikki:Mietwagen#1	1	plural	Mietwagen	ok	-	Own knowledge: Mietwägen is regional (southern), so it is left out.
+031	1	de-kaikki:Milch#1	1	plural	-	ok	-	own knowledge: milk as a natural liquid is a mass noun, and Milche for its kinds is technical language only.
+031	2	de-kaikki:Milch#1	2	plural	-	ok	-	own knowledge: a milk drink is counted by portions ("zwei Milch"), not with a plural form.
+031	3	de-kaikki:Milch#1	3	plural	Milche | Milchen	ok	-	own knowledge: processed kinds of milk (Kondensmilch etc.) take Milche, less often Milchen.
+031	4	de-kaikki:Milch#1	4	plural	Milche	wrong	sense 4: `-`; plant sap is a mass noun, and "Milche" for it is not in normal use (the plural is technical and applies at most to kinds of products)	own knowledge: plant saps take the botanical plural Milche.
+031	5	de-kaikki:Milch#1	5	plural	Milchen | Milche	ok	-	own knowledge: emulsions such as cosmetic Reinigungsmilchen take Milchen, also Milche.
+031	6	de-kaikki:Milch#1	6	plural	-	ok	-	own knowledge: fish milt is a mass noun with no plural in normal use.
+031	7	en-kaikki:Milch#1	1	plural	-	ok	-	own knowledge: milk as a liquid is a mass noun in normal use.
+031	8	en-kaikki:Milch#1	2	plural	Milche	wrong	sense 2: `-`; plant sap is a mass noun, and "Milche" for it is not in normal use	own knowledge: plant saps take the botanical plural Milche.
+031	9	en-kaikki:Milch#1	3	plural	Milchen | Milche	ok	-	own knowledge: emulsions (cosmetic milks) take Milchen, also Milche.
+031	10	en-kaikki:Milch#1	4	plural	-	ok	-	own knowledge: fish milt is a mass noun with no plural in normal use.
+031	11	de-kaikki:Mineralwasser#1	1	plural	Mineralwasser | Mineralwässer	wrong	sense 1: `Mineralwässer | Mineralwasser`; the order is the wrong way round. "Mineralwässer" is the regular standard plural; "Mineralwasser" is only the unchanged form used when counting portions ("zwei Mineralwasser") and is at most second.	both entries list the two forms: Mineralwasser for bottles or portions, Mineralwässer for kinds.
+031	12	en-kaikki:Mineralwasser#1	1	plural	Mineralwasser | Mineralwässer	wrong	sense 1: `Mineralwässer | Mineralwasser`; the order is the wrong way round. "Mineralwässer" is the regular standard plural; "Mineralwasser" is only the unchanged form used when counting portions and is at most second.	both entries list the two forms: Mineralwasser for bottles or portions, Mineralwässer for kinds.
+031	13	de-kaikki:Moment#1	1,2	gender	m	ok	-	entry gives m: "der Moment" is the time sense.
+031	14	de-kaikki:Moment#2	1,2,3	gender	n	ok	-	entry gives n: "das Moment" is the factor sense and the physics and statistics senses.
+031	15	en-kaikki:Moment#1	1	gender	m	ok	-	entry gives m for the time sense "der Moment".
+031	16	en-kaikki:Moment#2	1	gender	n	ok	-	entry gives n for the physics sense "das Moment".
+031	17	de-kaikki:Monat#1	1	gender	m	ok	-	own knowledge: "das Monat" is regional and colloquial, so the standard gender is m only.
+031	18	en-kaikki:Monat#1	1,2,3	gender	m	ok	-	own knowledge: "das Monat" is regional and colloquial, so the standard gender is m only.
+031	19	en-kaikki:Morgen#1	1,2	plural	Morgen	ok	-	entry lists the plural Morgen; Morgende is marked colloquial.
+031	20	en-kaikki:Morgen#1	3	plural	-	ok	-	own knowledge: Morgen meaning the direction east has no plural.
+032	1	de-kaikki:Mund#1	1	plural	Münder	ok	-	The entry lists the plural Münder, which is the normal plural for the body part.
+032	2	de-kaikki:Mund#1	2	plural	Münder	ok	-	Own knowledge: in the sense of "person" the plural is Münder ("hungrige Münder stopfen").
+032	3	de-kaikki:Mund#1	3	plural	Münder	ok	-	Own knowledge: the figurative opening takes the plural Münder of the main sense.
+032	4	de-kaikki:Mund#2	1	plural	-	ok	-	The en entry marks the senses of this legal "Mund/Munt" no-plural.
+032	5	en-kaikki:Mund#1	1	plural	Münder	ok	-	The entry lists the plural Münder.
+032	6	en-kaikki:Mund#2	1,2	plural	-	ok	-	Both senses are marked {no-plural}.
+032	7	de-kaikki:Mutter#1	1,2,3,4,5,6	plural	Mütter	ok	-	The entry lists Mütter, and all these senses take it ("Muttern" belongs only to the screw nut).
+032	8	de-kaikki:Mutter#2	1	plural	Muttern	ok	-	The entry lists Muttern for the screw nut.
+032	9	en-kaikki:Mutter#1	1	plural	Mütter	ok	-	The entry lists Mütter.
+032	10	en-kaikki:Mutter#3	1	plural	Muttern	ok	-	The entry lists Muttern for the nut.
+032	11	de-kaikki:Mädchen#1	1,2,3,4	plural	Mädchen	ok	-	The en entry marks Mädchens as nonstandard and uncommon, so only Mädchen is standard.
+032	12	en-kaikki:Mädchen#1	1,2	plural	Mädchen	ok	-	Mädchens is marked [nonstandard,uncommon].
+032	13	de-kaikki:März#1	1	class	strong	ok	-	Own knowledge: the weak genitive Märzen is dated or poetic; the standard genitive is des März or des Märzes.
+032	14	en-kaikki:März#1	1	class	strong	ok	-	Own knowledge: the weak form Märzen is dated or poetic, and today the noun declines strong (des März/Märzes).
+032	15	en-kaikki:März#1	1	plural	Märze	ok	-	The de entry lists only Märze, and Märzen is a dated plural.
+032	16	de-kaikki:Möbel#1	1	plural	Möbel	ok	-	Own knowledge: Möbeln is only the dative plural form, and the nominative plural is Möbel (en lists only Möbel).
+033	1	de-kaikki:Müsli#1	1	plural	Müslis	ok	-	The English entry marks the plural Müsli as rare, which leaves Müslis as the normal plural.
+033	2	en-kaikki:Müsli#1	1	plural	Müslis	ok	-	The source marks Müsli [rare], so only Müslis is in normal use.
+033	3	de-kaikki:Nachbar#1	1,2,3	class	weak | strong	wrong	All senses: weak. The normal genitive is "des Nachbarn"; "des Nachbars" is only the rarer variant (Duden: "seltener"), so strong should be left out.	The entry gives genitive Nachbarn | Nachbars; weak (des Nachbarn) is usual, and strong (Nachbars) is also common in every sense.
+033	4	de-kaikki:Neffe#2	1	class	strong | weak	wrong	Sense 1: weak. "Neffe" is weak in standard German (des Neffen); the uninflected genitive "des Neffe" is regional and non-standard, so strong should not be given, even for a regional sense.	The entry gives genitive Neffe | Neffen and class strong | weak for this regional (South African) sense.
+033	5	de-kaikki:Neutrum#1	1	plural	-	ok	-	The sense is marked {no-plural}.
+033	6	de-kaikki:Neutrum#1	2,3	plural	Neutra | Neutren	ok	-	The entry lists Neutra | Neutren; Neutra is the more usual plural for a neuter word or a sexless being.
+033	7	en-kaikki:Neutrum#1	1	plural	-	ok	-	The sense is marked singular-only.
+033	8	en-kaikki:Neutrum#1	2	plural	Neutra | Neutren	ok	-	The entry lists Neutra | Neutren, with Neutra more usual.
+033	9	de-kaikki:Nomen#1	1,2	plural	Nomina | Nomen	ok	-	The entry lists Nomina first, which is usual in linguistic usage, and Nomen is also common.
+033	10	de-kaikki:Nomen#1	3	plural	Nomen | Nomina	ok	-	Own knowledge: in the newer school sense "Substantiv", the plural Nomen dominates.
+033	11	en-kaikki:Nomen#1	1,2	plural	Nomina | Nomen	ok	-	The de-kaikki entry lists Nomina first, which is usual in linguistic usage, and Nomen is also common.
+033	12	en-kaikki:Nomen#1	3	plural	Nomen | Nomina	ok	-	The entry lists Nomen first; in the school sense "noun", Nomen dominates.
+033	13	en-kaikki:Nomen#1	4	plural	Nomina	ok	-	Own knowledge: in Latin-derived phrases meaning "name", the Latin plural Nomina is used.
+034	1	de-kaikki:Orange#2	1	plural	Orange | Oranges	ok	-	Own knowledge: the colour noun takes plural Orange, and colloquially Oranges, as for shades ("verschiedene Orange"), though en-kaikki marks it no-plural.
+034	2	de-kaikki:Ort#1	1,2,3,4	plural	Orte	ok	-	Senses 2–4 are marked {Plural 1}, and sense 1 (place) takes the ordinary plural Orte.
+034	3	de-kaikki:Ort#1	5,7	plural	Orte	ok	-	Own knowledge: the roofing term and the awl take the ordinary plural Orte (en-kaikki:Ort#3 gives Orte for the awl).
+034	4	de-kaikki:Ort#1	6,8,9	plural	Örter	ok	-	The senses are marked {Plural 2}, i.e. Örter, the technical plural (weapon tip, astronomy, mathematics).
+034	5	en-kaikki:Onkel#1	1	plural	Onkel | Onkels	wrong	Sense 1: Onkel. The form Onkels is colloquial (mostly northern) and not a standard plural; the standard plural is only "die Onkel".	The entry lists Onkel and Onkels [colloquial]; both are in common use, with Onkel the standard form.
+034	6	en-kaikki:Ort#1	1,2,3	plural	Orte	ok	-	Own knowledge: place, settlement and its inhabitants take the ordinary plural Orte.
+034	7	en-kaikki:Ort#1	4	plural	Örter	ok	-	The sense states "(plural Örter)".
+034	8	en-kaikki:Ort#1	5	plural	Orte	ok	-	The sense states "(plural Orte; also neuter)".
+034	9	en-kaikki:Ort#3	1	gender	m | n	ok	-	The entry lists m | n, and de-kaikki:Ort#1 sense 7 (awl) is marked "auch n".
+034	10	en-kaikki:Ort#3	2	gender	m	wrong	Sense 2: m | n. The weapon tip is "der oder das Ort" (Duden; "das Ort" is common in fencing terminology), and the entry itself lists m | n; the missing "auch n" in the German entry does not prove masculine only.	de-kaikki:Ort#1 sense 6 (tip of a weapon) gives no neuter, so it is masculine only.
+034	11	en-kaikki:Ort#4	1,2,3	gender	m | n	ok	-	The entry lists m | n; own knowledge confirms der/das Ort for the historical quarter unit.
+034	12	en-kaikki:Ort#4	1,2,3	plural	Orte | Ort	ok	-	The entry lists Ort | Orte; own knowledge: Orte is the regular plural, and uninflected Ort is used after numerals with units.
+034	13	de-kaikki:Paprika#1	1,2,4	gender	m	ok	-	Own knowledge: the plant, the genus and the spice are der Paprika in standard German.
+034	14	de-kaikki:Paprika#1	3	gender	m | f	ok	-	Own knowledge: the vegetable is der Paprika, but die Paprika is also widespread (the only form in Austria), matching the entry's f | m.
+034	15	de-kaikki:Paprika#1	1,3	plural	Paprika | Paprikas	ok	-	The entry lists Paprika | Paprikas; both are used for plants and pods (Duden: -[s]).
+034	16	de-kaikki:Paprika#1	2,4	plural	-	ok	-	Own knowledge: a genus name and a spice powder have no plural in normal use.
+034	17	en-kaikki:Paprika#1	1	plural	-	ok	-	Own knowledge: paprika as a spice is a mass noun with no plural in normal use.
+034	18	en-kaikki:Paprika#1	2	plural	Paprika | Paprikas	ok	-	The entry lists Paprika and Paprikas, both usual for bell peppers.
+034	19	de-kaikki:Park#1	1,2	plural	Parks	ok	-	en-kaikki marks Parke [uncommon] and Pärke [Switzerland, regional]; Parks is the normal plural for both senses.
+034	20	en-kaikki:Park#1	1,2	plural	Parks	ok	-	The entry marks Parke as uncommon and Pärke as Swiss regional, leaving Parks.
+035	1	en-kaikki:Party#1	1	plural	Partys	ok	-	The entry lists Partys and marks Parties as proscribed.
+035	2	de-kaikki:Personalpronomen#1	1	plural	Personalpronomen | Personalpronomina	ok	-	Both sources list both plurals; own knowledge: Personalpronomen is the more usual, Personalpronomina the learned form.
+035	3	en-kaikki:Personalpronomen#1	1	plural	Personalpronomen | Personalpronomina	ok	-	Both sources list both plurals; own knowledge: Personalpronomen is the more usual, Personalpronomina the learned form.
+035	4	de-kaikki:Pfand#1	1,2,3	gender	n	ok	-	Own knowledge: das Pfand is the standard form, and der Pfand is colloquial or regional (mostly for the bottle deposit).
+035	5	en-kaikki:Pfand#1	1,2,3	gender	n	ok	-	The entry lists n first; own knowledge: der Pfand is only colloquial or regional, even for the bottle deposit.
+035	6	de-kaikki:Pizza#1	1	plural	Pizzas | Pizzen	ok	-	Both sources list both plurals; own knowledge: both are in common standard use, and Pizzas is slightly more frequent.
+035	7	en-kaikki:Pizza#1	1	plural	Pizzas | Pizzen	ok	-	Both sources list both plurals; own knowledge: both are in common standard use, and Pizzas is slightly more frequent.
+035	8	de-kaikki:Pizzeria#1	1	plural	Pizzerien | Pizzerias	ok	-	Both sources list Pizzerien first and Pizzerias second; both are in normal use.
+035	9	en-kaikki:Pizzeria#1	1	plural	Pizzerien | Pizzerias	ok	-	Both sources list Pizzerien first and Pizzerias second; both are in normal use.
+036	1	de-kaikki:Plastik#2	1	gender	n	ok	-	en-kaikki:Plastik#1 gives n for the material; the masculine is regional and the feminine is rare for this sense.
+036	2	de-kaikki:Possessivpronomen#1	1	plural	Possessivpronomen | Possessivpronomina	ok	-	Both sources list both plurals; own knowledge: the unchanged form is more usual and the Latin one is standard in grammar writing.
+036	3	en-kaikki:Possessivpronomen#1	1	plural	Possessivpronomen | Possessivpronomina	ok	-	Both sources list both plurals; own knowledge: the unchanged form is more usual and the Latin one is standard in grammar writing.
+036	4	de-kaikki:Praxis#1	1	plural	Praktiken	wrong	Sense 1 should have `-`. The sense is marked no-plural and in normal use has none. "Praktiken" is confined to social-science jargon and is really the plural of the separate lemma "Praktik".	The sense is marked "in den Sozialwissenschaften, Plural ‚Praktiken‘".
+036	5	de-kaikki:Praxis#1	2	plural	Praktiken	wrong	Sense 2 should have `-`. The source marks the plural as rare, so it is left out. "Praktiken" is the plural of "Praktik" (as in "Geschäftspraktiken", singular "Geschäftspraktik"), not of "Praxis".	The sense is marked "Plural selten"; own knowledge: "Praktiken" (e.g. "Geschäftspraktiken") is the plural in normal use for "Vorgehensweise".
+036	6	de-kaikki:Praxis#1	3,5	plural	-	ok	-	Both senses are marked {no-plural}.
+036	7	de-kaikki:Praxis#1	4	plural	Praxen	ok	-	The sense is marked "Plural ‚Praxen‘".
+036	8	de-kaikki:Pronomen#1	1	plural	Pronomen | Pronomina	ok	-	Both sources list both plurals; own knowledge: "Pronomen" is more usual and "Pronomina" is standard in linguistics.
+036	9	en-kaikki:Pronomen#1	1	plural	Pronomen | Pronomina	ok	-	Both sources list both plurals; own knowledge: "Pronomen" is more usual and "Pronomina" is standard in linguistics.
+036	10	de-kaikki:Prospekt#1	1,2,3,4,5,6	gender	m	ok	-	Own knowledge: "der Prospekt" is the norm in every sense; the neuter is Austrian (regional).
+036	11	en-kaikki:Prospekt#1	1,2	gender	m	ok	-	Own knowledge: "der Prospekt" is the norm in every sense; the neuter is Austrian (regional).
+037	1	de-kaikki:Präsens#1	1	plural	-	ok	-	own knowledge: the tense as a category is not counted (en-kaikki marks this sense uncountable).
+037	2	de-kaikki:Präsens#1	2	plural	Präsentia | Präsenzien	ok	-	The entry lists Präsentia and Präsenzien, and a verb form in the present can be counted.
+037	3	en-kaikki:Präsens#1	1	plural	-	ok	-	The source marks this sense "uncountable".
+037	4	en-kaikki:Präsens#1	2	plural	Präsentia | Präsenzien	ok	-	The source marks this sense "countable"; Präsentien is left out as rare (de-kaikki does not list it).
+037	5	de-kaikki:Quadratmeter#1	1	gender	m | n	ok	-	The entry lists m | n; own knowledge: der Quadratmeter is more usual, das Quadratmeter is also standard.
+037	6	de-kaikki:Radio#1	1,2,3	gender	n	ok	-	own knowledge: das Radio is standard (en-kaikki gives only n); der Radio is regional (southern German, Swiss) for the device.
+037	7	en-kaikki:Ramadan#1	1,2	plural	Ramadane	ok	-	de-kaikki lists only Ramadane; own knowledge: Ramadans is uncommon.
+037	8	de-kaikki:Rand#2	1	plural	Rand	ok	-	own knowledge: currency units stay unchanged after numbers (zehn Rand); Rands is rare.
+038	1	de-kaikki:Rat#1	1	plural	-	ok	-	The entry marks sense 1 {no-plural}; "Ratschläge" is a different lemma.
+038	2	de-kaikki:Rat#1	2,3,4	plural	Räte	ok	-	The entry lists the plural Räte, which fits council, councillor and title.
+038	3	en-kaikki:Rat#1	1	plural	-	ok	-	The de-kaikki entry marks the sense "advice" {no-plural}.
+038	4	en-kaikki:Rat#1	2,3,4,5	plural	Räte	ok	-	The entry lists the plural Räte, which fits council, councillor and titles.
+038	5	de-kaikki:Regal#1	1	plural	Regale	ok	-	en-kaikki:Regal#1 gives Regale for the shelving sense.
+038	6	de-kaikki:Regal#1	2	plural	Regalien	ok	-	The sense is marked {Plural 2}, and en-kaikki:Regal#2 gives Regalien.
+038	7	de-kaikki:Regal#1	3,4	plural	Regale	ok	-	Own knowledge: the organ senses take the usual plural Regale; Regalien is only the sovereign-right sense.
+038	8	de-kaikki:Reisende#1	1	plural	Reisende | Reisenden	ok	-	The entry lists both; this is an adjectival noun with Reisende without an article and Reisenden with one ("keine" is only a determiner).
+038	9	de-kaikki:SMS#1	1	gender	f	ok	-	Own knowledge: die SMS is standard; das SMS is regional (southern German, Austrian, Swiss).
+038	10	de-kaikki:SMS#1	1	plural	SMS	ok	-	Own knowledge: the standard plural is invariable (die SMS); SMSe and SMSen are colloquial.
+038	11	en-kaikki:SMS#1	1	gender	f	ok	-	Own knowledge: die SMS is standard; das SMS is regional (southern German, Austrian, Swiss).
+038	12	en-kaikki:SMS#1	1	plural	SMS	ok	-	Own knowledge: the standard plural is invariable (die SMS); SMSen and SMSe are colloquial.
+038	13	de-kaikki:Saison#1	1	plural	Saisons	ok	-	Own knowledge: Saisons is standard; Saisonen is chiefly Austrian (regional).
+038	14	en-kaikki:Saison#1	1	plural	Saisons	ok	-	Own knowledge: Saisons is standard; Saisonen is chiefly Austrian (regional).
+039	1	en-kaikki:Salat#2	1	gender	f | n	ok	-	Entry lists f | n; German texts on Islam usually say "die Salat/Salah", and "das Salat" also occurs.
+039	2	en-kaikki:Salat#2	1	plural	-	ok	-	Own knowledge: German normally uses "Gebete" for the plural; "Salats" and the Arabic "Salawat" are not in normal use.
+039	3	de-kaikki:Sand#1	1	plural	Sande	ok	-	en-kaikki marks Sände as uncommon; for the material, Sande is the usual plural for kinds of sand.
+039	4	de-kaikki:Sand#1	2,3	plural	Sände	wrong	Senses 2 and 3: `Sande | Sände`. Sande is the regular plural for the sandbank and river-island senses too (Duden gives the plural in -e for "Sandbank"). Sände is also in real use, especially on the North Sea coast ("Außensände"), but it should not stand alone.	Own knowledge: for sandbanks and sand islands, Sände is the usual plural (e.g. "Außensände" in the Wadden Sea).
+039	5	en-kaikki:Sand#1	1	plural	Sande	ok	-	The entry marks Sände as uncommon; Sande is used for kinds of sand.
+039	6	de-kaikki:Sandwich#1	1,2,3,4	gender	n | m	ok	-	Own knowledge (as in Duden): "das, auch der Sandwich" holds for all senses.
+039	7	de-kaikki:Sandwich#1	1,2,3,4	plural	Sandwiches | Sandwichs	ok	-	Own knowledge: Sandwiches and Sandwichs are the usual plurals; Sandwiche is rare.
+039	8	en-kaikki:Sandwich#1	1	plural	Sandwiches | Sandwichs	ok	-	Own knowledge: Sandwiches and Sandwichs are the usual plurals; Sandwiche is rare.
+039	9	de-kaikki:Sauna#1	1,2	plural	Saunen | Saunas	ok	-	Both are listed; own knowledge: Saunen is the more usual and Saunas is also in normal use.
+039	10	en-kaikki:Sauna#1	1	plural	Saunen | Saunas	ok	-	The entry lists both; Saunas is less common but still standard (as in Duden).
+039	11	en-kaikki:Schach#2	1	plural	Schachs	ok	-	Own knowledge, uncertain: this obsolete spelling of Schah would follow the plural Schahs.
+039	12	en-kaikki:Schach#2	2	plural	Schache	ok	-	Own knowledge, uncertain: for the chess king, a strong masculine plural like Könige fits.
+040	1	de-kaikki:Schal#1	1,2	plural	Schals	ok	-	The entry lists Schals first, and en-kaikki marks Schale as uncommon.
+040	2	en-kaikki:Schal#1	1,2	plural	Schals	ok	-	The entry marks Schale [uncommon], so only Schals is in normal use.
+040	3	de-kaikki:Schnitzel#1	1	gender	n | m	ok	-	Own knowledge: for "scrap" the standard gender is das, and der is also common (en-kaikki gives m, Austria/Southern Germany).
+040	4	en-kaikki:Schuh#1	1	plural	Schuhe	ok	-	Own knowledge: the plural Schuh survives only in the dated unit of length ("drei Schuh lang"), and de-kaikki lists only Schuhe.
+040	5	en-kaikki:Schwager#1	1,2	plural	Schwäger	ok	-	The entry marks Schwager [rare], and de-kaikki lists only Schwäger.
+040	6	de-kaikki:See#1	1	gender	m	ok	-	The entry gives gender m for the lake sense.
+040	7	de-kaikki:See#1	1	plural	Seen	ok	-	The entry gives plural Seen.
+040	8	de-kaikki:See#2	1,2,3	gender	f	ok	-	The entry gives gender f for all the sea senses.
+040	9	de-kaikki:See#2	1,2	plural	-	ok	-	Both senses carry the label {no-plural}.
+040	10	de-kaikki:See#2	3	plural	Seen	ok	-	The sense has no no-plural label, and high waves are counted ("schwere Seen").
+040	11	en-kaikki:See#1	1	gender	m	ok	-	The entry gives gender m for "lake".
+040	12	en-kaikki:See#1	1	plural	Seen	ok	-	The entry gives plural Seen.
+040	13	en-kaikki:See#2	1,2	gender	f	ok	-	The entry gives gender f.
+040	14	en-kaikki:See#2	1	plural	-	ok	-	The sense is marked uncountable and singular-only.
+040	15	en-kaikki:See#2	2	plural	Seen	ok	-	The sense includes "swell", which de-kaikki See#2 [3] (hohe Welle) shows takes the plural Seen.
+041	1	de-kaikki:Sehtest#1	1	plural	Sehtests | Sehteste	wrong	Sense 1: Sehtests. "Sehteste" is rare in today's usage (Duden gives "Teste" only as a secondary form, and it is seldom used for this compound), so it is left out under rule 1.	The entry lists both, and en-kaikki gives only Sehtests; own knowledge: Duden gives Tests, also Teste, so Sehtests is the usual form.
+041	2	de-kaikki:Sie#2	1	plural	Sies	ok	-	Own knowledge: Duden gives die Sie with plural Sies; the unchanged plural "Sie" is not usual.
+041	3	de-kaikki:Silvester#1	1	gender	m | n	wrong	Sense 1: n | m. Both genders are in normal use, but neuter is the more usual one ("das Silvester", "letztes Silvester", "ein schönes Silvester"), so the order is the wrong way round.	The entry lists m | n; own knowledge: Duden gives "der oder das Silvester".
+041	4	en-kaikki:Silvester#1	1	gender	m | n	wrong	Sense 1: n | m. Neuter is the more usual gender, as the entry itself orders it; masculine comes second.	The entry lists n | m; own knowledge: Duden gives "der oder das Silvester", masculine first.
+041	5	de-kaikki:Ski#1	1	plural	Ski | Skier	wrong	Sense 1: Skier | Ski. Both are in normal use, but "Skier" is the more usual plural (Duden: "die Skier, auch: Ski"), so it comes first.	The entry lists Ski | Skier; own knowledge: Duden gives "Ski, auch Skier", and both are in normal use.
+041	6	en-kaikki:Ski#1	1	plural	Ski | Skier	wrong	Sense 1: Skier | Ski. "Skier" is the more usual plural, as the entry lists it; the evidence misquotes Duden.	The entry lists Skier | Ski; own knowledge: Duden gives Ski first, and both are in normal use.
+041	7	de-kaikki:Staat#1	1,2,3,5	plural	Staaten	ok	-	en-kaikki gives only Staaten; Stäte, Staat and Staate are archaic.
+041	8	de-kaikki:Staat#1	4	plural	Staaten	ok	-	The sense is marked plural-only and is used as "die Staaten".
+041	9	de-kaikki:Staat#1	6,7	plural	-	ok	-	Both senses are marked {no-plural}.
+041	10	de-kaikki:Staat#1	8	plural	-	ok	-	Own knowledge: this sense occurs only in fixed phrases like "Staat machen" and has no plural.
+042	1	en-kaikki:Star#1	1	class	strong	ok	-	de-kaikki:Star#1 gives strong with no other class; the weak forms are marked archaic.
+042	2	en-kaikki:Star#1	1	plural	Stare	ok	-	de-kaikki:Star#1 gives only Stare; Staren is marked archaic.
+042	3	de-kaikki:Stau#1	1,2,3,4,5,6	plural	Staus	ok	-	Own knowledge: Staus is the normal plural for all senses and Staue is rare.
+042	4	en-kaikki:Stau#1	1,2,3	plural	Staus	ok	-	Own knowledge: Staus is the normal plural for all senses and Staue is rare.
+042	5	de-kaikki:Steuer#1	1	gender	n	ok	-	The entry gives n; "das Steuer" means the steering device.
+042	6	de-kaikki:Steuer#2	1	gender	f	ok	-	The entry gives f; "die Steuer" means the levy.
+042	7	de-kaikki:Steuer#2	2	gender	f	ok	-	Own knowledge: as a short word for Steuerbehörde it is also feminine ("bei der Steuer").
+042	8	en-kaikki:Steuer#1	1	gender	f	ok	-	The entry gives f, which matches de-kaikki:Steuer#2 for "tax".
+042	9	en-kaikki:Steuer#2	1,2	gender	n	ok	-	The entry gives n, which matches de-kaikki:Steuer#1 for helm or steering wheel.
+042	10	de-kaikki:Stichwort#1	1	plural	Stichwörter	ok	-	The sense is marked {Plural 1}, which is the dictionary headword sense.
+042	11	de-kaikki:Stichwort#1	2	plural	Stichworte | Stichwörter	ok	-	Own knowledge: for notes as a memory aid, "sich Stichworte machen" is usual, and the source gives Plural 1 as an alternative.
+042	12	de-kaikki:Stichwort#1	3	plural	Stichworte	ok	-	The sense is marked {Plural 2}, which is the cue.
+042	13	de-kaikki:Stichwort#1	4,5	plural	Stichworte	wrong	Sense 4 should have Stichwörter: the source marks it {Plural 1}, and the general analogy with Wort/Worte is not enough to override that. Sense 5 keeps Stichworte.	Own knowledge: in the senses of an utterance or remark, Wort takes the plural Worte.
+042	14	en-kaikki:Stichwort#1	1	plural	Stichwörter | Stichworte	ok	-	Own knowledge: for a keyword, both plurals are in use and Stichwörter is more usual.
+042	15	en-kaikki:Stichwort#1	2	plural	Stichwörter	ok	-	de-kaikki:Stichwort#1 gives Plural 1 for the headword sense.
+042	16	de-kaikki:Stock#1	1,2,4,6,7	plural	Stöcke	ok	-	Own knowledge: Stöcke is the standard plural; en-kaikki marks Stöcker as colloquial and regional.
+042	17	de-kaikki:Stock#1	3	plural	-	ok	-	The sense is marked {no-plural}.
+042	18	de-kaikki:Stock#1	5	plural	Stock	ok	-	Own knowledge: in the sense of floor, the word stays uninflected after numerals ("das Haus hat drei Stock").
+042	19	en-kaikki:Stock#1	1,2,6,7	plural	Stöcke	ok	-	Own knowledge: Stöcke is the standard plural; Stöcker is marked colloquial and regional.
+042	20	en-kaikki:Stock#1	3	plural	Stock	ok	-	Own knowledge: in the sense of floor, the word stays uninflected after numerals ("drei Stock hoch").
+042	21	en-kaikki:Stock#1	4,5	plural	-	ok	-	de-kaikki:Stock#1 marks the sense supply or talon as {no-plural}.
+043	1	de-kaikki:Synonym#1	1	plural	Synonyme	ok	-	The entry lists Synonyme first; own knowledge: Synonyma is a dated, learned plural.
+043	2	de-kaikki:Taxi#1	1	gender	n	ok	-	Own knowledge: das Taxi is standard; der Taxi is Swiss regional and so left out.
+043	3	de-kaikki:Taxi#1	1	plural	Taxis | Taxen	ok	-	The entry lists both; own knowledge: Taxis is the more usual and Taxen is common in trade and official usage.
+043	4	en-kaikki:Streit#1	1,2	plural	Streite	ok	-	The de entry gives only Streite; own knowledge: Streits is colloquial and rare.
+043	5	en-kaikki:Stück#1	1,2	plural	Stück	ok	-	The sense is marked invariant: after numbers, the form is Stück ("fünf Stück", "zehn Stück Vieh").
+043	6	en-kaikki:Stück#1	3	plural	Stücke | Stück	ok	-	The sense is marked "declinable or invariant": Stücke is the usual plural, and Stück is used as a measure ("zwei Stück Kuchen").
+043	7	en-kaikki:Stück#1	4,6	plural	Stücke	ok	-	Own knowledge: works of art and artillery pieces take the regular plural Stücke; Stücker is colloquial and left out.
+043	8	en-kaikki:Stück#1	5	plural	-	ok	-	The de entry marks the derogatory sense for a person {no-plural}.
+043	9	en-kaikki:Synonym#1	1	plural	Synonyme	ok	-	The entry lists Synonyme first; own knowledge: Synonyma is a dated, learned plural.
+043	10	en-kaikki:Taxi#1	1	plural	Taxis | Taxen	ok	-	The entry lists both; own knowledge: Taxis is the more usual.
+043	11	en-kaikki:Tee#1	1	plural	Tees	ok	-	The de entry gives the plural Tees; "Tee" carries an error tag and is not a plural form.
+044	1	de-kaikki:Teil#1	1	gender	n	ok	-	Own knowledge: a physical piece or component of an object is "das Teil" (das Ersatzteil, ein defektes Teil).
+044	2	de-kaikki:Teil#1	2,3	gender	n	ok	-	Own knowledge: colloquial "das Teil" for a garment or any object (ein schickes Teil) is always neuter.
+044	3	de-kaikki:Teil#2	1	gender	m | n	wrong	Sense 1 should be `m`. This entry is the masculine "der Teil" (part of a whole: der größte Teil, der hintere Teil des Gartens). Neuter is not in normal use for this sense; "das Teil" belongs to the component/object entry, and Duden's "der oder das" applies only to the share sense (sein[en] Teil).	Own knowledge: Duden gives "der, auch das Teil" for a part or area of a whole (der größte Teil, der hintere Teil des Gartens).
+044	4	de-kaikki:Teil#2	2,3	gender	m	ok	-	Own knowledge: as a share and in "zum Teil" or "ich für meinen Teil" the word is masculine.
+044	5	en-kaikki:Teil#1	1	gender	m | n	wrong	Sense 1 should be `m`. A part of a whole, in relation to living things or abstract concepts, is "der Teil". Neuter is not in normal use here; "das Teil" is the separate neuter entry for a physical component.	Own knowledge: for a part of a whole Duden gives "der, auch das Teil", and the masculine prevails.
+044	6	en-kaikki:Teil#1	2	gender	m	ok	-	Own knowledge: as a fraction or share ("ein großer Teil") the word is masculine.
+044	7	en-kaikki:Teil#2	1,2,3,4	gender	n	ok	-	Own knowledge: as a component, a thing, a garment or slang for the penis the word is always "das Teil".
+044	8	de-kaikki:Teller#1	1,2,3,4	gender	m	ok	-	Own knowledge: "das Teller" is only regional, and standard German uses "der Teller" in all senses, including the hunters' term.
+044	9	en-kaikki:Teller#1	1	class	strong	ok	-	Own knowledge: the genitive is "des Tellers", so the noun is strong; "Tellern" is the dative plural, not a weak form.
+044	10	de-kaikki:Test#1	1	plural	Tests	ok	-	Own knowledge: "Tests" is the normal plural, and "Teste" is rare (marked colloquial in en-kaikki).
+044	11	en-kaikki:Test#1	1	plural	Tests	ok	-	en-kaikki marks "Teste" as colloquial, and "Tests" is the standard plural.
+044	12	de-kaikki:Thema#1	1,2,3,4,5,6	plural	Themen	ok	-	Own knowledge: "Themen" is the standard plural in every sense, and "Themata" is learned or dated.
+044	13	en-kaikki:Thema#1	1,2,3	plural	Themen	ok	-	en-kaikki marks "Themata" as honorific and "Themas" as rare, so "Themen" is the normal plural.
+044	14	de-kaikki:Tierpark#1	1	plural	Tierparks	ok	-	en-kaikki marks "Tierparke" as rare and "Tierpärke" as Swiss/regional.
+044	15	en-kaikki:Tierpark#1	1	plural	Tierparks	ok	-	The entry marks "Tierparke" as rare and "Tierpärke" as Swiss/regional.
+045	1	de-kaikki:Toast#1	1,2	plural	Toasts	ok	-	Own knowledge: Toasts is the usual plural for both bread and drinking toast; Toaste is rare.
+045	2	en-kaikki:Toast#1	1,2,3	plural	Toasts	ok	-	Own knowledge: Toasts is the usual plural in all senses, including Toastbrot; Toaste is rare.
+045	3	de-kaikki:Typ#1	1,3	class	strong	ok	-	Own knowledge: the "type/model" senses decline strongly (des Typs); weak forms belong only to the person sense.
+045	4	de-kaikki:Typ#1	2	class	strong | weak	ok	-	Own knowledge: Duden gives "des Typs", with colloquial "des/dem/den Typen" for the person sense.
+045	5	en-kaikki:Typ#2	1	class	strong | weak	ok	-	The entry lists genitive Typs | Typen; for "guy" the weak forms (den Typen) are common colloquially beside the strong ones.
+045	6	de-kaikki:Verletzte#1	1	plural	Verletzte | Verletzten	ok	-	Nominalized adjective: strong "Verletzte" without an article, weak "die/keine Verletzten" after one; both are standard.
+045	7	de-kaikki:Verlobte#1	1	plural	Verlobte | Verlobten	ok	-	Nominalized adjective: strong "Verlobte" without an article, weak "die/keine Verlobten" after one; both are standard.
+045	8	de-kaikki:Versicherte#1	1	plural	Versicherte | Versicherten	ok	-	Nominalized adjective: strong "Versicherte" without an article, weak "die/keine Versicherten" after one; both are standard.
+046	1	de-kaikki:Verwandte#1	1	plural	Verwandte | Verwandten	ok	-	The entry lists Verwandte (strong, matching class strong) and Verwandten (weak, as in "die/keine Verwandten"); both are standard adjectival-noun plurals.
+046	2	de-kaikki:Viertel#1	1	gender	n	ok	-	Own knowledge: "das Viertel" is standard for the fraction; masculine is Swiss, as en-kaikki:Viertel#1 marks it {Switzerland, regional}.
+046	3	de-kaikki:Viertel#1	2	gender	n	ok	-	en-kaikki:Viertel#2 gives the city-quarter sense as n; masculine is not in standard use.
+046	4	en-kaikki:Viertel#3	1,2	plural	Viertel	ok	-	Own knowledge: the plural is "Viertel" ("zwei Viertel Wein"); "Vierteln" is only the dative plural.
+046	5	de-kaikki:Visum#1	1	plural	Visa | Visen	ok	-	Both sources list Visa and Visen; Visa is the more usual one.
+046	6	en-kaikki:Visum#1	1,2	plural	Visa | Visen	ok	-	The entry lists Visa and Visen; both are standard, and Visa is more usual.
+046	7	de-kaikki:Vokabel#1	1	gender	f	ok	-	en-kaikki:Vokabel#1 gives only f; the neuter is Austrian regional.
+046	8	de-kaikki:Vokabel#1	1	plural	Vokabeln	ok	-	en-kaikki:Vokabel#1 gives only Vokabeln; the plural "Vokabel" goes with the regional neuter.
+046	9	en-kaikki:Volleyball#1	1,2	gender	m	ok	-	de-kaikki:Volleyball#1 gives only m for both the ball and the game; neuter is not standard.
+047	1	de-kaikki:WC#1	1	plural	WCs | WC	ok	-	The entry lists both "WC | WCs"; from own knowledge, "WCs" is the more usual plural.
+047	2	de-kaikki:Wasser#1	1	plural	-	ok	-	The sense is marked {no-plural}.
+047	3	de-kaikki:Wasser#1	2	plural	Wasser	ok	-	The sense says "auch Plural möglich, siehe Plural 1", which is Wasser ("die Wasser des Rheins").
+047	4	de-kaikki:Wasser#1	3	plural	Wässer | Wasser	ok	-	The sense says "beide Pluralformen"; from own knowledge, Wässer is usual for kinds of water (Mineralwässer, Abwässer).
+047	5	de-kaikki:Wasser#1	4	plural	Wässer	ok	-	The sense says "nur im Plural 2 üblich", which is Wässer.
+047	6	de-kaikki:Wasser#1	5	plural	-	ok	-	The sense is marked {no-plural}.
+047	7	de-kaikki:Wasser#1	6	plural	-	ok	-	Own knowledge: water in the tissue ("Wasser in den Beinen") is a mass noun with no plural.
+047	8	de-kaikki:Wasser#1	7	plural	Wasser	ok	-	Own knowledge: a short form of Mineralwasser is counted as "zwei Wasser, bitte".
+047	9	en-kaikki:Wasser#1	1	plural	-	ok	-	The de entry marks the H₂O sense {no-plural}.
+047	10	en-kaikki:Wasser#1	2	plural	Wasser	ok	-	The de entry gives Plural 1 (Wasser) for the sense "Gewässer".
+047	11	en-kaikki:Wasser#1	3	plural	Wässer	ok	-	The de entry says the brandy sense takes only Plural 2 (Wässer).
+047	12	en-kaikki:Wasser#1	4	plural	-	ok	-	Own knowledge: water as urine is a mass noun with no plural.
+047	13	en-kaikki:Wasser#1	5	plural	Wasser	ok	-	Own knowledge: the clipping of Mineralwasser is counted as "zwei Wasser".
+047	14	de-kaikki:Weise#2	1	plural	Weisen | Weise	ok	-	The entry lists "Weise | Weisen | keine Weisen"; this is an adjectival noun, so the plural is "die Weisen" and "zwei Weise".
+047	15	en-kaikki:Werkstatt#1	1,2	plural	Werkstätten	ok	-	The de entry gives only "Werkstätten"; "Werkstätte" is a variant of the singular, not a plural in normal use.
+047	16	en-kaikki:Wort#1	1	plural	Wörter	ok	-	The sense says "(plural Wörter)".
+047	17	en-kaikki:Wort#1	2	plural	Worte	ok	-	The sense says "(plural Worte)".
+047	18	en-kaikki:Wort#1	3	plural	-	ok	-	The sense is marked uncountable ("das Wort haben/erteilen").
+047	19	en-kaikki:Wort#1	4	plural	-	ok	-	The sense is marked uncountable, and de Wort#2 sense 3 is marked {no-plural}.
+047	20	en-kaikki:Wort#1	5,6	plural	-	ok	-	Own knowledge: "das Wort" as Christ or as Scripture is a singular title or collective with no plural.
+048	1	de-kaikki:Yoga#1	1,2	gender	n | m	ok	-	Both genders are in the entry and the English entry orders them n | m; own knowledge: "das Yoga" is the more usual.
+048	2	en-kaikki:Yoga#1	1	gender	n | m	ok	-	Entry gives n | m; own knowledge: both are in use, with "das Yoga" more usual.
+048	3	en-kaikki:Zahnpasta#1	1	plural	Zahnpasten | Zahnpastas	ok	-	Entry gives Zahnpasten [formal] and Zahnpastas [colloquial]; both are in normal use, and Zahnpasten is the standard form.
+048	4	de-kaikki:Zentimeter#1	1	gender	m | n	wrong	Sense 1: m. "Das Zentimeter" is a dated technical usage (Duden: "der, früher fachsprachlich auch das"), not common in everyday speech; only "der Zentimeter" is in normal use today.	Entry gives m | n; the English entry gives only m; own knowledge: "der Zentimeter" is standard and "das Zentimeter" is common in everyday speech.
+048	5	de-kaikki:Zimt#1	1	gender	m	ok	-	The English entry gives m for the spice; own knowledge: "das Zimt" for the spice is not normal standard usage.
+048	6	en-kaikki:Zimt#1	1,2	gender	m	ok	-	de-kaikki:Zimt#1 gives m as the usual gender for the spice and its kinds; own knowledge: the neuter is not standard here.
+048	7	en-kaikki:Zimt#1	3	gender	n	ok	-	de-kaikki:Zimt#2 gives n for the colour sense.
+048	8	de-kaikki:Zoll#2	1,2	gender	m	ok	-	The English entry gives only m; own knowledge: "der Zoll" is the standard gender for the unit of length, and the neuter is not in normal use.
+049	2	de-kaikki:Zwiebel#1	1,2,3,4,5	gender	f	ok	-	own knowledge: "der Zwiebel" (genitive Zwiebels) is regional (Austria/Bavaria); en-kaikki gives only f.
+050	1	de-kaikki:abbiegen#1	1,3	auxiliary	haben	ok	-	Own knowledge: the transitive senses (bend something, avert something) take haben.
+050	2	de-kaikki:abbiegen#1	2	auxiliary	sein	ok	-	Own knowledge, matching en-kaikki "[auxiliary sein]" for the intransitive "turn": a change of direction takes sein.
+050	3	en-kaikki:abbiegen#1	1,2	auxiliary	sein	ok	-	The source marks these senses "[auxiliary sein]".
+050	4	en-kaikki:abbiegen#1	3,4	auxiliary	haben	ok	-	Own knowledge: transitive uses (fold metal, stave off) take haben.
+050	5	en-kaikki:abbiegen#1	5	auxiliary	sein	ok	-	Own knowledge: intransitive "branch off" is a change of direction like sense 1, so it takes sein.
+050	6	de-kaikki:abfahren#1	1	auxiliary	sein	ok	-	en-kaikki marks "to depart" "[auxiliary sein]".
+050	7	de-kaikki:abfahren#1	2,3	auxiliary	haben	ok	-	en-kaikki marks "carry off" "[auxiliary haben]"; knocking something off is likewise transitive and takes haben.
+050	8	de-kaikki:abfahren#1	4	auxiliary	sein | haben	ok	-	en-kaikki marks "drive along a stretch" "[auxiliary sein or haben]".
+050	9	de-kaikki:abfahren#1	5	auxiliary	sein	ok	-	Own knowledge: the intransitive "bei jemandem abfahren" (be rebuffed) takes sein.
+050	10	de-kaikki:abfahren#1	6	auxiliary	sein	ok	-	en-kaikki marks "auf etwas abfahren" "[auxiliary sein]".
+050	11	de-kaikki:abfahren#1	7	auxiliary	sein	ok	-	Own knowledge: intransitive movement downhill takes sein.
+050	12	en-kaikki:abfahren#1	1,3	auxiliary	sein	ok	-	The source marks these senses "[auxiliary sein]".
+050	13	en-kaikki:abfahren#1	2	auxiliary	haben	ok	-	The source marks this sense "[auxiliary haben]".
+050	14	en-kaikki:abfahren#1	4	auxiliary	sein | haben	ok	-	The source marks this sense "[auxiliary sein or haben]".
+050	15	en-kaikki:abfahren#1	5,6,7	auxiliary	haben	ok	-	Own knowledge: transitive uses (wear down tyres, use up journeys, knock off) take haben.
+050	16	en-kaikki:abfahren#1	8	auxiliary	sein	ok	-	Own knowledge: the intransitive "abfahren" in "abfahren lassen" (be rebuffed) takes sein.
+050	17	en-kaikki:abheben#1	1,2,3,4,5,6,7,8	preterite	hob ab	ok	-	The source marks "hub ab" as archaic, so only "hob ab" remains.
+050	18	de-kaikki:anfangen#1	1,2,3	auxiliary	haben	ok	-	en-kaikki marks "sein" as Northwest-German colloquial, so standard German uses haben.
+050	19	en-kaikki:anfangen#1	1,2,3,4,5,6	auxiliary	haben	ok	-	The source marks "sein" as Northwest-German colloquial, so standard German uses haben.
+050	20	en-kaikki:anziehen#1	1,2,3,4,5,6,7,8,9,10,11,12,14,16	auxiliary	haben	ok	-	The source marks these senses "[auxiliary haben]".
+050	21	en-kaikki:anziehen#1	13,15	auxiliary	haben	ok	-	Own knowledge: "der Zug hat angezogen" and "die Preise haben angezogen" take haben.
+050	22	en-kaikki:anziehen#1	17	auxiliary	sein	ok	-	The source marks "draw near" "[auxiliary sein]".
+050	23	en-kaikki:anziehen#1	18	auxiliary	haben	ok	-	Own knowledge: the transitive "cite" takes haben.
+051	1	de-kaikki:aufstehen#1	1,2,3	auxiliary	sein	ok	-	The senses carry the label "auxiliary verb", and the English entry gives sein for getting up and rebelling.
+051	2	de-kaikki:aufstehen#1	4	auxiliary	haben	ok	-	Own knowledge: for "to stand open", standard German uses haben; sein is southern and Austrian (the English entry says "haben or sein").
+051	3	en-kaikki:aufstehen#1	1,2	auxiliary	sein	ok	-	The entry states "[auxiliary sein]".
+051	4	en-kaikki:aufstehen#1	3,4	auxiliary	haben	ok	-	The entry says "haben or sein"; own knowledge: haben is standard, and sein is southern and Austrian only.
+051	5	de-kaikki:ausschreiben#1	1,2,3,4	auxiliary	haben	ok	-	Own knowledge: all senses are transitive and take haben, as the English entry states with "auxiliary: haben"; sein does not occur.
+051	6	en-kaikki:ausstehen#1	1	auxiliary	haben	ok	-	The entry states "[auxiliary haben]".
+051	7	en-kaikki:ausstehen#1	2,3,4	auxiliary	haben	ok	-	The entry says "haben or sein"; own knowledge: haben is standard, as the German entry states with "auxiliary: haben", and sein is southern and Austrian.
+051	8	de-kaikki:ausziehen#1	1,2,3,4,5,6,7,8,9,10	auxiliary	haben	ok	-	The senses carry the label "Hilfsverb haben".
+051	9	de-kaikki:ausziehen#1	11,12,13	auxiliary	sein	ok	-	The senses carry the label "Hilfsverb sein".
+051	10	en-kaikki:ausziehen#1	1,2	auxiliary	sein	ok	-	The entry states "[auxiliary sein]".
+051	11	en-kaikki:ausziehen#1	3,4,6,7	auxiliary	haben	ok	-	The entry states "[auxiliary haben]".
+051	12	en-kaikki:ausziehen#1	5	auxiliary	haben	ok	-	Own knowledge: the reflexive "sich ausziehen" takes haben, like the German sense 7.
+051	13	de-kaikki:backen#1	1,2,3,4,5	present	bäckt | backt	ok	-	Both forms are listed, and own knowledge confirms that both are in normal use for the baking and frying senses.
+051	14	de-kaikki:backen#1	1,2,3,4,5	preterite	backte	ok	-	Own knowledge: backte is usual and buk is dated.
+051	15	de-kaikki:backen#2	1	participle	gebackt	ok	-	Own knowledge: the sense "to stick" is weak, so the participle is gebackt; gebacken belongs to the sense "to bake".
+051	16	en-kaikki:backen#1	1,2,3	present	bäckt | backt	ok	-	Both forms are listed, and own knowledge confirms that both are in normal use for the baking senses.
+051	17	en-kaikki:backen#1	4,5	present	backt	ok	-	Own knowledge: the sense "to stick" is weak, as the German entry backen#2 shows with "present: backt".
+051	18	en-kaikki:backen#1	1,2,3,4,5	preterite	backte	ok	-	Own knowledge: backte is usual and buk is dated; the sense "to stick" is weak (German entry backen#2: backte).
+051	19	en-kaikki:backen#1	1,2,3	participle	gebacken	ok	-	Own knowledge: the baking senses keep the strong participle gebacken.
+051	20	en-kaikki:backen#1	4,5	participle	gebackt	ok	-	Own knowledge and the German entry backen#2: the sense "to stick" is weak, so the participle is gebackt.
+052	1	de-kaikki:bekommen#1	1,2,3,5	auxiliary	haben	ok	-	Transitive and auxiliary uses take haben (en-kaikki: receive/get and dative passive [auxiliary haben]).
+052	2	de-kaikki:bekommen#1	4	auxiliary	sein	ok	-	en-kaikki "to agree with (of food or drink) [auxiliary sein]"; "das ist mir gut bekommen".
+052	3	en-kaikki:bekommen#1	1,2,4	auxiliary	haben	ok	-	Each sense is marked [auxiliary haben].
+052	4	en-kaikki:bekommen#1	3	auxiliary	sein	ok	-	Sense is marked [auxiliary sein].
+052	5	de-kaikki:bewegen#1	1,2,3,4,5,6,7,8,9,10	auxiliary	haben	ok	-	Entry lists haben; the transitive and reflexive uses take haben.
+052	6	de-kaikki:bewegen#1	1,2,3,4,5,6,7,8,9,10	participle	bewegt	ok	-	Entry lists bewegt; en-kaikki:bewegen#2 confirms the weak forms for "to move".
+052	7	de-kaikki:bewegen#1	1,2,3,4,5,6,7,8,9,10	present	bewegt	ok	-	Entry lists bewegt.
+052	8	de-kaikki:bewegen#1	1,2,3,4,5,6,7,8,9,10	preterite	bewegte	ok	-	Entry lists bewegte; en-kaikki:bewegen#2 confirms it.
+052	9	de-kaikki:bewegen#1	1,2,3,4,5,6,7,8,9,10	separable	no	ok	-	be- is an inseparable prefix.
+052	10	de-kaikki:bewegen#2	1	auxiliary	haben	ok	-	Entry lists haben; the verb is transitive.
+052	11	de-kaikki:bewegen#2	1	participle	bewogen	ok	-	Entry lists bewogen; en-kaikki:bewegen#1 (to persuade) agrees.
+052	12	de-kaikki:bewegen#2	1	present	bewegt	ok	-	Entry lists bewegt.
+052	13	de-kaikki:bewegen#2	1	preterite	bewog	ok	-	Entry lists bewog; en-kaikki:bewegen#1 agrees.
+052	14	de-kaikki:bewegen#2	1	separable	no	ok	-	be- is an inseparable prefix.
+052	15	en-kaikki:bewegen#1	1	auxiliary	haben	ok	-	Entry lists haben; the verb is transitive.
+052	16	en-kaikki:bewegen#1	1	participle	bewogen	ok	-	Entry lists bewogen for the sense "to persuade".
+052	17	en-kaikki:bewegen#1	1	present	bewegt	ok	-	Entry lists bewegt.
+052	18	en-kaikki:bewegen#1	1	preterite	bewog	ok	-	Entry lists bewog.
+052	19	en-kaikki:bewegen#1	1	separable	no	ok	-	be- is an inseparable prefix.
+052	20	en-kaikki:bewegen#2	1,2,3	auxiliary	haben	ok	-	Entry lists haben; the uses are transitive or reflexive.
+052	21	en-kaikki:bewegen#2	1,2,3	participle	bewegt	ok	-	Entry lists bewegt; de-kaikki:bewegen#1 agrees.
+052	22	en-kaikki:bewegen#2	1,2,3	present	bewegt	ok	-	Entry lists bewegt.
+052	23	en-kaikki:bewegen#2	1,2,3	preterite	bewegte	ok	-	Entry lists bewegte; de-kaikki:bewegen#1 agrees.
+052	24	en-kaikki:bewegen#2	1,2,3	separable	no	ok	-	be- is an inseparable prefix.
+052	25	de-kaikki:bieten#1	1,2,3,4,5,6,7,8,9,10,11,12,13,14	present	bietet	ok	-	en-kaikki gives only bietet; beut is archaic or poetic.
+052	26	de-kaikki:brechen#1	1,3,4,5,6,7,9,10	auxiliary	haben	ok	-	Transitive uses and "mit jemandem brechen" take haben (en-kaikki: break, refract, vomit [auxiliary haben]).
+052	27	de-kaikki:brechen#1	2,8	auxiliary	sein	ok	-	These are intransitive changes of state or motion (en-kaikki "to become broken [auxiliary sein]"; "die Sonne ist durch die Wolken gebrochen").
+052	28	en-kaikki:brechen#1	1,2,3,4	auxiliary	haben	ok	-	Each sense is marked [auxiliary haben].
+052	29	en-kaikki:brechen#1	5	auxiliary	sein	ok	-	Sense is marked [auxiliary sein].
+052	30	en-kaikki:checken#1	1,2,3,4	participle	gecheckt	ok	-	gechecked is marked [proscribed]; de-kaikki gives only gecheckt.
+053	1	de-kaikki:dürfen#1	1,3	participle	dürfen	ok	-	The en entry says that with a dependent infinitive the infinitive replaces the past participle (Ersatzinfinitiv), and sense 3 is also used with an infinitive.
+053	2	de-kaikki:dürfen#1	2	participle	gedurft	ok	-	The en entry says the Vollverb use has the normal past participle "gedurft".
+053	3	en-kaikki:einziehen#1	1,2,3,4,5,6,7,8	auxiliary	haben	ok	-	The entry marks each of these transitive senses "[auxiliary haben]".
+053	4	en-kaikki:einziehen#1	9,10,11,12	auxiliary	sein	ok	-	The entry marks each of these intransitive senses "[auxiliary sein]".
+053	5	en-kaikki:einziehen#1	13	auxiliary	haben	ok	-	The entry marks this reflexive sense "[auxiliary haben]".
+053	6	en-kaikki:essen#1	1,2	participle	gegessen	ok	-	The entry marks "gessen" as obsolete, and the de entry lists only "gegessen".
+053	7	de-kaikki:fahren#1	1,2,3	auxiliary	sein	ok	-	Own knowledge: intransitive movement by vehicle takes sein ("ist gefahren").
+053	8	de-kaikki:fahren#1	4	auxiliary	haben | sein	ok	-	Own knowledge: steering a named vehicle takes haben ("hat den Wagen gefahren"), and "Auto/Rad fahren" takes sein.
+053	9	de-kaikki:fahren#1	5	auxiliary	haben	ok	-	Own knowledge: steering an airship, a transitive use, takes haben.
+053	10	de-kaikki:fahren#1	6,7,8,9,10	auxiliary	sein	ok	-	Own knowledge: these intransitive movement senses take sein ("ist mit der Hand über den Tisch gefahren", "der Bus ist gefahren").
+053	11	de-kaikki:fahren#1	11,12	auxiliary	haben	ok	-	Own knowledge: these transitive uses take haben ("hat die Anlage gefahren", "hat ihn nach Hause gefahren").
+053	12	en-kaikki:fahren#1	1,2,3,4,5,6	auxiliary	sein	ok	-	Own knowledge: these intransitive movement senses take sein.
+053	13	en-kaikki:fahren#1	7	auxiliary	haben | sein	ok	-	Own knowledge: with a vehicle as object it takes haben ("hat den Lkw gefahren"), and "Auto fahren" takes sein.
+053	14	en-kaikki:fahren#1	8	auxiliary	haben	ok	-	Own knowledge: transporting someone is transitive and takes haben.
+053	15	de-kaikki:fliegen#1	1,3	auxiliary	sein	ok	-	Own knowledge: intransitive movement through the air takes sein.
+053	16	de-kaikki:fliegen#1	2	auxiliary	haben | sein	ok	-	The de entry states "Hilfsverb haben oder sein".
+053	17	de-kaikki:fliegen#1	4	auxiliary	haben	ok	-	The en entry marks "transport by air" "[auxiliary haben]".
+053	18	de-kaikki:fliegen#1	5,6	auxiliary	haben	ok	-	Own knowledge: the reflexive uses take haben ("das Flugzeug hat sich gut geflogen").
+053	19	de-kaikki:fliegen#1	7	auxiliary	haben | sein	ok	-	The de entry states "Hilfsverb haben oder sein".
+053	20	de-kaikki:fliegen#1	8	auxiliary	sein	ok	-	Own knowledge: a distance as object still takes sein in normal use ("wir sind die Strecke geflogen").
+053	21	de-kaikki:fliegen#1	9,10,11,12,13,14,15,16,17,18	auxiliary	sein	wrong	Senses 9 and 10 should have `haben`: "sich zitternd bewegen" and "eine große Schnelligkeit aufweisen" (of hands, pulse, breath) form the perfect with haben ("ihre Hände haben geflogen", "sein Puls hat geflogen"); these are not movement to a place. Senses 11–18 keep `sein`.	The en entry marks the figurative and colloquial intransitive senses "[auxiliary sein]", and own knowledge confirms the others.
+053	22	en-kaikki:fliegen#1	1,2,5,6	auxiliary	sein	ok	-	The entry marks these intransitive senses "[auxiliary sein]".
+053	23	en-kaikki:fliegen#1	3,4	auxiliary	haben	ok	-	The entry marks these transitive senses "[auxiliary haben]".
+054	1	de-kaikki:folgen#1	1,2,3,4,5,6	auxiliary	sein	ok	-	The source tags these senses "Hilfsverb sein".
+054	2	de-kaikki:folgen#1	7	auxiliary	sein | haben	ok	-	The source tags this sense "Hilfsverb haben", but in standard German "einer Aufforderung gefolgt sein" is more usual; "hat gefolgt" is mostly used for obedience.
+054	3	en-kaikki:fliehen#1	1,2,3	auxiliary	sein	ok	-	The source marks each of these senses "[auxiliary sein]".
+054	4	en-kaikki:fliehen#1	4	auxiliary	haben	ok	-	The source marks the transitive sense "[auxiliary haben]".
+054	5	de-kaikki:fragen#1	1,2	present	fragt	ok	-	Own knowledge: "frägt" is regional and non-standard, and the English entry lists only "fragt".
+054	6	de-kaikki:fragen#1	1,2	preterite	fragte	ok	-	The English entry marks "frug" as colloquial and dialectal; it is also dated.
+054	7	en-kaikki:fragen#1	1,2,3	preterite	fragte	ok	-	The source marks "frug" "[colloquial,dialectal]".
+054	8	de-kaikki:heben#1	1,2,3,4	preterite	hob	ok	-	The English entry marks "hub" "[archaic]".
+054	9	en-kaikki:heben#1	1,2,3	preterite	hob	ok	-	The source marks "hub" "[archaic]".
+054	10	de-kaikki:heizen#1	1,2	auxiliary	haben	ok	-	Own knowledge: heating something or keeping a heater going takes haben, and the English entry gives haben.
+054	11	de-kaikki:heizen#1	3	auxiliary	sein	ok	-	Own knowledge: driving fast is a verb of motion and takes sein ("er ist über die Autobahn geheizt").
+055	1	de-kaikki:hängen#2	1,2,3	auxiliary	haben	ok	-	The entry lists haben | sein, but "ist gehangen" is southern German/Austrian (regional), so standard German uses haben for every sense.
+055	2	en-kaikki:hängen#1	1,2,3,4	auxiliary	haben	ok	-	The entry lists haben | sein, but sein is only regional (southern German/Austrian), so standard German uses haben.
+055	3	en-kaikki:hängen#1	1,2,3,4	preterite	hing	ok	-	The source marks "hang" as nonstandard, so only "hing" holds; sense 4 is the colloquial transitive use with strong forms.
+055	4	de-kaikki:hören#1	1,3	participle	gehört | hören	ok	-	Own knowledge: when hören means perceiving with the ear, it takes the substitute infinitive "hören" with another infinitive ("ich habe ihn kommen hören"); otherwise it takes "gehört".
+055	5	de-kaikki:hören#1	2,4,5,6,7	participle	gehört	ok	-	Own knowledge: these senses (being able to hear, obeying, learning of something, listening, consulting someone) do not normally take a dependent infinitive, so the participle is "gehört".
+055	6	de-kaikki:joggen#1	1	auxiliary	sein | haben	ok	-	The entry lists sein | haben, and the en-kaikki entry gives "auxiliary sein" for intransitive jogging; Duden allows both "ist" and "hat gejoggt".
+055	7	de-kaikki:joggen#1	2	auxiliary	haben	ok	-	The en-kaikki entry gives "auxiliary haben" for the reflexive sense.
+055	8	en-kaikki:joggen#1	1	auxiliary	sein | haben	ok	-	The source says "auxillary sein" for the intransitive sense; own knowledge: "hat gejoggt" is also in normal use.
+055	9	en-kaikki:joggen#1	2	auxiliary	haben	ok	-	The source says "auxillary haben" for the reflexive sense.
+055	10	en-kaikki:können#1	1,5,6	participle	können	ok	-	These are modal uses with an infinitive, which take the substitute infinitive "können"; own knowledge: "gekonnt" with an infinitive is not standard.
+055	11	en-kaikki:können#1	2,3	participle	gekonnt	ok	-	The source says 'past participle: "gekonnt"' for these senses.
+055	12	en-kaikki:können#1	4,7	participle	gekonnt	ok	-	Own knowledge: these are full-verb uses without an infinitive ("dafür hat er nichts gekonnt"), so they take "gekonnt".
+055	13	en-kaikki:landen#1	1	auxiliary	sein	ok	-	The source says "[auxiliary sein]" for this sense.
+055	14	en-kaikki:landen#1	2	auxiliary	haben	ok	-	The source says "[auxiliary haben]" for this sense.
+055	15	en-kaikki:landen#1	3	auxiliary	sein	ok	-	The source says "[auxiliary sein]" for this sense.
+056	1	de-kaikki:lassen#1	1,2,6,7,9,10	participle	gelassen	ok	-	Own knowledge: these are full-verb uses without a dependent infinitive, so they take the regular participle (hat es so gelassen, hat den Schirm zu Hause gelassen).
+056	2	de-kaikki:lassen#1	3,5,8	participle	lassen	ok	-	Own knowledge: these senses are built with an infinitive (geschehen lassen, schneiden lassen, sich machen lassen), so the substitute infinitive is used.
+056	3	de-kaikki:lassen#1	4	participle	lassen | gelassen	ok	-	Own knowledge: the sense is mostly used with an infinitive (substitute infinitive "lassen"), but also as a full verb with "gelassen".
+056	4	en-kaikki:lassen#1	1,2,3,4	participle	lassen	ok	-	The source marks these "[with infinitive]", so the substitute infinitive is used (hat ihn gehen lassen).
+056	5	en-kaikki:lassen#1	5,6,7,8	participle	gelassen	ok	-	Own knowledge: these are full-verb uses without an infinitive (hat es offen gelassen, hat es gelassen, hat ihm das gelassen).
+056	6	de-kaikki:laufen#1	1,2,3,4,5,6,7,8,9,11	auxiliary	sein	ok	-	Each sense is labelled "Hilfsverb sein".
+056	7	de-kaikki:laufen#1	10	auxiliary	sein | haben	ok	-	The source says "Hilfsverb sein"; own knowledge: with a race or record as object, "hat … gelaufen" is also common (hat einen Rekord gelaufen).
+056	8	de-kaikki:laufen#1	12	auxiliary	haben	ok	-	The source labels the reflexive sense "Hilfsverb haben" (hat sich müde gelaufen).
+056	9	de-kaikki:liegen#1	1,2,3,4,5,6,7	auxiliary	haben	ok	-	Own knowledge: "hat gelegen" is the general standard form; "ist gelegen" is southern German, Austrian and Swiss regional usage.
+056	10	en-kaikki:liegen#1	1,3,4,5,6	auxiliary	haben	ok	-	Own knowledge: "hat gelegen" is the general standard form; "sein" is regional (southern German, Austria, Switzerland).
+056	11	en-kaikki:liegen#1	2	auxiliary	sein	ok	-	Own knowledge: the sense is labelled Switzerland, and Swiss usage forms the perfect of liegen with sein.
+056	12	en-kaikki:loswerden#1	1,2,3,4	preterite	wurde los	ok	-	The source marks "ward los" as [archaic], so only "wurde los" is in normal use.
+056	13	de-kaikki:modern#2	1	auxiliary	haben	wrong	sense 1: haben | sein; for intransitive "modern" (to rot) both perfects are in normal standard use (das Laub hat/ist gemodert), as Duden and the German entry give, so "sein" is missing	The English entry gives haben; own knowledge: "ist" is normally used with the prefixed verb "vermodert", not with "gemodert".
+057	1	de-kaikki:mögen#1	1,2,4,5	participle	mögen	ok	-	Own knowledge: these are modal uses with a dependent infinitive, so the perfect takes the substitute infinitive "mögen".
+057	2	de-kaikki:mögen#1	3	participle	gemocht | mögen	ok	-	Own knowledge: with a noun object the participle is "gemocht"; with an infinitive it is "mögen", as the entry's two forms indicate.
+057	3	de-kaikki:müssen#1	1	participle	müssen | gemusst	ok	-	en-kaikki: "müssen" replaces the participle with an infinitive, and "gemusst" is used when the infinitive is only implied.
+057	4	de-kaikki:müssen#1	2,3	participle	gemusst	ok	-	en-kaikki: intransitive use without an infinitive ("irgendwohin müssen", "colloquial: need the toilet") takes "gemusst".
+057	5	de-kaikki:müssen#1	4,5	participle	müssen	ok	-	Own knowledge: these senses are always used with a dependent infinitive, so the substitute infinitive applies.
+057	6	de-kaikki:passieren#1	1,2	auxiliary	haben	ok	-	de-kaikki labels: {Hilfsverb haben}.
+057	7	de-kaikki:passieren#1	3	auxiliary	sein	ok	-	de-kaikki label: {Hilfsverb sein}.
+057	8	en-kaikki:passieren#1	1	auxiliary	sein	ok	-	en-kaikki: [auxiliary sein] for "to happen".
+057	9	en-kaikki:passieren#1	2,3	auxiliary	haben	ok	-	en-kaikki: [auxiliary haben] for the transitive senses.
+057	10	de-kaikki:pflegen#1	1,2,3,4,5,6,7	preterite	pflegte	ok	-	Own knowledge: strong "pflog" is archaic and survives only in fixed phrases; the weak form is the standard one in every sense.
+057	11	de-kaikki:pflegen#1	1,2,3,4,5,6,7	participle	gepflegt	ok	-	Own knowledge: "gepflogen" is archaic (it survives only in the noun "Gepflogenheit"); "gepflegt" is the standard form.
+057	12	en-kaikki:pflegen#1	1,2,3,4,5,6,7,8	preterite	pflegte	ok	-	Own knowledge: strong "pflog" is archaic or elevated and is not normal today, even for the genitive senses.
+057	13	en-kaikki:pflegen#1	1,2,3,4,5,6,7,8	participle	gepflegt	ok	-	Own knowledge: "gepflogen" is archaic; "gepflegt" is the standard form.
+057	14	de-kaikki:reiten#1	1,2	auxiliary	sein | haben	wrong	Sense 1: sein. For moving along on a mount the perfect is "ist geritten"; "haben" is the rare variant (the source marks it rare, Duden "seltener") and is left out. Sense 2 keeps sein | haben.	de-kaikki labels: "Hilfsverb sein (oder) haben"; "sein" is usual for movement, "haben" for the activity.
+057	15	de-kaikki:reiten#1	3	auxiliary	haben | sein	ok	-	de-kaikki: "Hilfsverb sein oder haben"; as a transitive use, "haben" is the more usual.
+057	16	de-kaikki:reiten#1	4,5,6,7	auxiliary	haben	ok	-	de-kaikki labels: {Hilfsverb haben}.
+057	17	de-kaikki:reiten#1	8,10	auxiliary	haben	ok	-	Own knowledge: transitive uses take "haben".
+057	18	de-kaikki:reiten#1	9	auxiliary	haben	ok	-	Own knowledge: swaying in place (e.g. a ship at anchor) is not a change of place, so it takes "haben".
+057	19	en-kaikki:reiten#1	1	auxiliary	sein | haben	wrong	Sense 1: sein. The source gives only sein for intransitive riding; "hat geritten" is the rarer variant and is left out.	en-kaikki: [auxiliary sein]; own knowledge adds "haben" for the activity reading, which is also standard.
+057	20	en-kaikki:reiten#1	2	auxiliary	haben	ok	-	en-kaikki: [auxiliary haben] for the transitive sense.
+058	1	de-kaikki:schaffen#1	1	present	schafft	ok	-	The entry lists schafft.
+058	2	de-kaikki:schaffen#1	1	preterite	schuf	ok	-	The entry lists schuf; artistic creation takes the strong form.
+058	3	de-kaikki:schaffen#1	1	participle	geschaffen	ok	-	The entry lists geschaffen for the strong verb "create".
+058	4	de-kaikki:schaffen#1	1	auxiliary	haben	ok	-	The entry lists haben; the verb is transitive.
+058	5	de-kaikki:schaffen#1	1	separable	no	ok	-	The entry lists separable: no.
+058	6	de-kaikki:schaffen#2	1,2,3,4	present	schafft	ok	-	The entry lists schafft.
+058	7	de-kaikki:schaffen#2	1,2,3,4	preterite	schaffte	ok	-	The entry lists the weak form schaffte, which fits every sense of this verb.
+058	8	de-kaikki:schaffen#2	1,2,3,4	participle	geschafft	ok	-	The entry lists geschafft, the weak form for all senses.
+058	9	de-kaikki:schaffen#2	1,2,3,4	auxiliary	haben	ok	-	The entry lists haben; "arbeiten" also takes haben.
+058	10	de-kaikki:schaffen#2	1,2,3,4	separable	no	ok	-	The entry lists separable: no.
+058	11	en-kaikki:schaffen#1	1,2,3	present	schafft	ok	-	The entry lists schafft.
+058	12	en-kaikki:schaffen#1	1,2	preterite	schuf	ok	-	The entry gives the class-6 strong form schuf for "create".
+058	13	en-kaikki:schaffen#1	3	preterite	schuf | schaffte	wrong	Sense 3: schuf. In the sense "create, produce, bring about, establish" (Arbeitsplätze, Voraussetzungen, Klarheit schaffen) only the strong form is in normal use; weak "schaffte" occurs only rarely in a few set phrases (Platz, Abhilfe, Ordnung) and is to be left out as rare.	Own knowledge: phrases like "Platz/Ordnung/Abhilfe schaffen" also take weak forms, though schuf is more usual.
+058	14	en-kaikki:schaffen#1	1,2	participle	geschaffen	ok	-	The entry gives the strong participle geschaffen.
+058	15	en-kaikki:schaffen#1	3	participle	geschaffen | geschafft	wrong	Sense 3: geschaffen. The participle for "create, bring about, establish" is strong in normal use (Platz geschaffen, Ordnung geschaffen); "geschafft" in this sense is rare and belongs to the weak verb "accomplish".	Own knowledge: "Platz geschafft" also occurs beside the more usual "geschaffen".
+058	16	en-kaikki:schaffen#1	1,2,3	auxiliary	haben	ok	-	The entry lists haben; the verb is transitive.
+058	17	en-kaikki:schaffen#1	1,2,3	separable	no	ok	-	The entry lists separable: no.
+058	18	en-kaikki:schaffen#2	1,2,3,4,5	present	schafft	ok	-	The entry lists schafft.
+058	19	en-kaikki:schaffen#2	1,2,3,4,5	preterite	schaffte	ok	-	The entry lists the weak form schaffte for all senses.
+058	20	en-kaikki:schaffen#2	1,2,3,4,5	participle	geschafft	ok	-	The entry lists geschafft.
+058	21	en-kaikki:schaffen#2	1,2,3,4,5	auxiliary	haben	ok	-	The entry lists haben; intransitive "work" also takes haben.
+058	22	en-kaikki:schaffen#2	1,2,3,4,5	separable	no	ok	-	The entry lists separable: no.
+058	23	en-kaikki:scheiden#1	1,3,4,5	auxiliary	haben	ok	-	Own knowledge: transitive and reflexive uses take haben.
+058	24	en-kaikki:scheiden#1	2	auxiliary	sein | haben	ok	-	Own knowledge: intransitive "part/leave" takes sein ("aus dem Amt geschieden"); reflexive "sich scheiden" takes haben.
+058	25	en-kaikki:scheinen#1	1,2	participle	geschienen	ok	-	The entry marks gescheint as dialectal and obsolete, so only geschienen is standard.
+058	26	de-kaikki:schneien#1	1	auxiliary	haben	ok	-	Own knowledge, matching the en entry: impersonal "es hat geschneit".
+058	27	de-kaikki:schneien#1	2	auxiliary	sein	ok	-	The en entry gives "turn up unannounced" with auxiliary sein.
+058	28	en-kaikki:schneien#1	1	auxiliary	haben	ok	-	The sense is marked [auxiliary haben].
+058	29	en-kaikki:schneien#1	2,3	auxiliary	sein	ok	-	The senses are marked [auxiliary sein].
+058	30	en-kaikki:schneien#1	1,2,3	preterite	schneite	ok	-	The entry marks schnie as Upper German regional.
+058	31	en-kaikki:schneien#1	1,2,3	participle	geschneit	ok	-	The entry marks geschnien as Upper German regional.
+058	32	de-kaikki:schwimmen#1	1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18	preterite	schwamm	ok	-	The en entry marks schwomm as informal.
+058	33	de-kaikki:schwimmen#1	1,3,10,14,15	auxiliary	sein	ok	-	The en entry gives sein for movement in water and for blurry vision; own knowledge for sense 15.
+058	34	de-kaikki:schwimmen#1	2,5,6,8	auxiliary	sein | haben	ok	-	The en entry gives "sein or haben" for swimming as an activity or over a distance.
+058	35	de-kaikki:schwimmen#1	7	auxiliary	haben | sein	ok	-	Own knowledge: with an object ("Weltrekord geschwommen") haben is more usual.
+058	36	de-kaikki:schwimmen#1	9	auxiliary	haben | sein	ok	-	The en entry gives "haben or (more rarely) sein" for floating.
+058	37	de-kaikki:schwimmen#1	4,11,12,13,16,17,18	auxiliary	haben	ok	-	The en entry gives haben for transport, being covered, swimming in money and losing control; own knowledge for the rest.
+058	38	en-kaikki:schwimmen#1	1,2,3,4,5,6,7,8,9,10	preterite	schwamm	ok	-	The entry marks schwomm as informal.
+058	39	en-kaikki:schwimmen#1	1,6,9	auxiliary	sein	ok	-	The senses are marked [auxiliary sein].
+058	40	en-kaikki:schwimmen#1	2,3	auxiliary	sein | haben	ok	-	The senses are marked sein or haben; own knowledge that sein is more usual.
+058	41	en-kaikki:schwimmen#1	5	auxiliary	haben | sein	ok	-	The sense is marked "haben or (more rarely) sein".
+058	42	en-kaikki:schwimmen#1	4,7,8,10	auxiliary	haben	ok	-	The senses are marked [auxiliary haben].
+059	1	de-kaikki:segeln#1	1	auxiliary	sein	ok	-	own knowledge: gliding or flying through the air is a change of place, so the perfect is "ist gesegelt".
+059	2	de-kaikki:segeln#1	2	auxiliary	sein | haben	ok	-	The entry lists sein | haben, and own knowledge: sailing to a destination takes sein, while sailing as an activity also takes haben.
+059	3	de-kaikki:sehen#1	1	participle	gesehen | sehen	ok	-	The entry lists gesehen | sehen, and own knowledge: "sehen" is the substitute infinitive after an infinitive ("ich habe ihn kommen sehen").
+059	4	de-kaikki:sehen#1	2	participle	gesehen	ok	-	own knowledge: the figurative sense "erkennen" is hardly used with an infinitive, so the participle is gesehen.
+059	5	en-kaikki:setzen#1	2,3,4	auxiliary	haben	ok	-	The source marks these senses "[auxiliary haben]".
+059	6	en-kaikki:setzen#1	5	auxiliary	sein	ok	-	The source marks "to leap" "[auxiliary sein]".
+059	7	de-kaikki:sitzen#1	1,2,3,4,7	auxiliary	haben | sein	wrong	Senses 1,2,3,4,7: haben. The perfect with sein ("ist gesessen") is regional (southern German, Austrian, Swiss), so rule 1 leaves it out even though the entry lists it without a mark.	The entry lists haben | sein, and en-kaikki marks the matching senses "haben or sein"; sein is the southern standard.
+059	8	de-kaikki:sitzen#1	5,6	auxiliary	haben	ok	-	en-kaikki marks "to hit home" as "[auxiliary haben]", and own knowledge: "das hat gesessen".
+059	9	de-kaikki:sitzen#1	8	auxiliary	haben	ok	-	en-kaikki marks "to do time" as "[auxiliary haben]".
+059	10	en-kaikki:sitzen#1	1,2,3	auxiliary	haben | sein	wrong	Senses 1,2,3: haben. The perfect with sein is regional (southern German, Austrian, Swiss) and is left out under rule 1, even though the source says "haben or sein".	The source marks these senses "[auxiliary haben or sein]".
+059	11	en-kaikki:sitzen#1	4	auxiliary	haben | sein	wrong	Sense 4: haben. The general perfect of sitzen in standard German is with haben; sein is only the regional southern use and is left out.	own knowledge: this sense is unmarked, so it follows the general use of sitzen with haben or sein.
+059	12	en-kaikki:sitzen#1	5,6	auxiliary	haben	ok	-	The source marks these senses "[auxiliary haben]".
+059	13	en-kaikki:sitzen#1	7	auxiliary	sein	ok	-	own knowledge: Swiss "sitzen" meaning "sich setzen" is a change of position and takes sein.
+059	14	de-kaikki:sollen#1	1	participle	sollen | gesollt	ok	-	own knowledge: with an infinitive the substitute infinitive "sollen" is used; "gesollt" only stands without an infinitive ("das hast du nicht gesollt").
+059	15	de-kaikki:sollen#1	2,3,4,5,6,7	participle	sollen	ok	-	own knowledge: these senses only occur with a dependent infinitive, so the perfect takes the substitute infinitive ("hätte kommen sollen").
+060	2	en-kaikki:spazieren#1	1	auxiliary	sein	ok	-	The source gives "sein | haben [rare]", so the rare haben is left out.
+060	3	en-kaikki:starten#1	1	auxiliary	sein	ok	-	The sense line says "[auxiliary sein]" for the intransitive use; de-kaikki:starten#2 (aircraft taking off) also has sein.
+060	4	en-kaikki:starten#1	2	auxiliary	haben	ok	-	The sense line says "[auxiliary haben]" for the transitive use.
+060	5	de-kaikki:stecken#1	1,2,3,4	preterite	steckte	ok	-	Own knowledge: steckte is the normal form for every sense, and en-kaikki marks stak as archaic.
+060	6	en-kaikki:stecken#1	2,3,4	preterite	steckte	ok	-	The source marks "stak [archaic]", so only steckte is in normal use.
+060	7	de-kaikki:stehen#1	1,2,3,4,5,6,7	auxiliary	haben	ok	-	Own knowledge: standard German uses "hat gestanden", and sein is a regional form (southern Germany, Austria, Switzerland).
+060	8	de-kaikki:stehen#1	1,2,3,4,5,6,7	preterite	stand	ok	-	Own knowledge: stund is archaic, and en-kaikki lists only stand.
+060	9	en-kaikki:stehen#1	1,2,3,4,5,6,7,8,9,10,11	auxiliary	haben	ok	-	Own knowledge: standard German uses haben for all senses, including the Swiss transitive sense 9; sein is regional.
+060	10	de-kaikki:stürzen#1	1,4,5	auxiliary	sein	ok	-	The intransitive senses (fall, drop sharply, rush) take sein, matching the "[auxiliary sein]" lines in en-kaikki.
+060	11	de-kaikki:stürzen#1	2,3,6	auxiliary	haben	ok	-	The transitive senses (make fall, turn over, overthrow) take haben, matching the "[auxiliary haben]" lines in en-kaikki.
+060	12	en-kaikki:stürzen#1	1,2,3	auxiliary	sein	ok	-	The sense lines say "[auxiliary sein]".
+060	13	en-kaikki:stürzen#1	4,5,6,7	auxiliary	haben	ok	-	The sense lines say "[auxiliary haben]".
+061	1	de-kaikki:surfen#1	1,2,4,7,8	auxiliary	haben | sein	ok	-	The source marks these senses "Hilfsverb haben und sein"; haben is the more usual for the activity itself.
+061	2	de-kaikki:surfen#1	3	auxiliary	sein	ok	-	The source marks "Hilfsverb sein" (motion to a destination).
+061	3	de-kaikki:surfen#1	5	auxiliary	haben | sein	ok	-	The source marks "Hilfsverb haben und sein"; "im Internet gesurft haben" is the more common.
+061	4	de-kaikki:surfen#1	6	auxiliary	sein	ok	-	The source marks "Hilfsverb sein" (moving from page to page).
+061	5	en-kaikki:surfen#1	1,2	auxiliary	haben | sein	ok	-	The de entry gives haben and sein for both the sports and the internet sense; haben is more usual.
+061	6	en-kaikki:tanzen#1	1	auxiliary	haben | sein	ok	-	The de entry gives haben; own knowledge: sein is used only with a direction ("durch den Saal getanzt").
+061	7	de-kaikki:treiben#1	1,2,3,4,6,7,8,9,10	auxiliary	haben	ok	-	The en entry marks transitive senses "[auxiliary haben]"; own knowledge (Duden): intransitive sprouting also takes haben ("die Bäume haben getrieben").
+061	8	de-kaikki:treiben#1	5	auxiliary	sein | haben	ok	-	The en entry marks "to drift" "[auxiliary sein]"; own knowledge: haben occurs for floating in place without change of location.
+061	9	en-kaikki:treiben#1	1,2,3,4,5	auxiliary	haben	ok	-	The source marks these senses "[auxiliary haben]".
+061	10	en-kaikki:treiben#1	6	auxiliary	sein | haben	ok	-	The source marks "[auxiliary sein]"; own knowledge: haben occurs for floating in place.
+061	11	en-kaikki:treiben#1	7	auxiliary	haben	ok	-	Own knowledge (Duden): intransitive sprouting takes haben; the source's "sein" does not match standard usage.
+061	12	de-kaikki:turnen#1	1	auxiliary	haben	ok	-	The en entry gives haben for "to do gymnastics".
+061	13	de-kaikki:turnen#1	2	auxiliary	sein	ok	-	Own knowledge: as a verb of motion over obstacles it takes sein ("über die Mauer geturnt sein").
+061	14	de-kaikki:umgehen#1	1	auxiliary	haben	ok	-	The entry gives haben; this is the inseparable transitive verb.
+061	15	de-kaikki:umgehen#1	1	participle	umgangen	ok	-	The entry lists umgangen (inseparable).
+061	16	de-kaikki:umgehen#1	1	present	umgeht	ok	-	The entry lists umgeht.
+061	17	de-kaikki:umgehen#1	1	preterite	umging	ok	-	The entry lists umging.
+061	18	de-kaikki:umgehen#1	1	separable	no	ok	-	The entry gives separable: no.
+061	19	de-kaikki:umgehen#2	1,2,3,4	auxiliary	sein	ok	-	The entry gives sein for the separable verb.
+061	20	de-kaikki:umgehen#2	1,2,3,4	participle	umgegangen	ok	-	The entry lists umgegangen.
+061	21	de-kaikki:umgehen#2	1,2,3,4	present	geht um	ok	-	The entry lists "geht um".
+061	22	de-kaikki:umgehen#2	1,2,3,4	preterite	ging um	ok	-	The entry lists "ging um".
+061	23	de-kaikki:umgehen#2	1,2,3,4	separable	yes	ok	-	The entry gives separable: yes.
+061	24	en-kaikki:umgehen#1	1,2	auxiliary	haben	ok	-	The entry gives haben for the transitive inseparable verb.
+061	25	en-kaikki:umgehen#1	1,2	participle	umgangen	ok	-	The entry lists umgangen.
+061	26	en-kaikki:umgehen#1	1,2	present	umgeht	ok	-	The entry lists umgeht.
+061	27	en-kaikki:umgehen#1	1,2	preterite	umging	ok	-	The entry lists umging.
+061	28	en-kaikki:umgehen#1	1,2	separable	no	ok	-	The entry gives separable: no.
+061	29	en-kaikki:umgehen#2	1,2,3	auxiliary	sein	ok	-	The entry gives sein for the intransitive separable verb.
+061	30	en-kaikki:umgehen#2	1,2,3	participle	umgegangen	ok	-	The entry lists umgegangen.
+061	31	en-kaikki:umgehen#2	1,2,3	present	geht um	ok	-	The entry lists "geht um".
+061	32	en-kaikki:umgehen#2	1,2,3	preterite	ging um	ok	-	The entry lists "ging um".
+061	33	en-kaikki:umgehen#2	1,2,3	separable	yes	ok	-	The entry gives separable: yes.
+062	1	de-kaikki:umknicken#1	1	auxiliary	haben | sein	ok	-	The sense label says haben for transitive use and sein when the folding happens by itself.
+062	2	de-kaikki:umknicken#1	2	auxiliary	sein | haben	wrong	Sense 2: `sein`. Twisting one's ankle is intransitive ("ich bin umgeknickt", "ich bin mit dem Fuß umgeknickt"). "Ich habe mir den Fuß umgeknickt" is colloquial and not the standard form, so `haben` should be left out.	Own knowledge: "ich bin umgeknickt" is usual; "ich habe mir den Fuß umgeknickt" also occurs.
+062	3	de-kaikki:umziehen#1	1	auxiliary	sein	ok	-	en-kaikki gives auxiliary sein for "change residence".
+062	4	de-kaikki:umziehen#1	2	auxiliary	haben	ok	-	en-kaikki gives auxiliary haben for reflexive "change clothes".
+062	5	en-kaikki:umziehen#1	1	auxiliary	sein	ok	-	The sense line states auxiliary sein.
+062	6	en-kaikki:umziehen#1	2	auxiliary	haben	ok	-	The sense line states auxiliary haben.
+062	7	en-kaikki:umziehen#1	3	auxiliary	sein	ok	-	The sense line states auxiliary sein.
+062	8	de-kaikki:verhaften#1	1	auxiliary	haben	ok	-	en-kaikki lists haben; this transitive sense forms its perfect with haben.
+062	9	de-kaikki:verhaften#1	2	auxiliary	sein	ok	-	The label says only Partizip II is used; own knowledge: it occurs as "einer Sache verhaftet sein".
+062	10	de-kaikki:verlaufen#1	1,2	auxiliary	haben	ok	-	Own knowledge: reflexive verbs take haben ("hat sich verlaufen").
+062	11	de-kaikki:verlaufen#1	3	auxiliary	haben | sein	ok	-	Labelled intransitive and reflexive; own knowledge: reflexive "hat sich verlaufen" is more usual than "ist verlaufen".
+062	12	de-kaikki:verlaufen#1	4,5	auxiliary	sein	ok	-	Own knowledge: intransitive verlaufen takes sein ("ist gut verlaufen").
+062	13	en-kaikki:verlaufen#1	1,2	auxiliary	haben	ok	-	Own knowledge: reflexive verbs take haben.
+062	14	en-kaikki:verlaufen#1	3,4	auxiliary	sein	ok	-	Own knowledge: intransitive verlaufen takes sein.
+062	15	en-kaikki:verlaufen#1	5	auxiliary	haben | sein	wrong	Sense 5: `sein | haben`. The order is the wrong way round: "to peter out" is normally intransitive ("die Sache ist im Sande verlaufen", "die Spur ist im Sand verlaufen"). The reflexive "hat sich verlaufen" is the less usual variant.	Own knowledge: usually reflexive "hat sich im Sande verlaufen"; intransitive "ist verlaufen" also occurs.
+062	16	en-kaikki:verlaufen#1	6	auxiliary	sein	ok	-	Own knowledge: intransitive "die Butter ist verlaufen".
+062	17	en-kaikki:verlaufen#1	1,2,3,4,5,6	participle	verlaufen	ok	-	Swiss "verloffen" is regional, so it is left out.
+062	18	de-kaikki:verwenden#1	1	preterite	verwendete | verwandte	ok	-	The entry lists both forms; own knowledge: in the sense "use", verwendete is more usual.
+062	19	de-kaikki:verwenden#1	2	preterite	verwandte | verwendete	ok	-	Own knowledge: in elevated reflexive "sich verwenden für", verwandte is preferred.
+062	20	de-kaikki:verwenden#1	1	participle	verwendet | verwandt	ok	-	The entry lists both forms; own knowledge: in the sense "use", verwendet is more usual.
+062	21	de-kaikki:verwenden#1	2	participle	verwandt | verwendet	ok	-	Own knowledge: "hat sich für ihn verwandt" is usual in this elevated sense.
+062	22	en-kaikki:verwenden#1	1,2	preterite	verwendete | verwandte	ok	-	The entry lists both forms; own knowledge: verwendete is more usual in the sense "use/apply".
+062	23	en-kaikki:verwenden#1	3,4	preterite	verwandte | verwendete	ok	-	Own knowledge: formal "intercede" and old "turn away" (like wenden) prefer verwandte.
+062	24	en-kaikki:verwenden#1	1,2	participle	verwendet | verwandt	ok	-	The entry lists both forms; own knowledge: verwendet is more usual in the sense "use/apply".
+062	25	en-kaikki:verwenden#1	3,4	participle	verwandt | verwendet	ok	-	Own knowledge: formal and old senses prefer verwandt, as with gewandt.
+063	1	de-kaikki:wachsen#1	1,2,3,4,5,6	auxiliary	sein	ok	-	The entry gives auxiliary sein, which fits every sense of "grow".
+063	2	de-kaikki:wachsen#1	1,2,3,4,5,6	participle	gewachsen	ok	-	The entry gives gewachsen, the strong participle, for all senses.
+063	3	de-kaikki:wachsen#1	1,2,3,4,5,6	present	wächst	ok	-	The entry gives wächst, with umlaut as in strong class 6.
+063	4	de-kaikki:wachsen#1	1,2,3,4,5,6	preterite	wuchs	ok	-	The entry gives wuchs, the strong preterite.
+063	5	de-kaikki:wachsen#1	1,2,3,4,5,6	separable	no	ok	-	The entry gives separable no; the verb has no prefix.
+063	6	de-kaikki:wachsen#2	1	auxiliary	haben	ok	-	The entry gives haben, as expected for a transitive verb.
+063	7	de-kaikki:wachsen#2	1	participle	gewachst	ok	-	The entry gives gewachst, the weak participle of "to wax".
+063	8	de-kaikki:wachsen#2	1	present	wachst	ok	-	The entry gives wachst, which has no umlaut.
+063	9	de-kaikki:wachsen#2	1	preterite	wachste	ok	-	The entry gives wachste, the weak preterite.
+063	10	de-kaikki:wachsen#2	1	separable	no	ok	-	The entry gives separable no; the verb has no prefix.
+063	11	en-kaikki:wachsen#1	1,2	auxiliary	sein	ok	-	The entry gives sein for both senses of "grow".
+063	12	en-kaikki:wachsen#1	1,2	participle	gewachsen	ok	-	The entry gives gewachsen; the verb is strong class 6.
+063	13	en-kaikki:wachsen#1	1,2	present	wächst	ok	-	The entry gives wächst.
+063	14	en-kaikki:wachsen#1	1,2	preterite	wuchs	ok	-	The entry gives wuchs.
+063	15	en-kaikki:wachsen#1	1,2	separable	no	ok	-	The entry gives separable no.
+063	16	en-kaikki:wachsen#2	1	auxiliary	haben	ok	-	The entry gives haben for transitive "to wax".
+063	17	en-kaikki:wachsen#2	1	participle	gewachst	ok	-	The entry gives gewachst, the weak participle.
+063	18	en-kaikki:wachsen#2	1	present	wachst	ok	-	The entry gives wachst.
+063	19	en-kaikki:wachsen#2	1	preterite	wachste	ok	-	The entry gives wachste.
+063	20	en-kaikki:wachsen#2	1	separable	no	ok	-	The entry gives separable no.
+063	21	en-kaikki:wandern#1	1,2	auxiliary	sein	ok	-	The entry marks haben as rare, so it is left out; de-kaikki also gives only sein.
+063	22	de-kaikki:wechseln#1	2,3,4,5	auxiliary	haben	ok	-	These senses stand under the heading "mit Hilfsverb »haben«".
+063	23	de-kaikki:wechseln#1	7	auxiliary	sein	ok	-	This sense stands under the heading "mit Hilfsverb »sein«" (change of place).
+063	24	de-kaikki:werden#1	1,2	participle	geworden	ok	-	Own knowledge: the full-verb "become" senses take geworden ("ist größer geworden").
+063	25	de-kaikki:werden#1	3	participle	worden	ok	-	Own knowledge: as an auxiliary only the passive [5] forms a perfect, with worden (the en entry says the same); future and conjecture have no perfect.
+063	26	de-kaikki:werden#1	1,2,3	preterite	wurde	ok	-	The en entry marks ward as archaic, so it is left out; wurde is the standard form.
+063	27	en-kaikki:werden#1	1,2	participle	geworden	ok	-	The source states geworden for sense 1; the subjunctive use forms no perfect of its own, so it follows sense 1.
+063	28	en-kaikki:werden#1	3	participle	worden	ok	-	The source states "past participle worden" for the passive.
+063	29	en-kaikki:werden#1	4,5,6,7	participle	geworden	ok	-	The source states geworden for the copula; own knowledge for "mir ist kalt geworden" and "das ist nichts geworden".
+063	30	en-kaikki:werden#1	1,2,3,4,5,6,7	preterite	wurde	ok	-	The source marks ward as archaic, so only wurde is given.
+063	31	de-kaikki:wiederholen#1	1,2,3,4	auxiliary	haben	ok	-	The entry gives haben, which also fits the reflexive senses ("hat sich wiederholt").
+063	32	de-kaikki:wiederholen#1	1,2,3,4	participle	wiederholt	ok	-	The entry gives wiederholt, the inseparable participle without ge-.
+063	33	de-kaikki:wiederholen#1	1,2,3,4	present	wiederholt	ok	-	The entry gives wiederholt.
+063	34	de-kaikki:wiederholen#1	1,2,3,4	preterite	wiederholte	ok	-	The entry gives wiederholte.
+063	35	de-kaikki:wiederholen#1	1,2,3,4	separable	no	ok	-	The entry gives separable no; the stress falls on -hol- in the sense "repeat".
+063	36	de-kaikki:wiederholen#2	1	auxiliary	haben	ok	-	The entry gives haben for transitive "fetch back".
+063	37	de-kaikki:wiederholen#2	1	participle	wiedergeholt	ok	-	The entry gives wiedergeholt, the separable participle.
+063	38	de-kaikki:wiederholen#2	1	present	holt wieder	ok	-	The entry gives holt wieder.
+063	39	de-kaikki:wiederholen#2	1	preterite	holte wieder	ok	-	The entry gives holte wieder.
+063	40	de-kaikki:wiederholen#2	1	separable	yes	ok	-	The entry gives separable yes; the stress falls on wieder-.
+063	41	en-kaikki:wiederholen#1	1,2,3,4,5,6,7	auxiliary	haben	ok	-	The entry gives haben for the transitive and the reflexive senses.
+063	42	en-kaikki:wiederholen#1	1,2,3,4,5,6,7	participle	wiederholt	ok	-	The entry gives wiederholt.
+063	43	en-kaikki:wiederholen#1	1,2,3,4,5,6,7	present	wiederholt	ok	-	The entry gives wiederholt.
+063	44	en-kaikki:wiederholen#1	1,2,3,4,5,6,7	preterite	wiederholte	ok	-	The entry gives wiederholte.
+063	45	en-kaikki:wiederholen#1	1,2,3,4,5,6,7	separable	no	ok	-	The entry gives separable no.
+063	46	en-kaikki:wiederholen#2	1	auxiliary	haben	ok	-	The entry gives haben.
+063	47	en-kaikki:wiederholen#2	1	participle	wiedergeholt	ok	-	The entry gives wiedergeholt.
+063	48	en-kaikki:wiederholen#2	1	present	holt wieder	ok	-	The entry gives holt wieder.
+063	49	en-kaikki:wiederholen#2	1	preterite	holte wieder	ok	-	The entry gives holte wieder.
+063	50	en-kaikki:wiederholen#2	1	separable	yes	ok	-	The entry gives separable yes.
+064	1	de-kaikki:wiegen#1	1,2	present	wiegt	ok	-	Entry lists present "wiegt" for the strong verb "to weigh"; it holds for both senses.
+064	2	de-kaikki:wiegen#1	1,2	preterite	wog	ok	-	Entry lists "wog", and en-kaikki marks this verb as class-2 strong for both senses.
+064	3	de-kaikki:wiegen#1	1,2	participle	gewogen	ok	-	Entry lists "gewogen", which is the strong participle for both measuring and having a weight.
+064	4	de-kaikki:wiegen#1	1,2	auxiliary	haben	ok	-	Entry lists "haben", and both senses take haben.
+064	5	de-kaikki:wiegen#1	1,2	separable	no	ok	-	Entry states "separable: no", and "wiegen" has no prefix.
+064	6	de-kaikki:wiegen#2	1,2	present	wiegt	ok	-	Entry lists "wiegt" for the weak verb (to rock, to chop).
+064	7	de-kaikki:wiegen#2	1,2	preterite	wiegte	ok	-	Entry lists the weak preterite "wiegte" for rocking and for chopping herbs.
+064	8	de-kaikki:wiegen#2	1,2	participle	gewiegt	ok	-	Entry lists the weak participle "gewiegt" for both senses.
+064	9	de-kaikki:wiegen#2	1,2	auxiliary	haben	ok	-	Entry lists "haben"; both senses are transitive and take haben.
+064	10	de-kaikki:wiegen#2	1,2	separable	no	ok	-	Entry states "separable: no".
+064	11	en-kaikki:wiegen#1	1,2	present	wiegt	ok	-	Entry lists "wiegt" for the strong class-2 verb "to weigh".
+064	12	en-kaikki:wiegen#1	1,2	preterite	wog	ok	-	Entry lists "wog", and both senses are labelled class-2.
+064	13	en-kaikki:wiegen#1	1,2	participle	gewogen	ok	-	Entry lists "gewogen", the strong participle for both senses.
+064	14	en-kaikki:wiegen#1	1,2	auxiliary	haben	ok	-	Entry lists "haben" for the transitive and the intransitive use.
+064	15	en-kaikki:wiegen#1	1,2	separable	no	ok	-	Entry states "separable: no".
+064	16	en-kaikki:wiegen#2	1,2	present	wiegt	ok	-	Entry lists "wiegt" for the weak verb (to rock, to mince).
+064	17	en-kaikki:wiegen#2	1,2	preterite	wiegte	ok	-	Entry lists the weak preterite "wiegte" for both senses.
+064	18	en-kaikki:wiegen#2	1,2	participle	gewiegt	ok	-	Entry lists the weak participle "gewiegt".
+064	19	en-kaikki:wiegen#2	1,2	auxiliary	haben	ok	-	Entry lists "haben"; the transitive and reflexive uses take haben.
+064	20	en-kaikki:wiegen#2	1,2	separable	no	ok	-	Entry states "separable: no".
+064	21	de-kaikki:wollen#1	1	participle	wollen | gewollt	ok	-	Own knowledge: the modal with an infinitive takes the replacement infinitive "wollen" ("hat kommen wollen"); "gewollt" is used when the infinitive is left out.
+064	22	de-kaikki:wollen#1	2	participle	gewollt	ok	-	Own knowledge: as a full verb meaning "to desire something" it takes "gewollt" ("Das habe ich nicht gewollt").
+064	23	de-kaikki:wollen#1	3	participle	wollen	ok	-	Own knowledge: the epistemic modal always has an infinitive, so only the replacement infinitive is possible; perfect forms of this sense are rare.
+064	24	de-kaikki:wollen#1	4	participle	wollen	ok	-	Own knowledge: the polite request use always has an infinitive, so only the replacement infinitive is possible.
+064	25	de-kaikki:ziehen#1	1,2,3,4,5,6	auxiliary	haben	ok	-	Own knowledge, matching en-kaikki "[auxiliary haben]" for pull/extract/puff: these are transitive actions, and "der Tee hat gezogen" also takes haben.
+064	26	de-kaikki:ziehen#1	7	auxiliary	sein	ok	-	The sense is a change of place, and en-kaikki "to move; to migrate [auxiliary sein]" gives sein.
+064	27	de-kaikki:ziehen#1	8	auxiliary	haben | sein	ok	-	Source label "beide Hilfsverben": "hat gezogen" is usual, and "ist (mit dem Turm) gezogen" also occurs.
+064	28	de-kaikki:ziehen#1	9,10,11,12,13,14,15,16,18,20	auxiliary	haben	ok	-	Own knowledge, matching en-kaikki "[auxiliary haben]" for draw a conclusion and the reflexive use: these senses are transitive, impersonal or reflexive.
+064	29	de-kaikki:ziehen#1	17	auxiliary	sein	ok	-	The sense is movement in a direction, and en-kaikki "to roam; to head [auxiliary sein]" gives sein.
+064	30	de-kaikki:ziehen#1	19	auxiliary	sein	ok	-	Own knowledge: the hunters' term for game moving undisturbed is a verb of motion and takes sein.
+064	31	en-kaikki:ziehen#1	1,2,3	auxiliary	haben	ok	-	Source states "[auxiliary haben]" for these senses.
+064	32	en-kaikki:ziehen#1	4	auxiliary	haben	ok	-	Own knowledge: the impersonal "es hat gezogen" takes haben.
+064	33	en-kaikki:ziehen#1	5,6	auxiliary	sein	ok	-	Source states "[auxiliary sein]" for these senses.
+064	34	en-kaikki:ziehen#1	7	auxiliary	haben	ok	-	Source states "[auxiliary haben]" for the reflexive sense.
+064	35	en-kaikki:ziehen#1	8	auxiliary	haben	ok	-	Own knowledge: the door-handle "pull" is the transitive action of pulling, which takes haben.
+064	36	de-kaikki:übersetzen#2	1	auxiliary	sein | haben	ok	-	en-kaikki gives "[auxiliary sein or haben]" for the intransitive crossing; sein is the more usual.
+064	37	de-kaikki:übersetzen#2	2,3	auxiliary	haben	ok	-	en-kaikki gives "[auxiliary haben]" for the transitive use, and sense 3 is also transitive.
+064	38	en-kaikki:übersetzen#2	1	auxiliary	sein | haben	ok	-	Source states "[auxiliary sein or haben]".
+064	39	en-kaikki:übersetzen#2	2	auxiliary	haben	ok	-	Source states "[auxiliary haben]".

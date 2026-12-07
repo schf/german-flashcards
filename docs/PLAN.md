@@ -114,7 +114,13 @@ Files:
   with the fields of an entry
 - `judgements/patterns.tsv`: one row per pattern (its columns depend on O3)
 - `data/sense-forms/sense-forms.tsv`: `word`, `pos`, `source`, `entry`,
-  `sense`, `slot`, `forms`, `evidence`
+  `sense`, `slot`, `forms`, `evidence`. `sense` is the position of the
+  source sense in its entry, counted from 1
+- `judgements/sense-forms-check.tsv`, `judgements/sense-forms-resolution.tsv`
+- `judgements/adjectival-nouns.tsv`: `title`, `lemma`, `forms`, `note`,
+  `check`
+- `judgements/no-entry-words-check.tsv`: `word`, `check`, `finding`,
+  `applied`
 
 ### D3.1 selection
 
@@ -223,32 +229,52 @@ the two judgement tables (`python3 code/word_lemmas.py`)
 
 The sources give forms per entry and not per source sense (S2.5).
 
-- [ ] the closed list is made. On it are: every entry, of any part of speech,
-whose forms vary (non-exhaustive: two genders, two plurals, both auxiliaries,
-two preterites or participles, two comparatives), whether it has one source
-sense or more; and every word that a strong model names from its own
-knowledge as belonging on the list although no entry shows it, because the
-data of Wiktionary is incomplete. Entries that are not used (family names,
-given names; S2.3) are not on it. Whether the list goes further is open (O2)
-- [ ] a strong model assigns the forms to each source sense, one entry at a
+- [x] the closed list is made. On it are: every entry, of any part of speech,
+whose forms vary (two genders, two plurals, two noun classes, two forms of
+the third person present, the preterite or the participle, both auxiliaries,
+two comparatives), whether it has one source sense or more; and every word
+that a strong model names from its own knowledge as belonging on the list
+although no entry shows it, because the data of Wiktionary is incomplete.
+Entries that are not used (family names, given names; S2.3) are not on it.
+Whether the list goes further is open (O2) (`python3 code/paradigm_facts.py`
+writes `build/closed-list.tsv`, `python3 code/closed_list_knowledge.py`
+writes `build/closed-list-knowledge.tsv`; 286 lemmas by the data, 16 more by
+knowledge)
+- [x] a strong model assigns the forms to each source sense, one entry at a
 time, leaves out the forms that are out of scope (S4.3), puts the more usual
-form first, and records its evidence. Where a raw page states forms for
-single senses (D3.2), that statement is the first evidence. A Fable 5.2
-worker checks every row: the file is taken as correct from then on, so the
-check is made by another model
+form first, and records its evidence. Where a source states forms for single
+senses, that statement is the first evidence; the extract carries these
+statements with the definition. A Fable 5.2 worker checks every row: the file
+is taken as correct from then on, so the check is made by another model
+(`code/sense_forms.py`; prompts `code/prompts/sense-forms.md` and
+`sense-forms-check.md`). The check confirmed 860 of 910 answers; the other 50
+are decided by the assistant, each with its reason, in
+`judgements/sense-forms-resolution.tsv` (48 follow the check, one keeps the
+first answer; five cite Duden). Every answer with its check is in
+`judgements/sense-forms-check.tsv`
 - [ ] the result is `data/sense-forms/sense-forms.tsv`. From then on it is an
 input like the rest of `data/`: no build changes it, it is published with the
-repository, and it is taken as correct
+repository, and it is taken as correct. The file is made (1,939 rows) and waits
+in `.work/incoming/sense-forms/` to be moved to `data/` by hand. Until then the
+build reads it from there
 - [ ] every row of that file is accounted for: the build uses each row, and
 each entry of the closed list has its rows
 
 ### D3.6 what each source sense needs
 
 - [ ] every source sense has what S2.5 compares for its part of speech
-(non-exhaustive: gender and plural; principal parts and auxiliary)
-- [ ] the nouns of the adjectival class are marked. The sources tag almost
+(non-exhaustive: gender and plural; principal parts and auxiliary).
+`build/paradigm-facts.tsv` has, for every entry of a lemma: gender, genitive,
+plural and class of a noun; third person present, preterite, participle,
+auxiliary and separability of a verb; comparative and superlative
+(`python3 code/paradigm_facts.py`). Not in it yet: whether an adjective
+declines, or is restricted to predicative or attributive use; whether a name
+is used with the article
+- [x] the nouns of the adjectival class are marked. The sources tag almost
 none of them, so a strong model names them and a second worker, also Opus
-5.5, checks the list
+5.5, checks the list (`code/adjectival_nouns.py`; 20 nouns in
+`judgements/adjectival-nouns.tsv`, out of 514 noun lemmas in -e, -er or -es;
+the second worker found no mistake)
 - [ ] every pattern that S2 needs is in `judgements/patterns.tsv` (blocked by
 O3)
 
