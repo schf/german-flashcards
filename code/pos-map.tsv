@@ -1,0 +1,64 @@
+source	tag	pos	rule
+de	Substantiv	Substantiv	
+de	Zahlklassifikator	Substantiv	
+de	Verb	Verb	
+de	Hilfsverb	Verb	
+de	Adjektiv	Adjektiv	
+de	Adverb	Adverb	every kind of adverb is an adverb
+de	Pronominaladverb	Adverb	every kind of adverb is an adverb
+de	Lokaladverb	Adverb	every kind of adverb is an adverb
+de	Konjunktionaladverb	Adverb	every kind of adverb is an adverb
+de	Temporaladverb	Adverb	every kind of adverb is an adverb
+de	Modaladverb	Adverb	every kind of adverb is an adverb
+de	Wiederholungszahlwort	Adverb	every kind of adverb is an adverb
+de	Präposition	Präposition	a postposition is a preposition
+de	Postposition	Präposition	a postposition is a preposition
+de	Konjunktion	Konjunktion	
+de	Subjunktion	Subjunktion	
+de	Artikel	Artikel	
+de	Pronomen	Pronomen	every kind of pronoun is a pronoun
+de	Indefinitpronomen	Pronomen	every kind of pronoun is a pronoun
+de	Personalpronomen	Pronomen	every kind of pronoun is a pronoun
+de	Demonstrativpronomen	Pronomen	every kind of pronoun is a pronoun
+de	Possessivpronomen	Pronomen	every kind of pronoun is a pronoun
+de	Relativpronomen	Pronomen	every kind of pronoun is a pronoun
+de	Reflexivpronomen	Pronomen	every kind of pronoun is a pronoun
+de	Interrogativpronomen	Pronomen	every kind of pronoun is a pronoun
+de	Numerale	Numerale	
+de	Partikel	Partikel	every kind of particle is a particle
+de	Antwortpartikel	Partikel	every kind of particle is a particle
+de	Gradpartikel	Partikel	every kind of particle is a particle
+de	Modalpartikel	Partikel	every kind of particle is a particle
+de	Fokuspartikel	Partikel	every kind of particle is a particle
+de	Negationspartikel	Partikel	every kind of particle is a particle
+de	Vergleichspartikel	Partikel	every kind of particle is a particle
+de	Abtönungspartikel	Partikel	every kind of particle is a particle
+de	Interjektion	Interjektion	a greeting is an interjection
+de	Grußformel	Interjektion	a greeting is an interjection
+de	Toponym	Eigenname	
+de	Eigenname	Eigenname	
+de	Nachname	-	family names and given names are not used
+de	Vorname	-	family names and given names are not used
+de	Deklinierte Form	-	names a form, not a class
+de	Konjugierte Form	-	names a form, not a class
+de	Partizip I	-	names a form, not a class
+de	Partizip II	-	names a form, not a class
+de	Komparativ	-	names a form, not a class
+de	Abkürzung	?	by what it abbreviates, decided for each entry
+en	noun	Substantiv	
+en	verb	Verb	
+en	adj	Adjektiv	
+en	adv	Adverb	
+en	prep	Präposition	a postposition, and a contraction of preposition and article, is a preposition
+en	postp	Präposition	a postposition, and a contraction of preposition and article, is a preposition
+en	contraction	Präposition	a postposition, and a contraction of preposition and article, is a preposition
+en	conj	?	coordinating or subordinating, decided for each entry
+en	article	Artikel	
+en	pron	Pronomen	every determiner is a pronoun
+en	det	Pronomen	every determiner is a pronoun
+en	num	Numerale	
+en	particle	Partikel	
+en	intj	Interjektion	
+en	name	?	Eigenname, or not used when a family name or a given name; decided for each entry
+en	participle	-	names a form, or is not a word
+en	letter	-	names a form, or is not a word
