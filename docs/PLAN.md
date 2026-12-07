@@ -337,7 +337,7 @@ adjectives, 866 of adverbs, 358 of names, 92 of interjections, 82 of
 numerals), with 16,094 wordings written new. The second pass objected in 267
 pairs (144 objections to a written wording, 75 to a source sense in the
 wrong sense, 33 to two senses that are one); the third changed the division
-of 118 of them
+of 103 of them
 - [ ] every sense is in exactly one lexical unit (S2.6)
 - [ ] the table contains all of the lexical units (S2) of all of the words in
 the word list, with words replaced by lemmas as in S3.1
