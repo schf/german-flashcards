@@ -1,0 +1,6 @@
+# large read-only inputs (see docs/PLAN.md, D2)
+data/kaikki/*.jsonl.gz
+data/wiktionary/*.xml.bz2
+
+# reproducible build outputs (see docs/PLAN.md, "Where things are")
+build/

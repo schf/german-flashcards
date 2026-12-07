@@ -1,0 +1,61 @@
+German flashcards
+Copyright (c) 2026 Franco Schmidt
+
+Everything in this repository is under one of the two licences below, and
+nothing in it is without a licence. This holds for every file, for the
+messages of the commits, and for what the programs make from the files.
+
+
+1. CC BY-NC-SA 4.0: everything except the files named in 2
+
+Every file of this repository except those named in 2 is licensed under the
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License.
+
+Full licence text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+Summary:           https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+In short: anyone may use, change and share all of it, in private or in
+public, as long as
+
+- the use is not commercial;
+- the author, Franco Schmidt, is credited, and the credits of ATTRIBUTION.md
+  are kept;
+- what is shared, changed or not, stays under this same licence.
+
+A use that this licence does not allow, a commercial one above all, needs
+the permission of the author beforehand: Franco Schmidt,
+francosr98@gmail.com.
+
+
+2. CC BY-SA 4.0: the files adapted from Wiktionary
+
+These are licensed under the Creative Commons Attribution-ShareAlike 4.0
+International License:
+
+- every file under `judgements/`
+- the tables beside the programs: the `.tsv` files under `code/`
+- under `data/`: the folders `sense-forms/` and `wiktionary/`
+- what the programs make from these files: the deck (the Anki package) and
+  every other file under `build/`
+
+Full licence text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Summary:           https://creativecommons.org/licenses/by-sa/4.0/
+
+These files are adapted from Wiktionary (CC BY-SA 4.0), whose share-alike
+terms require this licence of an adaptation and do not allow it to carry a
+further condition such as "not for commercial use".
+
+
+3. What the first licence rests on
+
+- The word list (`data/word-list/word-list.tsv`) is an adaptation of the
+  vocabulary of "Deutsch im Blick" (CC BY 4.0), which allows an adaptation
+  to carry the first licence.
+- Where a prompt or a document quotes Wiktionary, the quoted text stays
+  under CC BY-SA 4.0.
+
+ATTRIBUTION.md names every work and what was made of it.
+
+The two paragraphs that begin "In short" and this section explain; the
+licence texts decide.
