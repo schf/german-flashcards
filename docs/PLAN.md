@@ -254,7 +254,7 @@ first answer; five cite Duden). Every answer with its check is in
 `judgements/sense-forms-check.tsv`
 - [ ] the result is `data/sense-forms/sense-forms.tsv`. From then on it is an
 input like the rest of `data/`: no build changes it, it is published with the
-repository, and it is taken as correct. The file is made (1,939 rows) and waits
+repository, and it is taken as correct. The file is made (1,940 rows) and waits
 in `.work/incoming/sense-forms/` to be moved to `data/` by hand. Until then the
 build reads it from there
 - [ ] every row of that file is accounted for: the build uses each row, and
