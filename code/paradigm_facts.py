@@ -1,17 +1,24 @@
 #!/usr/bin/env python3
 """D3.6, paradigm half, and D3.5, the data half of the closed list.
 
-For every kaikki entry titled with a word and holding a sense of its own:
-gender, plurals, auxiliaries, preterites, past participles, comparatives, as
-the entry gives them (the sources give forms per entry). Writes
+For every kaikki entry titled with a lemma (build/word-lemmas.tsv) and
+holding a sense of its own, the properties that S2.5 compares, as the entry
+gives them (the sources give forms per entry): gender, genitive singular,
+plural and declension class of a noun; third person singular present,
+preterite, past participle, auxiliary and separability of a verb;
+comparative and superlative. An entry whose tag gives no part of speech
+(a family name, a given name, a form; code/pos-map.tsv) is left out. Writes
 build/paradigm-facts.tsv (one row per entry) and build/closed-list.tsv (the
-entries where one of these holds more than one value).
+entries where one of these holds more than one value; two genitives of one
+class do not count).
 """
 import csv
 import json
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
+
+import pos_map
 
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build"
@@ -36,7 +43,7 @@ CORE = {"plural", "auxiliary", "participle", "past", "comparative"}
 
 
 def clean(form):
-    form = ART.sub("", form.strip())
+    form = ART.sub("", form.strip().removeprefix("(des) "))
     return form.strip("!").strip()
 
 
@@ -61,6 +68,12 @@ def facts(src, d):
             form = fo["form"]
             if {"nominative", "plural"} <= tags:
                 add("plural", form, tags)
+            elif tags == {"genitive", "singular"}:
+                add("genitive", form, tags)
+            elif tags == {"present"} and "er" in (fo.get("pronouns") or []):
+                add("present", form, tags)
+            elif tags - MARK == {"superlative"}:
+                add("superlative", form, tags)
             elif tags >= {"auxiliary", "perfect"} and len(tags) <= 3:
                 add("auxiliary", form, tags)
             elif "participle-2" in tags:
@@ -84,6 +97,12 @@ def facts(src, d):
             tags = set(fo.get("tags", []))
             if tags & SKIP or fo.get("source"):
                 continue
+            if tags == {"present", "singular", "third-person"}:
+                add("present", fo["form"])
+            elif tags - MARK == {"genitive"}:
+                add("genitive", fo["form"], tags - {"genitive"})
+            elif tags - MARK == {"superlative"}:
+                add("superlative", fo["form"], tags - {"superlative"})
             if tags & CASES:
                 continue
             core = tags & CORE
@@ -100,21 +119,50 @@ def facts(src, d):
                 add("preterite", form, marks)
             elif core == {"comparative"}:
                 add("comparative", form, marks)
+    title = d["word"]
+    if d.get("pos") in ("noun", "name"):
+        for g, marks in f.get("genitive", {}).items():
+            # the n-declension: masculine nouns, and `Herz` (des Herzens)
+            weak = (g in (title + "n", title + "en") and "m" in
+                    f.get("gender", {})) or g in (title + "ns",
+                                                  title + "ens")
+            f["class"].setdefault("weak" if weak else "strong",
+                                  set()).update(marks)
+    if d.get("pos") == "verb":
+        fin = list(f.get("present", {})) + list(f.get("preterite", {}))
+        if fin:
+            f["separable"]["yes" if any(" " in x for x in fin
+                                        if not x.startswith("sich "))
+                           else "no"] = set()
     return f
 
 
+PROPS = ("gender", "genitive", "plural", "class", "present", "preterite",
+         "participle", "auxiliary", "separable", "comparative", "superlative")
+VERB = ("present", "preterite", "participle", "auxiliary", "separable")
+NOUN = ("gender", "genitive", "plural", "class")
+# two values of these put an entry on the closed list
+VARY = ("gender", "plural", "class", "present", "preterite", "participle",
+        "auxiliary", "comparative")
+
+
+def lemmas():
+    return {r["lemma"] for r in csv.DictReader(
+        open(BUILD / "word-lemmas.tsv"), delimiter="\t")
+        if r["status"] in ("own", "form")}
+
+
 def main():
-    words = {r["word"] for r in csv.DictReader(
-        open(ROOT / "data/word-list/word-list.tsv"), delimiter="\t")}
-    props = ("gender", "plural", "auxiliary", "preterite", "participle",
-             "comparative")
+    words = lemmas()
+    props = PROPS
     kinds = Counter()
     listed = defaultdict(set)
     nonname = set()
     with open(BUILD / "paradigm-facts.tsv", "w") as out, \
             open(BUILD / "closed-list.tsv", "w") as cl:
-        out.write("word\tsource\titem\tpos\tsenses\t" + "\t".join(props) + "\n")
-        cl.write("word\tsource\titem\tpos\tsenses\tvaries\t"
+        out.write("lemma\tsource\titem\ttag\tpos\tsenses\t"
+                  + "\t".join(props) + "\n")
+        cl.write("lemma\tsource\titem\ttag\tpos\tsenses\tvaries\t"
                  + "\t".join(props) + "\n")
         for line in open(BUILD / "items.jsonl"):
             it = json.loads(line)
@@ -128,21 +176,25 @@ def main():
             if not senses:
                 continue
             f = facts(src, d)
+            pos13 = pos_map.pos(src, d)
+            if pos13 == "-":
+                continue
             if d.get("pos") != "verb":
-                for p in ("auxiliary", "preterite", "participle"):
+                for p in VERB:
                     f.pop(p, None)
             if d.get("pos") not in ("noun", "name"):
-                f.pop("gender", None)
-                f.pop("plural", None)
+                for p in NOUN:
+                    f.pop(p, None)
             cols = []
             for p in props:
                 cols.append(" | ".join(
                     v + (" [" + ",".join(sorted(m)) + "]" if m else "")
                     for v, m in f.get(p, {}).items()))
             pos = d.get("pos_title") or d.get("pos")
-            row = [it["title"], src, it["item"], pos, str(len(senses))]
+            row = [it["title"], src, it["item"], pos, pos13,
+                   str(len(senses))]
             out.write("\t".join(row + cols) + "\n")
-            varies = [p for p in props if len(f.get(p, {})) > 1]
+            varies = [p for p in VARY if len(f.get(p, {})) > 1]
             if varies:
                 cl.write("\t".join(row + [",".join(varies)] + cols) + "\n")
                 for p in varies:

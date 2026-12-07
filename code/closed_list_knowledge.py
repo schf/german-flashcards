@@ -55,7 +55,7 @@ def main():
     for r in csv.DictReader(open(BUILD / "closed-list.tsv"), delimiter="\t"):
         if r["pos"] not in ("name", "Nachname", "Toponym", "Vorname",
                             "Eigenname"):
-            data.setdefault(r["word"], set()).update(r["varies"].split(","))
+            data.setdefault(r["lemma"], set()).update(r["varies"].split(","))
     rows = []
     for kind, text in K.items():
         for w in sorted(set(text.split())):
