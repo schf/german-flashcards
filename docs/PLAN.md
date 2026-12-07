@@ -286,17 +286,24 @@ needs: D3
   `source_sense`, `text`. One row per wording. `origin` is a source, or
   `written` for a wording that was written new; the rows with the same
   `sense` are the wordings of one sense (S2.6, step 1)
-- `judgements/upper-lines.tsv`: `source`, `entry`, `line`, `text`,
-  `decision`, `reason`. One row per definition that has definitions nested
-  under it; `decision` is `heading` or `sense` (S1)
+- `build/source-senses.jsonl`: one object per definition of every entry of
+  a lemma, with `id`, `lemma`, `pos`, `source`, `entry`, `sense`, `index`,
+  `text`, `labels`, `examples`, `kind` (`sense`, `heading`, `note`), and
+  `heading` or `upper` where it is nested (`python3 code/source_senses.py
+  table`)
+- `judgements/upper-lines.tsv`: `id`, `lemma`, `pos`, `text`, `decision`,
+  `reason`. One row per definition that has definitions nested under it;
+  `decision` is `heading`, `sense` or `only` (S1)
 - `build/lexical-units.tsv`: `unit`, `n`, `word`, `lemma`, `pos`, `pattern`,
   `paradigm`, `notation`. `unit` is a key that is valid within one build; the
   other tables use it to name a lexical unit
 - `build/unit-senses.tsv`: `unit`, `sense`
 
-- [ ] every definition that has definitions nested under it (236 in the two
-extracts) is decided as a heading or as a source sense by an Opus 5.5 worker
-at low effort, one row of `judgements/upper-lines.tsv` each (S1)
+- [x] every definition that has definitions nested under it is decided by an
+Opus 5.5 worker at low effort, one row of `judgements/upper-lines.tsv` each
+(S1): 227 upper lines in the entries of the lemmas; 34 are headings, 185 are
+source senses, and under 8 the lower lines are only notes
+(`code/source_senses.py`, prompt `code/prompts/upper-lines.md`)
 - [ ] every source sense of every lemma is a wording of exactly one sense,
 and every sense has at least two wordings in English (S1, S2.6) (blocked by
 O1)

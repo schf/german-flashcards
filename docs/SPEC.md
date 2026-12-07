@@ -35,7 +35,10 @@ a source nests definitions under a definition, every lower line is a source
 sense. The upper line is a source sense too when it states a meaning of its
 own; when it is only a heading ("As a copulative verb:" over the definitions
 of `sein`), it is not, and its text becomes a label of the lines below it.
-Which of the two an upper line is, is decided line by line (`PLAN.md`, D4).
+The lower lines can also be no definitions at all, but notes on how the upper
+line is used ("used adverbially"); then only the upper line is a source
+sense, and the notes become its labels. Which of the three holds is decided
+line by line (`PLAN.md`, D4).
 
 **Lemma.** The citation form of a lexeme (S2.2). In S3, S4, S6 and S7, "the
 lexical units of a lemma" are all the lexical units with that citation form as
