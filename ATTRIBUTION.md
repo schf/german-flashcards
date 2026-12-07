@@ -20,6 +20,9 @@ Tatu Ylonen: Wiktextract: Wiktionary as Machine-Readable Structured Data.
 Proceedings of the 13th Conference on Language Resources and Evaluation (LREC),
 pp. 1317-1325, Marseille, 20-25 June 2022. https://kaikki.org
 
+The exact files, with their dates and checksums, are listed in
+`data/SOURCES.md`.
+
 Changes made: entries were selected for the words of the word list; their
 definitions were merged into senses and a part of the senses was chosen; grammar
 patterns were written for the senses; new definitions in simple German and short
