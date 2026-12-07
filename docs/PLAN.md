@@ -317,7 +317,7 @@ Opus 5.5 worker at low effort, one row of `judgements/upper-lines.tsv` each
 (S1): 227 upper lines in the entries of the lemmas; 34 are headings, 185 are
 source senses, and under 8 the lower lines are only notes
 (`code/source_senses.py`, prompt `code/prompts/upper-lines.md`)
-- [ ] every source sense of every lemma is a wording of exactly one sense,
+- [x] every source sense of every lemma is a wording of exactly one sense,
 and every sense has at least two wordings in English (S1, S2.6). Three
 passes of Opus 5.5 workers (`code/merge.py`). The first, at medium effort, is
 given all the source senses of one lemma and part of speech, from both
@@ -331,7 +331,13 @@ third, at high effort, is given each lemma with an objection, the division
 and the objections, and writes the division that holds (`merge-decide.md`).
 The objections and what became of them are in `judgements/merge-check.tsv`.
 Only the parts of speech in scope for v1 (S4.2) are merged; the others have
-no senses, and so no lexical units, until a later version needs them
+no senses, and so no lexical units, until a later version needs them. Result: 16,532 source senses of 3,466 pairs of lemma and part of
+speech make 11,707 senses (5,904 of nouns, 2,891 of verbs, 1,514 of
+adjectives, 866 of adverbs, 358 of names, 92 of interjections, 82 of
+numerals), with 16,094 wordings written new. The second pass objected in 267
+pairs (144 objections to a written wording, 75 to a source sense in the
+wrong sense, 33 to two senses that are one); the third changed the division
+of 118 of them
 - [ ] every sense is in exactly one lexical unit (S2.6)
 - [ ] the table contains all of the lexical units (S2) of all of the words in
 the word list, with words replaced by lemmas as in S3.1
