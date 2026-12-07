@@ -1,0 +1,650 @@
+# Plan
+
+The objective of this project is a German Anki deck. So that the user can start
+studying soon, a basic v1 is done first, for the user's own study, and later
+improved in rounds, with a v2, v3 and so on.
+
+Specifications (terms, rules, formats) are in `SPEC.md`, in sections `S1`, `S2`,
+and so on. This file says what has to exist, in which order, what is done, and
+what is still to decide.
+
+## How this file works
+
+- **Deliverables and requirements.** Deliverables (`D1`, `D2`, ...) are things
+  that exist. Requirements are things that are true about deliverables; where
+  a requirement is a rule of the deck, it is written in the spec and cited
+  here by its section. A deliverable is done when all its requirements are
+  true; a version is done when its last deliverable is. File order is build
+  order: a deliverable appears below everything it needs.
+- **Open decisions.** A decision that is not taken yet is an entry `O1`, `O2`,
+  ... in "Open decisions" below. Each says what is to decide, where the
+  discussion stands, and what has to be seen in the data before deciding. A
+  requirement that cannot be met before a decision is taken cites it as
+  "blocked by". An entry is deleted when its decision is taken and written
+  into the spec or into a deliverable; its number is not used again, so the
+  numbers have gaps.
+- **Where things are.**
+    - `data/`: inputs. No build changes them. Two files are made by the
+      project and then become inputs: `data/sense-forms/sense-forms.tsv` (D3)
+      and, when v1 is done, the numbering table (D8).
+    - `build/`: what a build produces by a recorded command. Not under version
+      control: every file in it can be made again.
+    - `judgements/`: the tables that a model made. Under version control,
+      because making them again would not give the same tables.
+- **Reproducible.** A table is "reproducible" when it is produced by a command
+  recorded under its deliverable, and running that command again gives the
+  same table. A table made by a model is not reproducible in this sense; it is
+  made once, checked, and then kept.
+- **Language.** What the user works with directly (these documents, the code,
+  the names of files, tables and columns) is in English; what is inside the
+  deck is in German (S8), and so are the names of the parts of speech (S2.3).
+- **Judgement of German.** No requirement rests on the user's judgement of
+  German: German is judged by a model and checked by a second worker. The user
+  judges the cards (amount of information, look) and may look at any table.
+- **Workers.** A "worker" is a model run through the `/headless` skill. A
+  "strong model" is Opus 5.5 at medium effort or higher. A "second worker" is
+  another run that checks the first; whether it is the same model or a
+  different one is said case by case, and is open where it is not said (O20).
+  Before any run over all rows, a trial of a few workers gives the cost.
+
+# v1
+
+A trial run of D3 was made outside the repository before these documents were
+settled: the selection, the parser, the check, the mechanical parts of D3.4 to
+D3.6, and the counts in "Measured so far". Its code and its tables are brought
+into the repository step by step, adjusted to this file, and each box below is
+checked when its requirement is true of what is in the repository.
+
+## D1 word list
+
+- [x] `data/word-list/word-list.tsv` holds 3,213 ordered entries, in the
+columns `n` and `word`
+
+## D2 word information sources
+
+The sources are the English and the German Wiktionary, each as a kaikki
+extract and as a raw dump. All four files are parsed. The extract is the
+primary file: it is the only one that holds the tables of forms, which the
+raw pages produce through templates. The raw page is read for the facts that
+the extract does not hold (D3.2), and it is the text to go back to when a
+line of the extract looks distorted by the extraction.
+
+- [x] kaikki extracts exist in the project
+    - [x] `data/kaikki/dewiktionary-Deutsch.jsonl.gz`
+    - [x] `data/kaikki/enwiktionary-German.jsonl.gz`
+- [x] raw Wiktionary dumps exist in the project, each of the same date as
+the dump its kaikki extract was made from, with the checksum file of that dump
+    - [x] `data/wiktionary/dewiktionary-20261101-pages-articles.xml.bz2`,
+    `data/wiktionary/dewiktionary-20261101-sha1sums.txt`
+    - [x] `data/wiktionary/enwiktionary-20261001-pages-articles.xml.bz2`,
+    `data/wiktionary/enwiktionary-20261001-sha1sums.txt`
+- [ ] `data/SOURCES.md` records, for each of the four files, its URL, the date
+of the dump it comes from, its checksum and the date of download. The German
+kaikki extract was made on 2026-11-01 from the dump of 2026-11-01, and the
+English one on 2026-10-30 from the dump of 2026-10-01
+
+## D3 word information
+
+needs: D1, D2
+
+Everything that the sources hold about every word of the word list, for this
+version and the later ones. It covers all 3,213 words; the selection for v1
+happens later (D6). The history of a word (etymology, descendants in other
+languages) is not wanted for any version.
+
+An "item" is one unit of a file: a line of a kaikki extract, or the German
+part of a page of a raw dump. A page `Flexion:{title}` of the German
+Wiktionary is an item of its own.
+
+Files:
+
+- `build/items.jsonl`: one object per selected item, with `source`, `title`,
+  `text`, and the words it was selected for
+- `build/mentions.tsv`: `word`, `source`, `title`, `field`
+- `build/parsed.jsonl`: one object per item, with everything parsed from it
+- `build/word-info.jsonl`: one object per word, with `n`, `word`, its lemmas,
+  and under each lemma everything parsed, every fact with the item it comes
+  from
+- `build/word-marks.tsv`: `n`, `word`, `status`, `pointers`
+- `build/word-lemmas.tsv`: `n`, `word`, `status`, `lemma`, `rule`
+- `judgements/word-info-check.tsv`: `round`, `word`, `item`, `finding`
+- `judgements/form-words.tsv`: `word`, `pointer`, `decision`, `reason`
+- `judgements/no-entry-words.jsonl`: one object per word without an entry,
+  with the fields of an entry
+- `judgements/patterns.tsv`: one row per pattern (its columns depend on O3)
+- `data/sense-forms/sense-forms.tsv`: `word`, `pos`, `source`, `entry`,
+  `sense`, `slot`, `forms`, `evidence`
+
+### D3.1 selection
+
+- [ ] for every word, every item that belongs to it is selected from each of
+the four files: the items titled with the word, exactly as written, and the
+items of other entries that list the word as an inflected form (`mögen` for
+`möchten`)
+- [ ] a form listed by an entry counts for a word when it equals the word, or
+equals it after one pronoun or article that the extract put in front of it
+(`ich mag`, `die Ärzte`). The raw pages hold no tables of forms, so the pages
+of this second kind are found through the extract of the same Wiktionary
+- [ ] not selected: the items of inflected forms of a word (`gehst` for
+`gehen`), and the items that list a word only as an auxiliary, a variant, an
+abbreviation or a counterpart (`Ärztin` lists `Arzt`). An entry that names a
+word as its counterpart gives nothing to that word
+- [ ] every other item that names the word in one of its link fields
+(synonyms, derived terms, related terms, form-of) is recorded in the mentions
+table, as a pointer and not as an item; so is an entry that lists the word
+only as an auxiliary, a variant, an abbreviation or a counterpart, with the
+field `forms:{kind}`. Mentions in free text are not recorded. A plain
+substring search is not used, because a few words of the list are part of the
+scaffolding of the sources (`Deutsch`, `Sprache`, `Aussprache`, `Form`); see
+"Measured so far"
+- [ ] a word with no item under its own spelling is searched a second time
+with the capital of its first letter changed (S1)
+- [ ] an item found more than once is stored once
+- [ ] the selection is reproducible
+
+### D3.2 parsing
+
+- [ ] a parser, written for the selected items only, puts everything relevant
+in them into the word information. For one entry, both its kaikki line and its
+raw page are parsed (non-exhaustive: part of speech, senses with glosses,
+labels and examples, forms, gender, auxiliary, reflexivity, case,
+prepositions, pronunciation, related words)
+- [ ] the parse of a kaikki line copies every key of the line except a fixed
+list of keys, which is written in the code with the reason for each
+- [ ] where the line and the page of one entry give the same fact, the fact
+of the line is used. From the page are taken only the facts that the line does
+not hold. Known so far: forms stated for single senses (the group headers
+"Plural »Bänder«:" on the German page of `Band`; `{{+plural}}` inside a
+definition on the English one), and notes above the first part-of-speech
+heading of a German page (`weder`)
+- [ ] the facts that only the page holds are found by comparing line and page
+field by field, and the list above is completed
+- [ ] every part-of-speech tag of the two Wiktionaries is mapped to one of the
+thirteen parts of speech, or to nothing, by the rules of S2.3, in a table kept
+with the code
+- [ ] the parsing is reproducible
+
+### D3.3 checking
+
+- [ ] the kaikki lines are checked by a command: every value of every key
+that is not on the list of left-out keys is compared with the parse, and no
+difference remains
+- [ ] the raw pages are checked by Haiku 5.5 workers at low effort. Each is
+given items and what was parsed from them, and reports every fact that is
+missing or altered; the parser is corrected and the round repeated until a
+round finds no new kind of miss, at most three rounds
+- [ ] the findings of every round are in `judgements/word-info-check.tsv`
+
+What this check establishes: at low effort a worker finds facts that the
+parse dropped. It does not find facts that the parse kept but attached to the
+wrong thing; a sample read by Sonnet 5.5 at medium effort found eight of
+those in 386 English pages and none in 160 German pages ("Measured so far").
+The parse of the pages is therefore not proven free of such faults. This is
+accepted, because the line is the primary file (D3.2) and each fact taken
+from a page is checked again where it is used (D3.5).
+
+### D3.4 from words to lemmas
+
+- [ ] `build/word-marks.tsv` marks every word with each of these that holds:
+has a source sense of its own, is a form of one or more entries (with pointers
+to all of them), has no entry. A derivation that a source files as a form
+counts as a source sense of its own (S3.1)
+- [ ] every word that is a form of another entry is decided by a strong
+model, one row of `judgements/form-words.tsv` per word and pointer: whether
+the word is replaced by that lemma (rules 2 and 4 of S3.1) or not (rule 3, or
+a wrong pointer), with the reason. A second worker, also Opus 5.5, checks
+every row. The user then reads the table
+- [ ] every word that has no entry has the same fields as the others, in
+`judgements/no-entry-words.jsonl`, written by a strong model and checked, all
+of them, by a Fable 5.2 worker: the content is written from knowledge, so the
+check is made by another model
+- [ ] `build/word-lemmas.tsv` gives the lemmas of every word by the rules of
+S3.1, with the rule that was applied; it is reproducible from the marks and
+the two judgement tables
+
+### D3.5 forms for each source sense
+
+The sources give forms per entry and not per source sense (S2.5).
+
+- [ ] the closed list is made. On it are: every entry, of any part of speech,
+whose forms vary (non-exhaustive: two genders, two plurals, both auxiliaries,
+two preterites or participles, two comparatives), whether it has one source
+sense or more; and every word that a strong model names from its own
+knowledge as belonging on the list although no entry shows it, because the
+data of Wiktionary is incomplete. Entries that are not used (family names,
+given names; S2.3) are not on it. Whether the list goes further is open (O2)
+- [ ] a strong model assigns the forms to each source sense, one entry at a
+time, leaves out the forms that are out of scope (S4.3), puts the more usual
+form first, and records its evidence. Where a raw page states forms for
+single senses (D3.2), that statement is the first evidence. A Fable 5.2
+worker checks every row: the file is taken as correct from then on, so the
+check is made by another model
+- [ ] the result is `data/sense-forms/sense-forms.tsv`. From then on it is an
+input like the rest of `data/`: no build changes it, it is published with the
+repository, and it is taken as correct
+- [ ] every row of that file is accounted for: the build uses each row, and
+each entry of the closed list has its rows
+
+### D3.6 what each source sense needs
+
+- [ ] every source sense has what S2.5 compares for its part of speech
+(non-exhaustive: gender and plural; principal parts and auxiliary)
+- [ ] the nouns of the adjectival class are marked. The sources tag almost
+none of them, so a strong model names them and a second worker, also Opus
+5.5, checks the list
+- [ ] every pattern that S2 needs is in `judgements/patterns.tsv` (blocked by
+O3)
+
+## D4 lexical unit table
+
+needs: D3
+
+- `judgements/wordings.tsv`: `lemma`, `pos`, `sense`, `origin`, `entry`,
+  `source_sense`, `text`. One row per wording. `origin` is a source, or
+  `written` for a wording that was written new; the rows with the same
+  `sense` are the wordings of one sense (S2.6, step 1)
+- `judgements/upper-lines.tsv`: `source`, `entry`, `line`, `text`,
+  `decision`, `reason`. One row per definition that has definitions nested
+  under it; `decision` is `heading` or `sense` (S1)
+- `build/lexical-units.tsv`: `unit`, `n`, `word`, `lemma`, `pos`, `pattern`,
+  `paradigm`, `notation`. `unit` is a key that is valid within one build; the
+  other tables use it to name a lexical unit
+- `build/unit-senses.tsv`: `unit`, `sense`
+
+- [ ] every definition that has definitions nested under it (236 in the two
+extracts) is decided as a heading or as a source sense by an Opus 5.5 worker
+at low effort, one row of `judgements/upper-lines.tsv` each (S1)
+- [ ] every source sense of every lemma is a wording of exactly one sense,
+and every sense has at least two wordings in English (S1, S2.6) (blocked by
+O1)
+- [ ] every sense is in exactly one lexical unit (S2.6)
+- [ ] the table contains all of the lexical units (S2) of all of the words in
+the word list, with words replaced by lemmas as in S3.1
+- [ ] every pattern is written in the notation of S2.9, and `notation` holds
+the lexical unit as S2.9 writes it
+- [ ] `paradigm` holds the values of the properties that S2.5 compares for
+the part of speech, in a fixed order, and two paradigms are the same when
+these texts are equal
+- [ ] `lexical-units.tsv` and `unit-senses.tsv` are reproducible, given
+`sense-forms.tsv` and the judgement tables
+
+## D5 form table
+
+needs: D4
+
+`build/forms.tsv`: `lemma`, `pos`, `paradigm`, `form`, `tags`, `on_note`.
+
+- [ ] the table contains every inflected form of every lexical unit in D4,
+without the forms that are out of scope (S4.3)
+- [ ] the forms that make up the inflection line of S7.2 are marked in
+`on_note`
+- [ ] the table is reproducible
+
+## D6 lexical unit and sense filtering
+
+needs: D4
+
+`judgements/sense-choice.tsv`: one row per sense of every lexical unit, with
+`unit`, `lemma`, `pattern`, `sense`, `decision`, `group`, `rank`, `unit_rank`,
+`reason`. `decision` is one of: unit out of scope (S4.2), sense out of scope
+(S4.3), chosen, grouped, discarded (S4.4). `group` names the chosen sense
+that a grouped sense belongs to.
+
+Each decision is made by a worker, which writes the row with its reason. The
+review of these decisions is tentative (O16): a second, stronger model reviews
+a random sample of 100 rows for each box below, and the box is checked when it
+disagrees with at most 5 of them. The user does not review the German; the
+user reviews the cards (D12).
+
+- [ ] the lexical units of the parts of speech that are out of scope are
+marked (S4.2)
+- [ ] of the remaining, the senses that are out of scope are marked (S4.3)
+- [ ] of the remaining, for each lexical unit, up to three senses are chosen
+and their groups formed by the procedure in S4.4
+- [ ] every fourth or later chosen sense of a lexical unit has its reason,
+and the user has seen the list of them
+- [ ] the lexical units of every lemma are ranked (S4.5)
+
+## D7 simple-German definitions and English helpers
+
+needs: D5, D6
+
+- `judgements/definitions.tsv`: one row per chosen sense, with `unit`,
+  `lemma`, `pattern`, `rank`, `definition`, `synonym_number`, `helper`,
+  `usage`
+- `judgements/exceptions.tsv`: `lemma`, `rank`, `word`
+- `judgements/synonyms.tsv`: one row per candidate pair, with the two chosen
+  senses, `found_by`, `verdict`, `reason`
+
+- [ ] one definition and one English helper per chosen sense (S5.1, S5.3)
+- [ ] a usage helper where S6.3 intends one, its example in simple German
+- [ ] every definition uses only simple German, checked against the form
+table, or its other words are in the exceptions table (S5.1, S5.2) (blocked
+by O14)
+- [ ] the exceptions table has been reviewed by the user
+- [ ] no definition contains its own lexeme or a word built on the same stem
+(S5.1) (blocked by O14)
+- [ ] a worker given only the definition names the lemma within three guesses
+(S5.1)
+- [ ] a worker given the definition and the chosen senses of the same lemma
+matches the definition to its chosen sense (S5.1)
+- [ ] no definition is longer than 15 words (S5.1)
+- [ ] synonyms (S5.4): Haiku 5.5 workers at low effort, given each definition
+and the word list, name a lemma; every definition for which a worker names
+another lemma, and every pair of chosen senses whose lemmas a source lists as
+synonyms (`build/mentions.tsv`), is a candidate. Sonnet 5.5 workers decide
+each candidate. In a further pass, Sonnet 5.5 workers, given each definition
+and the word list, name every other lemma that the definition is also true
+of; these are candidates too and are decided in the same way. Synonyms get
+one shared definition, which passes every check above for each of its
+lemmas, and their synonym numbers
+- [ ] the German of the definitions and of the usage helpers has been checked
+by Sonnet 5.5 workers at medium effort
+
+## D8 numbering table
+
+needs: D6
+
+`build/numbering.tsv`: `id`, `unit_id`, `inflection_id`, `lemma`,
+`lexical_unit`, `number`. `lexical_unit` is the notation of D4.
+
+- [ ] the chosen senses are in the order of S3.2
+- [ ] every chosen sense has an id, a unit id, an inflection id where it has an
+inflection note, and a number, assigned as in S6.4
+- [ ] when v1 is done the table is locked: it is moved to
+`data/numbering/numbering.tsv`, and later builds read it and do not write to
+rows that exist. Until then it is rebuilt freely
+
+## D9 sense notes
+
+needs: D7, D8
+
+`build/sense-notes.tsv`: `id`, `numbered_lemma`, `numbered_unit`, `definition`,
+`synonym_number`, `helper`, `usage`.
+
+- [ ] the sense note table exists, with the fields of S6.1, the notation of
+S2.9 and the numbers of the numbering table
+
+## D10 inflection notes
+
+needs: D5, D8
+
+`build/inflection-notes.tsv`: `inflection_id`, `lemma`, `pos`, `paradigm`,
+`lemma_with_numbers`, `inflection_line`.
+
+- [ ] the inflection note table exists, with the fields of S7.1, the
+inflection lines of S7.2 and the number groups of S7.3
+
+## D11 licence
+
+needs: D1, D2
+
+- [ ] a project `LICENSE` and `ATTRIBUTION.md` exist
+- [ ] they credit the word list (an adaptation of "Deutsch im Blick")
+and Wiktionary, through the dumps and the kaikki extracts
+- [ ] the licence of the deck is compatible with the share-alike terms of
+Wiktionary
+
+## D12 deck
+
+needs: D9, D10, D11
+
+`build/german-v1.apkg`
+
+- [ ] the cards exist in an `.apkg` package that imports correctly into Anki
+in the order of S3.2 (S8)
+- [ ] every card has a stable identity (S8)
+- [ ] a second import leaves existing scheduling untouched (S8)
+- [ ] every name and text in the package is German, except the content of the
+English helper (S8)
+- [ ] a sample of cards has been reviewed by the user, for the amount of
+information and the look
+
+# Open decisions
+
+Each entry: what is to decide; where it stands; what to see in the data first;
+what it blocks. The numbers that are missing belong to decisions that are
+taken; their outcome is in the spec or in the deliverables above.
+
+## O1 how the "same sense" test is carried out (S2.6, step 1)
+
+- **Decide:** the procedure that puts every source sense into a sense: who
+  judges, in what order, who writes the further wordings, and how the result
+  is checked.
+- **Stands:** the test itself is settled (S2.6): a sense is a set of wordings,
+  and a source sense joins a sense when it expresses the same idea as the
+  wordings already there. Rejected on the way: one short English gloss as
+  the test (it depends on English, and *hängen* "be hanging" and *etw(A)
+  hängen* are both "to hang"); substitution in sentences (it needs sentences
+  and a judgement of German that the user cannot review); letting the
+  division into entries of a source decide (the sources are not reliable
+  enough); no test at all. A proposal, not decided: one worker is given all
+  the source senses of one lemma and part of speech, from both sources, and
+  divides them into senses at once, so that the result does not depend on the
+  order in which they are read; it writes the wordings that are missing; a
+  second worker is asked, for each sense, whether all its wordings express
+  one idea, and, for each pair of senses of the lemma, whether they express
+  the same idea.
+- **Settled on the way:** *der Teil* and *das Teil* are two lexical units.
+- **See first:** a trial on about 50 lemmas, among them the ones with more
+  than one entry (`Wort`, `Band`, `Ball`, `kosten`), with the senses and their
+  wordings side by side. The size of the task is in "Measured so far": about
+  3,500 pairs of lemma and part of speech, 29,112 pairs of one German and
+  one English source sense.
+- **Blocks:** D4.
+
+## O2 how far the closed list of D3.5 goes
+
+- **Decide:** whether the closed list covers more than the entries with
+  varying forms: the user is tempted to put on it every word whose lemma has
+  more than one lexical unit.
+- **Stands:** decided so far is D3.5 as written; the list has 290 words. The
+  extension is not decided. Against it: where a lemma has several lexical
+  units because the sources divide it into entries, each entry already has
+  its own forms, and the list adds nothing; it is needed only where one entry
+  holds two values.
+- **See first:** the number of lemmas with more than one lexical unit (known
+  after D4; the proxy in "Measured so far" is 280 to 749 words); the cost of
+  one entry on the list, measured on the first entries.
+- **Blocks:** nothing; D3.5 can start with the list as decided.
+
+## O3 where the pattern comes from (S2.4)
+
+- **Decide:** how each sense gets its pattern in the notation of S2.9, and
+  how that is checked.
+- **Stands:** the sources do not suffice. A tag for transitivity or
+  reflexivity is on 76% of the verb definitions of the English Wiktionary and
+  on 42% of the German one; a case or a preposition is in a structured place
+  on 18% and 2%; 107 of 670 verbs have no tag at all; optional against
+  obligatory complements, required adverbials and free datives are tagged
+  nowhere. Decided is a trial. What a source gives in a structured place
+  (a case, a preposition, a tag for transitivity or reflexivity) is used.
+  Opus 5.5 workers write the rest: the whole pattern where the sources give
+  nothing, and the missing parts where they give a part (the preposition
+  without its case, both without the object). A pattern is written for each
+  sense after step 1 of S2.6, not for each source sense, so the worker sees
+  the wordings of both sources. Opus 5.5 workers then judge every pattern,
+  the ones taken from the sources included, without being told where a
+  pattern or a part of it comes from. The results go to the user, who decides
+  whether this closes the entry. A mechanical cross-check is available: a
+  pattern with an accusative object on a definition that a source tags as
+  intransitive is reported. Since the patterns are written for senses, the
+  trial needs step 1 of S2.6 (O1) for the lemmas it covers.
+- **See first:** the results of the trial.
+- **Blocks:** D3.6, D4.
+
+## O14 the checks of a definition (S1, S5.1)
+
+- **Decide:** how "built on the same stem" is tested; how names, numbers in
+  digits and capitals at the start of a sentence count in simple German.
+- **Stands:** put off until there are definitions to look at. The fields
+  `derived` and `related` of the two extracts could feed the stem test.
+- **See first:** the first batch of definitions from D7, with the failures of
+  the mechanical check by cause.
+- **Blocks:** D7.
+
+## O16 the review of D6
+
+- **Decide:** the review itself, and its two numbers (100 rows, at most 5
+  disagreements).
+- **Stands:** put off until there are decisions to review. A second model for
+  the German and the user for the cards is approved tentatively. The two
+  numbers were never discussed.
+- **See first:** the disagreement rate of the second model on a first sample.
+- **Blocks:** D6.
+
+## O20 which model does which judgement
+
+- **Decide:** the model and the effort for each judgement that the
+  deliverables leave unnamed, and for each "second worker" whether it is the
+  same model as the first or a different one.
+- **Stands:** fixed are: the check of D3.3 (Haiku 5.5, low effort); "a strong
+  model" (Opus 5.5, medium effort or higher); the trial of O3 (Opus 5.5 writes
+  and Opus 5.5 judges); the synonyms of D7 (Haiku 5.5 at low effort finds
+  candidates, Sonnet 5.5 decides and adds candidates); every second worker
+  named in D3.4, D3.5, D3.6 and D7. Fable 5.2 costs twice as much as Opus 5.5
+  for each token and is kept to the places named. Not said: the workers of O1;
+  the workers and the reviewer of D6 (Fable 5.2 reviews the samples only if the
+  workers are Opus 5.5); the writer of the definitions in D7. The assistant
+  chooses these when the deliverable starts. Measured: at low effort Haiku 5.5
+  finds dropped facts and misses altered ones, and Sonnet 5.5 barely reads the
+  text; Sonnet 5.5 at medium effort found what both missed.
+- **See first:** the count of rows each judgement has, and a trial of a few
+  workers, for the cost.
+- **Blocks:** nothing; each is chosen when its deliverable starts.
+
+## O21 the forms on the back of a sense card (S6.2)
+
+- **Decide:** whether, and when, the back of a sense card shows forms.
+- **Stands:** a lexical unit that differs from another one of its lemma only
+  in its paradigm (`hängen`, `die Mutter`) is tied to its forms only by the
+  number that its sense card and its inflection card share, which is a weak
+  tie. The user counts this as a fault of the design. The back of a sense
+  card already has three or four lines, which the user finds too many.
+  Rejected: showing the inflection line on the back where the lemma has more
+  than one inflection note in the same part of speech; it puts more on a
+  card, and in the user's experience what works is less on a card (a split
+  card, or the same information in a shorter form). The user is thinking
+  about it.
+- **See first:** the number of lemmas with more than one paradigm in one part
+  of speech after D4 (in the extracts, 112 German and 79 English titles have
+  entries that differ in a compared property).
+- **Blocks:** nothing. v1 is built with the cards of S6.2 as they are.
+
+# Measured so far
+
+From the trial run, over the 3,213 words, on the files of D2. The words are
+compared exactly as written.
+
+**Selection and parse**
+
+- Items selected: 16,042. Kaikki lines: 4,177 German (4,008 titled with a
+  word, 169 through a form) and 4,062 English (3,848 and 214). Raw pages:
+  4,447 German (`Flexion:` pages included) and 3,356 English.
+- Sizes: items 198 MB, parse 122 MB, word information 128 MB, mentions 7.5 MB.
+  Selection and parse run in about ten minutes.
+- Mentions: 179,756 rows; 53,038 are hypernyms, 39,404 are pages of inflected
+  forms, 26,512 are entries that list a word as their auxiliary.
+- Why no substring search: with every word of at least 6 letters, a plain
+  substring search selects 99.6% of the lines of the German extract; with at
+  least 10 letters, still 43%. Whole-word mentions in all text come to about
+  50 million pairs of word and item. (Measured on dumps of 2026-12-01.)
+- Words by what the sources show (S3.1): 2,924 have a source sense of their
+  own and no pointer; 263 have one and are also listed as a form of another
+  entry (219 of them through a pointer that their own entry states); 10 are
+  only a form (`Ihnen`, `letzt`, `Unterlagen`, `erkältet`, `mancher`,
+  `solcher`, `Chips`, `Klamotten`, `deren`, `entspannend`); 16 have no entry.
+  Most of the 263 are coincidences (`lieben` and `lieb`, `Haus` and `Hau`).
+  One word leads to more than one lemma (`deren`).
+- Words with no entry (16): `Meldebescheinigung`, `Agentur für Arbeit`,
+  `PIN-Code`, `EC-Karte`, `Versichertenkarte`, `Servus`, `Orientierungskurs`,
+  `Wohnungsgeberbestätigung`, `Zwischenmiete`, `Steuer-ID`, `Kursangebot`,
+  `irgendwelch`, `Niederlassungserlaubnis`, `Putenfleisch`, `Schreibware`,
+  `Rechnungsbetrag`. `Servus` exists as `servus`. Without a German item: 22
+  words; without an English one: 54.
+
+**The check (D3.3)**
+
+- Kaikki lines: 8,239 items, 4,128,163 values compared, no difference.
+- Three rounds of Haiku 5.5 at low effort: round 1 over all four files (2,753
+  workers), rounds 2 and 3 over the raw pages (617 and 621 workers). Round 3
+  found no new kind of miss. On kaikki lines a worker reports about 4 false
+  misses per 100 items.
+- A read of all 334 findings on kaikki lines by Sonnet 5.5 at low effort found
+  that the left-out keys held nothing useful except word history.
+- A sample of 30 messages of raw pages (546 items), three ways:
+
+| Run | Thinking tokens per message | Real findings |
+|---|---|---|
+| Haiku 5.5, low effort | 12,347 | 1 |
+| Sonnet 5.5, low effort | 585 | 1 |
+| Sonnet 5.5, medium effort | 1,056 | 9 |
+
+- The eight further findings at medium effort are all facts attached to the
+  wrong thing, all in English pages; they are corrected, and no worker has
+  checked the corrections. The same facts are intact in the kaikki lines.
+- Nothing that D4 to D10 read from the sources is missing: of 1,840 noun
+  lemmas, 670 verbs and 499 adjectives, the few without a gender, a plural,
+  principal parts or a comparison are nouns with only a plural, nouns without
+  one, `möchten`, and words that do not compare.
+
+**Entries, senses and forms**
+
+- Pairs of title and part of speech with exactly one entry in each extract:
+  2,735. With more than one entry: 143 titles in the German extract, 111 in
+  the English one. Of these, 112 and 79 differ in a compared property (gender
+  69 and 42, plural 69 and 52, participle 21 and 13, preterite 19 and 13,
+  auxiliary 6 and 6); 31 and 32 do not (`Ball`, `kosten`, `Gericht`).
+- Source senses: 9,801 in the German extract, 7,732 in the English one. Pairs
+  of one German and one English source sense of the same title and part of
+  speech: 29,112. A mark of S4.3 (rare, regional, dated, vulgar, technical) is
+  on 393 and 433 source senses. Without those, 824 German and 491 English
+  pairs of title and part of speech still have four source senses or more.
+- Nested definitions: 53 of 4,177 German entries, 181 of 4,062 English ones.
+- Entries whose forms vary (German / English): gender 46 / 18; plural 106 /
+  109; auxiliary 35 / 36; preterite 9 / 12; participle 12 / 11; comparative
+  21 / 19. The German extract marks no second value as rare or dated; the
+  English one marks 35 of 109 second plurals. The closed list of D3.5 has 274
+  words by these counts, and 290 with the 16 named from knowledge by Claude
+  Fable 5.2 (unchecked).
+- Where each extract has one entry, the two disagree on gender for 26 titles,
+  plural 36, auxiliary 19, preterite 4, participle 11, comparative 12; many
+  second values are dated (`Hünde`, `Handies`).
+- Two genitive singulars (*des Wortes*, *des Worts*): 550 German and 531
+  English noun entries.
+- Verbs: a tag for transitivity or reflexivity is on 76% of the English verb
+  definitions and 42% of the German ones; 107 of 670 verbs have none. The
+  class of conjugation is given by the English extract only.
+- Nouns of the adjectival class: the tag of the English extract finds 2; the
+  word list has at least ten (`Angestellte`, `Bekannte`, `Verwandte`,
+  `Erwachsene`, `Jugendliche`, `Deutsche`, `Beamte`, `Arbeitslose`,
+  `Reisende`, `Verletzte`).
+
+**Parts of speech**
+
+- The German extract has 50 distinct tags, the English one 15. The German one
+  separates `Subjunktion` (26 entries) from `Konjunktion` (19).
+- 70 words have only name entries (countries, regions); 229 have a name entry
+  beside another part of speech, nearly all family names and given names; one
+  word is only an abbreviation (`IBAN`); two are written as several words
+  (`zu Hause`, `Agentur für Arbeit`).
+- Lemmas by part of speech (either extract, names left out): 1,840 nouns, 670
+  verbs, 499 adjectives, 357 adverbs, 290 others. Prepositions: 45 titles, 15
+  to 17 of them with more than three source senses. Pronouns: 50 titles.
+  Numerals: 45, one with more than three source senses.
+- Counterparts: 232 pairs of a word and an entry that names it as its
+  counterpart.
+- Synonyms: the sources name 2,916 pairs of list words as synonyms, touching
+  1,919 words; the fields are loose (`Abend` and `Westen`).
+
+# later
+
+- extra forms cards
+- other parts of speech; the prepositions may fit grammar cards better than
+sense notes
+- expansion to 15k words
+- grammar deck
+- the pattern codes `irgendwo`, `irgendwohin`, `irgendwoher` and `irgendwie`
+(S2.9) are themselves German words: either the learner knows them by the time
+they appear on a card, or they are encoded in another way
+- the tie between a sense card and its forms (O21), if v1 leaves it as it is

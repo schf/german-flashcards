@@ -24,7 +24,8 @@ Changes made: entries were selected for the words of the word list; their
 definitions were merged into senses and a part of the senses was chosen; grammar
 patterns were written for the senses; new definitions in simple German and short
 English glosses were written for the chosen senses; the forms were reduced to
-one line for each paradigm. Language models did most of these steps.
+one line for each paradigm. Language models did most of these steps; how, and
+how the results were checked, is described in `docs/PLAN.md`.
 
 ## Word list
 
