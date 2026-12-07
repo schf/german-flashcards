@@ -77,7 +77,7 @@ the dump its kaikki extract was made from, with the checksum file of that dump
     `data/wiktionary/dewiktionary-20261101-sha1sums.txt`
     - [x] `data/wiktionary/enwiktionary-20261001-pages-articles.xml.bz2`,
     `data/wiktionary/enwiktionary-20261001-sha1sums.txt`
-- [ ] `data/SOURCES.md` records, for each of the four files, its URL, the date
+- [x] `data/SOURCES.md` records, for each of the four files, its URL, the date
 of the dump it comes from, its checksum and the date of download. The German
 kaikki extract was made on 2026-11-01 from the dump of 2026-11-01, and the
 English one on 2026-10-30 from the dump of 2026-10-01
@@ -112,7 +112,9 @@ Files:
   `check`, `check_reason`, `final`, `final_reason`
 - `judgements/no-entry-words.jsonl`: one object per word without an entry,
   with the fields of an entry
-- `judgements/patterns.tsv`: one row per pattern (its columns depend on O3)
+- `judgements/patterns.tsv`: one row per sense of a verb, a noun or an
+  adjective, with `lemma`, `pos`, `sense`, `pattern`, and what the first
+  worker, the judge and the third worker wrote
 - `data/sense-forms/sense-forms.tsv`: `word`, `pos`, `source`, `entry`,
   `sense`, `slot`, `forms`, `evidence`. `sense` is the position of the
   source sense in its entry, counted from 1
@@ -252,11 +254,10 @@ are decided by the assistant, each with its reason, in
 `judgements/sense-forms-resolution.tsv` (48 follow the check, one keeps the
 first answer; five cite Duden). Every answer with its check is in
 `judgements/sense-forms-check.tsv`
-- [ ] the result is `data/sense-forms/sense-forms.tsv`. From then on it is an
+- [x] the result is `data/sense-forms/sense-forms.tsv` (1,940 rows). It is an
 input like the rest of `data/`: no build changes it, it is published with the
-repository, and it is taken as correct. The file is made (1,940 rows) and waits
-in `.work/incoming/sense-forms/` to be moved to `data/` by hand. Until then the
-build reads it from there
+repository, and it is taken as correct. A new version is written to
+`.work/incoming/sense-forms/` and moved to `data/` by hand
 - [ ] every row of that file is accounted for: the build uses each row, and
 each entry of the closed list has its rows
 
@@ -275,16 +276,28 @@ none of them, so a strong model names them and a second worker, also Opus
 5.5, checks the list (`code/adjectival_nouns.py`; 20 nouns in
 `judgements/adjectival-nouns.tsv`, out of 514 noun lemmas in -e, -er or -es;
 the second worker found no mistake)
-- [ ] every pattern that S2 needs is in `judgements/patterns.tsv` (blocked by
-O3)
+- [ ] every pattern that S2 needs is in `judgements/patterns.tsv`. The
+sources do not suffice: a tag for transitivity or reflexivity is on 76% of
+the verb definitions of the English Wiktionary and on 42% of the German one,
+a case or a preposition is in a structured place on 18% and 2%, and optional
+against obligatory complements, required adverbials and free datives are
+tagged nowhere. So three passes of Opus 5.5 workers (`code/patterns.py`),
+over the senses of D4, for verbs, nouns and adjectives; the other parts of
+speech in scope have the lemma alone. The first, at medium effort, writes the
+pattern of each sense from its wordings, with the labels and an example of
+each source sense, so that what a source states about the grammar is used.
+The second, at medium effort, judges every pattern without being told where
+it comes from, and writes its own where it calls one wrong. The third, at
+high effort, decides each pattern that was called wrong
 
 ## D4 lexical unit table
 
 needs: D3
 
 - `judgements/wordings.tsv`: `lemma`, `pos`, `sense`, `origin`, `entry`,
-  `source_sense`, `text`. One row per wording. `origin` is a source, or
-  `written` for a wording that was written new; the rows with the same
+  `source_sense`, `text`. One row per wording. `origin` is a source (`de`,
+  `en`), `written` for a definition of a word without entry (D3.4), or
+  `written-new` for a wording that a worker of the merge wrote; the rows with the same
   `sense` are the wordings of one sense (S2.6, step 1)
 - `build/source-senses.jsonl`: one object per definition of every entry of
   a lemma, with `id`, `lemma`, `pos`, `source`, `entry`, `sense`, `index`,
@@ -305,8 +318,20 @@ Opus 5.5 worker at low effort, one row of `judgements/upper-lines.tsv` each
 source senses, and under 8 the lower lines are only notes
 (`code/source_senses.py`, prompt `code/prompts/upper-lines.md`)
 - [ ] every source sense of every lemma is a wording of exactly one sense,
-and every sense has at least two wordings in English (S1, S2.6) (blocked by
-O1)
+and every sense has at least two wordings in English (S1, S2.6). Three
+passes of Opus 5.5 workers (`code/merge.py`). The first, at medium effort, is
+given all the source senses of one lemma and part of speech, from both
+sources, divides them into senses at once, so that the result does not depend
+on the order in which they are read, and writes the English wordings that are
+missing (`code/prompts/merge.md`). The second, at medium effort, is given the
+same source senses with that division and reports every sense whose wordings
+do not express one idea, every two senses that express the same idea, and
+every written wording that says something else (`merge-check.md`). The
+third, at high effort, is given each lemma with an objection, the division
+and the objections, and writes the division that holds (`merge-decide.md`).
+The objections and what became of them are in `judgements/merge-check.tsv`.
+Only the parts of speech in scope for v1 (S4.2) are merged; the others have
+no senses, and so no lexical units, until a later version needs them
 - [ ] every sense is in exactly one lexical unit (S2.6)
 - [ ] the table contains all of the lexical units (S2) of all of the words in
 the word list, with words replaced by lemmas as in S3.1
@@ -456,33 +481,6 @@ Each entry: what is to decide; where it stands; what to see in the data first;
 what it blocks. The numbers that are missing belong to decisions that are
 taken; their outcome is in the spec or in the deliverables above.
 
-## O1 how the "same sense" test is carried out (S2.6, step 1)
-
-- **Decide:** the procedure that puts every source sense into a sense: who
-  judges, in what order, who writes the further wordings, and how the result
-  is checked.
-- **Stands:** the test itself is settled (S2.6): a sense is a set of wordings,
-  and a source sense joins a sense when it expresses the same idea as the
-  wordings already there. Rejected on the way: one short English gloss as
-  the test (it depends on English, and *hängen* "be hanging" and *etw(A)
-  hängen* are both "to hang"); substitution in sentences (it needs sentences
-  and a judgement of German that the user cannot review); letting the
-  division into entries of a source decide (the sources are not reliable
-  enough); no test at all. A proposal, not decided: one worker is given all
-  the source senses of one lemma and part of speech, from both sources, and
-  divides them into senses at once, so that the result does not depend on the
-  order in which they are read; it writes the wordings that are missing; a
-  second worker is asked, for each sense, whether all its wordings express
-  one idea, and, for each pair of senses of the lemma, whether they express
-  the same idea.
-- **Settled on the way:** *der Teil* and *das Teil* are two lexical units.
-- **See first:** a trial on about 50 lemmas, among them the ones with more
-  than one entry (`Wort`, `Band`, `Ball`, `kosten`), with the senses and their
-  wordings side by side. The size of the task is in "Measured so far": about
-  3,500 pairs of lemma and part of speech, 29,112 pairs of one German and
-  one English source sense.
-- **Blocks:** D4.
-
 ## O2 how far the closed list of D3.5 goes
 
 - **Decide:** whether the closed list covers more than the entries with
@@ -497,31 +495,6 @@ taken; their outcome is in the spec or in the deliverables above.
   after D4; the proxy in "Measured so far" is 280 to 749 words); the cost of
   one entry on the list, measured on the first entries.
 - **Blocks:** nothing; D3.5 can start with the list as decided.
-
-## O3 where the pattern comes from (S2.4)
-
-- **Decide:** how each sense gets its pattern in the notation of S2.9, and
-  how that is checked.
-- **Stands:** the sources do not suffice. A tag for transitivity or
-  reflexivity is on 76% of the verb definitions of the English Wiktionary and
-  on 42% of the German one; a case or a preposition is in a structured place
-  on 18% and 2%; 107 of 670 verbs have no tag at all; optional against
-  obligatory complements, required adverbials and free datives are tagged
-  nowhere. Decided is a trial. What a source gives in a structured place
-  (a case, a preposition, a tag for transitivity or reflexivity) is used.
-  Opus 5.5 workers write the rest: the whole pattern where the sources give
-  nothing, and the missing parts where they give a part (the preposition
-  without its case, both without the object). A pattern is written for each
-  sense after step 1 of S2.6, not for each source sense, so the worker sees
-  the wordings of both sources. Opus 5.5 workers then judge every pattern,
-  the ones taken from the sources included, without being told where a
-  pattern or a part of it comes from. The results go to the user, who decides
-  whether this closes the entry. A mechanical cross-check is available: a
-  pattern with an accusative object on a definition that a source tags as
-  intransitive is reported. Since the patterns are written for senses, the
-  trial needs step 1 of S2.6 (O1) for the lemmas it covers.
-- **See first:** the results of the trial.
-- **Blocks:** D3.6, D4.
 
 ## O14 the checks of a definition (S1, S5.1)
 
@@ -549,16 +522,16 @@ taken; their outcome is in the spec or in the deliverables above.
   deliverables leave unnamed, and for each "second worker" whether it is the
   same model as the first or a different one.
 - **Stands:** fixed are: the check of D3.3 (Haiku 5.5, low effort); "a strong
-  model" (Opus 5.5, medium effort or higher); the trial of O3 (Opus 5.5 writes
-  and Opus 5.5 judges); the synonyms of D7 (Haiku 5.5 at low effort finds
+  model" (Opus 5.5, medium effort or higher); the merge and the patterns of D4
+  (Opus 5.5 throughout); the synonyms of D7 (Haiku 5.5 at low effort finds
   candidates, Sonnet 5.5 decides and adds candidates); every second worker
   named in D3.4, D3.5, D3.6 and D7. Fable 5.2 costs twice as much as Opus 5.5
-  for each token and is kept to the places named. Not said: the workers of O1;
-  the workers and the reviewer of D6 (Fable 5.2 reviews the samples only if the
-  workers are Opus 5.5); the writer of the definitions in D7. The assistant
-  chooses these when the deliverable starts. Measured: at low effort Haiku 5.5
-  finds dropped facts and misses altered ones, and Sonnet 5.5 barely reads the
-  text; Sonnet 5.5 at medium effort found what both missed.
+  for each token and is kept to the places named. Not said: the workers and the
+  reviewer of D6 (Fable 5.2 reviews the samples only if the workers are Opus
+  5.5); the writer of the definitions in D7. The assistant chooses these when
+  the deliverable starts. Measured: at low effort Haiku 5.5 finds dropped facts
+  and misses altered ones, and Sonnet 5.5 barely reads the text; Sonnet 5.5 at
+  medium effort found what both missed.
 - **See first:** the count of rows each judgement has, and a trial of a few
   workers, for the cost.
 - **Blocks:** nothing; each is chosen when its deliverable starts.

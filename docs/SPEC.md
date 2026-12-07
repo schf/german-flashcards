@@ -235,8 +235,8 @@ later versions and may still change.
 - A use of a two-way preposition that allows only one case, such as *über+A*
   "about", has its own pattern, and so is a separate lexical unit.
 
-The sources do not give patterns. How the pattern of each sense is obtained
-is open (O3).
+The sources do not give patterns. The pattern of each sense is written and
+judged by workers (`PLAN.md`, D3.6).
 
 ### S2.5 paradigm
 
@@ -305,8 +305,7 @@ of one lemma and part of speech, each with the forms (S2.5) and the patterns
    in S4.4. The same test holds for the source senses of the two Wiktionaries
    and for those of two entries of one of them, and what a source keeps
    together or apart does not decide it. How the test is carried out and
-   checked is open (O1); whatever the procedure, a source sense ends up in
-   exactly one sense. The paradigm of the sense collects all the forms its
+   checked is in `PLAN.md`, D4; a source sense ends up in exactly one sense. The paradigm of the sense collects all the forms its
    source senses allow: if a sense allows both *der* and *das*, its paradigm
    has both. The pattern of the sense collects all the patterns that hold for
    it, as pattern variants: if a sense allows both *D+gegenüber* and
