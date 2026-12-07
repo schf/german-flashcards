@@ -20,7 +20,9 @@ with each other and are not complete, so the senses of one lemma can come
 out with different values only because one of them has a wording from one
 extract alone. build/paradigm-candidates.tsv lists every lemma and part of
 speech in which a property that sense-forms.tsv does not settle differs
-between two entries or two senses; a worker decides these
+between two entries or two senses, or is empty although the part of speech
+needs it (the gender and the class of a noun, every property of a verb), and
+every noun of judgements/adjectival-nouns.tsv; a worker decides these
 (code/sense_paradigm_judge.py).
 """
 import csv
@@ -91,6 +93,8 @@ def senses():
 def compute():
     facts, (by, ent), wr = entry_facts(), data_rows(), written()
     table = {}       # (lemma, pos, sense, prop) -> (values, from)
+    adj = {r["title"] for r in csv.DictReader(
+        open(ROOT / "judgements/adjectival-nouns.tsv"), delimiter="\t")}
     cand = {}
     for (lemma, pos), ss in senses().items():
         props = PROPS.get(pos, ())
@@ -132,8 +136,20 @@ def compute():
                     {tuple(sorted(table[(lemma, pos, s, p)][0]))
                      for s in ss}) > 1:
                 why.append(p)
+        # what the sources leave empty although the part of speech needs
+        # it, and the nouns that can be of the adjectival class (the
+        # sources do not tag them, and a title can hold two nouns: der
+        # Junge, das Junge)
+        need = {"Substantiv": ("gender", "class"),
+                "Verb": props}.get(pos, ())
+        for p in need:
+            if p not in why and any(not table[(lemma, pos, s, p)][0]
+                                    for s in ss):
+                why.append(p)
+        if pos == "Substantiv" and lemma in adj:
+            why = list(props)
         if why:
-            cand[(lemma, pos)] = why
+            cand[(lemma, pos)] = [p for p in props if p in why]
     return table, cand
 
 

@@ -12,11 +12,17 @@ already decided for that sense, for your information.
 
 The properties:
 
-- `gender`: of a noun or a name: `m`, `f`, `n`.
+- `gender`: of a noun or a name: `m`, `f`, `n`; `pl` for a noun that has
+  only a plural (`die Eltern`).
 - `plural`: the nominative plural of a noun, without article. `-` when the
   noun has no plural in that sense.
 - `class`: `strong` (genitive singular unchanged or in -s or -es), `weak`
-  (the n-declension: des Studenten, des Namens).
+  (the n-declension: des Studenten, des Namens), `adjectival` (the noun
+  declines like an adjective: der Angestellte, ein Angestellter; das Junge,
+  ein Junges). One title can hold nouns of two classes: `Junge` is weak as
+  "boy" (der Junge, ein Junge) and adjectival as "young animal". A noun of
+  the adjectival class that names a man or a woman has the gender `m | f`,
+  and its plural is the form after die (`Angestellten`).
 - `present`, `preterite`: third person singular of a verb, written as in a
   main clause (`fängt an`, `fing an`), without `sich`.
 - `participle`: the past participle.

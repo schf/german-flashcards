@@ -118,6 +118,7 @@ def parse(reply, need):
             if line.strip():
                 return None, "line not understood: " + line[:80]
             continue
+        p[0] = p[0].removeprefix("## ")
         if p[0] not in want:
             return None, "unknown block: " + p[0][:60]
         labs = [x for x in re.split(r"[ ,]+", p[2]) if x]
@@ -255,7 +256,8 @@ def collect():
             for x in labs:
                 r = rows[key][x]
                 out.append("\t".join([lemma, pos, str(k), r["source"],
-                                      r["entry"], r["sense"], r["text"]]))
+                                      r["entry"], r["sense"],
+                                      " ".join(r["text"].split())]))
             for w in written:
                 out.append("\t".join([lemma, pos, str(k), "written-new", "",
                                       "", w]))
