@@ -105,9 +105,10 @@ Files:
 - `build/word-info.jsonl`: one object per word, with `n`, `word`, its lemmas,
   and under each lemma everything parsed, every fact with the item it comes
   from
-- `build/word-marks.tsv`: `n`, `word`, `status`, `pointers`
-- `build/word-lemmas.tsv`: `n`, `word`, `status`, `lemma`, `rule`
+- `build/word-marks.tsv`: `n`, `word`, `entry`, `own_sense`, `form_of`
+- `build/word-lemmas.tsv`: `n`, `word`, `status`, `lemma`, `rule`, `reason`
 - `judgements/word-info-check.tsv`: `round`, `word`, `item`, `finding`
+- `judgements/kaikki-review.tsv`: `finding`, `verdict`, `reason`
 - `judgements/form-words.tsv`: `word`, `pointer`, `decision`, `reason`
 - `judgements/no-entry-words.jsonl`: one object per word without an entry,
   with the fields of an entry
@@ -117,19 +118,19 @@ Files:
 
 ### D3.1 selection
 
-- [ ] for every word, every item that belongs to it is selected from each of
+- [x] for every word, every item that belongs to it is selected from each of
 the four files: the items titled with the word, exactly as written, and the
 items of other entries that list the word as an inflected form (`mögen` for
 `möchten`)
-- [ ] a form listed by an entry counts for a word when it equals the word, or
+- [x] a form listed by an entry counts for a word when it equals the word, or
 equals it after one pronoun or article that the extract put in front of it
 (`ich mag`, `die Ärzte`). The raw pages hold no tables of forms, so the pages
 of this second kind are found through the extract of the same Wiktionary
-- [ ] not selected: the items of inflected forms of a word (`gehst` for
+- [x] not selected: the items of inflected forms of a word (`gehst` for
 `gehen`), and the items that list a word only as an auxiliary, a variant, an
 abbreviation or a counterpart (`Ärztin` lists `Arzt`). An entry that names a
 word as its counterpart gives nothing to that word
-- [ ] every other item that names the word in one of its link fields
+- [x] every other item that names the word in one of its link fields
 (synonyms, derived terms, related terms, form-of) is recorded in the mentions
 table, as a pointer and not as an item; so is an entry that lists the word
 only as an auxiliary, a variant, an abbreviation or a counterpart, with the
@@ -137,21 +138,22 @@ field `forms:{kind}`. Mentions in free text are not recorded. A plain
 substring search is not used, because a few words of the list are part of the
 scaffolding of the sources (`Deutsch`, `Sprache`, `Aussprache`, `Form`); see
 "Measured so far"
-- [ ] a word with no item under its own spelling is searched a second time
+- [x] a word with no item under its own spelling is searched a second time
 with the capital of its first letter changed (S1)
-- [ ] an item found more than once is stored once
-- [ ] the selection is reproducible
+- [x] an item found more than once is stored once
+- [x] the selection is reproducible: `python3 code/select_items.py kaikki`,
+then `raw de`, `raw en` and `merge` (about ten minutes)
 
 ### D3.2 parsing
 
-- [ ] a parser, written for the selected items only, puts everything relevant
+- [x] a parser, written for the selected items only, puts everything relevant
 in them into the word information. For one entry, both its kaikki line and its
 raw page are parsed (non-exhaustive: part of speech, senses with glosses,
 labels and examples, forms, gender, auxiliary, reflexivity, case,
 prepositions, pronunciation, related words)
-- [ ] the parse of a kaikki line copies every key of the line except a fixed
+- [x] the parse of a kaikki line copies every key of the line except a fixed
 list of keys, which is written in the code with the reason for each
-- [ ] where the line and the page of one entry give the same fact, the fact
+- [x] where the line and the page of one entry give the same fact, the fact
 of the line is used. From the page are taken only the facts that the line does
 not hold. Known so far: forms stated for single senses (the group headers
 "Plural »Bänder«:" on the German page of `Band`; `{{+plural}}` inside a
@@ -159,21 +161,27 @@ definition on the English one), and notes above the first part-of-speech
 heading of a German page (`weder`)
 - [ ] the facts that only the page holds are found by comparing line and page
 field by field, and the list above is completed
-- [ ] every part-of-speech tag of the two Wiktionaries is mapped to one of the
+- [x] every part-of-speech tag of the two Wiktionaries is mapped to one of the
 thirteen parts of speech, or to nothing, by the rules of S2.3, in a table kept
-with the code
-- [ ] the parsing is reproducible
+with the code (`code/pos-map.tsv`). Three tags are decided for each entry
+and not for the tag (D4): an abbreviation, a conjunction of the English
+Wiktionary, a name of the English Wiktionary
+- [x] the parsing is reproducible: `python3 code/parse_items.py`
 
 ### D3.3 checking
 
-- [ ] the kaikki lines are checked by a command: every value of every key
+- [x] the kaikki lines are checked by a command: every value of every key
 that is not on the list of left-out keys is compared with the parse, and no
-difference remains
-- [ ] the raw pages are checked by Haiku 5.5 workers at low effort. Each is
+difference remains (`python3 code/verify_kaikki.py`)
+- [x] the raw pages are checked by Haiku 5.5 workers at low effort. Each is
 given items and what was parsed from them, and reports every fact that is
 missing or altered; the parser is corrected and the round repeated until a
 round finds no new kind of miss, at most three rounds
-- [ ] the findings of every round are in `judgements/word-info-check.tsv`
+- [x] the findings of every round are in `judgements/word-info-check.tsv`
+(`code/make_check.py` writes the messages of a round, `code/collect_check.py`
+collects the replies; the prompt is `code/prompts/check.md`). The second
+reading of the findings on kaikki lines is in `judgements/kaikki-review.tsv`
+(`code/make_review.py`, `code/prompts/review.md`)
 
 What this check establishes: at low effort a worker finds facts that the
 parse dropped. It does not find facts that the parse kept but attached to the
@@ -185,10 +193,10 @@ from a page is checked again where it is used (D3.5).
 
 ### D3.4 from words to lemmas
 
-- [ ] `build/word-marks.tsv` marks every word with each of these that holds:
+- [x] `build/word-marks.tsv` marks every word with each of these that holds:
 has a source sense of its own, is a form of one or more entries (with pointers
 to all of them), has no entry. A derivation that a source files as a form
-counts as a source sense of its own (S3.1)
+counts as a source sense of its own (S3.1) (`python3 code/word_lemmas.py`)
 - [ ] every word that is a form of another entry is decided by a strong
 model, one row of `judgements/form-words.tsv` per word and pointer: whether
 the word is replaced by that lemma (rules 2 and 4 of S3.1) or not (rule 3, or
