@@ -49,11 +49,10 @@ what is still to decide.
 
 # v1
 
-A trial run of D3 was made outside the repository before these documents were
-settled: the selection, the parser, the check, the mechanical parts of D3.4 to
-D3.6, and the counts in "Measured so far". Its code and its tables are brought
-into the repository step by step, adjusted to this file, and each box below is
-checked when its requirement is true of what is in the repository.
+D1 to D3.3 and the mechanical parts of D3.4 to D3.6 are built. They were
+first made as a trial run before these documents were settled; the code was
+then brought into the repository and run again, and the check of D3.3 was
+not repeated.
 
 ## D1 word list
 
@@ -108,7 +107,7 @@ Files:
 - `build/word-marks.tsv`: `n`, `word`, `entry`, `own_sense`, `form_of`
 - `build/word-lemmas.tsv`: `n`, `word`, `status`, `lemma`, `rule`, `reason`
 - `judgements/word-info-check.tsv`: `round`, `word`, `item`, `finding`
-- `judgements/kaikki-review.tsv`: `finding`, `verdict`, `reason`
+- `judgements/kaikki-review.tsv`: `finding`, `item`, `text`, `verdict`, `reason`
 - `judgements/form-words.tsv`: `word`, `pointer`, `decision`, `reason`
 - `judgements/no-entry-words.jsonl`: one object per word without an entry,
   with the fields of an entry

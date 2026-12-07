@@ -4,3 +4,6 @@ data/wiktionary/*.xml.bz2
 
 # reproducible build outputs (see docs/PLAN.md, "Where things are")
 build/
+
+# Python
+__pycache__/
