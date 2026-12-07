@@ -60,7 +60,7 @@ def entry_forms(d):
         if tags & DROP or tags & MARK:
             continue
         words = fo["form"].strip().strip("!").split()
-        while words and words[0] in LEAD:
+        while len(words) > 1 and words[0] in LEAD:
             words = words[1:]
         form = " ".join(words)
         if not form or form in ("-", "—", "–") or "…" in form \
