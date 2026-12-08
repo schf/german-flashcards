@@ -24,8 +24,11 @@ Simple German (`vocabulary`): the words of the word list, their lemmas,
 every form that the kaikki entries of a lemma list, in any part of speech
 (code/forms.py), the declined forms of the participles and of the
 comparison by rule, the contractions of S1, and the infinitive of a verb
-written with a capital (`das Essen`). A word at the start of a text is also
-accepted with a small first letter.
+written with a capital (`das Essen`). A word with a capital is also accepted
+when it is in the list with a small first letter: the start of a text, and
+an adjective used as a noun (`etwas Neues`). Of the forms of the lemma, those
+of up to three letters (`an` of `rufe an`, `zu`) do not count as the word
+itself.
 
 What counts as built on the same stem (S5.1): a program marks a word of the
 definition when the stem of the lemma (without the ending of the infinitive
@@ -128,9 +131,7 @@ def outside(text, vocab):
     bad = []
     for m in WORD.finditer(text):
         w = m.group()
-        start = m.start() == 0 or text[:m.start()].rstrip().endswith(
-            ("„", ".", "!", "?", ":"))
-        if w in vocab or (start and w[0].lower() + w[1:] in vocab):
+        if w in vocab or (w[0].isupper() and w[0].lower() + w[1:] in vocab):
             continue
         if w not in bad:
             bad.append(w)
@@ -354,8 +355,8 @@ def find_problems(cs=None, defs=None):
                                    "limit is 15")
         if re.search(r"\d", d):
             probs[c["key"]].append("the definition has a digit")
-        mine = set(own.get(c["title"], [])) | set(own.get(lemma, [])) \
-            | set(lemma.split())
+        mine = {w for w in set(own.get(c["title"], []))
+                | set(own.get(lemma, [])) if len(w) > 3} | set(lemma.split())
         used = [w for w in WORD.findall(d) if w in mine
                 or w.lower() in {m.lower() for m in mine if len(m) > 3}]
         if used:
