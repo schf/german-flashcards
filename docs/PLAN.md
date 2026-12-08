@@ -694,3 +694,13 @@ they appear on a card, or they are encoded in another way
   before the filter of S4.3 and the grouping of S4.4.
 - The vocabulary of simple German (`build/simple-german.txt`) has 28,693
   words.
+
+**Choice of senses** (`judgements/sense-choice.tsv`)
+
+- Of 11,707 senses: 5,407 chosen, 3,696 grouped under a chosen sense, 2,515
+  out of scope (S4.3), 89 discarded. A chosen sense is a sense note.
+- By part of speech: 2,482 nouns, 1,407 verbs, 788 adjectives, 506 adverbs,
+  118 names, 62 interjections, 44 numerals.
+- 3,127 lemmas have a note: 1,837 have one, 731 two, 343 three, 216 more;
+  the most are `kommen` 15, `gehen` 13, `machen` 12, `halten` 12.
+- 4,106 lexical units have a note: 3,112 one, 698 two, 285 three, 11 four.
