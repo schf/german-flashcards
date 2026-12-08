@@ -388,6 +388,11 @@ def find_problems(cs=None, defs=None):
             probs[c["key"]].append("words that are not in the list: "
                                    + ", ".join(bad))
         out[c["key"]] = (bad, st)
+    ep = BUILD / "definition-extra-problems.tsv"
+    if ep.exists():                 # findings of code/definition_checks.py
+        for r in tsv(ep):
+            if r["key"] in defs and defs[r["key"]][0] == r["definition"]:
+                probs[r["key"]].append(r["problem"])
     return probs, out
 
 
