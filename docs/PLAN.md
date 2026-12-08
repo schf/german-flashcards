@@ -289,6 +289,12 @@ each source sense, so that what a source states about the grammar is used.
 The second, at medium effort, judges every pattern without being told where
 it comes from, and writes its own where it calls one wrong. The third, at
 high effort, decides each pattern that was called wrong
+(`judgements/patterns.tsv`). A fourth pass then joins the patterns of a lemma
+that are one construction (S2.4, joined patterns): every lemma with more than
+one pattern goes to a worker, and `judgements/pattern-frames.tsv` holds, for
+every sense, its own pattern and the joined one. Result: the
+distinct patterns of the verbs went from 2,063 to 1,071, of the nouns from
+2,180 to 1,822, of the adjectives from 633 to 509.
 
 ## D4 lexical unit table
 
@@ -677,3 +683,14 @@ sense notes
 (S2.9) are themselves German words: either the learner knows them by the time
 they appear on a card, or they are encoded in another way
 - the tie between a sense card and its forms (O21), if v1 leaves it as it is
+
+**Lexical units** (`code/lexical_units.py`, on the joined patterns)
+
+- 4,464 lexical units for 11,707 senses: 2,026 nouns, 1,145 verbs, 643
+  adjectives, 360 adverbs, 188 names, 59 interjections, 43 numerals. 2,851
+  pairs of lemma and part of speech have one unit, 616 have more; the most
+  are `kommen` 13, `machen` 10, `gehen` 9.
+- At most three senses for each unit gives an upper bound of 8,506 notes,
+  before the filter of S4.3 and the grouping of S4.4.
+- The vocabulary of simple German (`build/simple-german.txt`) has 28,693
+  words.

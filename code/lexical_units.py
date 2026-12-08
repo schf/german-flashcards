@@ -4,7 +4,8 @@
 Usage: lexical_units.py  -> build/lexical-units.tsv, build/unit-senses.tsv
 
 Reads the senses (judgements/wordings.tsv), their patterns
-(judgements/patterns.tsv; the lemma alone for the parts of speech that have
+(the joined ones of judgements/pattern-frames.tsv, see code/patterns.py; the
+lemma alone for the parts of speech that have
 none), and their paradigms: build/sense-paradigms.tsv as
 code/sense_paradigms.py computes it, with the values that workers decided
 (judgements/sense-paradigms.tsv) in place of the computed ones, and what
@@ -67,10 +68,10 @@ def load():
     if missing:
         sys.exit(f"{len(missing)} values not decided, e.g. {missing[:5]}")
     pat = {}
-    for r in tsv(J / "patterns.tsv"):
-        if not r["pattern"]:
+    for r in tsv(J / "pattern-frames.tsv"):
+        if not r["frame"]:
             sys.exit(f"no pattern decided: {r['lemma']} {r['sense']}")
-        pat[(r["lemma"], r["pos"], r["sense"])] = r["pattern"]
+        pat[(r["lemma"], r["pos"], r["sense"])] = r["frame"]
     return par, pat
 
 

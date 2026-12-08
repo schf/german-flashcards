@@ -222,6 +222,23 @@ These are the pattern variants of that sense, and the pattern of the sense is
 the whole set of them. Two patterns are the same when their sets of variants
 are the same; the order of the variants does not count.
 
+**Joined patterns.** A pattern is first written for each sense alone, so one
+construction of a lemma can come out written in several ways: *(jdm) etw(A)
+bezahlen (für+A)* for one sense, *(etw(A)) bezahlen* for another. Such
+patterns are joined before the lexical units are formed (S2.6). Two patterns
+of a lemma are one construction when they differ only in whether a complement
+is optional, in whether an object in a plain case is there at all, in which
+alternatives of one slot are named (*jdn*, *etw(A)*, *dass…*), or in an
+optional complement with a preposition or an optional adverbial that one has
+and the other lacks. They are not one construction when only one of them has
+an inherent reflexive, an expletive *es*, an obligatory complement with a
+preposition, with *als* or with *wie*, or an obligatory adverbial, or when a
+slot differs in case or in preposition: *etw(A) verstehen*, *sich(A)
+verstehen auf+A* and *etw(A) verstehen von+D* stay apart. The joined pattern
+holds every complement of the patterns it joins; a complement is optional in
+it when it is optional or absent in one of them. So the joined pattern of a
+sense can show as optional an object that this sense requires.
+
 **Prepositions.** Prepositions are out of scope for v1 (S4.2). The rules
 below, and the notation for prepositions in S2.9, are written down for the
 later versions and may still change.
@@ -310,8 +327,9 @@ of one lemma and part of speech, each with the forms (S2.5) and the patterns
    has both. The pattern of the sense collects all the patterns that hold for
    it, as pattern variants: if a sense allows both *D+gegenüber* and
    *gegenüber+D*, its pattern has both.
-2. **Group.** Senses whose lemma, part of speech, pattern (the whole set of
-   variants) and paradigm are all the same form one lexical unit. A
+2. **Group.** Senses whose lemma, part of speech, joined pattern (S2.4; the
+   whole set of variants) and paradigm are all the same form one lexical
+   unit. A
    difference in any of the four makes separate lexical units.
 
 ### S2.7 rationale

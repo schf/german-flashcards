@@ -9,6 +9,9 @@ Usage: patterns.py prompts          -> build/work/patterns/{write,judge,decide}.
        patterns.py decide-messages  -> build/work/patterns/decide-msgs/
        patterns.py decide-validate  (for run_agents.py --check)
        patterns.py collect          -> judgements/patterns.tsv
+       patterns.py join-messages    -> build/work/patterns/join-msgs/
+       patterns.py join-validate    (for run_agents.py --check)
+       patterns.py join-collect     -> judgements/pattern-frames.tsv
 
 Patterns are written for the senses of judgements/wordings.tsv, for verbs,
 nouns and adjectives; the other parts of speech in scope have the lemma
@@ -16,8 +19,16 @@ alone. A sense is shown by its wordings, with the labels and one example of
 each source sense, so that what a source states about the grammar is used. A
 second worker judges every pattern without being told where it comes from.
 Where it calls a pattern wrong, a third worker at high effort decides. The
-three system prompts are put together from code/prompts/patterns-*.md; the
-rules and the notation (patterns-rules.md) are the same text in all three.
+system prompts are put together from code/prompts/patterns-*.md; the
+rules and the notation (patterns-rules.md) are the same text in all of them.
+
+The patterns are written one sense at a time, so one construction of a lemma
+comes out written in several ways (an object optional here and obligatory
+there). `join-messages` gives every lemma that has more than one pattern to
+a worker, which joins the patterns that are one construction
+(patterns-join-head.md); judgements/pattern-frames.tsv then holds, for every
+sense, its own pattern and the joined one. The lexical units are built on
+the joined pattern.
 """
 import csv
 import json
@@ -39,7 +50,8 @@ def prompts():
     WORK.mkdir(parents=True, exist_ok=True)
     rules = (P / "patterns-rules.md").read_text()
     for name, stem in (("write", "patterns"), ("judge", "patterns-judge"),
-                       ("decide", "patterns-decide")):
+                       ("decide", "patterns-decide"),
+                       ("join", "patterns-join")):
         (WORK / f"{name}.md").write_text(
             (P / f"{stem}-head.md").read_text() + rules
             + (P / f"{stem}-tail.md").read_text())
@@ -270,6 +282,59 @@ def collect():
     print(dict(c))
 
 
+def final_patterns():
+    return {(r["lemma"], r["pos"], r["sense"]): r["pattern"]
+            for r in csv.DictReader(open(ROOT / "judgements/patterns.tsv"),
+                                    delimiter="\t")}
+
+
+def norm(p):
+    return " | ".join(sorted(x.strip() for x in p.split(" | ")))
+
+
+def join_messages():
+    prompts()
+    fin = final_patterns()
+    if not all(fin.values()):
+        sys.exit("a pattern is not decided yet")
+    data = senses()
+    units = []
+    for (lemma, pos), ss in data.items():
+        if len({norm(fin[(lemma, pos, n)]) for n in ss}) < 2:
+            continue
+        key = f"{lemma} | {pos}"
+        short = {n: ws[:3] for n, ws in ss.items()}
+        extra = {(key, n): fin[(lemma, pos, n)] for n in ss}
+        units.append((pos, block(lemma, pos, short, extra), [key, list(ss)]))
+    units.sort(key=lambda u: WITH_PATTERN.index(u[0]))
+    write_batches(WORK / "join-msgs", units, lambda pos: (6000, 10))
+
+
+def join_validate():
+    got, err = read(open(os.environ["AGENT_REPLY"]).read(), need_of(), 3)
+    if err:
+        sys.exit(err)
+    for (key, n), f in got.items():
+        lemma = key.split(" | ")[0]
+        if any(lemma not in v for v in f[0].split(" | ")):
+            sys.exit(f"{key} {n}: a variant does not hold the lemma")
+
+
+def join_collect():
+    fin = final_patterns()
+    got = answers("join-out", "join-msgs", 3)
+    out = ["lemma\tpos\tsense\tpattern\tframe"]
+    before, after = defaultdict(set), defaultdict(set)
+    for (lemma, pos, n), p in fin.items():
+        f = got.get((f"{lemma} | {pos}", n), [p])[0]
+        out.append("\t".join([lemma, pos, n, p, f]))
+        before[pos].add((lemma, norm(p)))
+        after[pos].add((lemma, norm(f)))
+    (ROOT / "judgements/pattern-frames.tsv").write_text("\n".join(out) + "\n")
+    for pos in before:
+        print(pos, len(before[pos]), "patterns ->", len(after[pos]))
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "messages":
@@ -280,7 +345,9 @@ if __name__ == "__main__":
               "judge-validate": judge_validate,
               "decide-messages": decide_messages,
               "decide-validate": decide_validate,
-              "collect": collect}.get(cmd)
+              "collect": collect, "join-messages": join_messages,
+              "join-validate": join_validate,
+              "join-collect": join_collect}.get(cmd)
         if not fn:
             sys.exit(__doc__)
         fn()
