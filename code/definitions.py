@@ -115,6 +115,10 @@ def build_vocabulary():
                 ws = WORD.findall(d[k])
                 vocab.update(ws)
                 own[d["lemma"]].update(ws)
+        if d.get("pos") == "Adjektiv":
+            fs = forms.declined(d["lemma"].removesuffix("e"))
+            vocab.update(fs)
+            own[d["lemma"]].update(fs)
     (BUILD / "simple-german.txt").write_text("\n".join(sorted(vocab)) + "\n")
     (BUILD / "lemma-forms.json").write_text(json.dumps(
         {k: sorted(v) for k, v in own.items()}, ensure_ascii=False))
