@@ -8,7 +8,8 @@ Usage: definitions.py vocabulary       -> build/simple-german.txt
        definitions.py validate         (for run_agents.py --check)
        definitions.py problems         -> build/definition-problems.tsv
        definitions.py collect          -> judgements/definitions.tsv,
-                                          judgements/exceptions.tsv
+                                          judgements/exceptions.tsv,
+                                          judgements/synonym-groups.tsv
 
 Round 1 gives every chosen sense (judgements/sense-choice.tsv) to a worker,
 20 to a message, in the order of the deck (S3.2). A program then checks
@@ -37,6 +38,16 @@ the word, or the stem of the word is part of the lemma; the writer then
 replaces the word or says that the two are unrelated, and the check of the
 German (code/definition_checks.py) reads every definition for this rule
 again.
+
+Synonyms (S5.4): `collect` reads judgements/synonyms.tsv
+(code/definition_checks.py). Senses joined by a verdict `synonym`, directly
+or through another sense, form a group. The group shares the definition of
+its first member, in the order of the deck, that holds neither the lemma of
+any member nor a word that the program marks as built on one of their
+stems; the members take the synonym numbers 1, 2, ... in the order of the
+deck. A group for which no member's definition passes keeps its own
+definitions and has no numbers; judgements/synonym-groups.tsv lists every
+group.
 """
 import csv
 import json
@@ -429,10 +440,57 @@ def problems():
           "have a problem:", dict(kinds))
 
 
+def own_problem(c, d, own):
+    """Whether definition d holds the lemma of c or a word on its stem."""
+    lemma, pos = c["unit"]["lemma"], c["unit"]["pos"]
+    mine = {w for w in set(own.get(c["title"], []))
+            | set(own.get(lemma, [])) if len(w) > 3} | set(lemma.split())
+    low = {m.lower() for m in mine if len(m) > 3}
+    return any(w in mine or w.lower() in low for w in WORD.findall(d)) \
+        or bool(same_stem(lemma, pos, d))
+
+
+def synonym_groups(cs, defs, own):
+    """{key: (number, shared definition)} and the rows of the table."""
+    sp = J / "synonyms.tsv"
+    if not sp.exists():
+        return {}, []
+    by = {c["key"]: c for c in cs if c["key"] in defs}
+    parent = {k: k for k in by}
+
+    def find(k):
+        while parent[k] != k:
+            parent[k] = parent[parent[k]]
+            k = parent[k]
+        return k
+
+    for r in tsv(sp):
+        if r["verdict"] == "synonym" and r["a"] in by and r["b"] in by:
+            parent[find(r["a"])] = find(r["b"])
+    groups = defaultdict(list)
+    for k in by:                            # the order of the deck
+        groups[find(k)].append(k)
+    out, rows = {}, []
+    g = 0
+    for members in groups.values():
+        if len(members) < 2:
+            continue
+        g += 1
+        shared = next((defs[k][0] for k in members if not any(
+            own_problem(by[m], defs[k][0], own) for m in members)), "")
+        for n, k in enumerate(members, 1):
+            if shared:
+                out[k] = (str(n), shared)
+            rows.append("\t".join([str(g), k, str(n) if shared else "",
+                                   defs[k][0], shared]))
+    return out, rows
+
+
 def collect():
     cs = chosen()
     defs = latest()
     probs, det = find_problems(cs, defs)
+    syn, syn_rows = synonym_groups(cs, defs, vocabulary()[1])
     out = ["unit\tlemma\tpattern\tsense\tunit_rank\trank\tdefinition"
            "\tsynonym_number\thelper\tusage\tround\topen_problems"]
     exc = ["lemma\tsense\tword\tdefinition"]
@@ -440,10 +498,11 @@ def collect():
         if c["key"] not in defs:
             continue
         d, h, us, rnd = defs[c["key"]]
+        number, d = syn.get(c["key"], ("", d))
         u = c["unit"]
         out.append("\t".join([
             u["unit"], u["lemma"], u["pattern"], c["sense"],
-            str(c["unit_rank"]), str(c["rank"]), d, "", h,
+            str(c["unit_rank"]), str(c["rank"]), d, number, h,
             "" if us == "-" else us, rnd,
             " ;; ".join(p for p in probs.get(c["key"], [])
                         if not p.startswith("words that are not"))]))
@@ -451,7 +510,12 @@ def collect():
             exc.append("\t".join([u["lemma"], c["sense"], w, d]))
     (J / "definitions.tsv").write_text("\n".join(out) + "\n")
     (J / "exceptions.tsv").write_text("\n".join(exc) + "\n")
-    print(len(out) - 1, "definitions,", len(exc) - 1, "exceptions")
+    (J / "synonym-groups.tsv").write_text("\n".join(
+        ["group\tkey\tsynonym_number\tdefinition\tshared_definition"]
+        + syn_rows) + "\n")
+    print(len(out) - 1, "definitions,", len(exc) - 1, "exceptions,",
+          len({r.split("\t")[0] for r in syn_rows}), "groups of synonyms,",
+          len(syn), "senses with a shared definition")
 
 
 if __name__ == "__main__":
