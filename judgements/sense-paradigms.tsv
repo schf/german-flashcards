@@ -1,0 +1,1801 @@
+lemma	pos	sense	property	first	reason	check	check_reason	final	final_reason
+Mensch	Substantiv	1	gender	m	der Mensch as species	agree		m	
+Mensch	Substantiv	1	plural	Menschen	standard plural	agree		Menschen	
+Mensch	Substantiv	1	class	weak	des Menschen	agree		weak	
+Mensch	Substantiv	2	gender	m	der Mensch, individual	agree		m	
+Mensch	Substantiv	2	plural	Menschen	standard plural	agree		Menschen	
+Mensch	Substantiv	2	class	weak	des Menschen	agree		weak	
+Mensch	Substantiv	3	gender	n	das Mensch, regional derogatory	agree		n	
+Mensch	Substantiv	3	plural	Menscher	plural of neuter form	agree		Menscher	
+Mensch	Substantiv	3	class	strong	des Mensch(e)s	agree		strong	
+Hammer	Substantiv	2	plural	Hämmer	regular plural for machine	agree		Hämmer	
+Hammer	Substantiv	3	plural	Hämmer	von Hämmern angeschlagen	agree		Hämmer	
+Hammer	Substantiv	4	plural	Hämmer	regular plural, anatomical	agree		Hämmer	
+Hammer	Substantiv	5	plural	Hämmer	regular plural, sports device	agree		Hämmer	
+Hammer	Substantiv	6	plural	-	abstract force, uncountable	agree		-	
+Hammer	Substantiv	8	plural	Hammer	-er demonym, unchanged plural	agree		Hammer	
+Hand	Substantiv	1	gender	f	die Hand	agree		f	
+Hand	Substantiv	2	gender	f	die Hand, handwriting	agree		f	
+Hand	Substantiv	4	gender	f	skat term, feminine	agree		f	
+Hand	Substantiv	5	gender	f	auf der rechten Hand	agree		f	
+Wort	Substantiv	2	plural	Wörter	countable formal units	agree		Wörter	
+Wort	Substantiv	3	plural	Wörter	countable units; Worte rare	agree		Wörter	
+Wort	Substantiv	5	plural	Worte	wording, text as utterance	agree		Worte	
+Wort	Substantiv	6	plural	-	promise, no plural	agree		-	
+Wort	Substantiv	7	plural	-	divine Word, singular only	agree		-	
+Wort	Substantiv	8	plural	-	the floor, uncountable	agree		-	
+Wort	Substantiv	9	plural	-	epithet of Christ, singular only	agree		-	
+Wort	Substantiv	10	plural	-	Scripture collectively, singular only	agree		-	
+See	Substantiv	2	plural	-	sea as a collective, singular only	agree		-	
+Boot	Substantiv	1	gender	n	das Boot	agree		n	
+Boot	Substantiv	2	gender	n	naval unit, still das Boot	agree		n	
+Boot	Substantiv	3	gender	m	loanword der Boot, mostly plural	agree		m	
+Boot	Substantiv	3	plural	Boots	English plural; Boote/Böte belong to the vessel	agree		Boots	
+Licht	Substantiv	1	plural	-	radiation as a mass noun, no plural	agree		-	
+Licht	Substantiv	2	plural	-	daylight, uncountable	agree		-	
+Licht	Substantiv	3	plural	-	general lighting, uncountable	agree		-	
+Licht	Substantiv	7	plural	-	electric power, uncountable	agree		-	
+Licht	Substantiv	9	plural	-	physical radiation, mass noun	agree		-	
+Luft	Substantiv	1	gender	f	die Luft	agree		f	
+Luft	Substantiv	2	gender	f	die Luft, poetic plural die Lüfte	agree		f	
+Luft	Substantiv	3	gender	f	die Luft, poetic plural die Lüfte	agree		f	
+Luft	Substantiv	4	gender	f	die Luft	agree		f	
+Luft	Substantiv	5	gender	f	die Berliner Luft	agree		f	
+Luft	Substantiv	6	gender	f	die Luft	agree		f	
+Luft	Substantiv	7	gender	f	die Luft	agree		f	
+Luft	Substantiv	8	gender	f	masculine is Swiss/dialectal only; standard German is die Luft	agree		f	
+Raum	Substantiv	1	plural	-	physical space as an extent; no plural	agree		-	
+Raum	Substantiv	2	plural	Räume	countable rooms	agree		Räume	
+Raum	Substantiv	3	plural	-	space available for use; uncountable	agree		-	
+Raum	Substantiv	4	plural	Räume	regions; countable (Ballungsräume)	agree		Räume	
+Raum	Substantiv	5	plural	-	outer space is unique; no plural	agree		-	
+Raum	Substantiv	6	plural	-	figurative scope; uncountable	agree		-	
+Raum	Substantiv	7	plural	Räume	mathematical spaces are countable	agree		Räume	
+Raum	Substantiv	8	plural	-	capacity or volume; uncountable	agree		-	
+Raum	Substantiv	9	plural	Räume	places and areas are countable	agree		Räume	
+Raum	Substantiv	10	plural	Räume	cargo holds are countable (Laderäume)	agree		Räume	
+Raum	Substantiv	11	plural	-	archaic form of Rahm; mass noun	agree		-	
+Wasser	Substantiv	1	plural	-	substance; mass noun	agree		-	
+Wasser	Substantiv	5	plural	-	clarity of a diamond; no plural	agree		-	
+Wasser	Substantiv	6	plural	-	oedema; no plural	agree		-	
+Wasser	Substantiv	8	plural	-	urine; mass noun	agree		-	
+Frieden	Substantiv	1	plural	-	state of peace; no plural	agree		-	
+Frieden	Substantiv	2	plural	Frieden	peace treaties are countable	agree		Frieden	
+Frieden	Substantiv	3	plural	-	harmony; no plural	agree		-	
+Frieden	Substantiv	4	plural	-	tranquillity; no plural	agree		-	
+Frieden	Substantiv	5	plural	-	religious blessing; no plural	agree		-	
+Frieden	Substantiv	6	plural	-	general peace; no plural	agree		-	
+rot	Adjektiv	4	comparative	-	classifying sense (ethnic attribution), not gradable	agree		-	
+rot	Adjektiv	5	comparative	-	relational party affiliation, not gradable	agree		-	
+Bildung	Substantiv	1	plural	Bildungen	countable formations (Wolkenbildungen)	agree		Bildungen	
+Bildung	Substantiv	2	plural	Bildungen	countable acts (Regierungsbildungen)	agree		Bildungen	
+Bildung	Substantiv	3	plural	Bildungen	countable forms or shapes	agree		Bildungen	
+Bildung	Substantiv	4	plural	Bildungen	word formations, countable	agree		Bildungen	
+Bildung	Substantiv	5	plural	-	process sense, no plural	agree		-	
+Bildung	Substantiv	6	plural	-	mass noun for knowledge and culture	agree		-	
+Bildung	Substantiv	7	plural	-	abstract sense, no plural	agree		-	
+Eltern	Substantiv	1	gender	pl	plural-only noun	agree		pl	
+Eltern	Substantiv	1	class	strong	den Eltern, no n-declension	agree		strong	
+Land	Substantiv	1	plural	-	mass sense, dry land	agree		-	
+Land	Substantiv	5	plural	-	countryside, no plural	agree		-	
+Land	Substantiv	6	plural	-	landed property as a mass noun	agree		-	
+Land	Substantiv	7	plural	-	soil as a mass noun	agree		-	
+Rand	Substantiv	1	plural	Ränder	regular plural	agree		Ränder	
+Rand	Substantiv	2	plural	Ränder	same plural as the concrete sense	agree		Ränder	
+Rand	Substantiv	3	plural	Ränder	page margins are countable	agree		Ränder	
+Rand	Substantiv	4	plural	Ränder	attested in the example (Ränder um die Augen)	agree		Ränder	
+Rand	Substantiv	5	plural	Ränder	colloquial "mouth", plural Ränder	agree		Ränder	
+Rand	Substantiv	7	plural	Ränder	ledges and margins are countable	agree		Ränder	
+Rand	Substantiv	8	plural	Ränder	deposit rings are countable	agree		Ränder	
+Ort	Substantiv	1	gender	m	der Ort, standard	agree		m	
+Ort	Substantiv	2	gender	m	der Ort as a settlement	agree		m	
+Ort	Substantiv	3	gender	m	metonymic use of masculine Ort	agree		m	
+Ort	Substantiv	4	gender	m	masculine usual; neuter only historical variant	agree		m	
+Ort	Substantiv	5	gender	m	der Ort, short for der Ortgang	agree		m	
+Ort	Substantiv	8	gender	m	der Ort in astronomy	agree		m	
+Ort	Substantiv	9	gender	m	der geometrische Ort	agree		m	
+Ort	Substantiv	10	gender	n	neuter Ort (end, limit), plural Örter	agree		n	
+Ort	Substantiv	10	plural	Örter	neuter Ort takes Örter	agree		Örter	
+Ort	Substantiv	11	gender	n	das Ort in mining (vor Ort)	agree		n	
+Ort	Substantiv	11	plural	Örter	mining term, plural Örter	agree		Örter	
+Tee	Substantiv	1	gender	m	der Tee, the drink or the leaves	agree		m	
+Tee	Substantiv	2	gender	m	der Tee, also for herbal infusions	agree		m	
+Tee	Substantiv	3	gender	m	der Tee as a social gathering	agree		m	
+Tee	Substantiv	4	gender	n	das Tee, golf loanword	agree		n	
+Tee	Substantiv	5	gender	n	das Tee as the teeing ground	agree		n	
+Tee	Substantiv	6	gender	m	der Tee as a drink	agree		m	
+Tee	Substantiv	7	gender	n	das Tee in golf	agree		n	
+Kaffee	Substantiv	1	gender	m	der Kaffee as a drink	agree		m	
+Kaffee	Substantiv	2	gender	m	der Kaffee as the plant	agree		m	
+Kaffee	Substantiv	3	gender	m	der Kaffee as the genus name	agree		m	
+Kaffee	Substantiv	4	gender	m	der Kaffee as the beans	agree		m	
+Kaffee	Substantiv	5	gender	m	der Kaffee as roasted or ground coffee	agree		m	
+Kaffee	Substantiv	6	gender	m	der Kaffee as the afternoon meal	agree		m	
+Kaffee	Substantiv	7	gender	m	der Kaffee as breakfast, regional	agree		m	
+Kaffee	Substantiv	8	gender	n	das Kaffee as a café, neuter	agree		n	
+Schach	Substantiv	1	gender	n	das Schach, the game	agree		n	
+Schach	Substantiv	1	plural	-	the game has no plural	agree		-	
+Schach	Substantiv	2	gender	n	das Schach, check position	agree		n	
+Schach	Substantiv	2	plural	Schachs	plural is rare but standard	agree		Schachs	
+Schach	Substantiv	3	gender	n	the call "Schach!" is neuter	agree		n	
+Schach	Substantiv	3	plural	-	an exclamation has no plural	agree		-	
+Schach	Substantiv	4	gender	m	like der Schah	agree		m	
+Schach	Substantiv	5	gender	m	like der König	agree		m	
+Tag	Substantiv	1	gender	m	der Tag	agree		m	
+Tag	Substantiv	1	plural	Tage	regular plural	agree		Tage	
+Tag	Substantiv	2	gender	m	der Tag	agree		m	
+Tag	Substantiv	2	plural	Tage	die Woche hat sieben Tage	agree		Tage	
+Tag	Substantiv	3	gender	m	der Tag, also used in the singular	pl	In this sense the word is used only in the plural ("die Tage meiner Jugend", "seine Tage sind gezählt"), like sense 4 "ihre Tage", so the gender value is pl, not m.	pl	The sense is worded as a use in the plural (die Tage meiner Jugend).
+Tag	Substantiv	3	plural	Tage	in seinen jungen Tagen	agree		Tage	
+Tag	Substantiv	4	gender	pl	only plural: ihre Tage	agree		pl	
+Tag	Substantiv	4	plural	Tage	plural-only sense	agree		Tage	
+Tag	Substantiv	5	gender	m	unter/über Tage, masculine	agree		m	
+Tag	Substantiv	5	plural	-	fixed mining phrases, no plural	agree		-	
+Tag	Substantiv	6	gender	m	der Bundestag, der Parteitag	agree		m	
+Tag	Substantiv	6	plural	Tage	Landtage, Parteitage	agree		Tage	
+Tag	Substantiv	7	gender	n | m	das/der Tag in computing	agree		n | m	
+Tag	Substantiv	7	plural	Tags	English loanword	agree		Tags	
+Tag	Substantiv	8	gender	m | n	der/das RFID-Tag	agree		m | n	
+Tag	Substantiv	8	plural	Tags	English loanword	agree		Tags	
+Tag	Substantiv	9	gender	m | n	der/das Tag in graffiti	agree		m | n	
+Tag	Substantiv	9	plural	Tags	English loanword	agree		Tags	
+Tag	Substantiv	10	gender	m	der Tag in music	agree		m	
+Tag	Substantiv	10	plural	Tags	English loanword	agree		Tags	
+Tag	Substantiv	11	gender	m	der Tag	agree		m	
+Tag	Substantiv	11	plural	Tage	regular plural	agree		Tage	
+Tag	Substantiv	12	gender	m	der Tag	agree		m	
+Tag	Substantiv	12	plural	Tage	countable astronomical day	agree		Tage	
+Tag	Substantiv	13	gender	m	der Tag, as daylight	agree		m	
+Tag	Substantiv	13	plural	-	uncountable sense	agree		-	
+Tag	Substantiv	14	gender	m	an den Tag kommen	agree		m	
+Tag	Substantiv	14	plural	-	figurative, uncountable	agree		-	
+Tag	Substantiv	15	gender	m	der Tag	agree		m	
+Tag	Substantiv	15	plural	Tage	working days are countable	agree		Tage	
+Tag	Substantiv	16	gender	m	sein Tag	agree		m	
+Tag	Substantiv	16	plural	-	figurative, no plural	agree		-	
+Tag	Substantiv	17	gender	m	the lemma der Tag	agree		m	
+Tag	Substantiv	17	plural	Tage	refers to the plural senses	agree		Tage	
+Tag	Substantiv	18	gender	n | m	das/der Tag online	agree		n | m	
+Tag	Substantiv	18	plural	Tags	English loanword	agree		Tags	
+Wetter	Substantiv	1	gender	n	das Wetter	agree		n	
+Wetter	Substantiv	2	gender	pl	mining term, plural-only: die Wetter	agree		pl	
+Wetter	Substantiv	3	gender	n	ein Wetter, a storm	agree		n	
+Wetter	Substantiv	4	gender	m	der Wetter, someone who bets	agree		m	
+Keks	Substantiv	1	plural	-	mass noun for the baked goods, no plural	agree		-	
+Keks	Substantiv	4	plural	Kekse	countable colloquial "head", regular plural	agree		Kekse	
+Keks	Substantiv	5	plural	Kekse	countable person ("komische Kekse")	agree		Kekse	
+Keks	Substantiv	6	plural	-	uncountable "nonsense", no plural	agree		-	
+Keks	Substantiv	7	plural	Kekse	countable data record, regular plural	agree		Kekse	
+Keks	Substantiv	8	plural	Kekse	countable person, regular plural	agree		Kekse	
+Keks	Substantiv	9	plural	Kekse	countable object, regular plural	agree		Kekse	
+sehen	Verb	3	participle	gesehen	regular participle, intransitive "have sight"	agree		gesehen	
+sehen	Verb	4	participle	gesehen	regular participle, transitive perception	agree		gesehen	
+sehen	Verb	5	participle	sehen | gesehen	with bare infinitive the substitute infinitive is usual ("hat ihn arbeiten sehen"); gesehen also standard	agree		sehen | gesehen	
+sehen	Verb	6	participle	gesehen	regular participle, "meet someone"	agree		gesehen	
+sehen	Verb	7	participle	gesehen	regular participle, "look at"	agree		gesehen	
+sehen	Verb	8	participle	gesehen	regular participle ("nach dem Baby gesehen")	agree		gesehen	
+sehen	Verb	9	participle	gesehen	regular participle, "wait and see"	agree		gesehen	
+Test	Substantiv	2	plural	Teste	obsolete "crucible" sense; Teste is its plural	agree		Teste	
+Schimmel	Substantiv	1	plural	Schimmel	white horse; plural same as singular	agree		Schimmel	
+Schimmel	Substantiv	2	plural	-	mold is a mass noun; normally used without a plural	agree		-	
+Schimmel	Substantiv	3	plural	-	mildew is a mass noun; no plural	agree		-	
+Mann	Substantiv	4	plural	-	interjection use; has no plural	agree		-	
+Mann	Substantiv	6	plural	-	idiomatic singular use (an den Mann bringen); no plural	agree		-	
+Mund	Substantiv	1	gender	m	der Mund (body part)	agree		m	
+Mund	Substantiv	2	gender	m	figurative use of der Mund	agree		m	
+Mund	Substantiv	3	gender	m	figurative use of der Mund	agree		m	
+Mund	Substantiv	4	gender	f	historical "die Munt/Mund" (protection)	agree		f	
+Mund	Substantiv	4	plural	-	historical legal term; no plural	agree		-	
+Mund	Substantiv	5	gender	f	obsolete feminine "Mund" (hand)	agree		f	
+Mund	Substantiv	5	plural	-	obsolete word; no plural attested	agree		-	
+Messer	Substantiv	1	gender	n	das Messer (knife)	agree		n	
+Messer	Substantiv	2	gender	n	das Messer as a weapon	agree		n	
+Messer	Substantiv	3	gender	n	das Messer as a machine blade	agree		n	
+Messer	Substantiv	4	gender	m	agent noun of messen: der Messer	agree		m	
+Messer	Substantiv	5	gender	m	measuring device: der Messer (cf. Gasmesser)	agree		m	
+Regen	Eigenname	1	gender	m	river name: der Regen	agree		m	
+Regen	Eigenname	2	gender	n	town names are neuter	agree		n	
+Regen	Eigenname	3	gender	n	district named after its town, used without article like the town	agree		n	
+Regen	Eigenname	4	gender	n	town and district, neuter like place names	agree		n	
+Haar	Eigenname	1	gender	f	ridge: die Haar	agree		f	
+Haar	Eigenname	2	gender	n	municipality names are neuter	agree		n	
+groß	Adjektiv	1	superlative	größten	standard superlative; größesten is obsolete	agree		größten	
+groß	Adjektiv	2	superlative	größten	gradable; größesten is obsolete	agree		größten	
+groß	Adjektiv	3	superlative	größten	gradable (meine größte Schwester = eldest)	agree		größten	
+groß	Adjektiv	4	superlative	größten	gradable (der größte Dichter)	agree		größten	
+groß	Adjektiv	5	superlative	-	with a measurement (3 mm groß), not compared	agree		-	
+groß	Adjektiv	6	superlative	größten	gradable (der Größte in der Klasse)	agree		größten	
+groß	Adjektiv	7	superlative	-	fixed childish use (groß müssen), not compared	agree		-	
+Milch	Substantiv	1	plural	-	the substance itself has no plural in ordinary use	agree		-	
+Milch	Substantiv	2	plural	Milche | Milchen	plural only for kinds of milk drinks	agree		Milche | Milchen	
+Milch	Substantiv	4	plural	-	plant sap is a mass noun with no plural	agree		-	
+Milch	Substantiv	6	plural	-	fish milt is a mass noun with no plural	agree		-	
+Eis	Substantiv	1	plural	-	frozen water is uncountable	agree		-	
+Eis	Substantiv	3	plural	Eis	note names do not change in the plural	agree		Eis	
+Bier	Substantiv	1	plural	Biere	plural for kinds of beer	agree		Biere	
+Bier	Substantiv	2	plural	Biere | Bier	"zwei Bier" is usual after numerals when ordering	agree		Biere | Bier	
+Bier	Substantiv	4	plural	-	only in the idiom "mein Bier"	agree		-	
+Ananas	Substantiv	4	plural	-	genus name, used only in the singular	agree		-	
+Staat	Substantiv	3	plural	Staaten	standard plural	agree		Staaten	
+Staat	Substantiv	7	plural	-	no plural for festive attire	agree		-	
+Staat	Substantiv	8	plural	-	no plural for an entourage	agree		-	
+Staat	Substantiv	9	plural	-	only in fixed phrases, no plural	agree		-	
+Staat	Substantiv	10	plural	-	abstract noun, no plural	agree		-	
+Buchstabe	Substantiv	1	class	weak	des Buchstabens, die Buchstaben: n-declension like Name	agree		weak	
+Buchstabe	Substantiv	2	class	weak	same noun in a legal use, still des Buchstabens	agree		weak	
+Glas	Substantiv	1	plural	-	the material itself is uncountable	agree		-	
+Glas	Substantiv	2	plural	Gläser	objects such as lenses and panes: die Gläser der Brille	agree		Gläser	
+Glas	Substantiv	6	plural	Gläser	short for Fernglas and Opernglas, plural Gläser	agree		Gläser	
+Glas	Substantiv	7	plural	Glasen	nautical half-hour unit, plural Glasen (acht Glasen)	agree		Glasen	
+hören	Verb	7	participle	hören | gehört	substitute infinitive after a bare infinitive, gehört also standard	agree		hören | gehört	
+hören	Verb	8	participle	gehört	regular transitive use, no infinitive	agree		gehört	
+hören	Verb	9	participle	gehört	regular transitive use	agree		gehört	
+hören	Verb	10	participle	gehört	intransitive, no infinitive	agree		gehört	
+können	Verb	1	participle	können	modal with infinitive, substitute infinitive	agree		können	
+können	Verb	2	participle	können	modal with infinitive, substitute infinitive	agree		können	
+können	Verb	3	participle	können	modal with infinitive, substitute infinitive	agree		können	
+können	Verb	5	participle	können	modal with infinitive, substitute infinitive	agree		können	
+können	Verb	6	participle	können	modal with infinitive, substitute infinitive	agree		können	
+können	Verb	7	participle	können	modal with infinitive, substitute infinitive	agree		können	
+können	Verb	9	participle	gekonnt	used without infinitive (es gekonnt hätte)	agree		gekonnt	
+können	Verb	10	participle	gekonnt	used without infinitive (nicht mehr können)	agree		gekonnt	
+SMS	Substantiv	1	class	strong	die SMS, der SMS: genitive unchanged	agree		strong	
+SMS	Substantiv	2	gender	m	der Short Message Service	agree		m	
+SMS	Substantiv	2	plural	-	name of a single service, no plural	agree		-	
+SMS	Substantiv	2	class	strong	des SMS, genitive unchanged	agree		strong	
+SMS	Substantiv	3	gender	f	ship names are feminine: die SMS Emden	agree		f	
+SMS	Substantiv	3	plural	SMS	abbreviation stays unchanged in the plural	agree		SMS	
+SMS	Substantiv	3	class	strong	genitive unchanged	agree		strong	
+SMS	Substantiv	4	gender	n	das (Master) System	agree		n	
+SMS	Substantiv	4	plural	-	product name, not used in the plural	agree		-	
+SMS	Substantiv	4	class	strong	des SMS, genitive unchanged	agree		strong	
+laufen	Verb	13	auxiliary	sein	intransitive, das Projekt ist gelaufen	agree		sein	
+laufen	Verb	14	auxiliary	sein	intransitive, das Programm ist gelaufen	agree		sein	
+laufen	Verb	15	auxiliary	sein	intransitive, alles ist gut gelaufen	agree		sein	
+laufen	Verb	16	auxiliary	sein	intransitive motion verb, die Zeit ist gelaufen	agree		sein	
+schwarz	Adjektiv	1	superlative	schwärzesten	colour is gradable; umlauted form is standard	agree		schwärzesten	
+schwarz	Adjektiv	2	superlative	schwärzesten	degree of darkness is gradable	agree		schwärzesten	
+schwarz	Adjektiv	3	superlative	schwärzesten	"die schwärzeste Nacht", gradable	agree		schwärzesten	
+schwarz	Adjektiv	4	superlative	-	ethnic classification, not compared	agree		-	
+schwarz	Adjektiv	5	superlative	-	classifying use, not compared	agree		-	
+schwarz	Adjektiv	6	superlative	-	classifying use, not compared	agree		-	
+schwarz	Adjektiv	7	superlative	-	coffee is either black or not	agree		-	
+schwarz	Adjektiv	8	superlative	schwärzesten	"die schwärzeste Gegend", degree of conservatism	agree		schwärzesten	
+schwarz	Adjektiv	9	superlative	-	political label, not compared	agree		-	
+schwarz	Adjektiv	10	superlative	schwärzesten	"die schwärzesten Stunden", gradable	agree		schwärzesten	
+schwarz	Adjektiv	11	superlative	schwärzesten	"die schwärzeste Seele", gradable	agree		schwärzesten	
+schwarz	Adjektiv	12	superlative	-	legal status, not gradable	agree		-	
+schwarz	Adjektiv	13	superlative	schwärzesten	degree of dirt is gradable	agree		schwärzesten	
+schwarz	Adjektiv	14	superlative	-	card-game status, absolute	agree		-	
+schwarz	Adjektiv	15	superlative	-	suit colour, classifying	agree		-	
+schwarz	Adjektiv	16	superlative	-	relational, not compared	agree		-	
+schwarz	Adjektiv	17	superlative	-	roulette colour, classifying	agree		-	
+schwarz	Adjektiv	18	superlative	-	relational, not compared	agree		-	
+schwarz	Adjektiv	19	superlative	-	relational, not compared	agree		-	
+schwarz	Adjektiv	20	superlative	-	coffee is either black or not	agree		-	
+Ausdruck	Substantiv	1	plural	Ausdrücke	word or phrase, countable	agree		Ausdrücke	
+Ausdruck	Substantiv	2	plural	Ausdrücke	logical formula, countable	agree		Ausdrücke	
+Ausdruck	Substantiv	3	plural	Ausdrücke	syntactic construct, countable	agree		Ausdrücke	
+Ausdruck	Substantiv	4	plural	Ausdrücke	facial expressions, countable	agree		Ausdrücke	
+Ausdruck	Substantiv	5	plural	-	artistic style, used as a mass noun	agree		-	
+Ausdruck	Substantiv	6	plural	Ausdrücke	reguläre Ausdrücke	agree		Ausdrücke	
+Ausdruck	Substantiv	7	plural	-	language function, no plural	agree		-	
+Ausdruck	Substantiv	8	plural	-	expression plane, no plural	agree		-	
+Ausdruck	Substantiv	9	plural	-	manifestation, no plural	agree		-	
+Ausdruck	Substantiv	10	plural	Ausdrucke	printouts take the unumlauted plural	agree		Ausdrucke	
+Ausdruck	Substantiv	11	plural	-	diction, uncountable	agree		-	
+Ausdruck	Substantiv	12	plural	-	manner, uncountable	agree		-	
+Hut	Substantiv	1	gender	m	der Hut	agree		m	
+Hut	Substantiv	1	plural	Hüte	standard plural	agree		Hüte	
+Hut	Substantiv	2	gender	m	der Hut of a mushroom	agree		m	
+Hut	Substantiv	2	plural	Hüte	same as the head covering	agree		Hüte	
+Hut	Substantiv	3	gender	f	die Hut (auf der Hut sein)	agree		f	
+Hut	Substantiv	3	plural	-	set phrases only, no plural	agree		-	
+Nebel	Eigenname	1	gender	n	place names are neuter	agree		n	
+Nebel	Eigenname	2	gender	f	river, die Nebel	agree		f	
+EU	Substantiv	1	class	strong	feminine abbreviation, genitive unchanged (der EU)	agree		strong	
+EU	Substantiv	2	class	strong	feminine abbreviation, genitive unchanged	agree		strong	
+Bus	Substantiv	1	plural	Busse	standard plural; "Buses" is not standard	agree		Busse	
+Bus	Substantiv	2	plural	Busse	same noun as the vehicle, standard plural	agree		Busse	
+Bus	Substantiv	3	gender	m	der Bus (EDV), standard	agree		m	
+Bus	Substantiv	3	plural	Busse	standard plural for the data bus	agree		Busse	
+Bus	Substantiv	4	gender	m	person noun, masculine; sense is dated Austrian slang	agree		m	
+Bus	Substantiv	4	plural	Busse	no plural attested; uncertain, follows the usual Bus plural	agree		Busse	
+Steuer	Substantiv	1	plural	Steuer	das Steuer, plural unchanged	agree		Steuer	
+Steuer	Substantiv	2	plural	Steuern	die Steuer (tax), plural Steuern	agree		Steuern	
+Steuer	Substantiv	3	plural	-	short for the tax authority, used only in the singular	agree		-	
+Steuer	Substantiv	4	plural	Steuer	das Steuer (helm), plural unchanged	agree		Steuer	
+Steuer	Substantiv	5	plural	Steuer	das Steuer (steering wheel), plural unchanged	agree		Steuer	
+Sorge	Eigenname	1	gender	n	place names are neuter	agree		n	
+Sorge	Eigenname	2	gender	n	place names are neuter	agree		n	
+Sorge	Eigenname	3	gender	n	settlement name, neuter like places	agree		n	
+Sorge	Eigenname	4	gender	n	locality name, neuter like places	agree		n	
+Sorge	Eigenname	5	gender	f	river name, "der Sorge" (gen./dat. fem.)	agree		f	
+Ton	Substantiv	1	plural	Tone	clay; the plural names kinds of clay	agree		Tone	
+Ton	Substantiv	2	plural	Töne	sound; standard plural	agree		Töne	
+Ton	Substantiv	3	plural	Töne	shades of a colour	agree		Töne	
+Ton	Substantiv	4	plural	-	manner of speaking; the German Wiktionary marks it as having no plural	Töne	In the sense of manner of speaking, the plural is in ordinary standard use: "versöhnliche Töne anschlagen", "die Töne werden schärfer", "scharfe Töne aus Berlin". Duden gives Töne for this sense as well.	Töne	The plural is in ordinary use in this sense (schärfere Töne anschlagen).
+Ton	Substantiv	5	plural	Töne	lexical tones, as in the example	agree		Töne	
+Ton	Substantiv	6	plural	Töne	prosodic pitch; standard plural	agree		Töne	
+Ton	Substantiv	7	plural	Töne	musical notes; standard plural	agree		Töne	
+wollen	Verb	5	participle	gewollt	full verb with dass-clause, no infinitive	agree		gewollt	
+wollen	Verb	6	participle	wollen | gewollt	modal: Ersatzinfinitiv with infinitive, gewollt when infinitive omitted	agree		wollen | gewollt	
+wollen	Verb	7	participle	wollen	always with infinitive: Ersatzinfinitiv	agree		wollen	
+unterhalten	Verb	1	present	unterhält	inseparable prefix	agree		unterhält	
+unterhalten	Verb	1	preterite	unterhielt	strong, inseparable	agree		unterhielt	
+unterhalten	Verb	1	participle	unterhalten	inseparable, no ge-	agree		unterhalten	
+unterhalten	Verb	1	separable	no	stress on -hal-, inseparable	agree		no	
+unterhalten	Verb	2	present	unterhält	inseparable prefix	agree		unterhält	
+unterhalten	Verb	2	preterite	unterhielt	strong, inseparable	agree		unterhielt	
+unterhalten	Verb	2	participle	unterhalten	inseparable, no ge-	agree		unterhalten	
+unterhalten	Verb	2	separable	no	sich unterhalten is inseparable	agree		no	
+unterhalten	Verb	3	present	unterhält	inseparable prefix	agree		unterhält	
+unterhalten	Verb	3	preterite	unterhielt	strong, inseparable	agree		unterhielt	
+unterhalten	Verb	3	participle	unterhalten	inseparable, no ge-	agree		unterhalten	
+unterhalten	Verb	3	separable	no	inseparable reflexive use	agree		no	
+unterhalten	Verb	4	present	unterhält	inseparable prefix	agree		unterhält	
+unterhalten	Verb	4	preterite	unterhielt	as in example	agree		unterhielt	
+unterhalten	Verb	4	participle	unterhalten	inseparable, no ge-	agree		unterhalten	
+unterhalten	Verb	4	separable	no	inseparable	agree		no	
+unterhalten	Verb	5	present	unterhält	inseparable prefix	agree		unterhält	
+unterhalten	Verb	5	preterite	unterhielt	as in example	agree		unterhielt	
+unterhalten	Verb	5	participle	unterhalten	inseparable, no ge-	agree		unterhalten	
+unterhalten	Verb	5	separable	no	inseparable	agree		no	
+unterhalten	Verb	6	present	hält unter	separable, stress on unter-	agree		hält unter	
+unterhalten	Verb	6	preterite	hielt unter	separable, strong	agree		hielt unter	
+unterhalten	Verb	6	participle	untergehalten	separable, ge- after prefix	agree		untergehalten	
+unterhalten	Verb	6	separable	yes	"Halte bitte einen Teller unter"	agree		yes	
+Star	Substantiv	2	plural	Stare	the family name is itself the plural of Star	agree		Stare	
+Star	Substantiv	3	plural	-	the eye disease (grauer/grüner Star) has no plural	agree		-	
+Star	Substantiv	4	plural	-	cataract as a disease has no plural	agree		-	
+Star	Substantiv	5	plural	Stars	loanword from English, plural -s	agree		Stars	
+Ägypten	Substantiv	1	class	strong	neuter name, genitive Ägyptens	agree		strong	
+Erwachsene	Substantiv	1	gender	f	this sense names only an adult woman (die Erwachsene)	m | f	As an adjectival noun naming a person, "Erwachsene" takes the gender m | f under the deck's convention (der Erwachsene / die Erwachsene), even though this sense is worded for a woman.	m | f	Rule of the prompt: an adjectival noun that names a person has both genders.
+Erwachsene	Substantiv	1	class	adjectival	declines like an adjective: die Erwachsene, eine Erwachsene	agree		adjectival	
+Mauer	Eigenname	1	gender	n	place names are neuter	agree		n	
+Mauer	Eigenname	2	gender	n	place names are neuter	agree		n	
+Mauer	Eigenname	3	gender	f	die Mauer, like the noun	agree		f	
+Neffe	Substantiv	1	gender	m	male relative, der Neffe	agree		m	
+Neffe	Substantiv	1	class	weak	des Neffen, die Neffen	agree		weak	
+Neffe	Substantiv	2	gender	m	male relative, der Neffe	agree		m	
+Neffe	Substantiv	2	class	weak	des Neffen, same as sense 1	agree		weak	
+Neffe	Substantiv	3	gender	m	male cousin, masculine	agree		m	
+Neffe	Substantiv	4	gender	f	obsolete feminine word for niece	agree		f	
+Neffe	Substantiv	4	class	strong	feminine, genitive unchanged	agree		strong	
+Neffe	Substantiv	5	gender	f	obsolete feminine word for granddaughter	agree		f	
+Neffe	Substantiv	5	class	strong	feminine, genitive unchanged	agree		strong	
+Neffe	Substantiv	6	gender	f	obsolete feminine word for aphid	agree		f	
+Neffe	Substantiv	6	class	strong	feminine, genitive unchanged	agree		strong	
+Neffe	Substantiv	7	gender	f	obsolete feminine word for mildew	agree		f	
+Neffe	Substantiv	7	class	strong	feminine, genitive unchanged	agree		strong	
+Neffe	Substantiv	8	gender	m	male relative, masculine	agree		m	
+Neffe	Substantiv	8	class	weak	des Neffen, like the main sense	agree		weak	
+Herz	Substantiv	1	plural	Herzen	die Herzen, standard plural	agree		Herzen	
+Herz	Substantiv	2	plural	Herzen	"die Herzen der Menschen"	agree		Herzen	
+Herz	Substantiv	3	plural	Herzen	"bunte Herzen malen"	agree		Herzen	
+Herz	Substantiv	4	plural	Herz	card suit, counted unchanged: "drei Herz"	agree		Herz	
+Herz	Substantiv	5	plural	Herzen	"Hühnerherzen", die Herzen as food	agree		Herzen	
+Herz	Substantiv	6	plural	Herzen	"die Herzen der Städte"	agree		Herzen	
+Herz	Substantiv	7	plural	Herzen	term of endearment, same plural as the organ	agree		Herzen	
+Herz	Substantiv	7	class	weak	des Herzens, like the main sense	agree		weak	
+Großeltern	Substantiv	1	gender	pl	plural-only noun	agree		pl	
+Großeltern	Substantiv	1	class	strong	no n-declension, like Eltern	agree		strong	
+Alphabet	Substantiv	1	gender	n	das Alphabet	agree		n	
+Alphabet	Substantiv	1	plural	Alphabete	standard plural	agree		Alphabete	
+Alphabet	Substantiv	1	class	strong	des Alphabet(e)s	agree		strong	
+Alphabet	Substantiv	2	gender	n	das Alphabet, formal languages	agree		n	
+Alphabet	Substantiv	2	plural	Alphabete	standard plural	agree		Alphabete	
+Alphabet	Substantiv	2	class	strong	des Alphabets	agree		strong	
+Alphabet	Substantiv	3	gender	n	das Alphabet, printing	agree		n	
+Alphabet	Substantiv	3	plural	Alphabete	standard plural	agree		Alphabete	
+Alphabet	Substantiv	3	class	strong	des Alphabets	agree		strong	
+Alphabet	Substantiv	4	gender	m	der Alphabet, person, counterpart of Analphabet	agree		m	
+Alphabet	Substantiv	4	plural	Alphabeten	weak plural, like Analphabeten	agree		Alphabeten	
+Alphabet	Substantiv	4	class	weak	des Alphabeten, like Analphabet	agree		weak	
+Christkind	Substantiv	1	plural	-	unique folklore figure	agree		-	
+Christkind	Substantiv	2	plural	-	unique person, the infant Jesus	agree		-	
+Christkind	Substantiv	3	plural	Christkinder	countable gifts	agree		Christkinder	
+Christkind	Substantiv	4	plural	Christkinder	countable representations	agree		Christkinder	
+Christkind	Substantiv	5	plural	Christkinder	countable persons	agree		Christkinder	
+Christkind	Substantiv	6	plural	Christkinder	countable persons	agree		Christkinder	
+Herr	Substantiv	1	class	weak	des Herrn, die Herren (n-declension)	agree		weak	
+Herr	Substantiv	2	class	weak	des Herrn; Herr Müller declines as weak	agree		weak	
+Herr	Substantiv	3	class	weak	des Herrn, dem Herrn	agree		weak	
+Herr	Substantiv	4	plural	-	God as the Lord has no plural	agree		-	
+Herr	Substantiv	4	class	weak	das Haus des Herrn	agree		weak	
+Herr	Substantiv	5	class	weak	same noun as Herr, weak genitive Herrn	agree		weak	
+Herr	Substantiv	6	class	weak	noble title declines like Herr	agree		weak	
+Kredit	Substantiv	1	gender	m	der Kredit (loan)	agree		m	
+Kredit	Substantiv	1	plural	Kredite	standard plural of the loan sense	agree		Kredite	
+Kredit	Substantiv	2	gender	n	das Kredit is the accounting term for the credit side	agree		n	
+Kredit	Substantiv	2	plural	Kredits	plural of das Kredit in accounting	agree		Kredits	
+Kredit	Substantiv	3	gender	m	der Kredit (something granted to be repaid)	agree		m	
+Kredit	Substantiv	3	plural	Kredite	same as the loan sense	agree		Kredite	
+Kredit	Substantiv	4	gender	m	der Kredit (creditworthiness)	agree		m	
+Kredit	Substantiv	4	plural	-	abstract sense, no plural	agree		-	
+Daten	Substantiv	1	gender	pl	plural-only in this sense	agree		pl	
+Daten	Substantiv	1	plural	Daten	the word is itself the plural form	agree		Daten	
+Daten	Substantiv	1	class	strong	die Daten, der Daten; not adjectival	agree		strong	
+Daten	Substantiv	2	gender	pl	plural-only in this sense	agree		pl	
+Daten	Substantiv	2	plural	Daten	the word is itself the plural form	agree		Daten	
+Daten	Substantiv	2	class	strong	declines like an ordinary noun	agree		strong	
+Daten	Substantiv	3	gender	pl	plural-only in this sense	agree		pl	
+Daten	Substantiv	3	plural	Daten	the word is itself the plural form	agree		Daten	
+Daten	Substantiv	3	class	strong	declines like an ordinary noun	agree		strong	
+Daten	Substantiv	4	gender	pl	plural-only in this sense	agree		pl	
+Daten	Substantiv	4	plural	Daten	the word is itself the plural form	agree		Daten	
+Daten	Substantiv	4	class	strong	declines like an ordinary noun	agree		strong	
+Lied	Substantiv	1	plural	Lieder	standard plural	agree		Lieder	
+Lied	Substantiv	2	plural	Lieder	the epic sense also takes Lieder	agree		Lieder	
+Lied	Substantiv	3	plural	Liede	obsolete sense; Liede is the only attested form	agree		Liede	
+Morgen	Substantiv	1	gender	m	der Morgen	agree		m	
+Morgen	Substantiv	2	gender	m	gen Morgen, der Morgen (east)	agree		m	
+Morgen	Substantiv	2	plural	-	direction sense, no plural	agree		-	
+Morgen	Substantiv	3	gender	m	der Morgen (unit of land area)	agree		m	
+Morgen	Substantiv	4	gender	m	short for "guten Morgen", masculine	agree		m	
+Morgen	Substantiv	4	plural	-	a greeting, no plural	agree		-	
+Morgen	Substantiv	5	gender	n	das Morgen (the future)	agree		n	
+Morgen	Substantiv	5	plural	-	abstract noun, no plural	agree		-	
+Morgen	Substantiv	6	gender	n	das Morgen (the next day) as a noun	agree		n	
+Morgen	Substantiv	6	plural	-	no plural in this sense	agree		-	
+backen	Verb	1	participle	gebacken	baking in an oven	agree		gebacken	
+backen	Verb	2	participle	gebacken	intransitive baking, same strong form	agree		gebacken	
+backen	Verb	3	participle	gebacken	drying in the oven is baking	agree		gebacken	
+backen	Verb	4	participle	gebacken	frying in fat, strong form	agree		gebacken	
+backen	Verb	5	participle	gebacken	figurative use keeps strong form	agree		gebacken	
+Zelt	Substantiv	1	gender	n	das Zelt, standard	agree		n	
+Zelt	Substantiv	1	plural	Zelte	regular plural of the tent	agree		Zelte	
+Zelt	Substantiv	2	gender	n	same word as the tent, das Himmelszelt	agree		n	
+Zelt	Substantiv	2	plural	-	the single sky, used only in the singular	agree		-	
+Zelt	Substantiv	3	gender	m	der Zelt, separate word for the gait	agree		m	
+Zelt	Substantiv	3	plural	-	name of a gait, the entry gives no plural	agree		-	
+Zelt	Substantiv	4	gender	m	der Zelt, flat cake as the entry gives it	agree		m	
+Zelt	Substantiv	4	plural	Zelte	plural as the entry gives it	agree		Zelte	
+Europa	Eigenname	1	gender	n	continent; neuter like most country and continent names	agree		n	
+Europa	Eigenname	2	gender	n	"das Europa der sieben"; neuter like the continent	agree		n	
+Europa	Eigenname	3	gender	f	Jovian moon named after the princess; feminine	agree		f	
+Europa	Eigenname	4	gender	f	female mythological figure	agree		f	
+Europa	Eigenname	5	gender	n	political or legal sense of the continent name; neuter	agree		n	
+Europa	Eigenname	6	gender	f	asteroid named after the mythological woman; feminine	agree		f	
+Europa	Eigenname	7	gender	f	female mythological figures	agree		f	
+überlegen	Verb	1	present	legt über	separable sense "lay over / cover"	agree		legt über	
+überlegen	Verb	1	preterite	legte über	separable sense "lay over / cover"	agree		legte über	
+überlegen	Verb	1	participle	übergelegt	separable sense "lay over / cover"	agree		übergelegt	
+überlegen	Verb	1	separable	yes	prefix stressed, separated: legte sich die Stola über	agree		yes	
+überlegen	Verb	2	present	legt über	separable "put over one's knee"	agree		legt über	
+überlegen	Verb	2	preterite	legte über	separable "put over one's knee"	agree		legte über	
+überlegen	Verb	2	participle	übergelegt	separable "put over one's knee"	agree		übergelegt	
+überlegen	Verb	2	separable	yes	prefix stressed, separated: legte ihn über	agree		yes	
+überlegen	Verb	3	present	legt über	separable "lean over"	agree		legt über	
+überlegen	Verb	3	preterite	legte über	separable "lean over"	agree		legte über	
+überlegen	Verb	3	participle	übergelegt	separable "lean over"	agree		übergelegt	
+überlegen	Verb	3	separable	yes	example: leg dich nicht so weit über	agree		yes	
+überlegen	Verb	4	present	legt über	separable nautical "heel over"	agree		legt über	
+überlegen	Verb	4	preterite	legte über	separable nautical "heel over"	agree		legte über	
+überlegen	Verb	4	participle	übergelegt	separable nautical "heel over"	agree		übergelegt	
+überlegen	Verb	4	separable	yes	das Schiff legt sich über	agree		yes	
+überlegen	Verb	5	present	überlegt	inseparable "think over"	agree		überlegt	
+überlegen	Verb	5	preterite	überlegte	inseparable "think over"	agree		überlegte	
+überlegen	Verb	5	participle	überlegt	inseparable, no ge-	agree		überlegt	
+überlegen	Verb	5	separable	no	stem stressed, prefix not separated	agree		no	
+Orange	Substantiv	1	gender	f	die Orange, the fruit	agree		f	
+Orange	Substantiv	1	plural	Orangen	regular plural of the fruit	agree		Orangen	
+Orange	Substantiv	2	gender	f	same fruit noun (bitter orange)	agree		f	
+Orange	Substantiv	2	plural	Orangen	regular plural of the fruit	agree		Orangen	
+Orange	Substantiv	3	gender	n	das Orange, colour names are neuter	agree		n	
+Geschmack	Substantiv	1	plural	-	the sense of taste has no plural	agree		-	
+Geschmack	Substantiv	3	plural	-	an abstract faculty, no plural	agree		-	
+Geschmack	Substantiv	5	plural	-	the standard of an era, used in the singular	agree		-	
+Neutrum	Substantiv	1	plural	-	the grammatical gender itself, singular only	agree		-	
+Fall	Substantiv	1	plural	-	the act of falling, no plural	agree		-	
+Fall	Substantiv	1	gender	m	der Fall	agree		m	
+Fall	Substantiv	2	gender	m	der Fall	agree		m	
+Fall	Substantiv	2	plural	Fälle	countable occurrences	agree		Fälle	
+Fall	Substantiv	3	gender	m	der Fall	agree		m	
+Fall	Substantiv	3	plural	Fälle	die vier Fälle	agree		Fälle	
+Fall	Substantiv	4	gender	m	der Fall of fabric	agree		m	
+Fall	Substantiv	4	plural	-	the way fabric hangs, no plural	agree		-	
+Fall	Substantiv	5	gender	m	der Fall, nautical	agree		m	
+Fall	Substantiv	5	plural	-	the rake of a mast, no plural in use	agree		-	
+Fall	Substantiv	6	gender	m	der Fall	agree		m	
+Fall	Substantiv	6	plural	Fälle	countable cases	agree		Fälle	
+Fall	Substantiv	7	gender	m	der Fall	agree		m	
+Fall	Substantiv	7	plural	-	the figurative decline, singular	agree		-	
+Fall	Substantiv	8	gender	n	das Fall, the halyard	agree		n	
+Fall	Substantiv	8	plural	Fallen	plural of das Fall	agree		Fallen	
+Fall	Substantiv	9	gender	m	der Fall von Konstantinopel	agree		m	
+Fall	Substantiv	9	plural	-	the event of a city falling, singular	agree		-	
+Fall	Substantiv	10	gender	m	der Fall	agree		m	
+Fall	Substantiv	10	plural	Fälle	countable cases at an authority	agree		Fälle	
+Fall	Substantiv	11	gender	m	der Fall	agree		m	
+Fall	Substantiv	11	plural	Fälle	Krankheitsfälle, countable	agree		Fälle	
+Sinn	Eigenname	1	gender	f	German river names in -inn are feminine: die Sinn	agree		f	
+Sinn	Eigenname	2	gender	n	town names are neuter	agree		n	
+sauer	Adjektiv	1	comparative	saurer	taste is gradable; e drops before -er	agree		saurer	
+sauer	Adjektiv	1	superlative	sauersten	regular superlative of a gradable taste	agree		sauersten	
+sauer	Adjektiv	2	comparative	saurer	milk can turn more sour as it spoils	agree		saurer	
+sauer	Adjektiv	2	superlative	sauersten	regular superlative	agree		sauersten	
+sauer	Adjektiv	3	comparative	saurer	"immer saurer werden" is common	agree		saurer	
+sauer	Adjektiv	3	superlative	sauersten	regular superlative of a gradable feeling	agree		sauersten	
+sauer	Adjektiv	4	comparative	saurer	"saurer als" is used for lower pH	agree		saurer	
+sauer	Adjektiv	4	superlative	sauersten	regular superlative	agree		sauersten	
+sauer	Adjektiv	5	comparative	saurer	unpleasantness is gradable; regular form	agree		saurer	
+sauer	Adjektiv	5	superlative	sauersten	regular superlative	agree		sauersten	
+Salat	Substantiv	1	gender	m	der Salat as the leaf vegetable	agree		m	
+Salat	Substantiv	1	plural	Salate	regular plural, e.g. verschiedene Salate	agree		Salate	
+Salat	Substantiv	2	gender	m	der Salat as the dish	agree		m	
+Salat	Substantiv	2	plural	Salate	standard plural of the dish	agree		Salate	
+Salat	Substantiv	3	gender	m	der Salat, figurative use is still masculine	agree		m	
+Salat	Substantiv	3	plural	-	colloquial "mess" sense used only in the singular	agree		-	
+Salat	Substantiv	4	plural	Salats	German loan plural; Salawat is the Arabic plural, not German	agree		Salats	
+Rad	Substantiv	1	plural	Räder	standard plural for wheels	agree		Räder	
+Rad	Substantiv	2	plural	Räder	bicycles: die Räder	agree		Räder	
+Rad	Substantiv	3	plural	Räder	regular plural of the device	agree		Räder	
+Rad	Substantiv	4	plural	Räder	der Pfau schlägt Räder	agree		Räder	
+Rad	Substantiv	5	plural	Räder	Räder schlagen (cartwheels)	agree		Räder	
+Rad	Substantiv	6	plural	Rad	unit names stay unchanged after numbers (100 Rad); Rads not standard	agree		Rad	
+reisen	Verb	1	preterite	reiste	weak verb, standard form	agree		reiste	
+reisen	Verb	1	participle	gereist	weak verb, standard form	agree		gereist	
+reisen	Verb	2	preterite	ries	obsolete strong verb "rise"; only attested form	agree		ries	
+reisen	Verb	2	participle	geriesen	obsolete strong verb; only attested form	agree		geriesen	
+reisen	Verb	3	preterite	ries	obsolete/dialectal strong verb "fall"; only attested form	agree		ries	
+reisen	Verb	3	participle	geriesen	strong participle, as in the cited example	agree		geriesen	
+Türkisch	Substantiv	1	gender	n	language name, das Türkisch	agree		n	
+verschieden	Adjektiv	2	comparative	-	"not identical" is absolute, not graded	agree		-	
+verschieden	Adjektiv	3	comparative	-	quantifier meaning "several", not compared	agree		-	
+verschieden	Adjektiv	4	comparative	-	"deceased" is absolute, not compared	agree		-	
+Deutsche	Substantiv	1	gender	n	das Deutsche (the language)	agree		n	
+Deutsche	Substantiv	1	plural	-	language name, no plural	agree		-	
+Deutsche	Substantiv	1	class	adjectival	des Deutschen, im Deutschen	agree		adjectival	
+Deutsche	Substantiv	2	gender	m | f	adjectival person noun: der/die Deutsche	agree		m | f	
+Deutsche	Substantiv	2	class	adjectival	die Deutsche, eine Deutsche	agree		adjectival	
+Deutsche	Substantiv	3	gender	m | f	adjectival person noun: der/die Deutsche	agree		m | f	
+Deutsche	Substantiv	3	class	adjectival	die Deutsche, eine Deutsche	agree		adjectival	
+Baumwolle	Substantiv	1	plural	-	mass noun; Baumwollen is rare	agree		-	
+Baumwolle	Substantiv	2	plural	-	plural is expressed by Baumwollpflanzen	agree		-	
+Baumwolle	Substantiv	3	plural	-	material noun; Baumwollen is rare	agree		-	
+Bauer	Substantiv	1	gender	m	der Bauer	agree		m	
+Bauer	Substantiv	1	plural	Bauern	weak noun plural	agree		Bauern	
+Bauer	Substantiv	2	gender	m	der Bauer	agree		m	
+Bauer	Substantiv	2	plural	Bauern	weak noun plural	agree		Bauern	
+Bauer	Substantiv	3	gender	m	der Bauer (insult)	agree		m	
+Bauer	Substantiv	3	plural	Bauern	weak noun plural	agree		Bauern	
+Bauer	Substantiv	4	gender	m	der Bauer (chess piece)	agree		m	
+Bauer	Substantiv	4	plural	Bauern	die Bauern im Schach	agree		Bauern	
+Bauer	Substantiv	5	gender	m	der Bauer (card)	agree		m	
+Bauer	Substantiv	5	plural	Bauern	weak noun plural	agree		Bauern	
+Bauer	Substantiv	6	gender	m	der (Orgel)bauer	agree		m	
+Bauer	Substantiv	6	plural	Bauer	agent noun from bauen, like Orgelbauer	agree		Bauer	
+Bauer	Substantiv	6	class	strong	des Bauers	agree		strong	
+Bauer	Substantiv	7	plural	Bauer	das/der Bauer, die Bauer (cages)	agree		Bauer	
+Bauer	Substantiv	7	class	strong	des Bauers	agree		strong	
+Aubergine	Substantiv	1	gender	f	die Aubergine	agree		f	
+Aubergine	Substantiv	1	plural	Auberginen	regular plural	agree		Auberginen	
+Aubergine	Substantiv	2	gender	f	die Aubergine	agree		f	
+Aubergine	Substantiv	2	plural	Auberginen	regular plural	agree		Auberginen	
+Aubergine	Substantiv	3	gender	f	die Aubergine (glaze)	agree		f	
+Aubergine	Substantiv	3	plural	-	glaze name, used as a mass noun	agree		-	
+Aubergine	Substantiv	4	gender	f	die Aubergine (porcelain)	agree		f	
+Aubergine	Substantiv	4	plural	-	collective name for a ware	agree		-	
+Aubergine	Substantiv	5	gender	n	das Aubergine (colour name)	agree		n	
+Aubergine	Substantiv	5	plural	-	colour name, no plural in ordinary use	agree		-	
+Aubergine	Substantiv	6	gender	f	die Aubergine	agree		f	
+Aubergine	Substantiv	6	plural	Auberginen	regular plural	agree		Auberginen	
+übersetzen	Verb	1	present	übersetzt	inseparable verb	agree		übersetzt	
+übersetzen	Verb	1	preterite	übersetzte	regular weak verb	agree		übersetzte	
+übersetzen	Verb	1	participle	übersetzt	inseparable, no ge-	agree		übersetzt	
+übersetzen	Verb	1	auxiliary	haben	transitive	agree		haben	
+übersetzen	Verb	1	separable	no	stress on -setz-, translate sense	agree		no	
+übersetzen	Verb	2	present	übersetzt	inseparable, as in "übersetzt mit Rehen"	agree		übersetzt	
+übersetzen	Verb	2	preterite	übersetzte	regular weak verb	agree		übersetzte	
+übersetzen	Verb	2	participle	übersetzt	inseparable, no ge-	agree		übersetzt	
+übersetzen	Verb	2	auxiliary	haben	transitive	agree		haben	
+übersetzen	Verb	2	separable	no	inseparable overstock sense	agree		no	
+übersetzen	Verb	3	present	übersetzt	inseparable technical sense	agree		übersetzt	
+übersetzen	Verb	3	preterite	übersetzte	regular weak verb	agree		übersetzte	
+übersetzen	Verb	3	participle	übersetzt	inseparable, no ge-	agree		übersetzt	
+übersetzen	Verb	3	auxiliary	haben	transitive	agree		haben	
+übersetzen	Verb	3	separable	no	gearing sense is inseparable	agree		no	
+übersetzen	Verb	4	present	übersetzt	inseparable technical sense	agree		übersetzt	
+übersetzen	Verb	4	preterite	übersetzte	regular weak verb	agree		übersetzte	
+übersetzen	Verb	4	participle	übersetzt	inseparable, no ge-	agree		übersetzt	
+übersetzen	Verb	4	auxiliary	haben	transitive	agree		haben	
+übersetzen	Verb	4	separable	no	gearing sense is inseparable	agree		no	
+übersetzen	Verb	5	present	setzt über	separable, ferry sense	agree		setzt über	
+übersetzen	Verb	5	preterite	setzte über	separable, ferry sense	agree		setzte über	
+übersetzen	Verb	5	participle	übergesetzt	separable, ge- infix	agree		übergesetzt	
+übersetzen	Verb	5	separable	yes	stress on über-	agree		yes	
+übersetzen	Verb	6	present	setzt über	separable, ferry sense	agree		setzt über	
+übersetzen	Verb	6	preterite	setzte über	separable, ferry sense	agree		setzte über	
+übersetzen	Verb	6	participle	übergesetzt	separable, ge- infix	agree		übergesetzt	
+übersetzen	Verb	6	separable	yes	stress on über-	agree		yes	
+übersetzen	Verb	7	present	setzt über	separable as in the example	agree		setzt über	
+übersetzen	Verb	7	preterite	setzte über	separable	agree		setzte über	
+übersetzen	Verb	7	participle	übergesetzt	separable, ge- infix	agree		übergesetzt	
+übersetzen	Verb	7	separable	yes	example shows split prefix	agree		yes	
+übersetzen	Verb	8	present	übersetzt	inseparable, as translate	agree		übersetzt	
+übersetzen	Verb	8	preterite	übersetzte	regular weak verb	agree		übersetzte	
+übersetzen	Verb	8	participle	übersetzt	inseparable, no ge-	agree		übersetzt	
+übersetzen	Verb	8	auxiliary	haben	transitive	agree		haben	
+übersetzen	Verb	8	separable	no	compile sense is inseparable	agree		no	
+übersetzen	Verb	9	present	übersetzt	inseparable sense	agree		übersetzt	
+übersetzen	Verb	9	preterite	übersetzte	regular weak verb	agree		übersetzte	
+übersetzen	Verb	9	participle	übersetzt	inseparable, no ge-	agree		übersetzt	
+übersetzen	Verb	9	auxiliary	haben	transitive	agree		haben	
+übersetzen	Verb	9	separable	no	inseparable over- sense	agree		no	
+übersetzen	Verb	10	present	übersetzt	inseparable sense	agree		übersetzt	
+übersetzen	Verb	10	preterite	übersetzte	regular weak verb	agree		übersetzte	
+übersetzen	Verb	10	participle	übersetzt	inseparable, no ge-	agree		übersetzt	
+übersetzen	Verb	10	auxiliary	haben	transitive	agree		haben	
+übersetzen	Verb	10	separable	no	inseparable over- sense	agree		no	
+tot	Adjektiv	1	comparative	-	absolute state, not gradable; toter rare	agree		-	
+tot	Adjektiv	1	superlative	-	absolute state, not gradable; totesten rare	agree		-	
+tot	Adjektiv	2	comparative	-	figurative dead not normally compared	agree		-	
+tot	Adjektiv	2	superlative	-	figurative dead not normally compared	agree		-	
+tot	Adjektiv	3	comparative	-	slang use, comparison not established	agree		-	
+tot	Adjektiv	3	superlative	-	slang use, comparison not established	agree		-	
+Kunde	Substantiv	1	gender	m	der Kunde, customer	agree		m	
+Kunde	Substantiv	1	class	weak	des Kunden	agree		weak	
+Kunde	Substantiv	2	gender	f	die Kunde, tidings	agree		f	
+Kunde	Substantiv	2	class	strong	der Kunde, genitive unchanged	agree		strong	
+Kunde	Substantiv	3	gender	f	die Kunde, as in Heimatkunde	agree		f	
+Kunde	Substantiv	3	class	strong	genitive unchanged	agree		strong	
+Kunde	Substantiv	4	gender	f	feminine noun die Kunde	agree		f	
+Kunde	Substantiv	4	class	strong	feminine, genitive unchanged	agree		strong	
+Kunde	Substantiv	5	gender	m	ein komischer Kunde	agree		m	
+Kunde	Substantiv	5	class	weak	des Kunden, as for customer	agree		weak	
+Rock	Substantiv	1	plural	Röcke	standard plural for the skirt	agree		Röcke	
+Rock	Substantiv	2	plural	Röcke	same word as the garment	agree		Röcke	
+Rock	Substantiv	3	plural	-	music genre, no plural	agree		-	
+Rock	Substantiv	4	plural	Rocks	mythical bird, plural Rocks	agree		Rocks	
+Rock	Substantiv	5	plural	Röcke	same word as the garment	agree		Röcke	
+Dame	Substantiv	1	gender	f	die Dame	agree		f	
+Dame	Substantiv	1	plural	Damen	meine Damen und Herren	agree		Damen	
+Dame	Substantiv	2	gender	f	die Dame, card	agree		f	
+Dame	Substantiv	2	plural	Damen	regular plural	agree		Damen	
+Dame	Substantiv	3	gender	f	die Dame, chess piece	agree		f	
+Dame	Substantiv	3	plural	Damen	regular plural	agree		Damen	
+Dame	Substantiv	4	gender	f	zur Dame befördert	agree		f	
+Dame	Substantiv	4	plural	Damen	regular plural	agree		Damen	
+Dame	Substantiv	5	gender	f	seine Dame	agree		f	
+Dame	Substantiv	5	plural	Damen	regular plural	agree		Damen	
+Dame	Substantiv	6	gender	f	game name is feminine in Duden; das Damespiel	agree		f	
+Dame	Substantiv	6	plural	-	game name, no plural	agree		-	
+Dame	Substantiv	7	gender	f	die Dame	agree		f	
+Dame	Substantiv	7	plural	Damen	regular plural	agree		Damen	
+Dame	Substantiv	8	gender	f	die Dame	agree		f	
+Dame	Substantiv	8	plural	Damen	regular plural	agree		Damen	
+Dame	Substantiv	9	gender	f	feminine title	agree		f	
+Dame	Substantiv	9	plural	Damen	regular plural	agree		Damen	
+Hitze	Substantiv	1	plural	-	mass noun; Hitzen rare	agree		-	
+Hitze	Substantiv	2	plural	-	Hitzen dated or colloquial only	agree		-	
+Hitze	Substantiv	3	plural	-	plural practically unused	agree		-	
+Hitze	Substantiv	4	plural	-	uncountable quality	agree		-	
+Präsens	Substantiv	1	plural	-	tense name, uncountable	agree		-	
+Maß	Substantiv	1	gender	n	das Maß as a unit of measurement	agree		n	
+Maß	Substantiv	1	plural	Maße	regular plural of neuter Maß	agree		Maße	
+Maß	Substantiv	2	gender	n	das Maß as a standard or gauge	agree		n	
+Maß	Substantiv	2	plural	Maße	regular plural of neuter Maß	agree		Maße	
+Maß	Substantiv	3	gender	n	die Maße (dimensions) come from neuter Maß	agree		n	
+Maß	Substantiv	3	plural	Maße	standard plural, "die Maße angeben"	agree		Maße	
+Maß	Substantiv	4	gender	n	"in hohem Maße", neuter	agree		n	
+Maß	Substantiv	4	plural	Maße	plural seen in "in Maßen" (dative plural)	agree		Maße	
+Maß	Substantiv	5	gender	f	die Maß as a litre is feminine	agree		f	
+Maß	Substantiv	6	gender	f	die Maß Bier, Bavarian feminine noun	agree		f	
+Maß	Substantiv	7	gender	n	das Maß as a yardstick	agree		n	
+Maß	Substantiv	7	plural	Maße	regular plural of neuter Maß	agree		Maße	
+Arbeitslose	Substantiv	1	gender	m | f	adjectival person noun (der/die Arbeitslose)	agree		m | f	
+Arbeitslose	Substantiv	1	class	adjectival	eine Arbeitslose, der Arbeitslosen: declines like an adjective	agree		adjectival	
+Arbeitslose	Substantiv	2	gender	f	die Arbeitslose as a benefit (Austrian colloquial)	agree		f	
+Arbeitslose	Substantiv	2	plural	-	benefit sense has no plural	agree		-	
+Arbeitslose	Substantiv	2	class	adjectival	shortened from "die Arbeitslose (Unterstützung)", declines like an adjective	agree		adjectival	
+anziehen	Verb	2	auxiliary	haben	transitive/reflexive dressing, perfect with haben	agree		haben	
+anziehen	Verb	4	auxiliary	haben	transitive, physical attraction	agree		haben	
+anziehen	Verb	5	auxiliary	haben	transitive, emotional attraction	agree		haben	
+anziehen	Verb	6	auxiliary	haben	transitive, tightening	agree		haben	
+anziehen	Verb	9	auxiliary	haben	transitive, putting on glasses	agree		haben	
+Loch	Substantiv	1	gender	n	neuter, das Loch	agree		n	
+Loch	Substantiv	1	plural	Löcher	standard umlaut plural	agree		Löcher	
+Loch	Substantiv	2	gender	n	physics term, das Loch	agree		n	
+Loch	Substantiv	2	plural	Löcher	Löcher in Halbleitern	agree		Löcher	
+Loch	Substantiv	3	gender	n	same noun, das Loch	agree		n	
+Loch	Substantiv	3	plural	Löcher	regular plural	agree		Löcher	
+Loch	Substantiv	4	gender	n	colloquial use, das Loch	agree		n	
+Loch	Substantiv	4	plural	Löcher	regular plural	agree		Löcher	
+Loch	Substantiv	5	gender	n	vulgar use, das Loch	agree		n	
+Loch	Substantiv	5	plural	Löcher	regular plural	agree		Löcher	
+Loch	Substantiv	6	gender	n	colloquial use, das Loch	agree		n	
+Loch	Substantiv	6	plural	Löcher	regular plural	agree		Löcher	
+Loch	Substantiv	7	gender	n	colloquial use, das Loch	agree		n	
+Loch	Substantiv	7	plural	Löcher	regular plural	agree		Löcher	
+Loch	Substantiv	8	gender	n	golf term, das Loch	agree		n	
+Loch	Substantiv	8	plural	Löcher	18 Löcher	agree		Löcher	
+Loch	Substantiv	9	gender	n	figurative use, das Loch	agree		n	
+Loch	Substantiv	9	plural	Löcher	Haushaltslöcher	agree		Löcher	
+Loch	Substantiv	10	gender	n	figurative use, das Loch	agree		n	
+Loch	Substantiv	10	plural	Löcher	Löcher in der Erinnerung	agree		Löcher	
+Loch	Substantiv	11	gender	n	field-name element, das Loch	agree		n	
+Loch	Substantiv	11	plural	Löcher	regular plural	agree		Löcher	
+Loch	Substantiv	12	gender	m	Scottish loanword, der Loch	agree		m	
+Loch	Substantiv	12	plural	Lochs	loanword s-plural	agree		Lochs	
+Loch	Substantiv	13	gender	n	das Loch in der Erde	agree		n	
+Loch	Substantiv	13	plural	Löcher	regular plural	agree		Löcher	
+Loch	Substantiv	14	gender	n	same noun, das Loch	agree		n	
+Loch	Substantiv	14	plural	Löcher	regular plural	agree		Löcher	
+Loch	Substantiv	15	gender	n	dentistry, das Loch	agree		n	
+Loch	Substantiv	15	plural	Löcher	Löcher in den Zähnen	agree		Löcher	
+Loch	Substantiv	16	gender	n	same noun, das Loch	agree		n	
+Loch	Substantiv	16	plural	Löcher	regular plural	agree		Löcher	
+Loch	Substantiv	17	gender	n	colloquial use, das Loch	agree		n	
+Loch	Substantiv	17	plural	Löcher	regular plural	agree		Löcher	
+tanzen	Verb	2	auxiliary	haben	transitive use, takes an object	agree		haben	
+tanzen	Verb	3	auxiliary	haben	movement in place, not a change of location	agree		haben	
+mögen	Verb	6	participle	gemocht	full verb with an object	agree		gemocht	
+mögen	Verb	7	participle	gemocht | mögen	gemocht when used alone, mögen with an infinitive	agree		gemocht | mögen	
+mögen	Verb	8	participle	gemocht	full verb with an object	agree		gemocht	
+mögen	Verb	9	participle	gemocht	full verb with an object	agree		gemocht	
+mögen	Verb	10	participle	gemocht	full verb with a dass-clause	agree		gemocht	
+mögen	Verb	11	participle	mögen	modal with an infinitive, which takes the infinitive form as participle	agree		mögen	
+mögen	Verb	12	participle	mögen	modal with an infinitive, which takes the infinitive form as participle	agree		mögen	
+Grad	Substantiv	1	plural	Grade	ordinary plural for extent or level	agree		Grade	
+Grad	Substantiv	2	plural	Grade	ordinary plural for ranks	agree		Grade	
+Grad	Substantiv	3	plural	Grade	plural for polynomial degrees	agree		Grade	
+Grad	Substantiv	4	plural	Grad | Grade	unit stays Grad after numbers (180 Grad)	agree		Grad | Grade	
+Grad	Substantiv	5	plural	Grad | Grade	stays Grad with numbers (48 Grad); otherwise Grade	agree		Grad | Grade	
+Grad	Substantiv	6	plural	Grade	akademische Grade	agree		Grade	
+Grad	Substantiv	7	plural	Grad | Grade	unit stays Grad after numbers	agree		Grad | Grade	
+Grad	Substantiv	8	plural	Grad | Grade	dreißig Grad; Grade rarely without a number	agree		Grad | Grade	
+Grad	Substantiv	9	plural	Grad | Grade	unit stays Grad after numbers (13 Grad)	agree		Grad | Grade	
+gesund	Adjektiv	1	superlative	gesündesten | gesundesten	umlaut form more usual; both standard	agree		gesündesten | gesundesten	
+gesund	Adjektiv	2	superlative	gesündesten | gesundesten	umlaut form more usual; both standard	agree		gesündesten | gesundesten	
+gesund	Adjektiv	3	superlative	gesündesten | gesundesten	same forms in figurative use	agree		gesündesten | gesundesten	
+extrem	Adjektiv	1	comparative	-	absolute meaning (outermost), not compared	agree		-	
+extrem	Adjektiv	1	superlative	-	absolute meaning (outermost), not compared	agree		-	
+extrem	Adjektiv	2	comparative	extremer	regular comparison in standard use	agree		extremer	
+extrem	Adjektiv	2	superlative	extremsten	regular comparison in standard use	agree		extremsten	
+extrem	Adjektiv	3	comparative	extremer	regular comparison, standard	agree		extremer	
+extrem	Adjektiv	3	superlative	extremsten	attested in example, standard	agree		extremsten	
+China	Substantiv	1	plural	Chinas	loanword from Spanish, plural with -s	agree		Chinas	
+China	Substantiv	2	plural	-	mass noun for the bark, no plural	agree		-	
+wohl	Adverb	1	superlative	wohlsten | besten	am wohlsten (sich fühlen) and am besten are both standard	agree		wohlsten | besten	
+wohl	Adverb	2	comparative	-	modal particle, not compared	agree		-	
+wohl	Adverb	2	superlative	-	modal particle, not compared	agree		-	
+wohl	Adverb	3	comparative	-	modal particle, not compared	agree		-	
+wohl	Adverb	3	superlative	-	modal particle, not compared	agree		-	
+wohl	Adverb	4	comparative	-	modal particle, not compared	agree		-	
+wohl	Adverb	4	superlative	-	modal particle, not compared	agree		-	
+wohl	Adverb	5	comparative	besser	elevated "well", compared through gut	agree		besser	
+wohl	Adverb	5	superlative	besten	elevated "well", compared through gut	agree		besten	
+wohl	Adverb	6	comparative	-	answer particle, not compared	agree		-	
+wohl	Adverb	6	superlative	-	answer particle, not compared	agree		-	
+Kosten	Substantiv	1	gender	pl	plural-only noun (die Kosten)	agree		pl	
+Kosten	Substantiv	1	class	strong	not weak or adjectival	agree		strong	
+Kosten	Substantiv	2	gender	pl	plural-only noun (auf Kosten)	agree		pl	
+Kosten	Substantiv	2	class	strong	not weak or adjectival	agree		strong	
+Kosten	Substantiv	3	gender	pl	plural-only technical term	agree		pl	
+Kosten	Substantiv	3	class	strong	not weak or adjectival	agree		strong	
+Lunge	Substantiv	1	plural	Lungen	regular feminine plural	agree		Lungen	
+Lunge	Substantiv	2	plural	Lunges	English loan, plural in -s	agree		Lunges	
+regnen	Verb	1	present	regnet	regular weak verb	agree		regnet	
+regnen	Verb	1	preterite	regnete	regular weak verb	agree		regnete	
+regnen	Verb	1	separable	no	no prefix	agree		no	
+regnen	Verb	2	present	regnet	regular weak verb, same as literal sense	agree		regnet	
+regnen	Verb	2	preterite	regnete	regular weak verb, same as literal sense	agree		regnete	
+regnen	Verb	2	separable	no	no prefix	agree		no	
+Euro	Substantiv	1	gender	m	der Euro, standard for the currency	agree		m	
+Euro	Substantiv	2	gender	f	die Euro, short for die Europameisterschaft	agree		f	
+Euro	Substantiv	2	plural	Euros	rare but possible for several championships (die Euros)	-	As a colloquial short form for the European football championship, "die Euro" is used in the singular only. Several tournaments are called "Europameisterschaften", not "Euros".	-	The short form for the championship is used in the singular.
+schmal	Adjektiv	3	comparative	-	hunting term for age class, not gradable	agree		-	
+Sie	Substantiv	1	gender	f	eine Sie: female animal or person	agree		f	
+Sie	Substantiv	2	gender	m	der Sie in Schafkopf, as the Duden has it	agree		m	
+Band	Substantiv	1	gender	n	neuter Band with plural Bänder	agree		n	
+Band	Substantiv	2	gender	n	das Band, ribbon/tape	agree		n	
+Band	Substantiv	3	gender	n	neuter like the strip sense it derives from	agree		n	
+Band	Substantiv	4	gender	n	das (Maß)band	agree		n	
+Band	Substantiv	5	gender	n	das Farbband	agree		n	
+Band	Substantiv	6	gender	n	das Zielband	agree		n	
+Band	Substantiv	7	gender	n	das Magnetband	agree		n	
+Band	Substantiv	8	gender	n	das Tonband	agree		n	
+Band	Substantiv	9	gender	n	das Videoband	agree		n	
+Band	Substantiv	10	gender	n	das Förderband	agree		n	
+Band	Substantiv	11	gender	n	das Fließband	agree		n	
+Band	Substantiv	12	gender	n	das Band, ligament	agree		n	
+Band	Substantiv	13	gender	n	das Sägeband	agree		n	
+Band	Substantiv	14	gender	n	das Türband	agree		n	
+Band	Substantiv	15	gender	n	metal strap, neuter	agree		n	
+Band	Substantiv	16	gender	n	brace in carpentry, neuter	agree		n	
+Band	Substantiv	17	gender	n	das Fassband	agree		n	
+Band	Substantiv	18	gender	n	das Felsband	agree		n	
+Band	Substantiv	19	gender	n	das Frequenzband	agree		n	
+Band	Substantiv	20	gender	n	das Band, plural Bande	agree		n	
+Band	Substantiv	21	gender	n	das Band, plural Bande (fetters)	agree		n	
+Band	Substantiv	22	gender	n	das Band der Unfreiheit	agree		n	
+Band	Substantiv	23	gender	n	das Band, plural Bande (ties)	agree		n	
+Band	Substantiv	24	gender	m	der Band, book	agree		m	
+Band	Substantiv	24	plural	Bände	der Band, die Bände	agree		Bände	
+Band	Substantiv	25	gender	m	der Band, volume	agree		m	
+Band	Substantiv	25	plural	Bände	die Bände	agree		Bände	
+Band	Substantiv	26	gender	f	die Band, English loan	agree		f	
+Band	Substantiv	26	plural	Bands	English plural -s	agree		Bands	
+Band	Substantiv	27	gender	n	neuter per entry (regional sense)	agree		n	
+Band	Substantiv	27	plural	Bänder	follows neuter Band in its strip senses	agree		Bänder	
+Band	Substantiv	28	gender	n	das (Treib)band	agree		n	
+Band	Substantiv	29	gender	n	das Band, plural Bande	agree		n	
+Band	Substantiv	30	gender	m	der erste Band	agree		m	
+Band	Substantiv	30	plural	Bände	die Bände	agree		Bände	
+Lippe	Eigenname	1	gender	n	region name, like other place names: das Land Lippe	agree		n	
+Lippe	Eigenname	2	gender	n	district name used without article, neuter like place names	agree		n	
+Lippe	Eigenname	3	gender	n	town name, neuter like town names	agree		n	
+Lippe	Eigenname	4	gender	f	river: die Lippe	agree		f	
+Kiste	Substantiv	1	gender	f	die Kiste, standard container	agree		f	
+Kiste	Substantiv	1	class	strong	feminine, genitive unchanged	agree		strong	
+Kiste	Substantiv	2	gender	f	same noun, colloquial bed sense	agree		f	
+Kiste	Substantiv	2	class	strong	feminine, genitive unchanged	agree		strong	
+Kiste	Substantiv	3	gender	f	same noun, colloquial car sense	agree		f	
+Kiste	Substantiv	3	class	strong	feminine, genitive unchanged	agree		strong	
+Kiste	Substantiv	4	gender	f	same noun, colloquial device sense	agree		f	
+Kiste	Substantiv	4	class	strong	feminine, genitive unchanged	agree		strong	
+Kiste	Substantiv	5	gender	f	same noun, "eine andere Kiste"	agree		f	
+Kiste	Substantiv	5	class	strong	feminine, genitive unchanged	agree		strong	
+Kiste	Substantiv	6	gender	f	same noun, colloquial buttocks sense	agree		f	
+Kiste	Substantiv	6	class	strong	feminine, genitive unchanged	agree		strong	
+Kiste	Substantiv	7	gender	f	same noun, colloquial coffin sense	agree		f	
+Kiste	Substantiv	7	class	strong	feminine, genitive unchanged	agree		strong	
+Kiste	Substantiv	8	gender	f	die Kiste Wasser/Bier	agree		f	
+Kiste	Substantiv	8	class	strong	feminine, genitive unchanged	agree		strong	
+Kiste	Substantiv	9	gender	m	der Kiste, ethnonym for a male person	agree		m	
+Kiste	Substantiv	9	class	weak	des Kisten, die Kisten (like der Russe)	agree		weak	
+Kiste	Substantiv	10	gender	f	same noun, colloquial TV sense	agree		f	
+Kiste	Substantiv	10	class	strong	feminine, genitive unchanged	agree		strong	
+Kiste	Substantiv	11	gender	f	same noun, colloquial computer case sense	agree		f	
+Kiste	Substantiv	11	class	strong	feminine, genitive unchanged	agree		strong	
+Publikum	Substantiv	1	plural	-	collective "the public", no plural in use	agree		-	
+Publikum	Substantiv	2	plural	-	Publika only rare, normally no plural	agree		-	
+Publikum	Substantiv	3	plural	-	collective clientele, no plural in use	agree		-	
+Alpen	Eigenname	1	gender	pl	plural-only name: die Alpen	agree		pl	
+Alpen	Eigenname	2	gender	pl	used like the Alps, plural only: die Tunkinischen Alpen	agree		pl	
+Alpen	Eigenname	3	gender	n	town name, neuter: das schöne Alpen	agree		n	
+möglich	Adjektiv	1	comparative	-	absolute meaning "feasible"; not compared	agree		-	
+möglich	Adjektiv	1	superlative	-	"sein Möglichstes" is a fixed phrase only	agree		-	
+möglich	Adjektiv	2	comparative	-	"potential" is not graded in standard use	agree		-	
+möglich	Adjektiv	2	superlative	-	not compared in this sense	agree		-	
+möglich	Adjektiv	3	comparative	-	"any, whatever" is not gradable	agree		-	
+möglich	Adjektiv	3	superlative	-	"any, whatever" is not gradable	agree		-	
+möglich	Adjektiv	4	comparative	-	logical truth value; not gradable	agree		-	
+möglich	Adjektiv	4	superlative	-	logical truth value; not gradable	agree		-	
+möglich	Adjektiv	5	comparative	-	idiomatic "alle möglichen"; not compared	agree		-	
+möglich	Adjektiv	5	superlative	-	idiomatic "alle möglichen"; not compared	agree		-	
+Mal	Substantiv	1	plural	Male	ordinary plural of Mal as "mark, sign"	agree		Male	
+Mal	Substantiv	3	plural	Male	scar sense; plural like Wundmale	agree		Male	
+Mal	Substantiv	4	plural	Male	birthmark sense; plural like Muttermale	agree		Male	
+Reis	Substantiv	1	gender	m	der Reis	agree		m	
+Reis	Substantiv	1	plural	-	the plant is uncountable; Reise only for varieties	agree		-	
+Reis	Substantiv	2	gender	m	der Reis	agree		m	
+Reis	Substantiv	2	plural	-	genus/species name has no plural	agree		-	
+Reis	Substantiv	3	gender	m	der Reis	agree		m	
+Reis	Substantiv	3	plural	-	mass noun as food; "Reissorten" is used instead	agree		-	
+Reis	Substantiv	4	gender	n	das Reis (twig)	agree		n	
+Reis	Substantiv	4	plural	Reiser	standard plural of das Reis	agree		Reiser	
+Gesicht	Substantiv	5	plural	-	only in the singular (das Gesicht wahren/verlieren)	agree		-	
+Gesicht	Substantiv	8	plural	Gesichter	the face; normal plural	agree		Gesichter	
+Gesicht	Substantiv	9	plural	Gesichter	figurative face; plural like the face	agree		Gesichter	
+Gesicht	Substantiv	10	plural	-	archaic faculty of sight has no plural	agree		-	
+Mittel	Substantiv	1	gender	n	das Mittel	agree		n	
+Mittel	Substantiv	2	gender	pl	only in the plural: die Mittel	agree		pl	
+Mittel	Substantiv	3	gender	n	das Mittel (im Mittel)	agree		n	
+Mittel	Substantiv	4	gender	f	type size is die Mittel	agree		f	
+Mittel	Substantiv	5	gender	n	das Mittel	agree		n	
+Mittel	Substantiv	6	gender	n	das Mittel (Heilmittel)	agree		n	
+Mittel	Substantiv	7	gender	n	das Mittel	agree		n	
+Anteil	Substantiv	1	gender	m	der Anteil; masculine in all senses	agree		m	
+Anteil	Substantiv	2	gender	m	der Anteil (Anteil nehmen)	agree		m	
+Anteil	Substantiv	3	gender	m	der Anteil an etwas	agree		m	
+Anteil	Substantiv	4	gender	m	der Anteil der Frauen	agree		m	
+Stück	Substantiv	2	plural	Stücke	countable single items: kostbare Stücke	agree		Stücke	
+Stück	Substantiv	4	plural	Stücke	Theaterstücke: Stücke aufführen	agree		Stücke	
+Stück	Substantiv	5	plural	Stücke	musical pieces: Stücke spielen	agree		Stücke	
+Stück	Substantiv	6	plural	Stücke	sich tolle Stücke leisten	agree		Stücke	
+Stück	Substantiv	7	plural	-	insult used only in singular (du elendes Stück)	agree		-	
+Stück	Substantiv	8	plural	-	only "ein (gutes) Stück", no plural	agree		-	
+Stück	Substantiv	11	plural	Stücke	regular neuter plural for persons referred to this way	agree		Stücke	
+Rolle	Substantiv	1	gender	f	standard feminine noun	agree		f	
+Rolle	Substantiv	1	plural	Rollen	regular plural	agree		Rollen	
+Rolle	Substantiv	2	gender	f	standard feminine noun	agree		f	
+Rolle	Substantiv	2	plural	Rollen	regular plural	agree		Rollen	
+Rolle	Substantiv	3	gender	f	standard feminine noun	agree		f	
+Rolle	Substantiv	3	plural	Rollen	regular plural	agree		Rollen	
+Rolle	Substantiv	4	gender	f	standard feminine noun	agree		f	
+Rolle	Substantiv	4	plural	Rollen	regular plural	agree		Rollen	
+Rolle	Substantiv	5	gender	f	standard feminine noun	agree		f	
+Rolle	Substantiv	5	plural	Rollen	regular plural	agree		Rollen	
+Rolle	Substantiv	6	gender	f	standard feminine noun	agree		f	
+Rolle	Substantiv	6	plural	Rollen	regular plural	agree		Rollen	
+Rolle	Substantiv	7	gender	f	standard feminine noun	agree		f	
+Rolle	Substantiv	7	plural	Rollen	regular plural	agree		Rollen	
+Rolle	Substantiv	8	gender	f	standard feminine noun	agree		f	
+Rolle	Substantiv	8	plural	Rollen	regular plural	agree		Rollen	
+Rolle	Substantiv	9	gender	f	standard feminine noun	agree		f	
+Rolle	Substantiv	9	plural	Rollen	regular plural	agree		Rollen	
+Rolle	Substantiv	10	gender	f	standard feminine noun	agree		f	
+Rolle	Substantiv	10	plural	Rollen	regular plural	agree		Rollen	
+Rolle	Substantiv	11	gender	f	standard feminine noun	agree		f	
+Rolle	Substantiv	11	plural	Rollen	regular plural	agree		Rollen	
+Rolle	Substantiv	12	gender	f	standard feminine noun	agree		f	
+Rolle	Substantiv	12	plural	Rollen	regular plural	agree		Rollen	
+Rolle	Substantiv	13	gender	f	standard feminine noun	agree		f	
+Rolle	Substantiv	13	plural	Rollen	regular plural	agree		Rollen	
+Rolle	Substantiv	14	gender	f	standard feminine noun	agree		f	
+Rolle	Substantiv	14	plural	Rollen	regular plural	agree		Rollen	
+Rolle	Substantiv	15	gender	f	standard feminine noun	agree		f	
+Rolle	Substantiv	15	plural	Rollen	regular plural	agree		Rollen	
+Rolle	Substantiv	16	gender	m	Swabian word for tomcat is masculine	agree		m	
+Rolle	Substantiv	16	plural	Rolle	entry's plural for this regional word	agree		Rolle	
+Rolle	Substantiv	17	gender	n	"ein Rolle machen", neuter in the entry	agree		n	
+Rolle	Substantiv	17	plural	-	child's word for a pee, no plural	agree		-	
+Rolle	Substantiv	18	gender	f	standard feminine noun	agree		f	
+Rolle	Substantiv	18	plural	Rollen	regular plural	agree		Rollen	
+Rolle	Substantiv	19	gender	f	standard feminine noun	agree		f	
+Rolle	Substantiv	19	plural	Rollen	regular plural	agree		Rollen	
+Anzahl	Substantiv	1	plural	-	"eine Anzahl" means some, no plural	agree		-	
+Anzahl	Substantiv	2	plural	Anzahlen	plural used for counts, e.g. in technical texts	agree		Anzahlen	
+Anzahl	Substantiv	3	plural	-	quantity sense, no plural	agree		-	
+Weise	Substantiv	1	gender	f	die Art und Weise	agree		f	
+Weise	Substantiv	1	plural	Weisen	regular plural	agree		Weisen	
+Weise	Substantiv	1	class	strong	feminine noun, genitive unchanged	agree		strong	
+Weise	Substantiv	2	gender	f	die Weise (melody)	agree		f	
+Weise	Substantiv	2	plural	Weisen	regular plural	agree		Weisen	
+Weise	Substantiv	2	class	strong	feminine noun, genitive unchanged	agree		strong	
+Weise	Substantiv	3	gender	f	names a woman specifically	m | f	An adjectival noun for a person is der Weise / die Weise (ein Weiser / eine Weise), so the gender is m | f, not only f.	m | f	Rule of the prompt: an adjectival noun that names a person has both genders.
+Weise	Substantiv	3	class	adjectival	nominalised adjective: die Weise, eine Weise	agree		adjectival	
+Weise	Substantiv	4	gender	f	die Weise, as in Aussageweise	agree		f	
+Weise	Substantiv	4	plural	Weisen	regular plural	agree		Weisen	
+Weise	Substantiv	4	class	strong	feminine noun, genitive unchanged	agree		strong	
+Weise	Substantiv	5	gender	f	die Weise (song)	agree		f	
+Weise	Substantiv	5	plural	Weisen	regular plural	agree		Weisen	
+Weise	Substantiv	5	class	strong	feminine noun, genitive unchanged	agree		strong	
+Praxis	Substantiv	1	plural	-	practice as opposed to theory has no plural	agree		-	
+Praxis	Substantiv	2	plural	Praktiken	customary procedures use the plural Praktiken	agree		Praktiken	
+Praxis	Substantiv	3	plural	-	experience has no plural	agree		-	
+Praxis	Substantiv	5	plural	-	consulting hours have no plural	agree		-	
+Praxis	Substantiv	6	plural	Praxen	a doctor's premises have the plural Praxen	agree		Praxen	
+wechseln	Verb	6	auxiliary	haben | sein	transitive switching (den Kanal wechseln) takes haben; intransitive switching (zur Konkurrenz wechseln) takes sein	agree		haben | sein	
+wechseln	Verb	7	auxiliary	sein | haben	moving to another position (auf die andere Seite wechseln) takes sein; transitive (die Richtung wechseln) takes haben	agree		sein | haben	
+gleich	Adjektiv	1	comparative	-	absolute meaning; "gleicher" only as a joke (Orwell)	agree		-	
+gleich	Adjektiv	2	comparative	-	"unchanged" is absolute, not graded	agree		-	
+gleich	Adjektiv	3	comparative	-	equality in value is not graded	agree		-	
+gleich	Adjektiv	4	comparative	-	identity is absolute, not compared	agree		-	
+Humor	Substantiv	1	plural	-	composure as an attitude is uncountable	agree		-	
+Humor	Substantiv	2	plural	-	practically singular only; Humore is rare	agree		-	
+Humor	Substantiv	3	plural	-	mood sense has no plural	agree		-	
+Humor	Substantiv	4	plural	Humores	Latin medical term with Latin plural	agree		Humores	
+glatt	Adjektiv	1	superlative	glattesten	standard form; glättesten is rare	agree		glattesten	
+glatt	Adjektiv	2	superlative	glattesten	standard form; glättesten is rare	agree		glattesten	
+glatt	Adjektiv	3	superlative	glattesten	standard form; glättesten is rare	agree		glattesten	
+glatt	Adjektiv	4	superlative	glattesten	gradable sense; standard form	agree		glattesten	
+glatt	Adjektiv	5	comparative	-	mathematical property, not graded	agree		-	
+glatt	Adjektiv	5	superlative	-	mathematical property, not graded	agree		-	
+glatt	Adjektiv	6	comparative	-	adverbial intensifier, not compared	agree		-	
+glatt	Adjektiv	6	superlative	-	adverbial intensifier, not compared	agree		-	
+glatt	Adjektiv	7	comparative	-	classifying use for paper, not graded	agree		-	
+glatt	Adjektiv	7	superlative	-	classifying use for paper, not graded	agree		-	
+glatt	Adjektiv	8	comparative	-	classifying use for flour, not graded	agree		-	
+glatt	Adjektiv	8	superlative	-	classifying use for flour, not graded	agree		-	
+glatt	Adjektiv	9	comparative	-	absolute meaning (outright), not compared	agree		-	
+glatt	Adjektiv	9	superlative	-	absolute meaning (outright), not compared	agree		-	
+glatt	Adjektiv	10	comparative	-	mathematical property, not graded	agree		-	
+glatt	Adjektiv	10	superlative	-	mathematical property, not graded	agree		-	
+glatt	Adjektiv	11	comparative	-	technical classifying term, not graded	agree		-	
+glatt	Adjektiv	11	superlative	-	technical classifying term, not graded	agree		-	
+glatt	Adjektiv	12	comparative	glatter	gradable sense; regular standard form	agree		glatter	
+glatt	Adjektiv	12	superlative	glattesten	gradable sense; regular standard form	agree		glattesten	
+Kiwi	Substantiv	1	gender	m	der Kiwi as the bird	agree		m	
+Kiwi	Substantiv	2	gender	m	der Kiwi, a New Zealander (male or generic)	agree		m	
+Kiwi	Substantiv	3	gender	f	die Kiwi as the fruit	agree		f	
+Kiwi	Substantiv	4	gender	f	die Kiwi, a female New Zealander	agree		f	
+raten	Verb	1	present	rät	strong verb, umlaut in 3rd sg	agree		rät	
+raten	Verb	1	preterite	riet	strong ablaut a→ie	agree		riet	
+raten	Verb	1	participle	geraten	strong participle	agree		geraten	
+raten	Verb	2	present	rät	same strong verb as "advise"	agree		rät	
+raten	Verb	2	preterite	riet	strong ablaut a→ie	agree		riet	
+raten	Verb	2	participle	geraten	strong participle	agree		geraten	
+raten	Verb	3	present	ratet	English loan "to rate", weak	agree		ratet	
+raten	Verb	3	preterite	ratete	weak conjugation of loanword	agree		ratete	
+raten	Verb	3	participle	geratet	weak participle, as in the example	agree		geratet	
+raten	Verb	4	present	ratet	loan "to rate", weak, as in the example	agree		ratet	
+raten	Verb	4	preterite	ratete	weak conjugation of loanword	agree		ratete	
+raten	Verb	4	participle	geratet	weak participle of loanword	agree		geratet	
+Rat	Substantiv	1	plural	-	advice sense has no plural; Ratschläge used instead	agree		-	
+geschehen	Verb	1	present	geschieht	strong verb, e→ie	agree		geschieht	
+geschehen	Verb	1	preterite	geschah	strong preterite	agree		geschah	
+geschehen	Verb	1	participle	geschehen	strong participle, no ge- added	agree		geschehen	
+geschehen	Verb	1	auxiliary	sein	intransitive verb of occurrence	agree		sein	
+geschehen	Verb	1	separable	no	no separable prefix	agree		no	
+geschehen	Verb	2	present	geschieht	same verb as sense 1	agree		geschieht	
+geschehen	Verb	2	preterite	geschah	same verb as sense 1	agree		geschah	
+geschehen	Verb	2	participle	geschehen	same verb as sense 1	agree		geschehen	
+geschehen	Verb	2	auxiliary	sein	"ist geschehen"	agree		sein	
+geschehen	Verb	2	separable	no	no separable prefix	agree		no	
+geschehen	Verb	3	present	geschieht	"das geschieht ihm recht"	agree		geschieht	
+geschehen	Verb	3	preterite	geschah	"das geschah ihm recht"	agree		geschah	
+geschehen	Verb	3	participle	geschehen	same verb	agree		geschehen	
+geschehen	Verb	3	auxiliary	sein	"ist ihm recht geschehen"	agree		sein	
+geschehen	Verb	3	separable	no	no separable prefix	agree		no	
+geschehen	Verb	4	present	geschieht	same verb, idiom mostly in perfect	agree		geschieht	
+geschehen	Verb	4	preterite	geschah	same verb as other senses	agree		geschah	
+geschehen	Verb	4	participle	geschehen	"um ihn ist es geschehen"	agree		geschehen	
+geschehen	Verb	4	auxiliary	sein	"ist/war es geschehen"	agree		sein	
+geschehen	Verb	4	separable	no	no separable prefix	agree		no	
+vergessen	Adjektiv	1	comparative	-	marked kStg.; momentary oversight, not gradable	agree		-	
+vergessen	Adjektiv	1	superlative	-	marked kStg.; momentary oversight, not gradable	agree		-	
+vergessen	Adjektiv	2	superlative	vergessensten	regular superlative to fixed comparative vergessener	agree		vergessensten	
+vergessen	Adjektiv	3	comparative	vergessener	same as sense 2 "no longer remembered"; gradable in German	agree		vergessener	
+vergessen	Adjektiv	3	superlative	vergessensten	same as sense 2; "der vergessenste Dichter" is in use	agree		vergessensten	
+Laden	Substantiv	1	gender	m	der Laden as a shop	agree		m	
+Laden	Substantiv	2	gender	m	der Laden as a window shutter	agree		m	
+Laden	Substantiv	3	gender	m	der Laden, colloquial "the whole affair"	agree		m	
+Laden	Substantiv	3	plural	-	figurative sense, used only in the singular	agree		-	
+Laden	Substantiv	4	gender	n	nominalized verb "laden"	agree		n	
+Laden	Substantiv	4	plural	-	verbal noun, no plural	agree		-	
+Laden	Substantiv	5	gender	n	nominalized verb "laden"	agree		n	
+Laden	Substantiv	5	plural	-	verbal noun, no plural	agree		-	
+Laden	Substantiv	6	gender	n	nominalized verb "laden"	agree		n	
+Laden	Substantiv	6	plural	-	verbal noun, no plural	agree		-	
+Laden	Substantiv	7	gender	m	der Laden as a venue or joint	agree		m	
+Laden	Substantiv	7	plural	Läden	plural as for shops	agree		Läden	
+Laden	Substantiv	8	gender	m	der Laden as an outfit or organization	agree		m	
+Laden	Substantiv	8	plural	Läden	plural possible: "solche Läden"	agree		Läden	
+Mittag	Substantiv	1	gender	m	der Mittag	agree		m	
+Mittag	Substantiv	1	plural	Mittage	standard plural	agree		Mittage	
+Mittag	Substantiv	2	gender	m	der Mittag, poetic "south"	agree		m	
+Mittag	Substantiv	2	plural	-	compass direction, no plural	agree		-	
+Mittag	Substantiv	3	gender	m	regional sense, still masculine	agree		m	
+Mittag	Substantiv	3	plural	Mittage	plural as for the time of day	agree		Mittage	
+Mittag	Substantiv	4	gender	m	"Mittag machen", masculine	agree		m	
+Mittag	Substantiv	4	plural	-	used only in the singular	agree		-	
+Mittag	Substantiv	5	gender	n	das Mittag, colloquial for lunch	agree		n	
+Mittag	Substantiv	5	plural	-	no plural in the meal sense	agree		-	
+Bar	Eigenname	1	gender	n	stands for "das Buch Baruch"; book titles are neuter	agree		n	
+Bar	Eigenname	2	gender	n	city names are neuter	agree		n	
+Bar	Eigenname	3	gender	n	place names are neuter	agree		n	
+Bar	Eigenname	4	gender	n	city names are neuter	agree		n	
+Bar	Substantiv	1	gender	n	unit of pressure: das Bar	agree		n	
+Bar	Substantiv	1	plural	Bar	unit names stay unchanged in plural (2,1 bar)	agree		Bar	
+Bar	Substantiv	2	gender	f	die Bar, drinking establishment	agree		f	
+Bar	Substantiv	2	plural	Bars	standard plural	agree		Bars	
+Bar	Substantiv	3	gender	f	die (Haus)bar, drinks cabinet	agree		f	
+Bar	Substantiv	3	plural	Bars	standard plural	agree		Bars	
+Bar	Substantiv	4	gender	f	die Bar, counter	agree		f	
+Bar	Substantiv	4	plural	Bars	standard plural	agree		Bars	
+Bar	Substantiv	5	gender	f	die Bar, night club	agree		f	
+Bar	Substantiv	5	plural	Bars	standard plural	agree		Bars	
+Butter	Substantiv	1	plural	-	mass noun, no plural in standard use	agree		-	
+Butter	Substantiv	2	gender	n	regional sense only exists as das Butter	agree		n	
+Butter	Substantiv	2	plural	Butters	only attested plural of this regional sense	agree		Butters	
+bald	Adverb	1	comparative	eher	suppletive comparison of bald "soon"	agree		eher	
+bald	Adverb	1	superlative	ehesten	suppletive comparison (am ehesten)	agree		ehesten	
+bald	Adverb	2	comparative	-	"almost" is not compared	agree		-	
+bald	Adverb	2	superlative	-	"almost" is not compared	agree		-	
+bald	Adverb	3	comparative	eher	temporal "promptly" compares like "soon"	agree		eher	
+bald	Adverb	3	superlative	ehesten	temporal "promptly" compares like "soon"	agree		ehesten	
+bald	Adverb	4	comparative	-	correlative bald … bald is not compared	agree		-	
+bald	Adverb	4	superlative	-	correlative bald … bald is not compared	agree		-	
+bald	Adverb	5	comparative	-	"nearly" with numbers is not compared	agree		-	
+bald	Adverb	5	superlative	-	"nearly" with numbers is not compared	agree		-	
+sollen	Verb	8	participle	sollen	modal with infinitive: Ersatzinfinitiv (hätte sein sollen)	agree		sollen	
+Beamter	Substantiv	1	gender	m	masculine form; the female is Beamtin	agree		m	
+Beamter	Substantiv	1	class	adjectival	der Beamte, ein Beamter	agree		adjectival	
+Beamter	Substantiv	2	gender	m	masculine form; the female is Beamtin	agree		m	
+Beamter	Substantiv	2	class	adjectival	der Beamte, ein Beamter	agree		adjectival	
+Beamter	Substantiv	3	gender	m	masculine form; the female is Beamtin	agree		m	
+Beamter	Substantiv	3	class	adjectival	der Beamte, ein Beamter	agree		adjectival	
+Beamter	Substantiv	4	gender	m	masculine form; the female is Beamtin	agree		m	
+Beamter	Substantiv	4	plural	Beamten	adjectival plural after die	agree		Beamten	
+Beamter	Substantiv	4	class	adjectival	der Beamte, ein Beamter; entry's "strong" is wrong	agree		adjectival	
+Koch	Substantiv	1	gender	m	der Koch	agree		m	
+Koch	Substantiv	1	plural	Köche	standard plural	agree		Köche	
+Koch	Substantiv	2	gender	n	das Koch (porridge, Bavarian/Austrian)	agree		n	
+Koch	Substantiv	2	plural	-	mass noun, no plural	agree		-	
+Zimt	Substantiv	3	gender	m	der Zimt (colloquial nonsense)	agree		m	
+Zimt	Substantiv	4	gender	m	der Zimt, regional sense	agree		m	
+Zimt	Substantiv	5	gender	m	der Zimt, regional sense	agree		m	
+Zimt	Substantiv	6	gender	m	der Zimt, dated sense	agree		m	
+Zimt	Substantiv	7	gender	m	der Zimt, dated sense	agree		m	
+dürfen	Verb	4	participle	dürfen	modal with infinitive, so the infinitive replaces the participle	agree		dürfen	
+dürfen	Verb	5	participle	gedurft	full verb with an object, no infinitive	agree		gedurft	
+setzen	Verb	1	auxiliary	haben	transitive	agree		haben	
+setzen	Verb	4	auxiliary	haben	transitive	agree		haben	
+setzen	Verb	5	auxiliary	haben	transitive (typesetting)	agree		haben	
+setzen	Verb	6	auxiliary	haben	game move, takes haben ("du hast gesetzt")	agree		haben	
+setzen	Verb	8	auxiliary	haben	transitive (planting)	agree		haben	
+setzen	Verb	9	auxiliary	haben	transitive ("hat Junge gesetzt")	agree		haben	
+setzen	Verb	10	auxiliary	haben	transitive	agree		haben	
+Klima	Substantiv	1	gender	n	das Klima, neuter in both entries	agree		n	
+Klima	Substantiv	2	gender	n	das Klima, also for social atmosphere	agree		n	
+Klima	Substantiv	2	plural	-	no plural in this sense	agree		-	
+Klima	Substantiv	3	gender	f	clipping of die Klimaanlage	agree		f	
+Klima	Substantiv	3	plural	Klimas	s-plural of the clipping	agree		Klimas	
+folgen	Verb	8	auxiliary	sein	motion after someone or coming next in a sequence takes sein	agree		sein	
+folgen	Verb	9	auxiliary	sein	standard usage is "ich bin ihm auf Instagram gefolgt"	agree		sein	
+selten	Adjektiv	1	comparative	seltener	regular comparison of scarce	agree		seltener	
+selten	Adjektiv	1	superlative	seltensten	regular comparison of scarce	agree		seltensten	
+selten	Adjektiv	2	comparative	seltener	adverb "seldom" is compared	agree		seltener	
+selten	Adjektiv	2	superlative	seltensten	am seltensten is standard	agree		seltensten	
+selten	Adjektiv	3	comparative	-	intensifier, not comparable	agree		-	
+selten	Adjektiv	3	superlative	-	intensifier, not comparable	agree		-	
+selten	Adjektiv	4	comparative	seltener	rare is compared in German	agree		seltener	
+selten	Adjektiv	4	superlative	seltensten	rare is compared in German	agree		seltensten	
+selten	Adjektiv	5	comparative	seltener	unusual, compared like rare	agree		seltener	
+selten	Adjektiv	5	superlative	seltensten	unusual, compared like rare	agree		seltensten	
+gar	Adjektiv	1	comparative	-	absolute state, garer hardly used	agree		-	
+gar	Adjektiv	1	superlative	-	absolute state, garsten hardly used	agree		-	
+gar	Adjektiv	2	comparative	-	used up is absolute, regional anyway	agree		-	
+gar	Adjektiv	2	superlative	-	used up is absolute, regional anyway	agree		-	
+gar	Adjektiv	3	comparative	-	technical state, not comparable	agree		-	
+gar	Adjektiv	3	superlative	-	technical state, not comparable	agree		-	
+Zoll	Substantiv	1	plural	Zölle	customs duties are countable: Zölle	agree		Zölle	
+Zoll	Substantiv	2	plural	Zölle	tolls, as with duties	agree		Zölle	
+Zoll	Substantiv	3	plural	-	the customs authority is not pluralized	agree		-	
+Zoll	Substantiv	4	plural	Zoll	unit of measure, plural unchanged (zehn Zoll)	agree		Zoll	
+Zoll	Substantiv	5	plural	Zoll	historical unit, plural unchanged	agree		Zoll	
+Zoll	Substantiv	6	plural	-	figurative "seinen Zoll fordern", singular only	agree		-	
+Ferien	Substantiv	1	gender	pl	plurale tantum	agree		pl	
+Ferien	Substantiv	1	class	strong	ordinary noun declension (den Ferien)	agree		strong	
+Ferien	Substantiv	2	gender	pl	plurale tantum	agree		pl	
+Ferien	Substantiv	2	class	strong	ordinary noun declension	agree		strong	
+Post	Substantiv	1	gender	f	die Post	agree		f	
+Post	Substantiv	1	plural	-	the postal system has no plural	agree		-	
+Post	Substantiv	2	gender	f	die Post	agree		f	
+Post	Substantiv	2	plural	-	plural Posten not in use; Postunternehmen is used instead	agree		-	
+Post	Substantiv	3	gender	f	die Post	agree		f	
+Post	Substantiv	3	plural	-	mass noun for items of mail	agree		-	
+Post	Substantiv	4	gender	f	die Post	agree		f	
+Post	Substantiv	4	plural	-	mass noun for messages	agree		-	
+Post	Substantiv	5	gender	f	die Post (Postkutsche)	agree		f	
+Post	Substantiv	5	plural	Posten	countable vehicle; dated sense	agree		Posten	
+Post	Substantiv	6	gender	f	die Post (Postamt)	agree		f	
+Post	Substantiv	6	plural	-	Posten not in use; Postämter used instead	agree		-	
+Post	Substantiv	7	gender	f	dated commercial sense, feminine	agree		f	
+Post	Substantiv	7	plural	Posten	plural of the dated sense	agree		Posten	
+Post	Substantiv	8	gender	m	der Post (social media)	agree		m	
+Post	Substantiv	8	plural	Posts	English loan with -s plural	agree		Posts	
+Post	Substantiv	9	gender	m	der Post (player)	agree		m	
+Post	Substantiv	9	plural	Posts	English loan with -s plural	agree		Posts	
+Post	Substantiv	10	gender	f	die Post	agree		f	
+Post	Substantiv	10	plural	-	the postal service is uncountable	agree		-	
+Post	Substantiv	11	gender	m	der Post (court area)	agree		m	
+Post	Substantiv	11	plural	-	the court position is hardly pluralized	agree		-	
+Post	Substantiv	12	gender	m	obsolete form of der Porst	agree		m	
+Post	Substantiv	12	plural	-	plant name with no plural	agree		-	
+eigentlich	Adjektiv	1	comparative	-	"actual, real" is not gradable	agree		-	
+eigentlich	Adjektiv	1	superlative	-	"actual, real" is not gradable	agree		-	
+eigentlich	Adjektiv	2	comparative	-	mathematical term, not gradable	agree		-	
+eigentlich	Adjektiv	2	superlative	-	mathematical term, not gradable	agree		-	
+physisch	Adjektiv	1	comparative	-	relational "bodily", not compared	agree		-	
+physisch	Adjektiv	1	superlative	-	relational "bodily", not compared	agree		-	
+physisch	Adjektiv	2	comparative	-	"according to natural laws", not gradable	agree		-	
+physisch	Adjektiv	2	superlative	-	"according to natural laws", not gradable	agree		-	
+physisch	Adjektiv	3	comparative	-	"material, tangible", not compared	agree		-	
+physisch	Adjektiv	3	superlative	-	"material, tangible", not compared	agree		-	
+Plastik	Substantiv	1	gender	f	feminine in the art sense	agree		f	
+Plastik	Substantiv	1	plural	-	art genre, not counted	agree		-	
+Plastik	Substantiv	2	gender	f	feminine as an artwork	agree		f	
+Plastik	Substantiv	2	plural	Plastiken	countable artwork	agree		Plastiken	
+Plastik	Substantiv	3	gender	f	feminine in the medical sense	agree		f	
+Plastik	Substantiv	3	plural	Plastiken	countable surgical procedure	agree		Plastiken	
+Plastik	Substantiv	4	plural	-	mass noun for the material	agree		-	
+Plastik	Substantiv	5	gender	f	feminine in the art sense	agree		f	
+Plastik	Substantiv	5	plural	Plastiken	sculpted works are countable	agree		Plastiken	
+Quark	Substantiv	1	gender	m	der Quark, the cheese	agree		m	
+Quark	Substantiv	1	plural	-	mass noun	agree		-	
+Quark	Substantiv	2	gender	m	der Quark, nonsense	agree		m	
+Quark	Substantiv	2	plural	-	uncountable abstract noun	agree		-	
+Quark	Substantiv	3	gender	m	der Quark, a trifle	agree		m	
+Quark	Substantiv	3	plural	-	no plural in use	agree		-	
+Quark	Substantiv	4	gender	n	das Quark, the particle	agree		n	
+Quark	Substantiv	4	plural	Quarks	standard plural of the particle	agree		Quarks	
+sauber	Adjektiv	3	comparative	-	toilet-trained is a yes/no state, not graded	agree		-	
+sauber	Adjektiv	6	comparative	-	interjection of approval, not compared	agree		-	
+sauber	Adjektiv	8	comparative	sauberer	regular comparison; saubrer is colloquial	agree		sauberer	
+sauber	Adjektiv	9	comparative	sauberer	gradable sense, regular comparison	agree		sauberer	
+Bund	Substantiv	2	plural	-	federal level is a singular-only concept	agree		-	
+Bund	Substantiv	12	plural	-	colloquial name for the Bundeswehr, singular only	agree		-	
+müssen	Verb	6	participle	müssen	Ersatzinfinitiv after a dependent infinitive	agree		müssen	
+müssen	Verb	7	participle	gemusst	used without an infinitive, so the normal participle	agree		gemusst	
+heißen	Verb	1	preterite	hieß	strong verb	agree		hieß	
+heißen	Verb	1	participle	geheißen	strong verb	agree		geheißen	
+heißen	Verb	2	preterite	hieß	strong verb	agree		hieß	
+heißen	Verb	2	participle	geheißen	strong verb	agree		geheißen	
+heißen	Verb	3	preterite	hieß	strong verb	agree		hieß	
+heißen	Verb	3	participle	geheißen | heißen	geheißen normally; heißen as substitute infinitive after a bare infinitive	agree		geheißen | heißen	
+heißen	Verb	4	preterite	hieß	strong verb	agree		hieß	
+heißen	Verb	4	participle	geheißen	strong verb	agree		geheißen	
+heißen	Verb	5	preterite	hieß	strong verb	agree		hieß	
+heißen	Verb	5	participle	geheißen	strong verb	agree		geheißen	
+heißen	Verb	6	preterite	hieß	strong verb	agree		hieß	
+heißen	Verb	6	participle	geheißen	strong verb	agree		geheißen	
+heißen	Verb	7	preterite	heißte	separate weak nautical verb	agree		heißte	
+heißen	Verb	7	participle	geheißt	separate weak nautical verb	agree		geheißt	
+Leute	Substantiv	1	gender	pl	plural-only noun (die Leute)	agree		pl	
+Leute	Substantiv	1	plural	Leute	plurale tantum, form itself	agree		Leute	
+Leute	Substantiv	1	class	strong	den Leuten, no adjectival/weak forms	agree		strong	
+Leute	Substantiv	2	gender	pl	plural-only noun	agree		pl	
+Leute	Substantiv	2	plural	Leute	plurale tantum, form itself	agree		Leute	
+Leute	Substantiv	2	class	strong	regular plural declension	agree		strong	
+Leute	Substantiv	3	gender	pl	plural-only noun, also in address	agree		pl	
+Leute	Substantiv	3	plural	Leute	plurale tantum, form itself	agree		Leute	
+Leute	Substantiv	3	class	strong	regular plural declension	agree		strong	
+Leute	Substantiv	4	gender	pl	plural-only noun	agree		pl	
+Leute	Substantiv	4	plural	Leute	plurale tantum, form itself	agree		Leute	
+Leute	Substantiv	4	class	strong	regular plural declension	agree		strong	
+Leute	Substantiv	5	gender	pl	plural-only; en entry "n" is wrong	agree		pl	
+Leute	Substantiv	5	plural	Leute	plurale tantum, form itself	agree		Leute	
+Leute	Substantiv	5	class	strong	regular plural declension	agree		strong	
+grau	Adjektiv	1	superlative	grauesten | grausten	colour adjective is gradable (grauer werden); both forms standard	agree		grauesten | grausten	
+grau	Adjektiv	2	superlative	grauesten | grausten	dreary, gradable (der graueste Tag)	agree		grauesten | grausten	
+grau	Adjektiv	3	superlative	grauesten | grausten	nondescript, gradable	agree		grauesten | grausten	
+grau	Adjektiv	4	superlative	-	fixed use (graue Vorzeit), not compared	agree		-	
+IBAN	Substantiv	1	gender	f	die IBAN, after (die) Nummer	agree		f	
+IBAN	Substantiv	1	class	strong	genitive unchanged: der IBAN	agree		strong	
+Stock	Substantiv	3	plural	-	supply/talon sense has no plural	agree		-	
+Stock	Substantiv	10	plural	-	supply sense used only in the singular	agree		-	
+Stock	Substantiv	11	plural	-	talon in card games, singular only	agree		-	
+rosa	Adjektiv	1	comparative	-	indeclinable colour word, comparison not standard	agree		-	
+rosa	Adjektiv	1	superlative	-	indeclinable colour word, comparison not standard	agree		-	
+rosa	Adjektiv	2	comparative	-	indeclinable, colloquial "gay" sense not compared	agree		-	
+rosa	Adjektiv	2	superlative	-	indeclinable, colloquial "gay" sense not compared	agree		-	
+Schnitzel	Substantiv	2	gender	n	das Schnitzel (meat cutlet) is neuter in standard German	agree		n	
+hängen	Verb	1	participle	gehängt	transitive "hang something": weak participle in standard use	agree		gehängt	
+hängen	Verb	2	preterite	hängte	transitive "execute": weak conjugation	agree		hängte	
+hängen	Verb	2	participle	gehängt	transitive: weak participle	agree		gehängt	
+hängen	Verb	3	participle	gehangen	intransitive "be hanging": strong	agree		gehangen	
+hängen	Verb	4	participle	gehangen	intransitive "be attached to": strong	agree		gehangen	
+hängen	Verb	5	preterite	hing	intransitive "be stuck": strong	agree		hing	
+hängen	Verb	5	participle	gehangen	intransitive: strong	agree		gehangen	
+hängen	Verb	6	participle	gehangen	intransitive "depend on": strong	agree		gehangen	
+hängen	Verb	7	preterite	hängte	reflexive transitive (sich an jemanden hängen): weak	agree		hängte	
+hängen	Verb	7	participle	gehängt	reflexive transitive: weak	agree		gehängt	
+BH	Substantiv	1	gender	m	der BH, from der Büstenhalter	agree		m	
+BH	Substantiv	2	gender	f	die Bezirkshauptmannschaft	agree		f	
+BH	Substantiv	2	plural	BHs	abbreviation plural in -s	agree		BHs	
+BH	Substantiv	3	gender	n	das Bundesheer	agree		n	
+BH	Substantiv	3	plural	-	name of a single institution, no plural	agree		-	
+scheiden	Verb	3	auxiliary	haben	transitive use (etwas von etwas scheiden)	agree		haben	
+scheiden	Verb	4	auxiliary	sein	intransitive movement/change of state (ist aus dem Amt/Leben geschieden)	agree		sein	
+Plan	Substantiv	1	plural	Pläne	regular plural for scheme or intention	agree		Pläne	
+Plan	Substantiv	2	plural	Pläne	map sense, regular plural (Stadtpläne)	agree		Pläne	
+Plan	Substantiv	3	plural	Pläne	technical drawing, regular plural	agree		Pläne	
+Plan	Substantiv	4	plural	-	dated poetic "plain", used in the singular only	agree		-	
+Plan	Substantiv	5	plural	Pläne	project, regular plural	agree		Pläne	
+Plan	Substantiv	6	plural	-	colloquial "keinen Plan haben", no plural	agree		-	
+Plan	Substantiv	7	plural	Pläne	plot or outline, regular plural	agree		Pläne	
+Plan	Substantiv	8	plural	-	arena ("auf den Plan treten"), singular only	agree		-	
+starten	Verb	2	auxiliary	haben	transitive: den Motor gestartet haben	agree		haben	
+starten	Verb	3	auxiliary	haben	transitive: ein Rennen gestartet haben	agree		haben	
+krank	Adjektiv	1	superlative	kränksten	standard umlauted superlative; kranksten is dated	agree		kränksten	
+krank	Adjektiv	2	superlative	kränksten	matches comparative kränker	agree		kränksten	
+krank	Adjektiv	3	comparative	-	hunting term for wounded game, not compared	agree		-	
+krank	Adjektiv	3	superlative	-	hunting term for wounded game, not compared	agree		-	
+krank	Adjektiv	4	superlative	kränksten	matches comparative kränker	agree		kränksten	
+krank	Adjektiv	5	superlative	kränksten	matches comparative kränker	agree		kränksten	
+Gehalt	Substantiv	1	gender	m	der Gehalt as proportion of a substance	agree		m	
+Gehalt	Substantiv	1	plural	Gehalte	standard plural of der Gehalt	agree		Gehalte	
+Gehalt	Substantiv	2	gender	m	der Gehalt as intellectual content	agree		m	
+Gehalt	Substantiv	2	plural	Gehalte	plural of der Gehalt, though seldom used	agree		Gehalte	
+Gehalt	Substantiv	3	plural	Gehälter	standard plural of das Gehalt (salary)	agree		Gehälter	
+Gehalt	Substantiv	4	gender	m	the content sense belongs to der Gehalt	agree		m	
+Gehalt	Substantiv	4	plural	Gehalte	plural of der Gehalt	agree		Gehalte	
+Gehalt	Substantiv	5	gender	n	the payment sense belongs to das Gehalt	agree		n	
+Gehalt	Substantiv	5	plural	Gehälter	plural of das Gehalt	agree		Gehälter	
+Schnupfen	Substantiv	1	gender	n	nominalized infinitive das Schnupfen	agree		n	
+Schnupfen	Substantiv	1	plural	-	verbal noun without a plural	agree		-	
+Schnupfen	Substantiv	2	gender	m	der Schnupfen	agree		m	
+Schnupfen	Substantiv	2	plural	Schnupfen	plural same as singular (-en noun)	agree		Schnupfen	
+Schnupfen	Substantiv	3	gender	m	der Schnupfen	agree		m	
+Schnupfen	Substantiv	3	plural	Schnupfen	plural same as singular	agree		Schnupfen	
+verhaften	Verb	3	auxiliary	haben | sein	transitive use takes haben; intransitive "become bound" is a change of state, so sein	agree		haben | sein	
+verhaften	Verb	4	auxiliary	haben	transitive legal use; the participle "verhaftet worden" is a passive formed with haben-perfect verbs	agree		haben	
+Foto	Substantiv	2	gender	m	der Foto for the camera; colloquial and regional sense	agree		m	
+Jura	Substantiv	1	gender	m	der Jura as a geological period	agree		m	
+Jura	Substantiv	1	plural	-	name of a period, no plural	agree		-	
+Jura	Substantiv	1	class	strong	des Juras/Jura	agree		strong	
+Jura	Substantiv	2	gender	m	der Jura as a mountain range	agree		m	
+Jura	Substantiv	2	plural	-	name of a mountain range, no plural	agree		-	
+Jura	Substantiv	2	class	strong	des Juras/Jura	agree		strong	
+Jura	Substantiv	3	gender	n	used without article, takes singular agreement ("Jura ist schwer"); originally plural of Jus	agree		n	
+Jura	Substantiv	3	plural	-	field of study, no plural	agree		-	
+Jura	Substantiv	3	class	strong	genitive unchanged	agree		strong	
+schlank	Adjektiv	1	superlative	schlanksten	standard form; schlankesten is rare	agree		schlanksten	
+Holocaust	Substantiv	1	gender	m	der Holocaust, standard masculine	agree		m	
+Holocaust	Substantiv	1	plural	-	unique historical event, no plural	agree		-	
+Holocaust	Substantiv	2	gender	m	der Holocaust, standard masculine	agree		m	
+Holocaust	Substantiv	2	plural	-	unique historical event, no plural	agree		-	
+Holocaust	Substantiv	3	gender	m	der (atomare) Holocaust	agree		m	
+Holocaust	Substantiv	3	plural	Holocausts	countable general sense, plural -s	agree		Holocausts	
+gern	Adverb	1	comparative	lieber	suppletive comparative, standard (Ich spiele lieber Schach)	agree		lieber	
+gern	Adverb	1	superlative	liebsten	suppletive superlative (am liebsten)	agree		liebsten	
+gern	Adverb	2	comparative	-	colloquial "often/easily" sense not compared	agree		-	
+gern	Adverb	2	superlative	-	colloquial "often/easily" sense not compared	agree		-	
+gern	Adverb	3	comparative	lieber	jemanden lieber haben is standard	agree		lieber	
+gern	Adverb	3	superlative	liebsten	am liebsten haben is standard	agree		liebsten	
+gern	Adverb	4	comparative	lieber	Ich hätte lieber … in polite wishes	agree		lieber	
+gern	Adverb	4	superlative	liebsten	am liebsten in wishes (ich würde am liebsten …)	agree		liebsten	
+gern	Adverb	5	comparative	lieber	mag ich lieber	agree		lieber	
+gern	Adverb	5	superlative	liebsten	mag ich am liebsten	agree		liebsten	
+gern	Adverb	6	comparative	lieber	preference expressed with lieber	agree		lieber	
+gern	Adverb	6	superlative	liebsten	am liebsten for the top preference	agree		liebsten	
+Verwandte	Substantiv	1	gender	f	sense is the female relative, die Verwandte	agree		f	
+Verwandte	Substantiv	1	class	adjectival	declines like an adjective: die Verwandte, eine Verwandte, der Verwandten	agree		adjectival	
+Erholung	Substantiv	1	plural	-	uncountable process noun, no plural in use	agree		-	
+Erholung	Substantiv	2	plural	-	figurative recovery, normally singular only	agree		-	
+Erholung	Substantiv	3	plural	-	technical mass concept, no plural	agree		-	
+Erholung	Substantiv	4	plural	-	rest and relaxation is uncountable	agree		-	
+absolut	Adjektiv	1	comparative	-	unconditional; not compared	agree		-	
+absolut	Adjektiv	1	superlative	-	unconditional; not compared	agree		-	
+absolut	Adjektiv	2	comparative	-	unrestricted power; not compared	agree		-	
+absolut	Adjektiv	2	superlative	-	unrestricted power; not compared	agree		-	
+absolut	Adjektiv	3	comparative	-	adverbial intensifier; not compared	agree		-	
+absolut	Adjektiv	3	superlative	-	adverbial intensifier; not compared	agree		-	
+absolut	Adjektiv	4	comparative	-	adverbial "definitely"; not compared	agree		-	
+absolut	Adjektiv	4	superlative	-	adverbial "definitely"; not compared	agree		-	
+absolut	Adjektiv	5	comparative	-	cannot be increased by definition	agree		-	
+absolut	Adjektiv	5	superlative	-	cannot be increased by definition	agree		-	
+absolut	Adjektiv	6	comparative	-	intensifying "utter"; not compared	agree		-	
+absolut	Adjektiv	6	superlative	-	intensifying "utter"; not compared	agree		-	
+absolut	Adjektiv	7	comparative	-	philosophical term; not compared	agree		-	
+absolut	Adjektiv	7	superlative	-	philosophical term; not compared	agree		-	
+absolut	Adjektiv	8	comparative	-	technical term; not compared	agree		-	
+absolut	Adjektiv	8	superlative	-	technical term; not compared	agree		-	
+absolut	Adjektiv	9	comparative	-	classifying use; not compared	agree		-	
+absolut	Adjektiv	9	superlative	-	classifying use; not compared	agree		-	
+absolut	Adjektiv	10	comparative	-	chemistry term; not compared	agree		-	
+absolut	Adjektiv	10	superlative	-	chemistry term; not compared	agree		-	
+absolut	Adjektiv	11	comparative	-	absoluter is rare; normally not compared	agree		-	
+absolut	Adjektiv	11	superlative	-	absolutesten is rare; normally not compared	agree		-	
+umziehen	Verb	1	present	zieht um	separable verb, moving house	agree		zieht um	
+umziehen	Verb	1	preterite	zog um	separable strong verb	agree		zog um	
+umziehen	Verb	1	participle	umgezogen	separable, ge- between prefix and stem	agree		umgezogen	
+umziehen	Verb	1	separable	yes	stress on um-, prefix splits off	agree		yes	
+umziehen	Verb	2	present	zieht um	separable reflexive (zieht sich um)	agree		zieht um	
+umziehen	Verb	2	preterite	zog um	separable strong verb	agree		zog um	
+umziehen	Verb	2	participle	umgezogen	hat sich umgezogen	agree		umgezogen	
+umziehen	Verb	2	separable	yes	stress on um-, prefix splits off	agree		yes	
+umziehen	Verb	3	present	umzieht	inseparable, stress on stem	agree		umzieht	
+umziehen	Verb	3	preterite	umzog	inseparable strong verb	agree		umzog	
+umziehen	Verb	3	participle	umzogen	inseparable, no ge-	agree		umzogen	
+umziehen	Verb	3	auxiliary	haben	transitive verb	agree		haben	
+umziehen	Verb	3	separable	no	inseparable "surround" sense	agree		no	
+umziehen	Verb	4	present	umzieht	der Himmel umzieht sich, inseparable	agree		umzieht	
+umziehen	Verb	4	preterite	umzog	inseparable strong verb	agree		umzog	
+umziehen	Verb	4	participle	umzogen	inseparable, no ge-	agree		umzogen	
+umziehen	Verb	4	auxiliary	haben	reflexive/transitive use takes haben	agree		haben	
+umziehen	Verb	4	separable	no	inseparable, stress on stem	agree		no	
+umziehen	Verb	5	present	zieht um	separable, as in the moving sense	agree		zieht um	
+umziehen	Verb	5	preterite	zog um	separable strong verb	agree		zog um	
+umziehen	Verb	5	participle	umgezogen	separable, ge- between prefix and stem	agree		umgezogen	
+umziehen	Verb	5	separable	yes	stress on um- (cf. Umzug)	agree		yes	
+Gast	Substantiv	1	plural	Gäste	standard plural for guest	agree		Gäste	
+Gast	Substantiv	2	plural	Gasten	nautical term, weak plural Gasten	agree		Gasten	
+eigen	Adjektiv	1	superlative	-	possessive "own" sense is not compared	agree		-	
+eigen	Adjektiv	2	superlative	eigensten	"peculiar" sense is gradable (sehr eigen)	agree		eigensten	
+eigen	Adjektiv	3	superlative	-	"own, proprietary" sense is not compared	agree		-	
+übergeben	Verb	1	present	übergibt	inseparable verb, "to hand over"	agree		übergibt	
+übergeben	Verb	1	preterite	übergab	inseparable, strong verb geben	agree		übergab	
+übergeben	Verb	1	participle	übergeben	inseparable, so no ge- prefix	agree		übergeben	
+übergeben	Verb	1	separable	no	stress on "geben", inseparable	agree		no	
+übergeben	Verb	2	present	übergibt	reflexive "sich übergeben" is inseparable	agree		übergibt	
+übergeben	Verb	2	preterite	übergab	inseparable, strong verb geben	agree		übergab	
+übergeben	Verb	2	participle	übergeben	inseparable, so no ge- prefix	agree		übergeben	
+übergeben	Verb	2	separable	no	stress on "geben", inseparable	agree		no	
+übergeben	Verb	3	present	gibt über	separable "to lay over", stress on "über"	agree		gibt über	
+übergeben	Verb	3	preterite	gab über	separable verb	agree		gab über	
+übergeben	Verb	3	participle	übergegeben	separable, so ge- goes inside	agree		übergegeben	
+übergeben	Verb	3	separable	yes	"über" is a separable prefix in this sense	agree		yes	
+übergeben	Verb	4	present	gibt über	separable, as in "gab ihm eine über"	agree		gibt über	
+übergeben	Verb	4	preterite	gab über	separable verb, matches the example	agree		gab über	
+übergeben	Verb	4	participle	übergegeben	separable, so ge- goes inside	agree		übergegeben	
+übergeben	Verb	4	separable	yes	"über" is separated in the main clause	agree		yes	
+Husten	Substantiv	1	gender	m	der Husten as the illness	agree		m	
+Husten	Substantiv	2	gender	n | m	das Husten, the verb used as a noun, for the act; der Husten is also used for a cough	agree		n | m	
+unterstützen	Verb	1	present	unterstützt	inseparable verb	agree		unterstützt	
+unterstützen	Verb	1	preterite	unterstützte	regular weak verb	agree		unterstützte	
+unterstützen	Verb	1	participle	unterstützt	inseparable, no ge-	agree		unterstützt	
+unterstützen	Verb	1	separable	no	prefix stays attached	agree		no	
+unterstützen	Verb	2	present	unterstützt	inseparable verb	agree		unterstützt	
+unterstützen	Verb	2	preterite	unterstützte	regular weak verb	agree		unterstützte	
+unterstützen	Verb	2	participle	unterstützt	inseparable, no ge-	agree		unterstützt	
+unterstützen	Verb	2	separable	no	prefix stays attached	agree		no	
+unterstützen	Verb	3	present	unterstützt	inseparable verb	agree		unterstützt	
+unterstützen	Verb	3	preterite	unterstützte	regular weak verb	agree		unterstützte	
+unterstützen	Verb	3	participle	unterstützt	inseparable, no ge-	agree		unterstützt	
+unterstützen	Verb	3	separable	no	prefix stays attached	agree		no	
+unterstützen	Verb	4	present	stützt unter	separable "put a prop under"	agree		stützt unter	
+unterstützen	Verb	4	preterite	stützte unter	separable weak verb	agree		stützte unter	
+unterstützen	Verb	4	participle	untergestützt	separable, ge- infixed	agree		untergestützt	
+unterstützen	Verb	4	separable	yes	literal spatial prefix, stressed	agree		yes	
+unterstützen	Verb	5	present	unterstützt	inseparable verb	agree		unterstützt	
+unterstützen	Verb	5	preterite	unterstützte	regular weak verb	agree		unterstützte	
+unterstützen	Verb	5	participle	unterstützt	inseparable, no ge-	agree		unterstützt	
+unterstützen	Verb	5	separable	no	prefix stays attached	agree		no	
+unterstützen	Verb	6	present	unterstützt	inseparable verb	agree		unterstützt	
+unterstützen	Verb	6	preterite	unterstützte	regular weak verb	agree		unterstützte	
+unterstützen	Verb	6	participle	unterstützt	inseparable, no ge-	agree		unterstützt	
+unterstützen	Verb	6	separable	no	prefix stays attached	agree		no	
+Azubi	Substantiv	1	gender	m	der Azubi, male apprentice	agree		m	
+Azubi	Substantiv	2	gender	f	die Azubi, female apprentice	agree		f	
+automatisch	Adjektiv	1	comparative	-	equipped or not; classifying, not graded	agree		-	
+automatisch	Adjektiv	1	superlative	-	classifying technical sense, not graded	agree		-	
+automatisch	Adjektiv	2	comparative	-	self-regulating or not; not graded in standard use	agree		-	
+automatisch	Adjektiv	2	superlative	-	classifying technical sense, not graded	agree		-	
+automatisch	Adjektiv	3	comparative	-	machine-performed or not; classifying	agree		-	
+automatisch	Adjektiv	3	superlative	-	classifying technical sense, not graded	agree		-	
+automatisch	Adjektiv	4	comparative	automatischer	degree of unthinking behaviour can be graded	agree		automatischer	
+automatisch	Adjektiv	4	superlative	automatischsten	regular superlative of the gradable sense	agree		automatischsten	
+automatisch	Adjektiv	5	comparative	-	follows of itself or not; not graded	agree		-	
+automatisch	Adjektiv	5	superlative	-	absolute sense, not graded	agree		-	
+Eimer	Substantiv	1	gender	m	der Eimer, standard	agree		m	
+Eimer	Substantiv	1	plural	Eimer	no plural ending, like other nouns in -er	agree		Eimer	
+Eimer	Substantiv	2	gender	m	historical measure, same masculine noun	agree		m	
+Eimer	Substantiv	2	plural	Eimer	no plural ending	agree		Eimer	
+Eimer	Substantiv	3	gender	m	technical, same masculine noun	agree		m	
+Eimer	Substantiv	3	plural	Eimer	"die Eimer des Baggers"	agree		Eimer	
+Eimer	Substantiv	4	gender	m	figurative use of der Eimer	agree		m	
+Eimer	Substantiv	4	plural	Eimer	no plural ending	agree		Eimer	
+Eimer	Substantiv	5	gender	m	figurative use of der Eimer	agree		m	
+Eimer	Substantiv	5	plural	Eimer	no plural ending	agree		Eimer	
+Eimer	Substantiv	6	gender	m	figurative use of der Eimer	agree		m	
+Eimer	Substantiv	6	plural	Eimer	no plural ending	agree		Eimer	
+Eimer	Substantiv	7	gender	m	figurative use of der Eimer	agree		m	
+Eimer	Substantiv	7	plural	Eimer	no plural ending	agree		Eimer	
+Eimer	Substantiv	8	gender	m	figurative use of der Eimer	agree		m	
+Eimer	Substantiv	8	plural	Eimer	no plural ending	agree		Eimer	
+Eimer	Substantiv	9	gender	m	figurative use of der Eimer	agree		m	
+Eimer	Substantiv	9	plural	Eimer	no plural ending	agree		Eimer	
+Eimer	Substantiv	10	gender	m	"du Eimer", masculine	agree		m	
+Eimer	Substantiv	10	plural	Eimer	no plural ending	agree		Eimer	
+Eimer	Substantiv	11	gender	m	figurative use of der Eimer	agree		m	
+Eimer	Substantiv	11	plural	Eimer	no plural ending	agree		Eimer	
+Eimer	Substantiv	12	gender	m	figurative use of der Eimer	agree		m	
+Eimer	Substantiv	12	plural	Eimer	no plural ending	agree		Eimer	
+Eimer	Substantiv	13	gender	f	separate archaic noun "die Eimer" (embers)	agree		f	
+Eimer	Substantiv	13	plural	-	mass noun; the plural Eimeren is not in standard use	agree		-	
+Angestellte	Substantiv	1	gender	f	this sense names a woman only (die Angestellte)	agree		f	
+Angestellte	Substantiv	1	class	adjectival	declines like an adjective: die/eine Angestellte, der Angestellten	agree		adjectival	
+landen	Verb	1	auxiliary	sein	intransitive motion: ist an Land gelandet	agree		sein	
+landen	Verb	2	auxiliary	sein	intransitive motion: ist gelandet	agree		sein	
+landen	Verb	3	auxiliary	haben	transitive: hat Truppen gelandet	agree		haben	
+landen	Verb	5	auxiliary	haben	transitive: hat einen Coup gelandet	agree		haben	
+Creme	Substantiv	4	plural	-	elite sense is a collective singular, no plural	agree		-	
+Creme	Substantiv	5	plural	-	colour noun, plural not in ordinary use	agree		-	
+Sonstiges	Substantiv	1	gender	n	das Sonstige, neuter nominalized adjective	agree		n	
+Sonstiges	Substantiv	1	plural	-	no plural	agree		-	
+Sonstiges	Substantiv	1	class	adjectival	declines like an adjective: das Sonstige, Sonstiges	agree		adjectival	
+Opa	Substantiv	1	gender	m	der Opa	agree		m	
+Opa	Substantiv	1	plural	Opas	standard -s plural	agree		Opas	
+Opa	Substantiv	1	class	strong	des Opas	agree		strong	
+Opa	Substantiv	2	gender	m	der Opa	agree		m	
+Opa	Substantiv	2	plural	Opas	standard -s plural	agree		Opas	
+Opa	Substantiv	2	class	strong	des Opas	agree		strong	
+Opa	Substantiv	3	gender	n	follows das Amt (Oberprüfungsamt)	agree		n	
+Opa	Substantiv	3	plural	-	name of a single authority, no plural	agree		-	
+Opa	Substantiv	3	class	strong	des OPA(s), short form of a strong noun	agree		strong	
+unterschreiben	Verb	1	present	unterschreibt	inseparable verb in the sense "sign"	agree		unterschreibt	
+unterschreiben	Verb	1	preterite	unterschrieb	inseparable, strong verb	agree		unterschrieb	
+unterschreiben	Verb	1	participle	unterschrieben	inseparable, no ge-	agree		unterschrieben	
+unterschreiben	Verb	1	auxiliary	haben	transitive verb	agree		haben	
+unterschreiben	Verb	1	separable	no	stress on the stem, prefix stays attached	agree		no	
+unterschreiben	Verb	2	present	schreibt unter	literal "write below", stressed prefix separates	agree		schreibt unter	
+unterschreiben	Verb	2	preterite	schrieb unter	separable, strong verb	agree		schrieb unter	
+unterschreiben	Verb	2	participle	untergeschrieben	separable participle with -ge-	agree		untergeschrieben	
+unterschreiben	Verb	2	auxiliary	haben	transitive verb; the entry's sein is wrong	agree		haben	
+unterschreiben	Verb	2	separable	yes	example shows "unterzuschreiben"	agree		yes	
+unterschreiben	Verb	3	present	unterschreibt	figurative use of "sign", inseparable	agree		unterschreibt	
+unterschreiben	Verb	3	preterite	unterschrieb	inseparable, strong verb	agree		unterschrieb	
+unterschreiben	Verb	3	participle	unterschrieben	inseparable, no ge-	agree		unterschrieben	
+unterschreiben	Verb	3	auxiliary	haben	transitive verb	agree		haben	
+unterschreiben	Verb	3	separable	no	same verb as "sign"	agree		no	
+Jeans	Substantiv	1	gender	f	die Jeans (Hose), standard	agree		f	
+Jeans	Substantiv	1	plural	Jeans	unchanged plural	agree		Jeans	
+Jeans	Substantiv	2	gender	f	fabric treated like die Jeans	agree		f	
+Jeans	Substantiv	2	plural	-	fabric name, uncountable	agree		-	
+Jeans	Substantiv	3	gender	n	colour nouns are neuter (das Jeans)	agree		n	
+Jeans	Substantiv	3	plural	-	colour shade, uncountable	agree		-	
+Viertel	Substantiv	3	gender	f	die Viertel = die Viertelnote	agree		f	
+Viertel	Substantiv	4	gender	n	ein Viertel (Liter), neuter	agree		n	
+Viertel	Substantiv	5	gender	n	ein Viertel Wein, neuter	agree		n	
+Bio	Substantiv	1	gender	n	das Bio (organic produce), mostly without article	agree		n	
+Bio	Substantiv	1	class	strong	des Bios	agree		strong	
+Bio	Substantiv	2	gender	f	clipping of die Biologie	agree		f	
+Bio	Substantiv	2	class	strong	feminine, genitive unchanged	agree		strong	
+Bio	Substantiv	3	gender	f	clipping of die Biografie	agree		f	
+Bio	Substantiv	3	class	strong	feminine, genitive unchanged	agree		strong	
+Bio	Substantiv	4	gender	f	school subject, die Bio like Biologie	agree		f	
+Bio	Substantiv	4	class	strong	feminine, genitive unchanged	agree		strong	
+Paprika	Substantiv	2	plural	-	genus name, no plural	agree		-	
+Paprika	Substantiv	4	plural	-	spice, uncountable	agree		-	
+Müsli	Substantiv	1	gender	n	das Müsli, standard	agree		n	
+Müsli	Substantiv	2	gender	m	der Müsli for a man (jocular)	agree		m	
+Müsli	Substantiv	3	gender	f	die Müsli for a woman (jocular)	agree		f	
+Espresso	Substantiv	1	gender	m	der Espresso, standard	agree		m	
+Espresso	Substantiv	2	gender	n	das Espresso (bar)	agree		n	
+Espresso	Substantiv	2	plural	Espressos	usual -s plural for the bar	agree		Espressos	
+Uni	Substantiv	1	gender	f	die Uni = Universität	agree		f	
+Uni	Substantiv	2	gender	n	das Uni (single colour)	agree		n	
+Disco	Substantiv	1	gender	f	die Disco, clipping of Diskothek	agree		f	
+Disco	Substantiv	1	plural	Discos	-s plural	agree		Discos	
+Disco	Substantiv	2	gender	m	music genre like der Pop, der Funk	agree		m	
+Disco	Substantiv	2	plural	-	music style, uncountable	agree		-	
+Schulden	Substantiv	1	plural	Schulden	plural of Schuld; mostly used in the plural	agree		Schulden	
+Schulden	Substantiv	1	class	strong	die Schuld, der Schuld: genitive unchanged	agree		strong	
+Schulden	Substantiv	2	plural	Schulden	plural of Schuld in the sense of guilt or wrongdoing	agree		Schulden	
+Schulden	Substantiv	2	class	strong	feminine, genitive unchanged	agree		strong	
+Verletzte	Substantiv	1	gender	f	this sense names a female person (die Verletzte)	agree		f	
+Verletzte	Substantiv	1	class	adjectival	declines like an adjective: die Verletzte, eine Verletzte	agree		adjectival	
+ökologisch	Adjektiv	1	comparative	-	relational adjective, not gradable	agree		-	
+ökologisch	Adjektiv	1	superlative	-	relational adjective, not gradable	agree		-	
+ökologisch	Adjektiv	2	comparative	ökologischer	gradable sense "environmentally friendly"	agree		ökologischer	
+ökologisch	Adjektiv	2	superlative	ökologischsten	gradable sense "environmentally friendly"	agree		ökologischsten	
+ökologisch	Adjektiv	3	comparative	-	relational "environmental", not gradable	agree		-	
+ökologisch	Adjektiv	3	superlative	-	relational "environmental", not gradable	agree		-	
+Alter	Substantiv	1	gender	m	der Alte, an old man	agree		m	
+Alter	Substantiv	1	class	adjectival	der Alte, ein Alter	agree		adjectival	
+Alter	Substantiv	2	gender	m | f	person of either sex: der/die Alte	agree		m | f	
+Alter	Substantiv	2	class	adjectival	declines like the adjective alt	agree		adjectival	
+Alter	Substantiv	3	gender	m	mein Alter, the father	agree		m	
+Alter	Substantiv	3	class	adjectival	mein Alter, des Alten	agree		adjectival	
+Alter	Substantiv	4	gender	m	the husband or male partner	agree		m	
+Alter	Substantiv	4	class	adjectival	mein Alter, meines Alten	agree		adjectival	
+Alter	Substantiv	5	gender	m	der Alte, the boss	agree		m	
+Alter	Substantiv	5	class	adjectival	der Alte, ein Alter	agree		adjectival	
+Alter	Substantiv	6	gender	m	used to address a male peer	agree		m	
+Alter	Substantiv	6	plural	Alte | Alten	adjectival plural, like the other senses	agree		Alte | Alten	
+Alter	Substantiv	6	class	adjectival	ein Alter, der Alte	agree		adjectival	
+Alter	Substantiv	7	gender	m	a boyfriend	agree		m	
+Alter	Substantiv	7	class	adjectival	nen Alten, the adjectival accusative	agree		adjectival	
+Alter	Substantiv	8	gender	n	das Alter	agree		n	
+Alter	Substantiv	8	plural	Alter	die Alter, the plural is unchanged	agree		Alter	
+Alter	Substantiv	8	class	strong	des Alters	agree		strong	
+Alter	Substantiv	9	gender	n	das Alter	agree		n	
+Alter	Substantiv	9	plural	-	no plural for old age as a life stage	agree		-	
+Alter	Substantiv	9	class	strong	des Alters	agree		strong	
+Alter	Substantiv	10	gender	n	das Alter	agree		n	
+Alter	Substantiv	10	plural	Alter	plural unchanged, for ages	agree		Alter	
+Alter	Substantiv	10	class	strong	des Alters	agree		strong	
+Alter	Substantiv	11	gender	n	das Alter	agree		n	
+Alter	Substantiv	11	plural	-	abstract quality, no plural	agree		-	
+Alter	Substantiv	11	class	strong	des Alters	agree		strong	
+Alter	Substantiv	12	gender	n	das Alter, an era	agree		n	
+Alter	Substantiv	12	plural	Alter	plural unchanged	agree		Alter	
+Alter	Substantiv	12	class	strong	des Alters	agree		strong	
+Alter	Substantiv	13	gender	m	the form Alter is masculine	agree		m	
+Alter	Substantiv	13	plural	Alte | Alten	adjectival plural	agree		Alte | Alten	
+Alter	Substantiv	13	class	adjectival	nominalized adjective alt	agree		adjectival	
+Alter	Substantiv	14	gender	m	ein Alter, an old man	agree		m	
+Alter	Substantiv	14	plural	Alte | Alten	adjectival plural	agree		Alte | Alten	
+Alter	Substantiv	14	class	adjectival	der Alte, ein Alter	agree		adjectival	
+Alter	Substantiv	15	gender	m	a term for a man	agree		m	
+Alter	Substantiv	15	plural	Alte | Alten	adjectival plural	agree		Alte | Alten	
+Alter	Substantiv	15	class	adjectival	ein Alter, der Alte	agree		adjectival	
+Jugendliche	Substantiv	1	gender	f	die Jugendliche, a girl	agree		f	
+Jugendliche	Substantiv	1	class	adjectival	einer Jugendlichen, declines like an adjective	agree		adjectival	
+Bekannte	Substantiv	1	gender	f	die Bekannte, a woman	agree		f	
+Bekannte	Substantiv	1	class	adjectival	eine Bekannte, der Bekannten	agree		adjectival	
+Bekannte	Substantiv	2	gender	f	die Bekannte, a female partner	agree		f	
+Bekannte	Substantiv	2	class	adjectival	meiner Bekannten, adjectival declension	agree		adjectival	
+los	Adjektiv	1	comparative	-	predicative only (etwas los sein), not compared	agree		-	
+los	Adjektiv	1	superlative	-	predicative only, not compared	agree		-	
+los	Adjektiv	2	comparative	-	predicative only (es ist etwas los), not compared	agree		-	
+los	Adjektiv	2	superlative	-	predicative only, not compared	agree		-	
+los	Adjektiv	3	comparative	-	fixed phrase (nichts los sein), not compared	agree		-	
+los	Adjektiv	3	superlative	-	fixed phrase, not compared	agree		-	
+los	Adjektiv	4	comparative	-	colloquial/dated form of lose; loser not standard	loser	In the sense "loose" the adjective can be compared. "loser" is the ordinary standard comparative (the same form as from "lose"), so "-" is wrong.	loser	As a form of lose the adjective is compared like it.
+los	Adjektiv	4	superlative	-	colloquial/dated form of lose; losesten not standard	losesten	In the sense "loose" the adjective can be compared. "losesten" is the ordinary standard superlative (the same form as from "lose"), so "-" is wrong.	losesten	As a form of lose the adjective is compared like it.
+einziehen	Verb	5	auxiliary	haben	transitive (confiscate, collect), takes haben	agree		haben	
+Reisende	Substantiv	1	gender	m | f	adjectival person noun: der/die Reisende	agree		m | f	
+Reisende	Substantiv	1	class	adjectival	declines like an adjective: eine Reisende, ein Reisender	agree		adjectival	
+Angehörige	Substantiv	1	gender	m | f	adjectival person noun: der/die Angehörige	agree		m | f	
+Angehörige	Substantiv	1	class	adjectival	declines like an adjective: eine Angehörige, ein Angehöriger	agree		adjectival	
+Angehörige	Substantiv	2	gender	m | f	adjectival person noun: der/die Angehörige	agree		m | f	
+Angehörige	Substantiv	2	class	adjectival	declines like an adjective: eine Angehörige, ein Angehöriger	agree		adjectival	
+übersehen	Verb	1	present	übersieht	inseparable verb	agree		übersieht	
+übersehen	Verb	1	preterite	übersah	inseparable verb	agree		übersah	
+übersehen	Verb	1	participle	übersehen	inseparable, no ge-	agree		übersehen	
+übersehen	Verb	1	separable	no	stress on root, inseparable	agree		no	
+übersehen	Verb	2	present	übersieht	inseparable verb	agree		übersieht	
+übersehen	Verb	2	preterite	übersah	inseparable verb	agree		übersah	
+übersehen	Verb	2	participle	übersehen	inseparable, no ge-	agree		übersehen	
+übersehen	Verb	2	separable	no	stress on root, inseparable	agree		no	
+übersehen	Verb	3	present	übersieht	inseparable verb	agree		übersieht	
+übersehen	Verb	3	preterite	übersah	inseparable verb	agree		übersah	
+übersehen	Verb	3	participle	übersehen	inseparable, no ge-	agree		übersehen	
+übersehen	Verb	3	separable	no	stress on root, inseparable	agree		no	
+übersehen	Verb	4	present	übersieht	inseparable verb	agree		übersieht	
+übersehen	Verb	4	preterite	übersah	inseparable verb	agree		übersah	
+übersehen	Verb	4	participle	übersehen	inseparable, no ge-	agree		übersehen	
+übersehen	Verb	4	separable	no	stress on root, inseparable	agree		no	
+übersehen	Verb	5	present	sieht über	separable "sich etwas übersehen"	agree		sieht über	
+übersehen	Verb	5	preterite	sah über	separable verb	agree		sah über	
+übersehen	Verb	5	participle	übergesehen	separable, ge- infix	agree		übergesehen	
+übersehen	Verb	5	separable	yes	stressed prefix über-, separable	agree		yes	
+Kostüm	Substantiv	1	class	strong	des Kostüms, standard strong noun	agree		strong	
+Kostüm	Substantiv	2	class	strong	des Kostüms	agree		strong	
+Kostüm	Substantiv	3	class	strong	des Kostüms	agree		strong	
+Kostüm	Substantiv	4	class	strong	des Kostüms	agree		strong	
+Kostüm	Substantiv	5	class	strong	des Kostüms	agree		strong	
+Kostüm	Substantiv	6	class	strong	des Kostüms	agree		strong	
+Alliierter	Substantiv	1	gender	m	der Alliierte as an allied state or power	agree		m	
+Alliierter	Substantiv	1	class	adjectival	der Alliierte, ein Alliierter	agree		adjectival	
+Alliierter	Substantiv	2	gender	m	der Alliierte as an allied power	agree		m	
+Alliierter	Substantiv	2	class	adjectival	die Alliierten, ein Alliierter	agree		adjectival	
+Alliierter	Substantiv	3	gender	m	der Alliierte as an allied power	agree		m	
+Alliierter	Substantiv	3	class	adjectival	die Alliierten, ein Alliierter	agree		adjectival	
+Alliierter	Substantiv	4	gender	m | f	a person, so der/die Alliierte	agree		m | f	
+Alliierter	Substantiv	4	plural	Alliierten	adjectival plural after die	agree		Alliierten	
+Alliierter	Substantiv	4	class	adjectival	der Alliierte, ein Alliierter	agree		adjectival	
+Erziehung	Substantiv	1	plural	-	process noun, no plural in use	agree		-	
+Erziehung	Substantiv	2	plural	-	abstract, no plural	agree		-	
+Erziehung	Substantiv	3	plural	-	collective measures, no plural	agree		-	
+Erziehung	Substantiv	4	plural	-	abstract, no plural	agree		-	
+Erziehung	Substantiv	5	plural	-	abstract, no plural	agree		-	
+Erziehung	Substantiv	6	plural	-	abstract, no plural	agree		-	
+Erziehung	Substantiv	7	plural	-	result or quality, no plural	agree		-	
+Erziehung	Substantiv	8	plural	-	process noun, no plural	agree		-	
+Erziehung	Substantiv	9	plural	-	process noun, no plural	agree		-	
+Erziehung	Substantiv	10	plural	-	process noun, no plural	agree		-	
+Verlobte	Substantiv	1	gender	f	sense names a woman only	agree		f	
+Verlobte	Substantiv	1	class	adjectival	die Verlobte, eine Verlobte; entry's strong is wrong	agree		adjectival	
+Junge	Substantiv	1	gender	m	der Junge	agree		m	
+Junge	Substantiv	1	class	weak	des Jungen, den Jungen	agree		weak	
+Junge	Substantiv	2	gender	m	der Junge	agree		m	
+Junge	Substantiv	2	class	weak	des Jungen	agree		weak	
+Junge	Substantiv	3	gender	m	der Junge	agree		m	
+Junge	Substantiv	3	class	weak	des Jungen	agree		weak	
+Junge	Substantiv	4	gender	m	der Junge (card)	agree		m	
+Junge	Substantiv	4	class	weak	den Jungen in the example	agree		weak	
+unternehmen	Verb	1	present	unternimmt	inseparable verb, "to undertake"	agree		unternimmt	
+unternehmen	Verb	1	preterite	unternahm	inseparable strong verb	agree		unternahm	
+unternehmen	Verb	1	participle	unternommen	inseparable, so no ge-	agree		unternommen	
+unternehmen	Verb	1	separable	no	stress on -nehmen, prefix stays	agree		no	
+unternehmen	Verb	2	present	unternimmt	same inseparable verb, "do things together"	agree		unternimmt	
+unternehmen	Verb	2	preterite	unternahm	inseparable strong verb	agree		unternahm	
+unternehmen	Verb	2	participle	unternommen	confirmed by the example "viel unternommen"	agree		unternommen	
+unternehmen	Verb	2	separable	no	inseparable verb	agree		no	
+unternehmen	Verb	3	present	unternimmt	inseparable verb, "take action"	agree		unternimmt	
+unternehmen	Verb	3	preterite	unternahm	confirmed by the example "unternahm der König"	agree		unternahm	
+unternehmen	Verb	3	participle	unternommen	inseparable, so no ge-	agree		unternommen	
+unternehmen	Verb	3	separable	no	inseparable verb	agree		no	
+unternehmen	Verb	4	present	nimmt unter	separable colloquial verb, stress on unter-	agree		nimmt unter	
+unternehmen	Verb	4	preterite	nahm unter	confirmed by the example "nahm … unter"	agree		nahm unter	
+unternehmen	Verb	4	participle	untergenommen	separable, so ge- comes after the prefix	agree		untergenommen	
+unternehmen	Verb	4	separable	yes	prefix separates in the main clause	agree		yes	
+unternehmen	Verb	5	present	nimmt unter	separable verb (archaic sense)	agree		nimmt unter	
+unternehmen	Verb	5	preterite	nahm unter	separable verb	agree		nahm unter	
+unternehmen	Verb	5	participle	untergenommen	separable, so ge- comes after the prefix	agree		untergenommen	
+unternehmen	Verb	5	separable	yes	prefix separates in the main clause	agree		yes	
+Brokkoli	Substantiv	2	plural	-	slang for the drug, a mass noun with no plural	agree		-	
+Ossi	Substantiv	1	gender	m	der Ossi, male or generic person	agree		m	
+Ossi	Substantiv	2	gender	f	die Ossi, a woman from the former GDR	agree		f	
+WG	Substantiv	1	gender	f	die Wohngemeinschaft	agree		f	
+WG	Substantiv	1	plural	WGs	"in WGs" is common usage	agree		WGs	
+WG	Substantiv	1	class	strong	abbreviation, genitive unchanged (der WG)	agree		strong	
+WG	Substantiv	2	gender	n	das Waffengesetz	agree		n	
+WG	Substantiv	2	plural	-	names one specific act	agree		-	
+WG	Substantiv	2	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	3	gender	f	die Wählergemeinschaft	agree		f	
+WG	Substantiv	3	plural	WGs	countable groups, plural in -s	agree		WGs	
+WG	Substantiv	3	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	4	gender	n	das Wahlgesetz	agree		n	
+WG	Substantiv	4	plural	-	names one specific act	agree		-	
+WG	Substantiv	4	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	5	gender	n	das Währungsgesetz	agree		n	
+WG	Substantiv	5	plural	-	names one specific act	agree		-	
+WG	Substantiv	5	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	6	gender	n	das Wandergewerbe	agree		n	
+WG	Substantiv	6	plural	-	mass noun	agree		-	
+WG	Substantiv	6	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	7	gender	n	das Wassergesetz	agree		n	
+WG	Substantiv	7	plural	-	names one specific act	agree		-	
+WG	Substantiv	7	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	8	gender	n	das Wechselgesetz	agree		n	
+WG	Substantiv	8	plural	-	names one specific act	agree		-	
+WG	Substantiv	8	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	9	gender	m	der Wechselstromgenerator	agree		m	
+WG	Substantiv	9	plural	WGs	countable devices, plural in -s	agree		WGs	
+WG	Substantiv	9	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	10	gender	n	das Wehrgesetz	agree		n	
+WG	Substantiv	10	plural	-	names one specific act	agree		-	
+WG	Substantiv	10	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	11	gender	n	das Weihnachtsgeld	agree		n	
+WG	Substantiv	11	plural	-	mass noun	agree		-	
+WG	Substantiv	11	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	12	gender	n	das Weingesetz	agree		n	
+WG	Substantiv	12	plural	-	names one specific act	agree		-	
+WG	Substantiv	12	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	13	gender	n	das Weißgold	agree		n	
+WG	Substantiv	13	plural	-	material, a mass noun	agree		-	
+WG	Substantiv	13	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	14	gender	f	die Weiterleitung	agree		f	
+WG	Substantiv	14	plural	-	used only as a subject-line marker	agree		-	
+WG	Substantiv	14	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	15	gender	m	der Wellengenerator	agree		m	
+WG	Substantiv	15	plural	WGs	countable devices, plural in -s	agree		WGs	
+WG	Substantiv	15	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	16	gender	f	die Werbegemeinschaft	agree		f	
+WG	Substantiv	16	plural	WGs	countable groups, plural in -s	agree		WGs	
+WG	Substantiv	16	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	17	gender	f	die Wiedergutmachung	agree		f	
+WG	Substantiv	17	plural	-	abstract noun	agree		-	
+WG	Substantiv	17	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	18	gender	f	die Winzergenossenschaft	agree		f	
+WG	Substantiv	18	plural	WGs	countable cooperatives, plural in -s	agree		WGs	
+WG	Substantiv	18	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	19	gender	n	das Wirtschaftsgut	agree		n	
+WG	Substantiv	19	plural	WGs	countable assets, plural in -s	agree		WGs	
+WG	Substantiv	19	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	20	gender	f	die Wissenschaftliche Gesellschaft	agree		f	
+WG	Substantiv	20	plural	WGs	countable societies, plural in -s	agree		WGs	
+WG	Substantiv	20	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	21	gender	n	das Wohngeld	agree		n	
+WG	Substantiv	21	plural	-	mass noun	agree		-	
+WG	Substantiv	21	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	22	gender	n	das Wohnungsgesetz	agree		n	
+WG	Substantiv	22	plural	-	names one specific act	agree		-	
+WG	Substantiv	22	class	strong	abbreviation, genitive unchanged	agree		strong	
+WG	Substantiv	23	gender	n	das Wurfgewicht	agree		n	
+WG	Substantiv	23	plural	-	used as a specification value	agree		-	
+WG	Substantiv	23	class	strong	abbreviation, genitive unchanged	agree		strong	
+Nebenkosten	Substantiv	1	gender	pl	exists only in the plural	agree		pl	
+Nebenkosten	Substantiv	1	class	strong	plural ordinary noun (den Nebenkosten)	agree		strong	
+selbstbewusst	Adjektiv	1	comparative	selbstbewusster	gradable sense, regularly compared	agree		selbstbewusster	
+selbstbewusst	Adjektiv	1	superlative	selbstbewusstesten	-esten after final -t	agree		selbstbewusstesten	
+selbstbewusst	Adjektiv	2	comparative	-	philosophical term, not compared	agree		-	
+selbstbewusst	Adjektiv	2	superlative	-	philosophical term, not compared	agree		-	
+Sommerferien	Substantiv	1	gender	pl	plural-only noun (die Sommerferien)	agree		pl	
+Sommerferien	Substantiv	1	class	strong	normal noun declension (den Sommerferien), not adjectival	agree		strong	
+Winterferien	Substantiv	1	gender	pl	plural-only noun (die Winterferien)	agree		pl	
+Winterferien	Substantiv	1	class	strong	normal noun declension (den Winterferien), not adjectival	agree		strong	
+Abgeordnete	Substantiv	1	gender	m | f	adjectival noun for a person, so m | f by convention	agree		m | f	
+Abgeordnete	Substantiv	1	class	adjectival	declines like an adjective: die Abgeordnete, eine Abgeordnete	agree		adjectival	
+anhängen	Verb	1	preterite	hing an	intransitive sense, strong like intransitive hängen	agree		hing an	
+anhängen	Verb	1	participle	angehangen	intransitive sense, strong	agree		angehangen	
+anhängen	Verb	2	preterite	hing an	intransitive (be an adherent), strong	agree		hing an	
+anhängen	Verb	2	participle	angehangen	intransitive, strong	agree		angehangen	
+anhängen	Verb	3	preterite	hing an	intransitive (stick to pot), strong	agree		hing an	
+anhängen	Verb	3	participle	angehangen	intransitive, strong	agree		angehangen	
+anhängen	Verb	4	preterite	hängte an	transitive, weak like transitive hängen	agree		hängte an	
+anhängen	Verb	4	participle	angehängt	transitive, weak	agree		angehängt	
+anhängen	Verb	5	preterite	hängte an	reflexive/transitive, weak	agree		hängte an	
+anhängen	Verb	5	participle	angehängt	reflexive/transitive, weak	agree		angehängt	
+anhängen	Verb	6	preterite	hängte an	reflexive, weak	agree		hängte an	
+anhängen	Verb	6	participle	angehängt	reflexive, weak	agree		angehängt	
+anhängen	Verb	7	preterite	hängte an	transitive, weak	agree		hängte an	
+anhängen	Verb	7	participle	angehängt	transitive, weak	agree		angehängt	
+anhängen	Verb	8	preterite	hängte an	transitive, weak	agree		hängte an	
+anhängen	Verb	8	participle	angehängt	transitive, weak	agree		angehängt	
+anhängen	Verb	9	preterite	hängte an	transitive, weak	agree		hängte an	
+anhängen	Verb	9	participle	angehängt	transitive, weak	agree		angehängt	
+anhängen	Verb	10	preterite	hängte an	transitive, weak	agree		hängte an	
+anhängen	Verb	10	participle	angehängt	transitive, weak	agree		angehängt	
+anhängen	Verb	11	preterite	hängte an	transitive, weak	agree		hängte an	
+anhängen	Verb	11	participle	angehängt	transitive, weak	agree		angehängt	
+anhängen	Verb	12	preterite	hängte an	transitive, weak	agree		hängte an	
+anhängen	Verb	12	participle	angehängt	transitive, weak	agree		angehängt	
+Auszubildende	Substantiv	1	gender	m | f	adjectival person noun, so m | f by rule (die/der Auszubildende)	agree		m | f	
+Auszubildende	Substantiv	1	class	adjectival	declines like an adjective: die Auszubildende, eine Auszubildende, der Auszubildenden	agree		adjectival	
+zutreffen	Verb	1	preterite	traf zu	separable, strong: treffen – traf	agree		traf zu	
+zutreffen	Verb	2	preterite	traf zu	separable, strong: treffen – traf	agree		traf zu	
+Versicherte	Substantiv	1	gender	f	female insured person (die Versicherte)	agree		f	
+Versicherte	Substantiv	1	class	adjectival	declines like adjective: die Versicherte, eine Versicherte	agree		adjectival	
+Meldebescheinigung	Substantiv	1	class	strong	feminine noun, regular declension	agree		strong	
+Agentur für Arbeit	Substantiv	1	class	strong	feminine head noun Agentur, regular declension	agree		strong	
+PIN-Code	Substantiv	1	class	strong	des PIN-Codes	agree		strong	
+EC-Karte	Substantiv	1	class	strong	feminine noun, regular declension	agree		strong	
+Versichertenkarte	Substantiv	1	class	strong	feminine noun, regular declension	agree		strong	
+Orientierungskurs	Substantiv	1	class	strong	des Orientierungskurses	agree		strong	
+Wohnungsgeberbestätigung	Substantiv	1	class	strong	feminine noun, regular declension	agree		strong	
+Zwischenmiete	Substantiv	1	class	strong	feminine noun, regular declension	agree		strong	
+Steuer-ID	Substantiv	1	class	strong	feminine abbreviation, genitive unchanged	agree		strong	
+Kursangebot	Substantiv	1	class	strong	des Kursangebot(e)s, compound of Angebot	agree		strong	
+Niederlassungserlaubnis	Substantiv	1	class	strong	feminine, genitive unchanged: der Niederlassungserlaubnis	agree		strong	
+Putenfleisch	Substantiv	1	class	strong	des Putenfleisch(e)s, compound of Fleisch	agree		strong	
+Schreibware	Substantiv	1	class	strong	feminine, genitive unchanged: der Schreibware	agree		strong	
+Rechnungsbetrag	Substantiv	1	class	strong	des Rechnungsbetrag(e)s, compound of Betrag	agree		strong	

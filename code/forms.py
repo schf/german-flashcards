@@ -37,13 +37,15 @@ DROP = {"abbreviation", "diminutive", "variant", "alternative",
         "multiword-construction", "error-unrecognized-form",
         "perfect", "pluperfect", "future-i", "future-ii", "future",
         "processual-passive", "statal-passive", "romanization",
-        "feminine-form", "masculine-form", "augmentative"}
+        "feminine-form", "masculine-form", "augmentative", "symbol",
+        "physics", "error-unknown-tag", "affective", "also"}
 MARK = {"rare", "archaic", "obsolete", "dated", "regional", "colloquial",
         "Austria", "Switzerland", "Southern-Germany", "uncommon", "outdated",
         "Austrian German", "Swiss Standard German", "South-German",
         "North German", "poetic", "nonstandard", "dialectal", "proscribed",
         "Liechtenstein", "Bavarian", "informal", "literary", "humorous",
-        "Northwest-German", "Alemannic", "formal"}
+        "Northwest-German", "Alemannic", "formal", "jargon", "casual",
+        "Swiss"}
 LEAD = {"ich", "du", "er", "sie", "es", "er/sie/es", "wir", "ihr", "der",
         "die", "das", "den", "dem", "des", "ein", "eine", "einen", "einem",
         "einer", "eines", "kein", "keine", "keinen", "keinem", "keiner",
@@ -59,12 +61,15 @@ def entry_forms(d):
         tags = set(fo.get("tags", []))
         if tags & DROP or tags & MARK:
             continue
+        if d.get("pos") == "noun" and tags and tags <= {
+                "feminine", "masculine", "neuter"}:
+            continue                # another word (Hündin), not a form
         words = fo["form"].strip().strip("!").split()
         while len(words) > 1 and words[0] in LEAD:
             words = words[1:]
         form = " ".join(words)
         if not form or form in ("-", "—", "–") or "…" in form \
-                or not re.search(r"\w", form):
+                or not re.fullmatch(r"[^\W\d_]+([ -][^\W\d_]+)*", form):
             continue
         if len(words) > 2 or (len(words) == 2 and d.get("pos") != "verb"
                               and " " not in d["word"]):

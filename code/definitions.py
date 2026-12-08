@@ -60,7 +60,9 @@ PREFIX = ("zurück", "zusammen", "entgegen", "herunter", "hinunter", "herein",
           "ab", "an", "um", "zu", "be", "ent", "er", "ge", "ver", "zer", "emp",
           "miss")
 HELPERS = ("meist reflexiv: ", "oft mit Dativ der Person: ", "ohne e: ")
-WORD = re.compile(r"[A-Za-zÄÖÜäöüßéèàç]+")
+DECLINED = {"nominative", "genitive", "dative", "accusative", "strong",
+            "weak", "mixed"}
+WORD = re.compile(r"[A-Za-zÄÖÜäöüßéèàç]+(?:-[A-Za-zÄÖÜäöüßéèàç]+)*")
 
 
 def tsv(path):
@@ -83,15 +85,16 @@ def build_vocabulary():
             continue
         d = json.loads(it["text"])
         fs = {f for f, _ in forms.entry_forms(d)}
-        if d.get("pos") == "verb":
-            for f in list(fs):
-                if "participle" in f:
-                    pass
+        verb = d.get("pos") == "verb" and d["word"].endswith("n") \
+            and not all(x.get("form_of") for x in d.get("senses", [{}]))
+        if verb:
             fs |= set(forms.declined(d["word"] + "d")) | {d["word"] + "d",
                                                          d["word"].capitalize()}
         for f, tags in forms.entry_forms(d):
-            if d.get("pos") == "verb" and "participle" in tags \
-                    and " " not in f:
+            if set(tags.split()) & DECLINED:
+                continue                    # a form that is declined already
+            if verb and "participle" in tags \
+                    and " " not in f and f != d["word"]:
                 fs |= set(forms.declined(f))
             if d.get("pos") in ("adj", "adv") and (
                     "comparative" in tags or "superlative" in tags) \
