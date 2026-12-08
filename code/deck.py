@@ -1,0 +1,182 @@
+#!/usr/bin/env python3
+"""D12: the Anki package (S8).
+
+Usage: deck.py  -> build/german-v1.apkg
+
+Reads build/sense-notes.tsv, build/inflection-notes.tsv and
+build/deck-order.tsv (code/notes.py). The package is written with the
+standard library alone: an SQLite collection in the format that Anki calls
+schema 11 (`collection.anki2`), zipped with an empty media list.
+
+The GUID of a note is derived from its permanent id (S6.4) and from nothing
+else, so a second import updates a note and keeps its scheduling. The new
+cards are due in the order of the deck (S3.2); the two cards of a sense note
+follow each other.
+"""
+import csv
+import hashlib
+import html
+import json
+import sqlite3
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+BUILD = ROOT / "build"
+DECK_ID = 1765000000001
+SENSE_MODEL = 1765000000002
+FORM_MODEL = 1765000000003
+NOTE_BASE = 1765000100000
+CARD_BASE = 1765000200000
+CREATED = 1765000000              # fixed, so that a build is reproducible
+CSS = """.card { font-family: sans-serif; font-size: 22px; text-align: center;
+  color: black; background-color: white; }
+.einheit { font-weight: bold; }
+.hilfe { color: #555; font-size: 18px; }
+.hinweis { font-size: 18px; font-style: italic; }
+"""
+SENSE_FIELDS = ["Lemma", "Lexikalische Einheit", "Definition",
+                "Synonymnummer", "Englische Hilfe", "Gebrauchshinweis"]
+BACK_REST = ('<div class="hilfe">{{Englische Hilfe}}</div>'
+             '{{#Gebrauchshinweis}}<div class="hinweis">{{Gebrauchshinweis}}'
+             '</div>{{/Gebrauchshinweis}}')
+SENSE_CARDS = [
+    ("Lemma zu Definition", "{{Lemma}}",
+     '<div class="einheit">{{Lexikalische Einheit}}</div>'
+     "<div>{{Definition}}</div>" + BACK_REST),
+    ("Definition zu Lemma",
+     "{{Definition}}{{#Synonymnummer}} - {{Synonymnummer}}{{/Synonymnummer}}",
+     '<div class="einheit">{{Lexikalische Einheit}}</div>' + BACK_REST)]
+FORM_FIELDS = ["Lemma", "Formen"]
+FORM_CARDS = [("Formen", "{{Lemma}}<br>Formen", "{{Formen}}")]
+
+SCHEMA = """
+CREATE TABLE col (id integer primary key, crt integer not null,
+  mod integer not null, scm integer not null, ver integer not null,
+  dty integer not null, usn integer not null, ls integer not null,
+  conf text not null, models text not null, decks text not null,
+  dconf text not null, tags text not null);
+CREATE TABLE notes (id integer primary key, guid text not null,
+  mid integer not null, mod integer not null, usn integer not null,
+  tags text not null, flds text not null, sfld integer not null,
+  csum integer not null, flags integer not null, data text not null);
+CREATE TABLE cards (id integer primary key, nid integer not null,
+  did integer not null, ord integer not null, mod integer not null,
+  usn integer not null, type integer not null, queue integer not null,
+  due integer not null, ivl integer not null, factor integer not null,
+  reps integer not null, lapses integer not null, left integer not null,
+  odue integer not null, odid integer not null, flags integer not null,
+  data text not null);
+CREATE TABLE revlog (id integer primary key, cid integer not null,
+  usn integer not null, ease integer not null, ivl integer not null,
+  lastIvl integer not null, factor integer not null, time integer not null,
+  type integer not null);
+CREATE TABLE graves (usn integer not null, oid integer not null,
+  type integer not null);
+CREATE INDEX ix_notes_usn on notes (usn);
+CREATE INDEX ix_cards_usn on cards (usn);
+CREATE INDEX ix_revlog_usn on revlog (usn);
+CREATE INDEX ix_cards_nid on cards (nid);
+CREATE INDEX ix_cards_sched on cards (did, queue, due);
+CREATE INDEX ix_revlog_cid on revlog (cid);
+CREATE INDEX ix_notes_csum on notes (csum);
+"""
+
+
+def tsv(path):
+    return list(csv.DictReader(open(path), delimiter="\t"))
+
+
+def model(mid, name, fields, cards):
+    return {
+        "id": mid, "name": name, "type": 0, "mod": CREATED, "usn": -1,
+        "sortf": 0, "did": DECK_ID, "css": CSS, "tags": [], "vers": [],
+        "latexPre": "", "latexPost": "", "latexsvg": False,
+        "req": [[i, "any", [0]] for i in range(len(cards))],
+        "flds": [{"name": f, "ord": i, "sticky": False, "rtl": False,
+                  "font": "Arial", "size": 20, "media": []}
+                 for i, f in enumerate(fields)],
+        "tmpls": [{"name": n, "ord": i, "qfmt": q, "afmt": a, "did": None,
+                   "bqfmt": "", "bafmt": ""}
+                  for i, (n, q, a) in enumerate(cards)]}
+
+
+def deck(did, name):
+    return {"id": did, "name": name, "mod": CREATED, "usn": -1, "desc": "",
+            "dyn": 0, "conf": 1, "collapsed": False, "extendNew": 0,
+            "extendRev": 0, "newToday": [0, 0], "revToday": [0, 0],
+            "lrnToday": [0, 0], "timeToday": [0, 0]}
+
+
+DCONF = {"1": {
+    "id": 1, "name": "Standard", "mod": 0, "usn": 0, "maxTaken": 60,
+    "autoplay": True, "timer": 0, "replayq": True, "dyn": False,
+    "new": {"bury": False, "delays": [1, 10], "initialFactor": 2500,
+            "ints": [1, 4, 7], "order": 1, "perDay": 20, "separate": True},
+    "lapse": {"delays": [10], "leechAction": 0, "leechFails": 8,
+              "minInt": 1, "mult": 0},
+    "rev": {"bury": False, "ease4": 1.3, "fuzz": 0.05, "ivlFct": 1,
+            "maxIvl": 36500, "minSpace": 1, "perDay": 200}}}
+CONF = {"activeDecks": [1], "curDeck": 1, "newSpread": 0,
+        "collapseTime": 1200, "timeLim": 0, "estTimes": True,
+        "dueCounts": True, "curModel": None, "nextPos": 1,
+        "sortType": "noteFld", "sortBackwards": False,
+        "addToCur": True}
+
+
+def guid(permanent_id):
+    return hashlib.sha1(("german:" + permanent_id).encode()).hexdigest()[:16]
+
+
+def main():
+    sense = {r["id"]: r for r in tsv(BUILD / "sense-notes.tsv")}
+    infl = {r["inflection_id"]: r
+            for r in tsv(BUILD / "inflection-notes.tsv")}
+    path = BUILD / "collection.anki2"
+    path.unlink(missing_ok=True)
+    db = sqlite3.connect(path)
+    db.executescript(SCHEMA)
+    models = {str(SENSE_MODEL): model(SENSE_MODEL, "Bedeutung", SENSE_FIELDS,
+                                      SENSE_CARDS),
+              str(FORM_MODEL): model(FORM_MODEL, "Formen", FORM_FIELDS,
+                                     FORM_CARDS)}
+    decks = {"1": deck(1, "Standard"), str(DECK_ID): deck(DECK_ID, "Deutsch")}
+    db.execute("INSERT INTO col VALUES (1,?,?,?,11,0,0,0,?,?,?,?,'{}')",
+               (CREATED, CREATED * 1000, CREATED * 1000, json.dumps(CONF),
+                json.dumps(models), json.dumps(decks), json.dumps(DCONF)))
+    nid, cid, due = NOTE_BASE, CARD_BASE, 0
+    for r in tsv(BUILD / "deck-order.tsv"):
+        if r["kind"] == "sense":
+            s = sense[r["id"]]
+            mid, ncards = SENSE_MODEL, 2
+            fields = [s["numbered_lemma"], s["numbered_unit"],
+                      s["definition"], s["synonym_number"], s["helper"],
+                      s["usage"]]
+        else:
+            f = infl[r["id"]]
+            mid, ncards = FORM_MODEL, 1
+            fields = [f["lemma_with_numbers"], f["inflection_line"]]
+        nid += 1
+        fields = [html.escape(x, quote=False) for x in fields]
+        csum = int(hashlib.sha1(fields[0].encode()).hexdigest()[:8], 16)
+        db.execute("INSERT INTO notes VALUES (?,?,?,?,-1,'',?,?,?,0,'')",
+                   (nid, guid(r["id"]), mid, CREATED, "\x1f".join(fields),
+                    fields[0], csum))
+        for o in range(ncards):
+            cid += 1
+            due += 1
+            db.execute("INSERT INTO cards VALUES "
+                       "(?,?,?,?,?,-1,0,0,?,0,0,0,0,0,0,0,0,'')",
+                       (cid, nid, DECK_ID, o, CREATED, due))
+    db.commit()
+    db.close()
+    out = BUILD / "german-v1.apkg"
+    with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
+        z.write(path, "collection.anki2")
+        z.writestr("media", "{}")
+    path.unlink()
+    print(nid - NOTE_BASE, "notes,", cid - CARD_BASE, "cards in", out.name)
+
+
+if __name__ == "__main__":
+    main()
