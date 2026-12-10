@@ -325,8 +325,10 @@ def main():
     # 10. small tables decided by hand
     secs = []
     for r in tsv(J / "exceptions.tsv"):
-        n = note_of.get(next((k for k in def_of if k.startswith(
-            r["lemma"] + " | ") and k.endswith(" | " + r["sense"])), ""))
+        n = next((note_of[k] for k in def_of if k.startswith(
+            r["lemma"] + " | ") and k.endswith(" | " + r["sense"])
+            and r["definition"] in (note_of[k]["definition"],
+                                    note_of[k]["own"])), None)
         b = [card(n) if n else r["definition"]]
         if n and r["word"] not in n["definition"]:
             b += ["", "The word is in this note's own definition, which the "
