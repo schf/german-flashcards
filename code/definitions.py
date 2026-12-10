@@ -40,8 +40,11 @@ German (code/definition_checks.py) reads every definition for this rule
 again.
 
 Synonyms (S5.4): `collect` reads judgements/synonyms.tsv
-(code/definition_checks.py). Senses joined by a verdict `synonym`, directly
-or through another sense, form a group. The group shares the definition of
+(code/definition_checks.py). A group of synonyms is a set of senses of
+different lemmas in which every two are joined by a verdict `synonym`: in
+the order of the deck, a sense joins the first group of which it is a
+synonym of every member, or starts a group. A chain (a with b, b with c, but
+not a with c) therefore does not make one group. The group shares the definition of
 its first member, in the order of the deck, that holds neither the lemma of
 any member nor a word that the program marks as built on one of their
 stems; the members take the synonym numbers 1, 2, ... in the order of the
@@ -456,20 +459,26 @@ def synonym_groups(cs, defs, own):
     if not sp.exists():
         return {}, []
     by = {c["key"]: c for c in cs if c["key"] in defs}
-    parent = {k: k for k in by}
-
-    def find(k):
-        while parent[k] != k:
-            parent[k] = parent[parent[k]]
-            k = parent[k]
-        return k
-
+    edge = defaultdict(set)
     for r in tsv(sp):
-        if r["verdict"] == "synonym" and r["a"] in by and r["b"] in by:
-            parent[find(r["a"])] = find(r["b"])
-    groups = defaultdict(list)
+        a, b = r["a"], r["b"]
+        if r["verdict"] == "synonym" and a in by and b in by \
+                and by[a]["unit"]["lemma"] != by[b]["unit"]["lemma"]:
+            edge[a].add(b)
+            edge[b].add(a)
+    groups, of = {}, {}
     for k in by:                            # the order of the deck
-        groups[find(k)].append(k)
+        if k in of or not edge[k]:
+            continue
+        for g in dict.fromkeys(of[o] for o in by if o in edge[k]
+                               and o in of):
+            if all(m in edge[k] for m in groups[g]):
+                groups[g].append(k)
+                of[k] = g
+                break
+        else:
+            groups[k] = [k]
+            of[k] = k
     out, rows = {}, []
     g = 0
     for members in groups.values():

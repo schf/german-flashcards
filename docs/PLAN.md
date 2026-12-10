@@ -276,7 +276,7 @@ none of them, so a strong model names them and a second worker, also Opus
 5.5, checks the list (`code/adjectival_nouns.py`; 20 nouns in
 `judgements/adjectival-nouns.tsv`, out of 514 noun lemmas in -e, -er or -es;
 the second worker found no mistake)
-- [ ] every pattern that S2 needs is in `judgements/patterns.tsv`. The
+- [x] every pattern that S2 needs is in `judgements/patterns.tsv`. The
 sources do not suffice: a tag for transitivity or reflexivity is on 76% of
 the verb definitions of the English Wiktionary and on 42% of the German one,
 a case or a preposition is in a structured place on 18% and 2%, and optional
@@ -344,15 +344,15 @@ numerals), with 16,094 wordings written new. The second pass objected in 267
 pairs (144 objections to a written wording, 75 to a source sense in the
 wrong sense, 33 to two senses that are one); the third changed the division
 of 103 of them
-- [ ] every sense is in exactly one lexical unit (S2.6)
-- [ ] the table contains all of the lexical units (S2) of all of the words in
+- [x] every sense is in exactly one lexical unit (S2.6)
+- [x] the table contains all of the lexical units (S2) of all of the words in
 the word list, with words replaced by lemmas as in S3.1
-- [ ] every pattern is written in the notation of S2.9, and `notation` holds
+- [x] every pattern is written in the notation of S2.9, and `notation` holds
 the lexical unit as S2.9 writes it
-- [ ] `paradigm` holds the values of the properties that S2.5 compares for
+- [x] `paradigm` holds the values of the properties that S2.5 compares for
 the part of speech, in a fixed order, and two paradigms are the same when
 these texts are equal
-- [ ] `lexical-units.tsv` and `unit-senses.tsv` are reproducible, given
+- [x] `lexical-units.tsv` and `unit-senses.tsv` are reproducible, given
 `sense-forms.tsv` and the judgement tables
 
 ## D5 form table
@@ -361,11 +361,11 @@ needs: D4
 
 `build/forms.tsv`: `lemma`, `pos`, `paradigm`, `form`, `tags`, `on_note`.
 
-- [ ] the table contains every inflected form of every lexical unit in D4,
+- [x] the table contains every inflected form of every lexical unit in D4,
 without the forms that are out of scope (S4.3)
-- [ ] the forms that make up the inflection line of S7.2 are marked in
+- [x] the forms that make up the inflection line of S7.2 are marked in
 `on_note`
-- [ ] the table is reproducible
+- [x] the table is reproducible
 
 ## D6 lexical unit and sense filtering
 
@@ -383,14 +383,14 @@ a random sample of 100 rows for each box below, and the box is checked when it
 disagrees with at most 5 of them. The user does not review the German; the
 user reviews the cards (D12).
 
-- [ ] the lexical units of the parts of speech that are out of scope are
+- [x] the lexical units of the parts of speech that are out of scope are
 marked (S4.2)
-- [ ] of the remaining, the senses that are out of scope are marked (S4.3)
-- [ ] of the remaining, for each lexical unit, up to three senses are chosen
+- [x] of the remaining, the senses that are out of scope are marked (S4.3)
+- [x] of the remaining, for each lexical unit, up to three senses are chosen
 and their groups formed by the procedure in S4.4
-- [ ] every fourth or later chosen sense of a lexical unit has its reason,
+- [x] every fourth or later chosen sense of a lexical unit has its reason,
 and the user has seen the list of them
-- [ ] the lexical units of every lemma are ranked (S4.5)
+- [x] the lexical units of every lemma are ranked (S4.5)
 
 ## D7 simple-German definitions and English helpers
 
@@ -403,9 +403,9 @@ needs: D5, D6
 - `judgements/synonyms.tsv`: one row per candidate pair, with the two chosen
   senses, `found_by`, `verdict`, `reason`
 
-- [ ] one definition and one English helper per chosen sense (S5.1, S5.3)
-- [ ] a usage helper where S6.3 intends one, its example in simple German
-- [ ] every definition uses only simple German, checked against the form
+- [x] one definition and one English helper per chosen sense (S5.1, S5.3)
+- [x] a usage helper where S6.3 intends one, its example in simple German
+- [x] every definition uses only simple German, checked against the form
 table, or its other words are in the exceptions table (S5.1, S5.2) (blocked
 by O14)
 - [ ] the exceptions table has been reviewed by the user
@@ -435,8 +435,8 @@ needs: D6
 `build/numbering.tsv`: `id`, `unit_id`, `inflection_id`, `lemma`,
 `lexical_unit`, `number`. `lexical_unit` is the notation of D4.
 
-- [ ] the chosen senses are in the order of S3.2
-- [ ] every chosen sense has an id, a unit id, an inflection id where it has an
+- [x] the chosen senses are in the order of S3.2
+- [x] every chosen sense has an id, a unit id, an inflection id where it has an
 inflection note, and a number, assigned as in S6.4
 - [ ] when v1 is done the table is locked: it is moved to
 `data/numbering/numbering.tsv`, and later builds read it and do not write to
@@ -449,7 +449,7 @@ needs: D7, D8
 `build/sense-notes.tsv`: `id`, `numbered_lemma`, `numbered_unit`, `definition`,
 `synonym_number`, `helper`, `usage`.
 
-- [ ] the sense note table exists, with the fields of S6.1, the notation of
+- [x] the sense note table exists, with the fields of S6.1, the notation of
 S2.9 and the numbers of the numbering table
 
 ## D10 inflection notes
@@ -459,17 +459,17 @@ needs: D5, D8
 `build/inflection-notes.tsv`: `inflection_id`, `lemma`, `pos`, `paradigm`,
 `lemma_with_numbers`, `inflection_line`.
 
-- [ ] the inflection note table exists, with the fields of S7.1, the
+- [x] the inflection note table exists, with the fields of S7.1, the
 inflection lines of S7.2 and the number groups of S7.3
 
 ## D11 licence
 
 needs: D1, D2
 
-- [ ] a project `LICENSE` and `ATTRIBUTION.md` exist
-- [ ] they credit the word list (an adaptation of "Deutsch im Blick")
+- [x] a project `LICENSE` and `ATTRIBUTION.md` exist
+- [x] they credit the word list (an adaptation of "Deutsch im Blick")
 and Wiktionary, through the dumps and the kaikki extracts
-- [ ] the licence of the deck is compatible with the share-alike terms of
+- [x] the licence of the deck is compatible with the share-alike terms of
 Wiktionary
 
 ## D12 deck
@@ -478,11 +478,11 @@ needs: D9, D10, D11
 
 `build/german-v1.apkg`
 
-- [ ] the cards exist in an `.apkg` package that imports correctly into Anki
+- [x] the cards exist in an `.apkg` package that imports correctly into Anki
 in the order of S3.2 (S8)
-- [ ] every card has a stable identity (S8)
-- [ ] a second import leaves existing scheduling untouched (S8)
-- [ ] every name and text in the package is German, except the content of the
+- [x] every card has a stable identity (S8)
+- [x] a second import leaves existing scheduling untouched (S8)
+- [x] every name and text in the package is German, except the content of the
 English helper (S8)
 - [ ] a sample of cards has been reviewed by the user, for the amount of
 information and the look
@@ -704,3 +704,27 @@ they appear on a card, or they are encoded in another way
 - 3,127 lemmas have a note: 1,837 have one, 731 two, 343 three, 216 more;
   the most are `kommen` 15, `gehen` 13, `machen` 12, `halten` 12.
 - 4,106 lexical units have a note: 3,112 one, 698 two, 285 three, 11 four.
+
+**Definitions** (`judgements/definitions.tsv`, after four rounds)
+
+- Mechanical check: 19 of 5,407 definitions keep a mark (9 with a word
+  outside simple German, which are the exceptions; 8 with a word that the
+  program takes for the same stem, mostly wrongly; 1 with 16 words; 1 with
+  the word itself).
+- Readers, on the wording after the third round: the lemma was not among
+  three guesses for 317 definitions; 37 of 3,570 definitions of lemmas with
+  more than one card were taken for another sense or were unclear; the check
+  of the German had 90 findings (47 German, 26 meaning, 17 stem). The 110
+  cards with a finding other than a guess were written again in the fourth
+  round; that round has not been read again.
+- Synonyms: of 7,409 decided candidates 1,894 were called synonyms; they
+  give 741 groups (660 pairs, 73 of three, 8 larger), and 1,364 senses have
+  a shared definition and a synonym number. 94 groups have no member whose
+  definition is free of the lemmas and stems of all; they keep their own
+  definitions (`judgements/synonym-groups.tsv`).
+
+**Deck** (`build/german-v1.apkg`)
+
+- 5,407 sense notes and 2,543 inflection notes; 13,357 cards. Imported with
+  the library of Anki into an empty collection; after a card was given a
+  review state, a second import left the counts and that state unchanged.
