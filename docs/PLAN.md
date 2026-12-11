@@ -471,6 +471,9 @@ needs: D1, D2
 and Wiktionary, through the dumps and the kaikki extracts
 - [x] the licence of the deck is compatible with the share-alike terms of
 Wiktionary
+- [x] the programs, the prompts and the documents are under CC BY-NC-SA 4.0;
+the deck and the tables under `judgements/` cannot be, because CC BY-SA 4.0
+allows no added condition on an adaptation
 
 ## D12 deck
 
@@ -719,9 +722,34 @@ they appear on a card, or they are encoded in another way
   round; that round has not been read again.
 - Synonyms: of 7,409 decided candidates 1,894 were called synonyms; they
   give 741 groups (660 pairs, 73 of three, 8 larger), and 1,364 senses have
-  a shared definition and a synonym number. 94 groups have no member whose
-  definition is free of the lemmas and stems of all; they keep their own
-  definitions (`judgements/synonym-groups.tsv`).
+  a shared definition and a synonym number. For the 94 groups that have no
+  member whose definition is free of the lemmas and stems of all, a worker
+  wrote three proposals and the first that passed the mechanical check was
+  taken (`code/shared_definitions.py`,
+  `judgements/synonym-shared-definitions.tsv`); with them 1,575 senses have
+  a shared definition. No reader has checked these 94.
+- A strong reader (Sonnet 5.5, medium effort; `code/guess_strong.py`,
+  `judgements/guess-strong.tsv`), given each of the 4,689 distinct card
+  texts and the list of lemmas: the lemma was the first guess for 3,556, the
+  second for 283, the third for 138, and not among three for 712. By the
+  number of the sense within its lemma: of the texts of a first sense 2% were
+  missed (57 of 2,879), of a second 31%, of a third 42%, of a fourth or
+  later 46%.
+
+**Choice of senses, trial with merged units** (`code/sense_choice_test.py`;
+nothing in `judgements/` changed)
+
+- 330 lemmas have units that differ only in the paradigm. With these taken
+  as one unit, their notes go from 960 to 769.
+
+**Patterns on the cards**
+
+- The card shows the pattern written for its own sense, not the joined
+  pattern of its unit: for 1,235 of the 4,677 notes with a pattern the
+  joined one held parts that the sense does not take.
+- Of the 1,407 verb notes, 704 have a pattern that holds nothing beyond an
+  accusative object, a clause, a dative beside an accusative, or a place,
+  direction or manner.
 
 **Deck** (`build/german-v1.apkg`)
 

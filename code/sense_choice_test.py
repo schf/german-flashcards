@@ -15,6 +15,7 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+import review as R
 import sense_choice as SC
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -134,37 +135,36 @@ def compare():
             a = sum(v[0] == "chosen" for v in got[lemma].values())
             before += b
             after += a
-            rows = ["| sense | forms | now | trial | source |",
-                    "|---|---|---|---|---|"]
+            recs = []
             for lab, (merged, sense, unit) in labs.items():
                 old = now[lemma].get((unit, sense))
                 d, ref, why = got[lemma][lab]
-                new = {"out": "out of scope"}.get(d, d)
+                new = {"out": "out of scope", "chosen": "CHOSEN"}.get(d, d)
                 if d == "grouped":
-                    new += " with " + labs[ref][1]
-                o = old["decision"].replace("sense ", "") if old else "?"
+                    new += " with sense " + labs[ref][1]
+                o = old["decision"].replace("sense ", "").replace(
+                    "chosen", "CHOSEN") if old else "?"
                 if old and old["decision"] == "grouped":
-                    o += " with " + old["group"]
-                mark = "" if o.split()[0] == new.split()[0] else " **≠**"
+                    o += " with sense " + old["group"]
+                mark = "" if o.split()[0] == new.split()[0] else "   <- differs"
                 text = en.get(title.get((unit, sense)), ("", ""))[1]
-                rows.append(f"| {sense} | {unit.rsplit('|', 1)[1]} | {o} | "
-                            f"{new}{mark} | "
-                            f"{text[:90].replace('|', '/')} |")
+                recs.append(R.rec(
+                    f"sense {sense:<3} unit {unit.rsplit('|', 1)[1]}{mark}",
+                    [("Source", text[:300]), ("Now", o), ("Trial", new),
+                     ("Reason", why)]))
             secs.append((b - a, f"{lemma}: {b} notes now, {a} in the trial",
-                         rows))
+                         R.fence(recs)))
     secs.sort(key=lambda s: -s[0])
-    out = BUILD / "review"
-    out.mkdir(exist_ok=True)
-    lines = ["# Trial: units that differ only in the paradigm taken as one",
-             "",
-             f"{n} lemmas have such units. They have {before} notes now and "
-             f"would have {after} in the trial. One section per lemma, the "
-             "largest drop first. The column `forms` is the number of the "
-             "present unit, so that senses with other forms can be told "
-             "apart. **≠** marks a sense whose decision differs.", ""]
-    for _, head, rows in secs:
-        lines += [f"## {head}", ""] + rows + [""]
-    (out / "trial-merged-units.md").write_text("\n".join(lines))
+    R.OUT.mkdir(exist_ok=True)
+    R.write("trial-merged-units.md",
+            "Trial: units that differ only in the paradigm taken as one",
+            f"{n} lemmas have such units. They have {before} notes now and "
+            f"would have {after} in the trial. One section per lemma, the "
+            "largest drop first. `unit` is the number of the present unit, "
+            "so that senses with other forms can be told apart. `Now` is "
+            "the present decision, `Trial` the one of the trial, `Reason` "
+            "the trial worker's. Nothing in the deck was changed.",
+            [x[1:] for x in secs])
     print(n, "lemmas;", before, "notes now,", after, "in the trial")
 
 

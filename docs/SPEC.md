@@ -805,7 +805,10 @@ A sense note is a note in Anki with the following fields:
 
 - numbered lemma: `{lemma} - {number}`. The lemma is written without article
 - numbered lexical unit: `{lexical unit} - {number}`. The lexical unit is
-  written in the notation of S2.9, so for a noun it shows the article
+  written in the notation of S2.9, so for a noun it shows the article. The
+  pattern shown is the one of the note's own sense (S2.4), not the joined
+  pattern of its unit: a joined pattern can hold parts that this sense does
+  not take
 - definition (S5.1)
 - synonym number (S5.4); empty unless the definition is shared
 - English helper (S5.3)
