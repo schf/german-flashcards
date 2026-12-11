@@ -135,7 +135,8 @@ def validate(kind):
     text = open(os.environ["AGENT_REPLY"]).read()
     err = {"senses": lambda: parse_senses(text, need)[1],
            "decide": lambda: parse_decide(text, need)[2],
-           "forms": lambda: parse_forms(text, need)[1]}[kind]()
+           "forms": lambda: parse_forms(text, need)[1],
+           "check": lambda: parse_check(text, need)[1]}[kind]()
     if err:
         sys.exit(err)
 
@@ -157,8 +158,9 @@ def collect_senses():
                 for r in rs:
                     rows.append([order[word], word, part]
                                 + (r or ["-"] * 9))
-    rows.sort(key=lambda r: (r[0], r[4] if r[3] == "-" else POS.index(r[4])
-                             if r[4] in POS else 9, r[5]))
+    rows.sort(key=lambda r: (r[0], WRITERS.index(r[2]),
+                             POS.index(r[4]) if r[4] in POS else 9,
+                             int(r[5]) if r[5].isdigit() else 0))
     ALT.mkdir(exist_ok=True)
     with open(ALT / "senses.tsv", "w") as f:
         f.write("n\tword\tset\tlemma\tpos\tsense\trank\tpattern\tregister"
@@ -216,16 +218,30 @@ def split_words():
     return agreed, differ
 
 
+def decide_dirs():
+    return sorted(BUILD.glob("work/alt-senses-decide[0-9]*"),
+                  key=lambda d: int(d.name.rsplit("decide", 1)[1]))
+
+
 def messages_decide():
     agreed, differ = split_words()
     items = []
     for w, have in differ:
+        if len(have) < 2:               # the second draft is still to come
+            continue
         t = [f"## {w}"]
         for letter, (m, rs) in zip("ABC", have.items()):
             t += [f"DRAFT {letter}"] + [line(w, r) for r in rs]
         items.append(("\n".join(t) + "\n", w))
-    PER["decide"] = 8
-    write("senses", "decide", items, (P / "alt-decide.md").read_text())
+    sent = set()                # a later batch holds only the words not
+    olds = decide_dirs()        # sent in an earlier one
+    for d in olds:
+        for f in (d / "msgs").glob("*.need"):
+            sent.update(json.loads(f.read_text()))
+    items = [(t, w) for t, w in items if w not in sent]
+    part = f"decide{len(olds) + 1}"
+    PER[part] = 8
+    write("senses", part, items, (P / "alt-decide.md").read_text())
     print(len(agreed), "words on which the drafts agree are not sent")
 
 
@@ -248,9 +264,9 @@ def collect_decide():
     order = {w: int(n) for n, w, _ in words()}
     final = {w: ("agreed", rs) for w, rs in agreed.items()}
     doubts = []
-    w = work("senses", "decide")
-    for f in sorted((w / "msgs").glob("*.txt")):
-        rf = w / "out" / f.name
+    for f in sorted(x for d in decide_dirs()
+                    for x in (d / "msgs").glob("*.txt")):
+        rf = f.parent.parent / "out" / f.name
         if not rf.exists():
             continue
         got, ds, err = parse_decide(rf.read_text(), json.loads(
@@ -373,6 +389,202 @@ def collect_forms():
     print(len(keys), "senses,", n, "values,", d, "differ,", q, "unsure")
 
 
+def compare_forms():
+    """The forms against the paradigms taken from Wiktionary, by lemma, part
+    of speech and property: the sets of values, over all senses."""
+    def values(text):
+        return {v.strip().rstrip("?") for v in text.split("|") if v.strip()}
+    ours = defaultdict(set)
+    for r in tsv(ALT / "forms.tsv"):
+        for m in FORM_WRITERS:
+            ours[(r["lemma"], r["pos"], r["property"])] |= values(r[m])
+    wikt = defaultdict(set)
+    for u in tsv(BUILD / "lexical-units.tsv"):
+        for part in u["paradigm"].split(";"):
+            if "=" in part:
+                k, v = part.split("=", 1)
+                wikt[(u["lemma"], u["pos"], k.strip())] |= values(v)
+    n = 0
+    with open(ALT / "forms-vs-wiktionary.tsv", "w") as f:
+        f.write("lemma\tpos\tproperty\tours\twiktionary\n")
+        for k in ours:
+            if k in wikt and ours[k] != wikt[k]:
+                n += 1
+                f.write("\t".join(list(k) + [" | ".join(sorted(ours[k])),
+                                             " | ".join(sorted(wikt[k]))])
+                        + "\n")
+    print(sum(k in wikt for k in ours), "properties compared with "
+          "Wiktionary,", n, "differ")
+
+
+def review():
+    """Markdown files for a person: build/review/alt-*.md"""
+    import review as R
+    R.OUT.mkdir(exist_ok=True)
+    by = defaultdict(list)
+    for r in tsv(ALT / "senses-final.tsv"):
+        by[r["word"]].append(r)
+    secs = []
+    for w, rs in by.items():
+        if rs[0]["pos"] == "-":
+            continue
+        recs = [R.rec(f"{r['pos']} {r['sense']}   {r['pattern']}   "
+                      f"(rank {r['rank']}, {r['register']})",
+                      [("English", r["english"]), ("German", r["german"]),
+                       ("Example", r["example"])])
+                for r in sorted(rs, key=lambda r: int(r["rank"]))]
+        secs.append((f"{w} ({rs[0]['how']})", R.fence(recs)))
+    R.write("alt-senses.md", "Alternative source: senses and patterns",
+            "Written by workers from their own knowledge of German, without "
+            "Wiktionary. One section per word, in the order of the word "
+            "list; `agreed` means two independent drafts held the same "
+            "parts of speech and patterns, `decided` that a third worker "
+            "chose between differing drafts. Senses in the order of their "
+            "rank.", secs)
+    dp = ALT / "doubts.tsv"
+    if dp.exists():
+        d = defaultdict(list)
+        for r in tsv(dp):
+            d[r["word"]].append(r["question"])
+        R.write("alt-doubts.md", "Alternative source: questions for a teacher",
+                "Points on which the worker that decided between the drafts "
+                "was not sure of the German, each as a question.",
+                [(w, [x for q in qs for x in R.wrap(q, "- ", "  ")])
+                 for w, qs in d.items()])
+    fp = ALT / "wiktionary-flags.tsv"
+    if fp.exists():
+        d = defaultdict(list)
+        for r in tsv(fp):
+            d[r["kind"]].append(R.rec(f"{r['word']}   {r['sense']}",
+                                      [("Check", r["what_to_check"])]))
+        names = {"wrong": "Wrong by the checker's own knowledge",
+                 "contradiction": "Stated otherwise in Wiktionary",
+                 "unsupported": "Not supported by Wiktionary",
+                 "missing": "A common sense of Wiktionary that is missing"}
+        R.write("alt-wiktionary-flags.md",
+                "Alternative source: findings of the check against Wiktionary",
+                "A worker compared the senses of the alternative source with "
+                "the entries of Wiktionary and reported what a person should "
+                "check. Wiktionary is not taken as the truth here.",
+                [(f"{names[k]} ({len(d[k])})", R.fence(d[k]))
+                 for k in names if d[k]])
+    fo = ALT / "forms.tsv"
+    if fo.exists():
+        d = defaultdict(list)
+        for r in tsv(fo):
+            if r["state"] in ("differ", "unsure"):
+                d[r["state"]].append(R.rec(
+                    f"{r['lemma']} ({r['pos']}), sense {r['sense']}: "
+                    f"{r['property']}", [("Sonnet", r["sonnet"]),
+                                         ("Opus", r["opus"])]))
+        wv = ALT / "forms-vs-wiktionary.tsv"
+        if wv.exists():
+            for r in tsv(wv):
+                d["wikt"].append(R.rec(
+                    f"{r['lemma']} ({r['pos']}): {r['property']}",
+                    [("Ours", r["ours"]), ("Wikt.", r["wiktionary"])]))
+        names = {"differ": "The two drafts differ",
+                 "unsure": "A draft marks the value as unsure",
+                 "wikt": "The values differ from those taken from Wiktionary"}
+        R.write("alt-forms-to-check.md",
+                "Alternative source: forms to check",
+                "The forms were written twice, independently. Listed are "
+                "the values on which the drafts differ, those a draft marked "
+                "as unsure, and those that differ from Wiktionary over all "
+                "senses of the word.",
+                [(f"{names[k]} ({len(d[k])})", R.fence(d[k]))
+                 for k in names if d[k]])
+
+
+# ------------------------------------------------- check against Wiktionary
+
+KINDS = ("unsupported", "contradiction", "missing", "wrong", "ok")
+
+
+def messages_check():
+    final = defaultdict(list)
+    for r in tsv(ALT / "senses-final.tsv"):
+        final[r["word"]].append(r)
+    word_lemma = {r["word"]: r["lemma"] or r["word"]
+                  for r in tsv(BUILD / "word-lemmas.tsv")}
+    wording = defaultdict(lambda: defaultdict(list))
+    for r in tsv(J / "wordings.tsv"):
+        if r["origin"] in ("de", "en"):
+            wording[r["lemma"]][(r["pos"], r["sense"])].append(
+                ("D" if r["origin"] == "de" else "E") + " " + r["text"][:200])
+    pattern = {(r["lemma"], r["pos"], r["sense"]): r["pattern"]
+               for r in tsv(J / "pattern-frames.tsv")}
+    items = []
+    for w, rs in final.items():
+        t = [f"## {w}", "OURS"]
+        for r in rs:
+            t.append("  -" if r["pos"] == "-" else
+                     f"  {r['pos']} {r['sense']}: {r['pattern']} "
+                     f"[{r['register']}] {r['english']} / {r['german']} / "
+                     f"{r['example']}")
+        t.append("WIKT")
+        lemmas = dict.fromkeys([word_lemma.get(w, w)]
+                               + [r["lemma"] for r in rs if r["pos"] != "-"])
+        n = 0
+        for l in lemmas:
+            for (pos, sense), ws in wording.get(l, {}).items():
+                if n >= 40:
+                    break
+                n += 1
+                d = next((x for x in ws if x[0] == "D"), None)
+                e = next((x for x in ws if x[0] == "E"), None)
+                pat = pattern.get((l, pos, sense))
+                t.append(f"  {l} ({pos}): " + " // ".join(
+                    x for x in (d, e) if x)
+                    + (f"  PATTERN: {pat}" if pat else ""))
+        if n == 0:
+            t.append("  (no entry)")
+        items.append(("\n".join(t) + "\n", w))
+    PER["check"] = 12
+    write("senses", "check", items, (P / "alt-check.md").read_text())
+
+
+def parse_check(text, need):
+    got = defaultdict(list)
+    for l in text.splitlines():
+        if not l.strip():
+            continue
+        p = [x.strip() for x in l.split("\t")]
+        p[0] = p[0].removeprefix("## ")
+        if p[0] not in need or len(p) < 2 or p[1] not in KINDS \
+                or (p[1] != "ok" and len(p) != 4):
+            return None, "line not understood: " + l[:80]
+        got[p[0]].append(p[1:])
+    miss = [w for w in need if w not in got]
+    if miss:
+        return None, "no line for " + miss[0]
+    return got, None
+
+
+def collect_check():
+    order = {w: int(n) for n, w, _ in words()}
+    rows, c = [], Counter()
+    w = work("senses", "check")
+    for f in sorted((w / "msgs").glob("*.txt")):
+        rf = w / "out" / f.name
+        if not rf.exists():
+            continue
+        got, err = parse_check(rf.read_text(), json.loads(
+            f.with_suffix(".need").read_text()))
+        if err:
+            sys.exit(f"{rf}: {err}")
+        for word, fs in got.items():
+            for p in fs:
+                c[p[0]] += 1
+                if p[0] != "ok":
+                    rows.append([order[word], word] + p)
+    rows.sort(key=lambda r: r[0])
+    with open(ALT / "wiktionary-flags.tsv", "w") as f:
+        f.write("n\tword\tkind\tsense\twhat_to_check\n")
+        f.writelines("\t".join(map(str, r)) + "\n" for r in rows)
+    print(dict(c), "words with a finding:", len({r[1] for r in rows}))
+
+
 if __name__ == "__main__":
     a = sys.argv[1:] + ["", ""]
     fn = {("messages", "senses"): messages_senses,
@@ -383,7 +595,12 @@ if __name__ == "__main__":
           ("collect", "decide"): collect_decide,
           ("messages", "forms"): messages_forms,
           ("validate", "forms"): lambda: validate("forms"),
-          ("collect", "forms"): collect_forms}.get((a[0], a[1]))
+          ("collect", "forms"): collect_forms,
+          ("compare", "forms"): compare_forms,
+          ("review", ""): review,
+          ("messages", "check"): messages_check,
+          ("validate", "check"): lambda: validate("check"),
+          ("collect", "check"): collect_check}.get((a[0], a[1]))
     if not fn:
         sys.exit(__doc__)
     fn()
