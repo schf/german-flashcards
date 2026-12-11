@@ -33,7 +33,9 @@ francosr98@gmail.com.
 These are licensed under the Creative Commons Attribution-ShareAlike 4.0
 International License:
 
-- every file under `judgements/`
+- every file under `judgements/`, except those under `judgements/alt/`; of
+  these, only `forms-status.tsv`, `forms-vs-wiktionary.tsv` and
+  `wiktionary-flags.tsv`
 - the tables beside the programs: the `.tsv` files under `code/`
 - under `data/`: the folders `sense-forms/` and `wiktionary/`
 - what the programs make from these files: the deck (the Anki package) and
