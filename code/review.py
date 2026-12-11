@@ -7,6 +7,7 @@ Every file shows the same notes sorted or grouped another way, so that one
 kind of decision can be looked at on its own.
 """
 import csv
+import textwrap
 from collections import defaultdict
 from pathlib import Path
 
@@ -24,9 +25,39 @@ def tsv(path):
     return [r for r in rows if [r[h] for h in head] != head]
 
 
+WIDTH = 110
+LABEL = 10
+
+
+def wrap(text, first, rest=None):
+    """A text after a prefix, broken at WIDTH with a hanging indent."""
+    rest = " " * len(first) if rest is None else rest
+    return textwrap.wrap(text, WIDTH, initial_indent=first,
+                         subsequent_indent=rest, break_long_words=False,
+                         break_on_hyphens=False) or [first.rstrip()]
+
+
+def rec(head, fields, indent=2):
+    """A record: a head line, then `label  text` lines under it."""
+    out = [head] if head else []
+    for label, text in fields:
+        if text:
+            out += wrap(text, " " * indent + label.ljust(LABEL))
+    return out
+
+
+def fence(records):
+    """Records in one block of fixed-width text, an empty line between."""
+    out = ["```text"]
+    for i, r in enumerate(records):
+        out += ([""] if i else []) + r
+    return out + ["```"]
+
+
 def write(name, title, intro, sections):
     """sections: [(heading, [lines])]"""
-    lines = [f"# {title}", "", intro, "", f"Sections: {len(sections)}.", ""]
+    lines = [f"# {title}", ""] + wrap(intro, "") + [
+        "", f"Sections: {len(sections):,}.", ""]
     for head, body in sections:
         lines += [f"## {head}", ""] + body + [""]
     (OUT / name).write_text("\n".join(lines))
@@ -39,7 +70,6 @@ def main():
     defs = tsv(J / "definitions.tsv")
     notes = tsv(BUILD / "sense-notes.tsv")
     infl = {r["inflection_id"]: r for r in tsv(BUILD / "inflection-notes.tsv")}
-    numbering = {r["id"]: r for r in tsv(BUILD / "numbering.tsv")}
     by_id = {n["id"]: n for n in notes}
     pos_of, note_of, def_of = {}, {}, {}
     for position, (d, n) in enumerate(zip(defs, notes)):
@@ -52,41 +82,51 @@ def main():
         note_of[(d["unit"], d["sense"])] = n
         def_of[key] = d
         pos_of[key] = position
-
-    def card(n, own=False):
-        """One note on one line."""
-        t = f"`{n['id']}` **{n['numbered_unit']}**: {n['definition']}"
-        if n["synonym_number"]:
-            t += f" [synonym {n['synonym_number']}]"
-        t += f" ({n['helper']})"
-        if n["usage"]:
-            t += f" {{{n['usage']}}}"
-        return t
-
     for r in tsv(J / "synonym-groups.tsv"):   # the text before sharing
         note_of[r["key"]]["own"] = r["definition"]
 
+    def card(n, more=(), head=None, own=False):
+        """One note as a record."""
+        return rec(head or f"{n['id']}  {n['numbered_unit']}", [
+            ("Def.", n["own"] if own else n["definition"]),
+            ("Engl.", n["helper"]), ("Usage", n["usage"]),
+            ("Synonym", n["synonym_number"] and "number "
+             + n["synonym_number"])] + list(more))
+
+    legend = ("A note is shown as its permanent id and its lexical unit "
+              "with the number of the sense, then `Def.` (the definition "
+              "on the card), `Engl.` (the English helper), `Usage` (the "
+              "usage helper, if any) and `Synonym` (the synonym number, if "
+              "any).")
+
     # 1. every note, in the order of the deck
-    body = []
+    names = {"Typ": "the note type (not a field)", "Lemma": "Lemma",
+             "Einh.": "Lexikalische Einheit", "Def.": "Definition",
+             "Syn.": "Synonymnummer", "Engl.": "Englische Hilfe",
+             "Gebr.": "Gebrauchshinweis", "Formen": "Formen"}
+    body = ["# All notes in the order of the deck", ""] + wrap(
+        "One field per line: a short name of the field, then its content "
+        "from column 8. An empty field has only its name. An empty line "
+        "stands between two notes.", "") + ["", "```text"]
+    body += [f"{k:<7}{v}" for k, v in names.items()] + ["```", "", "```text"]
+    count = 0
     for r in tsv(BUILD / "deck-order.tsv"):
+        count += 1
         if r["kind"] == "sense":
             n = by_id[r["id"]]
-            body += ["Notiztyp: Bedeutung", f"Lemma: {n['numbered_lemma']}",
-                     f"Lexikalische Einheit: {n['numbered_unit']}",
-                     f"Definition: {n['definition']}",
-                     f"Synonymnummer: {n['synonym_number']}",
-                     f"Englische Hilfe: {n['helper']}",
-                     f"Gebrauchshinweis: {n['usage']}", ""]
+            fs = [("Typ", "Bedeutung"), ("Lemma", n["numbered_lemma"]),
+                  ("Einh.", n["numbered_unit"]), ("Def.", n["definition"]),
+                  ("Syn.", n["synonym_number"]), ("Engl.", n["helper"]),
+                  ("Gebr.", n["usage"])]
         else:
             f = infl[r["id"]]
-            body += ["Notiztyp: Formen", f"Lemma: {f['lemma_with_numbers']}",
-                     f"Formen: {f['inflection_line']}", ""]
-    (OUT / "notes.md").write_text(
-        "# All notes in the order of the deck\n\n"
-        "One field per line, as `name of the field: content`; an empty field "
-        "has nothing after the colon. The first line of a note names its note "
-        "type and is not a field.\n\n" + "\n".join(body))
-    print("notes.md:", body.count(""), "notes")
+            fs = [("Typ", "Formen"), ("Lemma", f["lemma_with_numbers"]),
+                  ("Formen", f["inflection_line"])]
+        body += [f"{k:<7}{v}".rstrip() for k, v in fs] + [""]
+    body[-1] = "```"
+    (OUT / "notes.md").write_text("\n".join(body) + "\n")
+    print("notes.md:", count, "notes;", sum(len(l) > WIDTH for l in body),
+          "lines over", WIDTH)
 
     # 2. groups of synonyms
     groups = defaultdict(list)
@@ -94,32 +134,36 @@ def main():
         groups[r["group"]].append(r)
     ordered = sorted(groups.values(), key=lambda g: (
         -len(g), min(pos_of[r["key"]] for r in g)))
+    wp = J / "synonym-shared-definitions.tsv"
+    written = {r["definition"] for r in tsv(wp)} if wp.exists() else set()
     secs, none = [], []
     for g in ordered:
         names = ", ".join(note_of[r["key"]]["numbered_lemma"] for r in g)
         shared = g[0]["shared_definition"]
-        b = [f"Shared definition: {shared}" if shared else
-             "Shared definition: none (every definition holds the lemma or "
-             "stem of another member); each note keeps its own.", ""]
-        for r in g:
-            n = note_of[r["key"]]
-            b.append(f"- {r['synonym_number'] or '–'}. `{n['id']}` "
-                     f"**{n['numbered_unit']}** ({n['helper']}); own "
-                     f"definition: {r['definition']}")
-        secs.append((f"{len(g)}: {names}", b))
-        if not shared:
+        b = wrap(shared or "none; every member keeps its own definition",
+                 "**Shared definition:** ", "") + [""]
+        b += fence(rec(f"{r['synonym_number'] or '-'}  "
+                       f"{note_of[r['key']]['id']}  "
+                       f"{note_of[r['key']]['numbered_unit']}",
+                       [("Own def.", r["definition"]),
+                        ("Engl.", note_of[r["key"]]["helper"])], 3)
+                   for r in g)
+        secs.append((f"{len(g)} words: {names}", b))
+        if shared in written:
             none.append(secs[-1])
     write("synonym-groups.md", "Groups of synonyms",
           "Largest group first; among groups of one size, the group whose "
           "earliest word comes first in the deck. The number before a member "
-          "is its synonym number. On the cards of a group with a shared "
-          "definition, every member shows that definition.", secs)
-    write("decision-synonym-groups-without-shared-definition.md",
-          "Groups of synonyms without a shared definition",
-          "Decision shown: a shared definition is taken only when it holds "
-          "the lemma or stem of no member. In these groups no member's "
-          "definition passes, so the members keep their own definitions and "
-          "get no synonym number.", none)
+          "is its synonym number. `Own def.` is the definition written for "
+          "that member alone; where the group has a shared definition, the "
+          "cards of all members show the shared one.", secs)
+    write("decision-shared-definitions-written.md",
+          "Shared definitions written for a whole group",
+          "Decision shown: where every member's own definition holds the "
+          "lemma or stem of another member, a worker wrote one definition "
+          "for the group, and the first of its three proposals that passed "
+          "the mechanical check was taken. No reader has checked these "
+          "definitions.", none)
 
     # 3. verdicts "synonym" that ended in no common group
     member = {r["key"]: g for g, rs in groups.items() for r in rs}
@@ -135,21 +179,23 @@ def main():
             lost[first].append((second, r["reason"]))
     secs = []
     for a in sorted(lost, key=pos_of.get):
-        b = [card(note_of[a]), "", "Called a synonym of, but not grouped "
-             "with:", ""]
-        seen = set()
+        recs, seen = [card(note_of[a])], set()
         for k, reason in sorted(lost[a], key=lambda x: pos_of[x[0]]):
             if k not in seen:
                 seen.add(k)
-                b.append(f"- {card(note_of[k])} — decider: {reason}")
-        secs.append((note_of[a]["numbered_lemma"], b))
+                recs.append(card(note_of[k], [("Decider", reason)],
+                                 head=f"not with  {note_of[k]['id']}  "
+                                 f"{note_of[k]['numbered_unit']}"))
+        secs.append((note_of[a]["numbered_lemma"], fence(recs)))
     write("decision-synonym-pairs-left-out.md",
           "Synonym verdicts that did not make a group",
           "Decision shown: a group holds only senses that are each a synonym "
           "of every other member, and a sense joins the first group in deck "
           "order that takes it. A pair called synonyms is therefore left "
           "apart when one of the two does not fit the other's group. One "
-          "section per sense, in the order of the deck.", secs)
+          "section per sense, in the order of the deck: first the sense, "
+          "then every sense it was called a synonym of without sharing a "
+          "group, with the decider's reason. " + legend, secs)
 
     # 4. patterns joined into one
     frames = defaultdict(lambda: defaultdict(list))
@@ -161,22 +207,24 @@ def main():
             pats = list(dict.fromkeys(r["pattern"] for r in rs))
             if len(pats) < 2 and pats[0] == frame:
                 continue
-            b = [f"Joined pattern: `{frame}`; literal patterns: {len(pats)}",
-                 ""]
+            b = wrap(f"`{frame}`", "**Joined pattern:** ", "") + [""]
+            recs = []
             for r in rs:
                 n = note_of.get(f"{lemma} | {pos} | {r['sense']}")
-                b.append(f"- sense {r['sense']}: `{r['pattern']}`"
-                         + (f" → {card(n)}" if n else " (no note)"))
-            secs.append((len(pats), f"{lemma} ({pos}): {frame}", b))
+                head = f"sense {r['sense']:<3} {r['pattern']}"
+                recs.append(card(n, head=head + f"   -> {n['id']}") if n
+                            else [head + "   (no note)"])
+            secs.append((len(pats), f"{lemma} ({pos}): {len(pats)} patterns "
+                         "written, one joined", b + fence(recs)))
     secs.sort(key=lambda s: -s[0])
     write("decision-joined-patterns.md", "Patterns joined into one",
           "Decision shown: the senses of a lemma whose patterns are one "
           "pattern with optional parts were given one joined pattern, so "
           "that they fall into one lexical unit. One section per joined "
           "pattern that differs from what was written for a single sense; "
-          "the most literal patterns first. A sense with a note shows the "
-          "note; the others were not chosen for the deck.",
-          [s[1:] for s in secs])
+          "the most patterns first. Each line gives a sense and the pattern "
+          "written for it alone. A sense with a note shows the note; the "
+          "others were not chosen for the deck.", [s[1:] for s in secs])
 
     # 5. units that differ only in the paradigm
     same = defaultdict(list)
@@ -193,11 +241,12 @@ def main():
         total = sum(len(per_unit[u["unit"]]) for u in us)
         b = []
         for u in us:
-            b += [f"Paradigm: `{u['paradigm']}`", ""]
-            b += [f"- {card(n)}" for n in per_unit[u["unit"]]] + [""]
+            b += wrap(f"`{u['paradigm']}`", "**Paradigm:** ", "") + [""]
+            b += fence(card(n) for n in per_unit[u["unit"]]) + [""]
         first = min(n["position"] for u in us for n in per_unit[u["unit"]])
-        secs.append((-total, first, f"{lemma} ({pos}): {pattern} — "
-                     f"{len(us)} units, {total} notes", b[:-1]))
+        secs.append((-total, first, f"{lemma} ({pos}): {len(us)} units, "
+                     f"{total} notes", wrap(f"`{pattern}`", "**Pattern:** ",
+                                            "") + [""] + b[:-1]))
     secs.sort()
     write("decision-units-differing-only-in-paradigm.md",
           "Lexical units with one pattern and different paradigms",
@@ -205,7 +254,8 @@ def main():
           "and a unit is the lemma, the pattern and the paradigm. Units that "
           "differ only in the paradigm (for example the auxiliary, or the "
           "plural) each get their own up to three notes, which can be close "
-          "to each other. Most notes first.", [s[2:] for s in secs])
+          "to each other. Most notes first. " + legend,
+          [s[2:] for s in secs])
 
     # 6. choice of senses
     wording = defaultdict(list)
@@ -218,37 +268,46 @@ def main():
     first = {}
     for n in notes:
         first.setdefault(n["lemma"], n["position"])
+    short = {"chosen": "CHOSEN", "grouped": "grouped",
+             "sense out of scope": "out of scope", "discarded": "discarded"}
     secs = []
     for lemma in sorted(by_lemma, key=lambda l: first.get(l, 10**9)):
-        b, last = [], None
+        b, recs, last = [], [], None
         counts = defaultdict(int)
         for r in by_lemma[lemma]:
             if r["unit"] != last:
+                if recs:
+                    b += fence(recs) + [""]
+                    recs = []
                 last = r["unit"]
                 u = units[r["unit"]]
-                b += ["", f"Unit `{u['notation']}` ({u['pos']}; "
-                      f"{u['paradigm'] or 'no paradigm'})", ""]
-            counts[r["decision"]] += 1
+                b += wrap(f"`{u['notation']}` ({u['pos']}"
+                          + (f"; {u['paradigm']}" if u["paradigm"] else "")
+                          + ")", "**Unit:** ", "") + [""]
+            counts[short[r["decision"]].lower()] += 1
             ws = wording[(r["lemma"], r["pos"], r["sense"])]
             w = next((t for o, t in ws if o == "en"), ws[0][1] if ws else "")
-            t = f"- sense {r['sense']}, **{r['decision']}**"
+            head = f"sense {r['sense']:<3} {short[r['decision']]}"
+            fs = [("Source", w[:300]), ("Reason", r["reason"])]
             if r["decision"] == "grouped":
-                t += f" with sense {r['group']}"
+                head += f" with sense {r['group']}"
             if r["decision"] == "chosen":
                 n = note_of[(r["unit"], r["sense"])]
-                t += f" as {n['numbered_lemma']}: {n['definition']}"
-            t += f" — source: {w[:160]} — reason: {r['reason']}"
-            b.append(t)
+                head += f"   -> {n['id']}  {n['numbered_lemma']}"
+                fs.append(("Def.", n["definition"]))
+            recs.append(rec(head, fs))
+        b += fence(recs)
         head = ", ".join(f"{v} {k}" for k, v in counts.items())
-        secs.append((f"{lemma} ({head})", b[1:]))
+        secs.append((f"{lemma} ({head})", b))
     write("decision-choice-of-senses.md", "Choice of senses",
           "Decision shown: which senses of each lexical unit became notes. "
-          "`chosen` is a note; `grouped` is covered by the note of another "
-          "sense; `sense out of scope` is dated, regional, technical and the "
+          "`CHOSEN` is a note; `grouped` is covered by the note of another "
+          "sense; `out of scope` is dated, regional, technical and the "
           "like; `discarded` is a sense beyond the three per unit. One "
           "section per lemma, in the order of the deck; lemmas without a "
-          "note come last. The source text is the English one where there "
-          "is one.", secs)
+          "note come last. `Source` is the wording of the sense in "
+          "Wiktionary, the English one where there is one; `Reason` is the "
+          "worker's; `Def.` is the definition on the card.", secs)
 
     # 7. findings of the checks that are still open
     kinds = {"guess": "The lemma was not among three guesses from the "
@@ -264,31 +323,32 @@ def main():
         n = note_of.get(r["key"])
         if not n:
             continue
-        state = ("definition unchanged since the check"
-                 if r["definition"] == n["own"] else
-                 f"rewritten since the check; checked text: "
-                 f"{r['definition']}")
-        t = f"- {card(n)} — finding: {r['finding']}"
-        if r["proposal"]:
-            t += f" — proposal: {r['proposal']}"
-        found[r["check"]].append((n["position"], t + f" — {state}"))
+        same_text = r["definition"] == n["own"]
+        found[r["check"]].append((n["position"], card(n, [
+            ("Finding", r["finding"]),
+            ("Proposal", "" if r["proposal"] in ("", "-") else r["proposal"]),
+            ("Checked", "" if same_text else r["definition"]),
+            ("State", "unchanged since the check" if same_text else
+             "rewritten since the check and not read again")])))
     for d, n in zip(defs, notes):
         if d["open_problems"]:
             found["mechanical"].append(
-                (n["position"], f"- {card(n)} — {d['open_problems']}"))
+                (n["position"], card(n, [("Mark", d["open_problems"])])))
     secs = [(f"{kinds[k]} ({len(found[k])})",
-             [t for _, t in sorted(found[k])]) for k in kinds if found[k]]
+             fence(t for _, t in sorted(found[k], key=lambda x: x[0])))
+            for k in kinds if found[k]]
     write("decision-open-findings.md", "Definitions with an open finding",
           "Decision shown: the deck was built with these findings open. The "
           "readers checked the third round of the definitions; the fourth "
-          "round rewrote 185 of them and was not read again, which the end "
-          "of each line states. One section per kind of check, notes in the "
-          "order of the deck.", secs)
+          "round rewrote 185 of them and was not read again. `Checked` is "
+          "the text the reader saw, where it differs from the card. One "
+          "section per kind of check, notes in the order of the deck. "
+          + legend, secs)
 
     # 8. definitions by the round that wrote them
     rounds = defaultdict(list)
     for n in notes:
-        rounds[n["round"]].append(f"- {card(n)}")
+        rounds[n["round"]].append(card(n, own=True))
     names = {"r1": "First writing, never rewritten",
              "r2": "Rewritten in the second round (mechanical check)",
              "r3": "Rewritten in the third round (after the readers' first "
@@ -298,9 +358,10 @@ def main():
     write("decision-definitions-by-round.md",
           "Definitions by the round that wrote them",
           "Decision shown: how many rounds of rewriting were run, and on "
-          "which notes. The text shown is the one on the card; in a group "
-          "of synonyms that is the shared definition.",
-          [(f"{names[k]} ({len(rounds[k])})", rounds[k])
+          "which notes. `Def.` is here the definition written for the note "
+          "alone; in a group of synonyms the card can show the shared one. "
+          + legend,
+          [(f"{names[k]} ({len(rounds[k]):,})", fence(rounds[k]))
            for k in sorted(rounds, reverse=True)])
 
     # 9. patterns where the two workers differed
@@ -311,44 +372,46 @@ def main():
         how = ("as the second worker" if r["pattern"] == r["judge_pattern"]
                else "as the first worker" if r["pattern"] == r["first"]
                else "a third way")
-        out[how].append(
-            f"- **{r['lemma']}** ({r['pos']}), sense {r['sense']}: first "
-            f"`{r['first']}`, second `{r['judge_pattern']}`, decided "
-            f"`{r['pattern']}` — second worker: {r['judge_reason']} — "
-            f"decision: {r['decide_reason']}")
+        out[how].append(rec(
+            f"{r['lemma']} ({r['pos']}), sense {r['sense']}",
+            [("First", r["first"]), ("Second", r["judge_pattern"]),
+             ("Kept", r["pattern"]), ("Objection", r["judge_reason"]),
+             ("Decision", r["decide_reason"])]))
     write("decision-disputed-patterns.md",
           "Patterns on which the two workers differed",
           "Decision shown: where the second worker called the first "
-          "worker's pattern wrong, which pattern was kept.",
-          [(f"Decided {k} ({len(v)})", v) for k, v in out.items()])
+          "worker's pattern wrong, which pattern was kept. `First` and "
+          "`Second` are the two workers' patterns, `Objection` is the "
+          "second worker's reason, `Decision` the reason of the third.",
+          [(f"Decided {k} ({len(v)})", fence(v)) for k, v in out.items()])
 
     # 10. small tables decided by hand
-    secs = []
+    exc, par, end = [], [], []
     for r in tsv(J / "exceptions.tsv"):
         n = next((note_of[k] for k in def_of if k.startswith(
             r["lemma"] + " | ") and k.endswith(" | " + r["sense"])
             and r["definition"] in (note_of[k]["definition"],
                                     note_of[k]["own"])), None)
-        b = [card(n) if n else r["definition"]]
-        if n and r["word"] not in n["definition"]:
-            b += ["", "The word is in this note's own definition, which the "
-                  "card does not show, because the note takes the shared "
-                  f"definition of its synonyms: {n['own']}"]
-        secs.append((f"Word outside simple German: {r['word']}", b))
+        exc.append(card(n, [("Word", r["word"])]) if n else
+                   rec(r["lemma"], [("Def.", r["definition"]),
+                                    ("Word", r["word"])]))
     for r in tsv(J / "sense-paradigms-resolution.tsv"):
-        secs.append((f"Paradigm of a sense: {r['lemma']} ({r['pos']}), "
-                     f"sense {r['sense']}",
-                     [f"{r['property']} = `{r['values']}`. {r['reason']}"]))
+        par.append(rec(f"{r['lemma']} ({r['pos']}), sense {r['sense']}",
+                       [("Decided", f"{r['property']} = {r['values']}"),
+                        ("Reason", r["reason"])]))
     for r in tsv(J / "paradigm-extra-resolution.tsv"):
-        secs.append((f"Endings of an adjective: {r['lemma']} ({r['pos']}), "
-                     f"sense {r['sense']}",
-                     [f"First worker `{r['first']}`, second "
-                      f"`{r['second']}`. {r['reason']}"]))
+        end.append(rec(f"{r['lemma']} ({r['pos']}), sense {r['sense']}",
+                       [("First", r["first"]), ("Second", r["second"]),
+                        ("Reason", r["reason"])]))
     write("decision-single-cases.md", "Single cases decided by hand",
           "Decisions shown: the words outside simple German that were left "
-          "in a definition as exceptions, and the differences between two "
-          "workers on a paradigm that were decided without a third worker.",
-          secs)
+          "in a definition as exceptions (`Word`), and the differences "
+          "between two workers on a paradigm that were decided without a "
+          "third worker.",
+          [(f"Words outside simple German kept as exceptions ({len(exc)})",
+            fence(exc)),
+           (f"Paradigm of a sense ({len(par)})", fence(par)),
+           (f"Declension and use of an adjective ({len(end)})", fence(end))])
 
 
 if __name__ == "__main__":

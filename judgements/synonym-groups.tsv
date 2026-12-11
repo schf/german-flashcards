@@ -2,8 +2,8 @@ group	key	synonym_number	definition	shared_definition
 1	hallo | Interjektion | 2	1	einfaches Wort zum Grüßen, wenn man jemanden trifft	einfaches Wort zum Grüßen, wenn man jemanden trifft
 1	hi | Interjektion | 1	2	Wort zur Begrüßung unter Freunden, wenn man sich trifft oder anruft	einfaches Wort zum Grüßen, wenn man jemanden trifft
 1	servus | Interjektion | 1	3	Gruß unter Bekannten in Bayern und Österreich, zur Begrüßung und Verabschiedung	einfaches Wort zum Grüßen, wenn man jemanden trifft
-2	gut | Adjektiv | 1		positiv, so, dass es einem gefällt; Gegenteil von schlecht	
-2	positiv | Adjektiv | 1		gut, so wie man es sich wünscht, Gegenteil von negativ, zum Beispiel eine Antwort	
+2	gut | Adjektiv | 1	1	positiv, so, dass es einem gefällt; Gegenteil von schlecht	so, dass man zufrieden ist; Gegenteil von schlecht
+2	positiv | Adjektiv | 1	2	gut, so wie man es sich wünscht, Gegenteil von negativ, zum Beispiel eine Antwort	so, dass man zufrieden ist; Gegenteil von schlecht
 3	gut | Adverb | 1	1	so, wie es sein soll; richtig und so, dass man zufrieden ist	so, wie es sein soll; richtig und so, dass man zufrieden ist
 3	schön | Adjektiv | 5	2	so, wie es sich gehört, oft in Bitten an Kinder	so, wie es sein soll; richtig und so, dass man zufrieden ist
 4	gut | Adverb | 3	1	ohne Probleme, leicht; auch: wahrscheinlich	ohne Probleme, auf einfache Weise
@@ -34,9 +34,9 @@ group	key	synonym_number	definition	shared_definition
 15	gelten | Verb | 5	2	jetzt wichtig und notwendig sein, dass man etwas tut	nötig sein, wie in: Jetzt … es, schnell zu laufen
 16	sein | Verb | 9	1	Kälte, Wärme oder einen schlechten Zustand im Körper fühlen, mit Dativ der Person	Kälte, Wärme oder einen schlechten Zustand im Körper fühlen, mit Dativ der Person
 16	haben | Verb | 7	2	etwas fühlen, zum Beispiel Hunger, Angst, Schmerzen oder Fieber	Kälte, Wärme oder einen schlechten Zustand im Körper fühlen, mit Dativ der Person
-17	sein | Verb | 2		sich an einem Ort befinden	
-17	stecken | Verb | 4		an einem Ort sein; man fragt oft danach, wenn man jemanden sucht	
-17	befinden | Verb | 1		an einem bestimmten Ort sein oder liegen	
+17	sein | Verb | 2	1	sich an einem Ort befinden	an einem bestimmten Ort liegen oder stehen
+17	stecken | Verb | 4	2	an einem Ort sein; man fragt oft danach, wenn man jemanden sucht	an einem bestimmten Ort liegen oder stehen
+17	befinden | Verb | 1	3	an einem bestimmten Ort sein oder liegen	an einem bestimmten Ort liegen oder stehen
 18	sein | Verb | 4	1	mit Partizip das Perfekt von Verben wie gehen oder fahren bilden	mit Partizip das Perfekt von Verben wie gehen oder fahren bilden
 18	haben | Verb | 1	2	zusammen mit dem Partizip Zeitformen wie das Perfekt bilden, zum Beispiel mit gegessen	mit Partizip das Perfekt von Verben wie gehen oder fahren bilden
 19	sein | Verb | 3	1	wirklich in der Welt vorkommen; das einfachste Verb dafür, wie in: Ich denke, also …	wirklich in der Welt vorkommen; das einfachste Verb dafür, wie in: Ich denke, also …
@@ -49,10 +49,10 @@ group	key	synonym_number	definition	shared_definition
 22	gehören | Verb | 1	2	jemanden als Besitzer haben	Besitzer einer Sache sein, zum Beispiel eines Autos oder Hauses
 23	haben | Verb | 6	1	mit zu und Infinitiv: etwas tun müssen, zum Beispiel „Sie … hier zu warten“	mit Infinitiv: etwas tun, weil es nötig oder eine Pflicht ist
 23	müssen | Verb | 6	2	mit Infinitiv: etwas tun, weil es nötig oder eine Pflicht ist	mit Infinitiv: etwas tun, weil es nötig oder eine Pflicht ist
-24	haben | Verb | 16		mit es und mit: etwas sehr mögen, zum Beispiel „Er … es mit Autos“	
-24	mögen | Verb | 6		jemanden oder etwas gern haben	
-25	wohnen | Verb | 1		an einem Ort zu Hause sein und dort schlafen und leben	
-25	leben | Verb | 3		seine Wohnung an einem Ort haben, dort wohnen	
+24	haben | Verb | 16	1	mit es und mit: etwas sehr mögen, zum Beispiel „Er … es mit Autos“	jemanden oder etwas toll finden
+24	mögen | Verb | 6	2	jemanden oder etwas gern haben	jemanden oder etwas toll finden
+25	wohnen | Verb | 1	1	an einem Ort zu Hause sein und dort schlafen und leben	an einem Ort zu Hause sein
+25	leben | Verb | 3	2	seine Wohnung an einem Ort haben, dort wohnen	an einem Ort zu Hause sein
 26	gehen | Verb | 1	1	sich zu Fuß bewegen, ein Bein vor das andere setzen	sich zu Fuß bewegen, ein Bein vor das andere setzen
 26	laufen | Verb | 1	2	zu Fuß gehen, langsam oder schnell	sich zu Fuß bewegen, ein Bein vor das andere setzen
 27	gehen | Verb | 10	1	eine bestimmte Zeit dauern, wie in „Die Party … bis Mitternacht.“	eine bestimmte Zeit lang stattfinden oder weitergehen
@@ -63,16 +63,16 @@ group	key	synonym_number	definition	shared_definition
 29	wechseln | Verb | 5	2	an einen anderen Ort, zum Beispiel eine andere Schule, gehen	an einem anderen Ort ein neues Leben beginnen, wie in „Er … ins Ausland.“
 30	gehen | Verb | 23	1	genug Platz in oder durch etwas haben, wie in „Das … nicht in den Koffer.“	genug Platz in oder durch etwas haben, wie in „Das … nicht in den Koffer.“
 30	passen | Verb | 1	2	die richtige Größe haben oder zusammen mit etwas gut aussehen, zum Beispiel Kleidung	genug Platz in oder durch etwas haben, wie in „Das … nicht in den Koffer.“
-31	finden | Verb | 1		etwas oder jemanden nach dem Suchen oder zufällig entdecken	
-31	entdecken | Verb | 1		jemanden oder etwas finden oder herausfinden, das man vorher nicht kannte	
-32	finden | Verb | 6		meinen, dass jemand oder etwas so ist, zum Beispiel gut oder schlecht	
-32	meinen | Verb | 1		eine bestimmte Ansicht haben oder sagen, wie man etwas findet	
+31	finden | Verb | 1	1	etwas oder jemanden nach dem Suchen oder zufällig entdecken	etwas oder jemanden zufällig oder nach der Suche sehen
+31	entdecken | Verb | 1	2	jemanden oder etwas finden oder herausfinden, das man vorher nicht kannte	etwas oder jemanden zufällig oder nach der Suche sehen
+32	finden | Verb | 6	1	meinen, dass jemand oder etwas so ist, zum Beispiel gut oder schlecht	eine bestimmte Ansicht über etwas oder jemanden haben
+32	meinen | Verb | 1	2	eine bestimmte Ansicht haben oder sagen, wie man etwas findet	eine bestimmte Ansicht über etwas oder jemanden haben
 33	finden | Verb | 2	1	irgendwo da sein oder nach langem Suchen wieder da sein, zum Beispiel ein Schlüssel	irgendwo da sein oder nach langem Suchen wieder da sein, zum Beispiel ein Schlüssel
 33	auftauchen | Verb | 2	2	plötzlich kommen und da sein, so dass man es sehen kann	irgendwo da sein oder nach langem Suchen wieder da sein, zum Beispiel ein Schlüssel
 34	vorstellen | Verb | 8	1	im Theater jemanden spielen oder etwas zeigen, zum Beispiel: Was soll dieses Bild …?	im Theater jemanden spielen oder etwas zeigen, zum Beispiel: Was soll dieses Bild …?
 34	darstellen | Verb | 1	2	jemanden oder etwas in einem Bild oder auf der Bühne zeigen	im Theater jemanden spielen oder etwas zeigen, zum Beispiel: Was soll dieses Bild …?
-35	freuen | Verb | 1		glücklich und froh sein, zum Beispiel über ein Geschenk	
-35	froh | Adjektiv | 1		voller Freude, glücklich	
+35	freuen | Verb | 1	1	glücklich und froh sein, zum Beispiel über ein Geschenk	über etwas glücklich sein
+35	froh | Adjektiv | 1	2	voller Freude, glücklich	über etwas glücklich sein
 36	ja | Interjektion | 2	1	Antwort, wenn man zustimmt; Gegenteil von nein	Antwort, wenn man zustimmt; Gegenteil von nein
 36	sogar | Adverb | 1	2	auch das noch, obwohl man es nicht erwartet	Antwort, wenn man zustimmt; Gegenteil von nein
 37	ja | Adverb | 1	1	Wort im Satz für: das weiß man schon, zum Beispiel: Ich habe … keine Zeit	Wort im Satz für: das weiß man schon, zum Beispiel: Ich habe … keine Zeit
@@ -83,16 +83,16 @@ group	key	synonym_number	definition	shared_definition
 39	nee | Interjektion | 1	2	nein, im Gespräch mit Freunden oder Familie	Antwort, wenn man nicht zustimmt; Gegenteil von ja
 40	kommen | Verb | 1	1	an einen Ort, oft hierher, gehen oder fahren und ihn erreichen	an einen Ort, oft hierher, gehen oder fahren und ihn erreichen
 40	erscheinen | Verb | 4	2	an einen bestimmten Ort kommen, zum Beispiel pünktlich zu einem Termin	an einen Ort, oft hierher, gehen oder fahren und ihn erreichen
-41	kommen | Verb | 11		aus einem Land oder Ort stammen, dort geboren sein	
-41	stammen | Verb | 1		aus einem bestimmten Land oder Ort kommen	
+41	kommen | Verb | 11	1	aus einem Land oder Ort stammen, dort geboren sein	aus einem bestimmten Land oder Ort sein
+41	stammen | Verb | 1	2	aus einem bestimmten Land oder Ort kommen	aus einem bestimmten Land oder Ort sein
 42	kommen | Verb | 4	1	passieren, oft in der Form: Es … zu einem Streit; auch: Der Winter …	geschehen, zum Beispiel ein Unfall oder etwas Schlimmes
 42	passieren | Verb | 3	2	geschehen, zum Beispiel ein Unfall oder etwas Schlimmes	geschehen, zum Beispiel ein Unfall oder etwas Schlimmes
 43	kommen | Verb | 14	1	eine Idee haben oder sich erinnern, zum Beispiel: Ich … nicht auf seinen Namen	eine Idee haben oder sich erinnern, zum Beispiel: Ich … nicht auf seinen Namen
 43	einfallen | Verb | 3	2	plötzlich in den Kopf kommen, zum Beispiel eine Idee	eine Idee haben oder sich erinnern, zum Beispiel: Ich … nicht auf seinen Namen
 44	aus | Adverb | 1	1	zu Ende, wenn Unterricht oder ein Film endet, wie in: Um eins ist die Schule …	zu Ende, wenn Unterricht oder ein Film endet, wie in: Um eins ist die Schule …
 44	vorbei | Adverb | 1	2	schon zu Ende und vergangen, wie eine Zeit oder ein Ereignis	zu Ende, wenn Unterricht oder ein Film endet, wie in: Um eins ist die Schule …
-45	aus | Adjektiv | 1		für immer vorbei, zum Beispiel bei einer Liebe, wie in: Zwischen uns ist es …	
-45	vorbei | Adjektiv | 1		für jemanden oder etwas aus und ohne Hoffnung, wie in „Mit uns ist es …“	
+45	aus | Adjektiv | 1	1	für immer vorbei, zum Beispiel bei einer Liebe, wie in: Zwischen uns ist es …	für immer zu Ende
+45	vorbei | Adjektiv | 1	2	für jemanden oder etwas aus und ohne Hoffnung, wie in „Mit uns ist es …“	für immer zu Ende
 46	was | Adverb | 2	1	warum, oft wenn man sich über jemanden ärgert	aus welchem Grund
 46	warum | Adverb | 2	2	aus welchem Grund	aus welchem Grund
 46	wieso | Adverb | 5	3	aus welchem Grund	aus welchem Grund
@@ -105,8 +105,8 @@ group	key	synonym_number	definition	shared_definition
 49	verstehen | Verb | 11	2	bei etwas wie Kochen genau wissen, wie man es gut macht (sich … auf)	mit zu: etwas gut tun können, zum Beispiel „Sie … sich zu helfen“
 50	Nummer | Substantiv | 3	1	Zahl, oft mit Buchstaben, für eine Person oder Sache, zum Beispiel beim Telefon	Zahlen, die man wählt, um jemanden anzurufen
 50	Telefonnummer | Substantiv | 1	2	Zahlen, die man wählt, um jemanden anzurufen	Zahlen, die man wählt, um jemanden anzurufen
-51	sagen | Verb | 1		etwas mit Worten ausdrücken oder einer Person mitteilen	
-51	mitteilen | Verb | 1		jemandem etwas sagen oder schreiben, damit er es weiß	
+51	sagen | Verb | 1	1	etwas mit Worten ausdrücken oder einer Person mitteilen	jemandem etwas in Worten erklären, damit er es weiß
+51	mitteilen | Verb | 1	2	jemandem etwas sagen oder schreiben, damit er es weiß	jemandem etwas in Worten erklären, damit er es weiß
 52	sagen | Verb | 7	1	für jemanden eine Bedeutung haben oder bekannt sein	für eine Person mehr oder weniger wichtig sein
 52	bedeuten | Verb | 2	2	für eine Person mehr oder weniger wichtig sein	für eine Person mehr oder weniger wichtig sein
 53	ein | Numerale | 1	1	die Zahl nach null und vor zwei	die Zahl nach null und vor zwei
@@ -119,28 +119,28 @@ group	key	synonym_number	definition	shared_definition
 56	auch | Adverb | 5	2	genauso, zum Beispiel „Er kommt aus Syrien, ich …“	gemeinsam wie die anderen, ebenfalls dabei
 57	noch | Adverb | 1	1	bis zu diesem Zeitpunkt weiter, nicht schon vorbei	auch in Zukunft so wie bis jetzt
 57	weiterhin | Adverb | 1	2	auch in Zukunft so wie bis jetzt	auch in Zukunft so wie bis jetzt
-58	noch | Adverb | 13		zusätzlich, zum Beispiel „Ich möchte … einen Kaffee“	
-58	dazu | Adverb | 1		noch zusätzlich zu dem, was man schon hat; außerdem	
-58	zusätzlich | Adverb | 1		außerdem noch, neben dem anderen	
+58	noch | Adverb | 13	1	zusätzlich, zum Beispiel „Ich möchte … einen Kaffee“	außerdem, neben dem anderen
+58	dazu | Adverb | 1	2	noch zusätzlich zu dem, was man schon hat; außerdem	außerdem, neben dem anderen
+58	zusätzlich | Adverb | 1	3	außerdem noch, neben dem anderen	außerdem, neben dem anderen
 59	wo | Adverb | 5	1	kurz und im Gespräch für: an einem unbekannten Ort; „Das habe ich mal … gelesen“	kurz und im Gespräch für: an einem unbekannten Ort; „Das habe ich mal … gelesen“
 59	irgendwo | Adverb | 1	2	an einem Ort, den man nicht kennt oder nicht nennt	kurz und im Gespräch für: an einem unbekannten Ort; „Das habe ich mal … gelesen“
-60	auch | Adverb | 10		sogar, selbst in einem extremen Fall	
-60	selbst | Adverb | 1		auch, obwohl man das nicht erwarten würde	
+60	auch | Adverb | 10	1	sogar, selbst in einem extremen Fall	sogar
+60	selbst | Adverb | 1	2	auch, obwohl man das nicht erwarten würde	sogar
 61	verstehen | Verb | 2	1	wissen, was etwas bedeutet oder was jemand meint	wissen, was etwas bedeutet oder was jemand meint
 61	mitkommen | Verb | 2	2	im Unterricht verstehen und so schnell lernen wie die anderen	wissen, was etwas bedeutet oder was jemand meint
-62	verstehen | Verb | 8		mit jemandem gut auskommen und eine gute Beziehung haben	
-62	auskommen | Verb | 3		mit jemandem keinen Streit haben und sich gut verstehen	
+62	verstehen | Verb | 8	1	mit jemandem gut auskommen und eine gute Beziehung haben	mit jemandem eine gute Beziehung haben und nicht streiten
+62	auskommen | Verb | 3	2	mit jemandem keinen Streit haben und sich gut verstehen	mit jemandem eine gute Beziehung haben und nicht streiten
 63	verstehen | Verb | 10	1	über ein Thema Wissen haben, zum Beispiel „Er … viel von Autos“	über ein Thema Wissen haben, zum Beispiel „Er … viel von Autos“
 63	auskennen | Verb | 1	2	viel über etwas wissen und gut damit umgehen können	über ein Thema Wissen haben, zum Beispiel „Er … viel von Autos“
 64	Frage | Substantiv | 2	1	Sache oder Problem, über das man sprechen und entscheiden muss	etwas, das passiert ist oder um das man sich kümmern muss
 64	Sache | Substantiv | 2	2	etwas, das passiert ist oder um das man sich kümmern muss	etwas, das passiert ist oder um das man sich kümmern muss
 65	Frage | Substantiv | 3	1	Zweifel, ob etwas wahr oder richtig ist	Gefühl, nicht sicher zu sein, ob etwas wahr oder richtig ist
 65	Zweifel | Substantiv | 1	2	Gefühl, nicht sicher zu sein, ob etwas wahr oder richtig ist	Gefühl, nicht sicher zu sein, ob etwas wahr oder richtig ist
-66	machen | Verb | 4		eine Aufgabe oder Tätigkeit tun, zum Beispiel Sport oder die Hausaufgaben	
-66	tun | Verb | 1		eine Handlung machen; aktiv sein	
-66	treiben | Verb | 7		etwas tun oder machen, besonders Sport oder ein Hobby	
-67	machen | Verb | 30		etwas herstellen oder entstehen lassen, zum Beispiel Kaffee oder ein Foto	
-67	herstellen | Verb | 1		etwas in einer Firma machen, oft mit Maschinen und in großer Menge	
+66	machen | Verb | 4	1	eine Aufgabe oder Tätigkeit tun, zum Beispiel Sport oder die Hausaufgaben	bei einer Tätigkeit aktiv sein, zum Beispiel beim Sport
+66	tun | Verb | 1	2	eine Handlung machen; aktiv sein	bei einer Tätigkeit aktiv sein, zum Beispiel beim Sport
+66	treiben | Verb | 7	3	etwas tun oder machen, besonders Sport oder ein Hobby	bei einer Tätigkeit aktiv sein, zum Beispiel beim Sport
+67	machen | Verb | 30	1	etwas herstellen oder entstehen lassen, zum Beispiel Kaffee oder ein Foto	etwas entstehen lassen, zum Beispiel ein Produkt
+67	herstellen | Verb | 1	2	etwas in einer Firma machen, oft mit Maschinen und in großer Menge	etwas entstehen lassen, zum Beispiel ein Produkt
 68	machen | Verb | 16	1	insgesamt kosten oder betragen, zum Beispiel an der Kasse	einen bestimmten Preis haben, zum Beispiel zehn Euro
 68	kosten | Verb | 1	2	einen bestimmten Preis haben, zum Beispiel zehn Euro	einen bestimmten Preis haben, zum Beispiel zehn Euro
 69	machen | Verb | 25	1	für jemanden wichtig sein; meist in „Das … nichts“: Das ist kein Problem	für jemanden wichtig sein; meist in „Das … nichts“: Das ist kein Problem
@@ -153,8 +153,8 @@ group	key	synonym_number	definition	shared_definition
 72	geben | Verb | 5	2	sich anderen Menschen in einer bestimmten Art zeigen, zum Beispiel freundlich	so tun, als ob man so wäre, zum Beispiel auf cool oder auf krank
 73	machen | Verb | 11	1	sich gut entwickeln; man sagt: „Das Kind … sich gut“	mit der Zeit auf eine bestimmte Weise werden, zum Beispiel gut oder schlecht
 73	entwickeln | Verb | 9	2	mit der Zeit auf eine bestimmte Weise werden, zum Beispiel gut oder schlecht	mit der Zeit auf eine bestimmte Weise werden, zum Beispiel gut oder schlecht
-74	machen | Verb | 8		mit jemandem schlafen, wie ein Paar; man sagt: „Wir haben es gestern …“	
-74	schlafen | Verb | 3		mit jemandem Liebe machen	
+74	machen | Verb | 8	1	mit jemandem schlafen, wie ein Paar; man sagt: „Wir haben es gestern …“	mit jemandem ins Bett gehen
+74	schlafen | Verb | 3	2	mit jemandem Liebe machen	mit jemandem ins Bett gehen
 75	machen | Verb | 15	1	mit einer Art Ware Geld verdienen; man sagt: „Er … in Autos“	mit einer Art Ware Geld verdienen; man sagt: „Er … in Autos“
 75	handeln | Verb | 2	2	Waren kaufen und verkaufen, um Geld zu verdienen	mit einer Art Ware Geld verdienen; man sagt: „Er … in Autos“
 76	können | Verb | 1	1	in der Lage sein, etwas zu tun	in der Lage sein, etwas zu tun
@@ -163,8 +163,8 @@ group	key	synonym_number	definition	shared_definition
 77	dürfen | Verb | 2	2	ohne anderes Verb: die Erlaubnis für etwas haben	die Erlaubnis haben, etwas zu tun
 78	können | Verb | 5	1	vielleicht der Fall sein oder passieren	vielleicht der Fall sein oder passieren
 78	mögen | Verb | 1	2	mit Infinitiv: vielleicht der Fall sein, oft vor „aber“, meist in schriftlicher Sprache	vielleicht der Fall sein oder passieren
-79	wollen | Verb | 2		den Wunsch haben, etwas zu bekommen oder dass etwas passiert	
-79	wünschen | Verb | 1		etwas sehr gern haben wollen oder hoffen, dass etwas passiert	
+79	wollen | Verb | 2	1	den Wunsch haben, etwas zu bekommen oder dass etwas passiert	gern etwas haben oder bekommen möchten
+79	wünschen | Verb | 1	2	etwas sehr gern haben wollen oder hoffen, dass etwas passiert	gern etwas haben oder bekommen möchten
 80	helfen | Verb | 1	1	für jemanden einen Teil von etwas tun, damit es leichter für ihn ist	für jemanden einen Teil von etwas tun, damit es leichter für ihn ist
 80	unterstützen | Verb | 1	2	jemandem bei etwas helfen, zum Beispiel mit Arbeit oder Geld	für jemanden einen Teil von etwas tun, damit es leichter für ihn ist
 81	schon | Adverb | 2	1	zu diesem Zeitpunkt, und früher oder länger, als man denkt	zu diesem Zeitpunkt, und früher oder länger, als man denkt
@@ -205,10 +205,10 @@ group	key	synonym_number	definition	shared_definition
 97	stellen | Verb | 7	2	so tun, als ob man etwas wäre, zum Beispiel krank oder tot	mit „so, als ob“: Theater spielen, damit andere etwas Falsches glauben
 98	tun | Verb | 12	1	passieren; sich deutlich ändern oder entwickeln	passieren; sich deutlich ändern oder entwickeln
 98	geschehen | Verb | 1	2	passieren, stattfinden, zum Beispiel ein Unfall	passieren; sich deutlich ändern oder entwickeln
-99	zusammen | Adverb | 1		gemeinsam mit anderen, nicht allein	
-99	gemeinsam | Adverb | 1		so, dass man etwas zusammen mit anderen tut, nicht allein	
-100	zusammen | Adverb | 4		insgesamt, wenn man alle Teile zählt	
-100	insgesamt | Adverb | 1		alles zusammen, wenn man alle Teile zählt	
+99	zusammen | Adverb | 1	1	gemeinsam mit anderen, nicht allein	mit anderen, nicht allein
+99	gemeinsam | Adverb | 1	2	so, dass man etwas zusammen mit anderen tut, nicht allein	mit anderen, nicht allein
+100	zusammen | Adverb | 4	1	insgesamt, wenn man alle Teile zählt	wenn man alle Teile zählt
+100	insgesamt | Adverb | 1	2	alles zusammen, wenn man alle Teile zählt	wenn man alle Teile zählt
 101	nur | Adverb | 1	1	nicht mehr als das und nichts anderes	nicht mehr als das und nichts anderes
 101	ganz | Adjektiv | 3	2	vor einer Zahl: nicht mehr als, und das ist überraschend wenig	nicht mehr als das und nichts anderes
 101	bloß | Adverb | 1	3	nur, nicht mehr als	nicht mehr als das und nichts anderes
@@ -225,8 +225,8 @@ group	key	synonym_number	definition	shared_definition
 105	wirklich | Adverb | 1	3	so, dass die Aussage stärker wird; tatsächlich	so, dass die Aussage stärker wird; tatsächlich
 106	vielleicht | Adverb | 1	1	es kann sein, aber man weiß es nicht sicher	es kann sein, aber man weiß es nicht sicher
 106	eventuell | Adverb | 1	2	vielleicht, wenn es nötig oder möglich ist	es kann sein, aber man weiß es nicht sicher
-107	hören | Verb | 2		mit den Ohren erkennen, dass da ein Ton oder Geräusch ist	
-107	erkennen | Verb | 1		jemanden oder etwas sehen oder hören und wissen, wer oder was es ist	
+107	hören | Verb | 2	1	mit den Ohren erkennen, dass da ein Ton oder Geräusch ist	mit den Sinnen merken, dass etwas da ist
+107	erkennen | Verb | 1	2	jemanden oder etwas sehen oder hören und wissen, wer oder was es ist	mit den Sinnen merken, dass etwas da ist
 108	hören | Verb | 5	1	sich mit den Ohren auf etwas konzentrieren, zum Beispiel auf Musik	sich mit den Ohren auf etwas konzentrieren, zum Beispiel auf Musik
 108	anhören | Verb | 4	2	mit den Ohren genau verfolgen, was jemand sagt oder spielt, zum Beispiel Musik	sich mit den Ohren auf etwas konzentrieren, zum Beispiel auf Musik
 109	hören | Verb | 4	1	von anderen Leuten etwas Neues erzählt bekommen	von anderen Leuten etwas Neues erzählt bekommen
@@ -243,15 +243,15 @@ group	key	synonym_number	definition	shared_definition
 114	passieren | Verb | 2	2	beim Kochen weiches Essen durch ein Sieb drücken, damit es glatt wird	Mehl oder Sand durch kleine Löcher fallen lassen, damit große Teile oben bleiben
 115	Datum | Substantiv | 2	1	eine einzelne Zahl oder Angabe, die man misst oder sammelt; im Plural sehr häufig	Information, die man nennt oder aufschreibt, zum Beispiel Name und Adresse im Formular
 115	Angabe | Substantiv | 1	2	Information, die man nennt oder aufschreibt, zum Beispiel Name und Adresse im Formular	Information, die man nennt oder aufschreibt, zum Beispiel Name und Adresse im Formular
-116	jetzt | Adverb | 1		in diesem Moment, in dem man spricht	
-116	momentan | Adverb | 1		jetzt gerade, in dieser Zeit, aber vielleicht nicht für lange	
-116	zurzeit | Adverb | 1		jetzt, in diesen Tagen oder Wochen	
+116	jetzt | Adverb | 1	1	in diesem Moment, in dem man spricht	in diesem Augenblick
+116	momentan | Adverb | 1	2	jetzt gerade, in dieser Zeit, aber vielleicht nicht für lange	in diesem Augenblick
+116	zurzeit | Adverb | 1	3	jetzt, in diesen Tagen oder Wochen	in diesem Augenblick
 117	jetzt | Adverb | 4	1	das Wort für diesen Moment, hier aber ohne Zeit, nur um etwas stärker zu sagen	das Wort für diesen Moment, hier aber ohne Zeit, nur um etwas stärker zu sagen
 117	nun | Adverb | 7	2	kleines Wort, das etwas stärker macht, besonders in „Das ist … mal so.“	das Wort für diesen Moment, hier aber ohne Zeit, nur um etwas stärker zu sagen
 118	mehr | Adverb | 1	1	in größerem Maß als vorher oder als etwas anderes	in größerem Maß als vorher oder als etwas anderes
 118	weiter | Adverb | 5	2	noch mehr nach vorne, noch mehr weg; in höherem Maß	in größerem Maß als vorher oder als etwas anderes
-119	nächst | Adjektiv | 1		direkt folgend, zum Beispiel die Woche, die dieser Woche folgt	
-119	folgend | Adjektiv | 1		direkt danach kommend, wie am nächsten Tag	
+119	nächst | Adjektiv | 1	1	direkt folgend, zum Beispiel die Woche, die dieser Woche folgt	direkt danach kommend
+119	folgend | Adjektiv | 1	2	direkt danach kommend, wie am nächsten Tag	direkt danach kommend
 120	dann | Adverb | 2	1	als Nächstes, danach in einer Reihenfolge	als Nächstes, danach in einer Reihenfolge
 120	da | Adverb | 3	2	in diesem Moment einer Geschichte, wie: Ich war zu Hause, … klingelte das Telefon	als Nächstes, danach in einer Reihenfolge
 121	Mittag | Substantiv | 5	1	Mahlzeit, die man ungefähr um zwölf Uhr isst	Mahlzeit, die man ungefähr um zwölf Uhr isst
@@ -274,28 +274,28 @@ group	key	synonym_number	definition	shared_definition
 127	schön | Adverb | 2	2	sehr, ziemlich (oft nach „ganz“), zum Beispiel bei teuer oder kalt	mehr als ein bisschen, aber nicht sehr
 127	ziemlich | Adverb | 1	3	mehr als ein bisschen, aber nicht sehr	mehr als ein bisschen, aber nicht sehr
 127	recht | Adverb | 1	4	in hohem Maß, aber nicht wirklich sehr	mehr als ein bisschen, aber nicht sehr
-128	schlafen | Verb | 2		die Nacht an einem Ort verbringen, zum Beispiel bei Freunden	
-128	übernachten | Verb | 1		von abends bis morgens nicht zu Hause, sondern zum Beispiel im Hotel schlafen	
-129	wieder | Adverb | 1		noch einmal, wie schon vorher	
-129	nochmal | Adverb | 1		wieder, so wie man es schon vorher getan hat	
-129	erneut | Adverb | 1		noch einmal, ein weiteres Mal	
+128	schlafen | Verb | 2	1	die Nacht an einem Ort verbringen, zum Beispiel bei Freunden	von abends bis morgens an einem Ort bleiben
+128	übernachten | Verb | 1	2	von abends bis morgens nicht zu Hause, sondern zum Beispiel im Hotel schlafen	von abends bis morgens an einem Ort bleiben
+129	wieder | Adverb | 1	1	noch einmal, wie schon vorher	wie schon vorher
+129	nochmal | Adverb | 1	2	wieder, so wie man es schon vorher getan hat	wie schon vorher
+129	erneut | Adverb | 1	3	noch einmal, ein weiteres Mal	wie schon vorher
 130	früh | Adverb | 2	1	vor der üblichen oder erwarteten Zeit, wie in „Er ist heute … gekommen“	vor der üblichen oder erwarteten Zeit, wie in „Er ist heute … gekommen“
 130	morgens | Adverb | 1	2	früh am Tag, in den Stunden nach dem Aufstehen	vor der üblichen oder erwarteten Zeit, wie in „Er ist heute … gekommen“
-131	später | Adverb | 3		nicht sofort, sondern erst nach einiger Zeit	
-131	nachher | Adverb | 2		später, wenn eine bestimmte Sache vorbei ist	
-132	später | Adjektiv | 1		weniger früh, zu einer Zeit nach einer anderen	
-132	danach | Adverb | 1		später, als Nächstes, wenn das Gesagte vorbei ist	
+131	später | Adverb | 3	1	nicht sofort, sondern erst nach einiger Zeit	nicht jetzt, sondern erst in einiger Zeit
+131	nachher | Adverb | 2	2	später, wenn eine bestimmte Sache vorbei ist	nicht jetzt, sondern erst in einiger Zeit
+132	später | Adjektiv | 1	1	weniger früh, zu einer Zeit nach einer anderen	dann, wenn etwas anderes vorbei ist
+132	danach | Adverb | 1	2	später, als Nächstes, wenn das Gesagte vorbei ist	dann, wenn etwas anderes vorbei ist
 133	später | Adjektiv | 2	1	so, dass es erst nach heute kommt, wie in „für … Generationen“	so, dass es erst nach heute kommt, wie in „für … Generationen“
 133	zukünftig | Adjektiv | 1	2	so, wie es erst später sein wird: zum Beispiel ihr Mann nach der Hochzeit	so, dass es erst nach heute kommt, wie in „für … Generationen“
 134	Deutschland | Eigenname | 1	1	Staat in der Mitte von Europa mit der Hauptstadt Berlin	Staat in der Mitte von Europa mit der Hauptstadt Berlin
 134	Bundesrepublik | Substantiv | 2	2	kurz für Deutschland als Staat, allein gesagt, ohne das Wort Deutschland danach	Staat in der Mitte von Europa mit der Hauptstadt Berlin
 135	Kurs | Substantiv | 1	1	Richtung, in die ein Schiff oder Flugzeug fährt oder fliegt	Seite oder Ort, wohin etwas geht, zeigt oder fährt, zum Beispiel nach Norden
 135	Richtung | Substantiv | 1	2	Seite oder Ort, wohin etwas geht, zeigt oder fährt, zum Beispiel nach Norden	Seite oder Ort, wohin etwas geht, zeigt oder fährt, zum Beispiel nach Norden
-136	Land | Substantiv | 2		freier Staat mit eigenen Grenzen, zum Beispiel Frankreich oder Polen	
-136	Staat | Substantiv | 3		Land mit eigener Regierung, eigenen Gesetzen und Grenzen	
-137	Land | Substantiv | 3		Teil eines Bundesstaates mit eigener Regierung, zum Beispiel Bayern oder Sachsen	
-137	Bundesland | Substantiv | 1		Teil von Deutschland oder Österreich mit eigener Regierung, wie Bayern	
-137	Bundesstaat | Substantiv | 1		Teil eines größeren Landes mit eigener Regierung, wie Bayern in Deutschland	
+136	Land | Substantiv | 2	1	freier Staat mit eigenen Grenzen, zum Beispiel Frankreich oder Polen	unabhängiges Gebiet mit eigener Regierung, eigenen Gesetzen und Grenzen
+136	Staat | Substantiv | 3	2	Land mit eigener Regierung, eigenen Gesetzen und Grenzen	unabhängiges Gebiet mit eigener Regierung, eigenen Gesetzen und Grenzen
+137	Land | Substantiv | 3	1	Teil eines Bundesstaates mit eigener Regierung, zum Beispiel Bayern oder Sachsen	Teil eines größeren Gebiets mit eigener Regierung, zum Beispiel Bayern oder Hessen
+137	Bundesland | Substantiv | 1	2	Teil von Deutschland oder Österreich mit eigener Regierung, wie Bayern	Teil eines größeren Gebiets mit eigener Regierung, zum Beispiel Bayern oder Hessen
+137	Bundesstaat | Substantiv | 1	3	Teil eines größeren Landes mit eigener Regierung, wie Bayern in Deutschland	Teil eines größeren Gebiets mit eigener Regierung, zum Beispiel Bayern oder Hessen
 138	Deutsch | Substantiv | 1	1	Sprache aus Österreich, Berlin und der Schweiz, mit Artikel, wie in „Sein … ist gut“	Sprache aus Österreich, Berlin und der Schweiz, mit Artikel, wie in „Sein … ist gut“
 138	Deutsche | Substantiv | 1	2	Sprache aus Österreich, Berlin und der Schweiz, wie in „aus dem … übersetzen“	Sprache aus Österreich, Berlin und der Schweiz, mit Artikel, wie in „Sein … ist gut“
 139	richtig | Adjektiv | 1	1	nicht falsch, ohne Fehler; so, wie es wirklich ist	nicht falsch, ohne Fehler; so, wie es wirklich ist
@@ -304,8 +304,8 @@ group	key	synonym_number	definition	shared_definition
 140	richtig | Adjektiv | 3	1	echt, so wie es sein soll und wie man es erwartet	echt, so wie es sein soll und wie man es erwartet
 140	wirklich | Adjektiv | 2	2	so, dass es seinen Namen verdient, zum Beispiel ein Freund, der hilft	echt, so wie es sein soll und wie man es erwartet
 140	wahr | Adjektiv | 2	3	echt und so, wie es wirklich sein soll, zum Beispiel ein guter Freund	echt, so wie es sein soll und wie man es erwartet
-141	einfach | Adjektiv | 1		nicht schwierig, leicht zu machen oder zu verstehen	
-141	leicht | Adjektiv | 2		einfach, nicht schwierig zu machen oder zu verstehen	
+141	einfach | Adjektiv | 1	1	nicht schwierig, leicht zu machen oder zu verstehen	nicht schwierig, ohne Probleme zu machen oder zu verstehen
+141	leicht | Adjektiv | 2	2	einfach, nicht schwierig zu machen oder zu verstehen	nicht schwierig, ohne Probleme zu machen oder zu verstehen
 142	einfach | Adjektiv | 6	1	macht eine Aussage stärker, wie in „Das ist … so!“	macht eine Aussage stärker, wie in „Das ist … so!“
 142	eben | Adverb | 5	2	so, wie es nun mal ist, und man kann es nicht ändern	macht eine Aussage stärker, wie in „Das ist … so!“
 142	halt | Adverb | 1	3	eben, einfach; sagt, dass etwas so ist und sich nicht ändern lässt	macht eine Aussage stärker, wie in „Das ist … so!“
@@ -318,13 +318,13 @@ group	key	synonym_number	definition	shared_definition
 145	Ehemann | Substantiv | 1	2	Person, mit der jemand verheiratet ist (er, nicht sie)	Partner, mit dem eine Frau verheiratet ist
 146	Mann | Substantiv | 4	1	Wort, das man ruft, wenn man überrascht oder sauer ist, wie „…, ist das toll!“	Wort, das man ruft, wenn man überrascht oder sauer ist, wie „…, ist das toll!“
 146	Mensch | Interjektion | 1	2	so sagt man, wenn man überrascht ist oder sich ärgert	Wort, das man ruft, wenn man überrascht oder sauer ist, wie „…, ist das toll!“
-147	Mann | Substantiv | 6		einzelne Person, die man für eine Sache sucht oder braucht	
-147	Person | Substantiv | 1		einzelner Mensch, zum Beispiel ein Mann, eine Frau oder ein Kind	
+147	Mann | Substantiv | 6	1	einzelne Person, die man für eine Sache sucht oder braucht	einzelner Mensch
+147	Person | Substantiv | 1	2	einzelner Mensch, zum Beispiel ein Mann, eine Frau oder ein Kind	einzelner Mensch
 148	Frau | Substantiv | 2	1	weibliche Person, mit der jemand verheiratet ist	weibliche Person, mit der jemand verheiratet ist
 148	Ehefrau | Substantiv | 1	2	Person, mit der jemand verheiratet ist (sie, nicht er)	weibliche Person, mit der jemand verheiratet ist
-149	freundlich | Adjektiv | 1		nett und höflich zu anderen Menschen	
-149	nett | Adjektiv | 1		freundlich, lieb und angenehm	
-149	lieb | Adjektiv | 1		freundlich, nett und gut zu anderen Menschen	
+149	freundlich | Adjektiv | 1	1	nett und höflich zu anderen Menschen	höflich, angenehm und gut zu anderen Menschen
+149	nett | Adjektiv | 1	2	freundlich, lieb und angenehm	höflich, angenehm und gut zu anderen Menschen
+149	lieb | Adjektiv | 1	3	freundlich, nett und gut zu anderen Menschen	höflich, angenehm und gut zu anderen Menschen
 150	Vater | Substantiv | 1	1	Mann, der ein oder mehrere Kinder hat	Mann, der ein oder mehrere Kinder hat
 150	Papa | Substantiv | 1	2	Vater, so wie Kinder ihn liebevoll nennen	Mann, der ein oder mehrere Kinder hat
 151	Mutter | Substantiv | 1	1	Frau, die ein oder mehrere Kinder hat	Frau, die ein oder mehrere Kinder hat
@@ -336,8 +336,8 @@ group	key	synonym_number	definition	shared_definition
 153	Haut | Substantiv | 6	2	Mensch, meist in „eine ehrliche …“ oder „eine gute alte …“	Person; ein Mann, eine Frau oder ein Kind
 154	jung | Adjektiv | 1	1	noch nicht viele Jahre alt	noch nicht viele Jahre alt
 154	klein | Adjektiv | 4	2	noch jung, noch ein Kind	noch nicht viele Jahre alt
-155	Herr | Substantiv | 4		anderes Wort für Gott, besonders im Gebet	
-155	Gott | Eigenname | 1		Herr der Welt, an den man im Christentum, Judentum und Islam glaubt	
+155	Herr | Substantiv | 4	1	anderes Wort für Gott, besonders im Gebet	höchste Macht, an die man im Christentum, Judentum und Islam glaubt
+155	Gott | Eigenname | 1	2	Herr der Welt, an den man im Christentum, Judentum und Islam glaubt	höchste Macht, an die man im Christentum, Judentum und Islam glaubt
 156	Großmutter | Substantiv | 1	1	Frau, deren Sohn oder Tochter selbst Kinder hat	Frau, deren Sohn oder Tochter selbst Kinder hat
 156	Oma | Substantiv | 1	2	Mutter des Vaters oder der Mutter, oft liebevoll gesagt	Frau, deren Sohn oder Tochter selbst Kinder hat
 157	Großvater | Substantiv | 1	1	Mann, dessen Sohn oder Tochter selbst Kinder hat	Mann, dessen Sohn oder Tochter selbst Kinder hat
@@ -356,14 +356,14 @@ group	key	synonym_number	definition	shared_definition
 163	zeichnen | Verb | 7	2	offiziell seinen Namen unter ein Dokument setzen, besonders in Wirtschaft und Politik	seinen Namen mit der Hand ans Ende eines Vertrags oder Briefs setzen
 164	Termin | Substantiv | 4	1	verabredetes Treffen zu einer festen Zeit, zum Beispiel beim Arzt oder Amt	verabredetes Treffen zu einer festen Zeit, zum Beispiel beim Arzt oder Amt
 164	Verabredung | Substantiv | 1	2	Plan mit jemandem, sich zu einer bestimmten Zeit zu treffen	verabredetes Treffen zu einer festen Zeit, zum Beispiel beim Arzt oder Amt
-165	Toilette | Substantiv | 2		Raum mit Klo und Waschbecken, zum Beispiel im Restaurant	
-165	Klo | Substantiv | 1		Toilette, so sagt man es im Alltag mit Freunden und Familie	
+165	Toilette | Substantiv | 2	1	Raum mit Klo und Waschbecken, zum Beispiel im Restaurant	kleiner Raum, in den man geht, wenn man Wasser lassen muss
+165	Klo | Substantiv | 1	2	Toilette, so sagt man es im Alltag mit Freunden und Familie	kleiner Raum, in den man geht, wenn man Wasser lassen muss
 166	Haus | Substantiv | 9	1	berühmte Familie, aus der über viele Generationen Könige oder andere wichtige Personen kommen	berühmte Familie, aus der über viele Generationen Könige oder andere wichtige Personen kommen
 166	Geschlecht | Substantiv | 5	2	lange Reihe von Generationen einer wichtigen Familie, zum Beispiel der Könige eines Landes	berühmte Familie, aus der über viele Generationen Könige oder andere wichtige Personen kommen
-167	Zimmer | Substantiv | 1		Raum in einer Wohnung mit Wänden, Tür und Fenster	
-167	Raum | Substantiv | 2		Zimmer oder anderer Teil eines Gebäudes mit Wänden, zum Beispiel ein Büro	
-168	schließen | Verb | 1		etwas zumachen, zum Beispiel eine Tür, ein Fenster oder die Augen	
-168	zumachen | Verb | 1		etwas schließen, zum Beispiel eine Tür oder ein Fenster	
+167	Zimmer | Substantiv | 1	1	Raum in einer Wohnung mit Wänden, Tür und Fenster	Teil eines Gebäudes mit Wänden, Boden, Decke und Tür
+167	Raum | Substantiv | 2	2	Zimmer oder anderer Teil eines Gebäudes mit Wänden, zum Beispiel ein Büro	Teil eines Gebäudes mit Wänden, Boden, Decke und Tür
+168	schließen | Verb | 1	1	etwas zumachen, zum Beispiel eine Tür, ein Fenster oder die Augen	etwas so bewegen, dass es nicht mehr offen ist
+168	zumachen | Verb | 1	2	etwas schließen, zum Beispiel eine Tür oder ein Fenster	etwas so bewegen, dass es nicht mehr offen ist
 169	schließen | Verb | 10	1	mit anderen einen Vertrag, Frieden oder eine Ehe offiziell beginnen	mit anderen einen Vertrag, Frieden oder eine Ehe offiziell beginnen
 169	abschließen | Verb | 3	2	mit jemandem einen Vertrag machen, zum Beispiel eine Versicherung	mit anderen einen Vertrag, Frieden oder eine Ehe offiziell beginnen
 170	Bad | Substantiv | 4	1	Raum in der Wohnung mit Dusche, Waschbecken und Toilette	Raum in der Wohnung mit Dusche, Waschbecken und Toilette
@@ -376,8 +376,8 @@ group	key	synonym_number	definition	shared_definition
 173	Kleiderschrank | Substantiv | 1	2	großes Möbelstück mit Türen im Schlafzimmer für Hosen, Hemden und Jacken	hohes Möbelstück mit Türen, in dem man Kleidung oder Geschirr hat
 174	groß | Adjektiv | 1	1	sehr lang, breit oder hoch; Gegenteil von klein	sehr lang, breit oder hoch; Gegenteil von klein
 174	weit | Adjektiv | 4	2	sehr groß und mit viel Raum nach allen Seiten	sehr lang, breit oder hoch; Gegenteil von klein
-175	Licht | Substantiv | 11		Lampe oder anderes Gerät, das zum Beispiel ein Zimmer hell macht	
-175	Lampe | Substantiv | 2		Gerät, das Licht macht, zum Beispiel auf dem Tisch oder an der Decke	
+175	Licht | Substantiv | 11	1	Lampe oder anderes Gerät, das zum Beispiel ein Zimmer hell macht	Gerät, das mit Strom einen Raum hell macht
+175	Lampe | Substantiv | 2	2	Gerät, das Licht macht, zum Beispiel auf dem Tisch oder an der Decke	Gerät, das mit Strom einen Raum hell macht
 176	essen | Verb | 2	1	Brot, Fleisch oder andere Speisen zu sich nehmen	Brot, Fleisch oder andere Speisen zu sich nehmen
 176	fressen | Verb | 1	2	essen, wie Tiere es tun	Brot, Fleisch oder andere Speisen zu sich nehmen
 177	essen | Verb | 3	1	durch das Nehmen von Speisen etwas in einen Zustand bringen, zum Beispiel: den Teller leer	durch das Nehmen von Speisen etwas in einen Zustand bringen, zum Beispiel: den Teller leer
@@ -385,9 +385,9 @@ group	key	synonym_number	definition	shared_definition
 178	Käse | Substantiv | 3	1	dummes Reden ohne Sinn, das man nicht ernst nehmen kann, wie in „Erzähl keinen …!“	dummes Reden ohne Sinn, das man nicht ernst nehmen kann, wie in „Erzähl keinen …!“
 178	Quatsch | Substantiv | 1	2	dumme Worte oder Aussagen ohne Sinn	dummes Reden ohne Sinn, das man nicht ernst nehmen kann, wie in „Erzähl keinen …!“
 178	Quark | Substantiv | 2	3	dummes Reden; etwas, das jemand sagt und das gar keinen Sinn hat	dummes Reden ohne Sinn, das man nicht ernst nehmen kann, wie in „Erzähl keinen …!“
-179	Essen | Substantiv | 1		gekochte oder fertig gemachte Speise, die man auf den Tisch bringt	
-179	Gericht | Substantiv | 3		fertig gekochtes Essen für eine Mahlzeit, zum Beispiel Schnitzel mit Pommes	
-179	Speise | Substantiv | 1		Essen, das gekocht oder fertig gemacht ist, zum Beispiel ein Gericht im Restaurant	
+179	Essen | Substantiv | 1	1	gekochte oder fertig gemachte Speise, die man auf den Tisch bringt	gekochte oder fertig gemachte Mahlzeit, die man auf den Tisch bringt
+179	Gericht | Substantiv | 3	2	fertig gekochtes Essen für eine Mahlzeit, zum Beispiel Schnitzel mit Pommes	gekochte oder fertig gemachte Mahlzeit, die man auf den Tisch bringt
+179	Speise | Substantiv | 1	3	Essen, das gekocht oder fertig gemacht ist, zum Beispiel ein Gericht im Restaurant	gekochte oder fertig gemachte Mahlzeit, die man auf den Tisch bringt
 180	Flasche | Substantiv | 2	1	Person, die schwach ist und nichts richtig schafft	Person, die schwach ist und nichts richtig schafft
 180	Pflaume | Substantiv | 4	2	Mensch, der nichts richtig kann und alles falsch macht, wie in „Du bist echt eine …!“	Person, die schwach ist und nichts richtig schafft
 181	Saft | Substantiv | 7	1	Strom, wie in „Der Akku hat keinen … mehr“	Energie aus der Steckdose, zum Beispiel für Licht, Computer oder Kühlschrank
@@ -416,8 +416,8 @@ group	key	synonym_number	definition	shared_definition
 192	Topf | Substantiv | 7	2	Menge Geld, zu der alle aus einer Gruppe etwas geben und die man gemeinsam nutzt	alles Geld, das eine Gruppe oder Person gerade hat, wie in einer Kiste
 193	kosten | Verb | 3	1	mit dem Löffel ein bisschen vom Essen nehmen, um den Geschmack zu prüfen	mit dem Löffel ein bisschen vom Essen nehmen, um den Geschmack zu prüfen
 193	probieren | Verb | 1	2	etwas versuchen, um zu sehen, wie es ist oder ob es geht	mit dem Löffel ein bisschen vom Essen nehmen, um den Geschmack zu prüfen
-194	nehmen | Verb | 1		etwas mit der Hand packen und zu sich holen	
-194	packen | Verb | 2		jemanden oder etwas schnell und fest mit der Hand nehmen	
+194	nehmen | Verb | 1	1	etwas mit der Hand packen und zu sich holen	jemanden oder etwas schnell mit der Hand fest halten
+194	packen | Verb | 2	2	jemanden oder etwas schnell und fest mit der Hand nehmen	jemanden oder etwas schnell mit der Hand fest halten
 195	schwarz | Adjektiv | 8	1	politisch konservativ oder katholisch denkend	so, dass man das Alte und die Traditionen behalten und nicht ändern will
 195	konservativ | Adjektiv | 2	2	so, dass man das Alte und die Traditionen behalten und nicht ändern will	so, dass man das Alte und die Traditionen behalten und nicht ändern will
 196	Geld | Substantiv | 1	1	Mittel, mit dem man kauft und bezahlt, zum Beispiel Euro	Mittel, mit dem man kauft und bezahlt, zum Beispiel Euro
@@ -440,8 +440,8 @@ group	key	synonym_number	definition	shared_definition
 203	günstig | Adjektiv | 1	2	zu einem guten Preis, so dass es nicht viel kostet	so, dass es wenig Geld kostet
 204	Geschäft | Substantiv | 5	1	Raum, in dem Waren verkauft werden, zum Beispiel Kleidung oder Brot	Raum, in dem Waren verkauft werden, zum Beispiel Kleidung oder Brot
 204	Laden | Substantiv | 1	2	Raum oder Haus, in dem man Waren kaufen kann	Raum, in dem Waren verkauft werden, zum Beispiel Kleidung oder Brot
-205	Stück | Substantiv | 1		kleiner Teil, den man von etwas nimmt oder schneidet, zum Beispiel vom Kuchen	
-205	Teil | Substantiv | 4		Stück von etwas, zum Beispiel vom Körper oder von einer Geschichte	
+205	Stück | Substantiv | 1	1	kleiner Teil, den man von etwas nimmt oder schneidet, zum Beispiel vom Kuchen	kleine Menge von einer Sache, nicht die ganze Sache, zum Beispiel vom Kuchen
+205	Teil | Substantiv | 4	2	Stück von etwas, zum Beispiel vom Körper oder von einer Geschichte	kleine Menge von einer Sache, nicht die ganze Sache, zum Beispiel vom Kuchen
 206	Stück | Substantiv | 8	1	Strecke, Weg oder Menge, deren Größe man nicht genau sagt	Strecke, Weg oder Menge, deren Größe man nicht genau sagt
 206	Ende | Substantiv | 6	2	gesprochen: Stück von etwas Langem, zum Beispiel von einer Wurst oder einem Weg	Strecke, Weg oder Menge, deren Größe man nicht genau sagt
 207	Stück | Substantiv | 4	1	Geschichte, die Schauspieler im Theater oder in der Oper zeigen	Text, den Schauspieler auf einer Bühne vor Publikum spielen
@@ -450,11 +450,11 @@ group	key	synonym_number	definition	shared_definition
 208	fremd | Adjektiv | 1	2	nicht bekannt, so, dass man es noch nie gesehen hat	noch unbekannt, so dass man noch keine Erfahrung damit hat
 209	Kilo | Substantiv | 1	1	Maß für Gewicht: tausend Gramm	Maß für das Gewicht; ein Liter Wasser wiegt so viel
 209	Kilogramm | Substantiv | 1	2	Maß für das Gewicht; ein Liter Wasser wiegt so viel	Maß für das Gewicht; ein Liter Wasser wiegt so viel
-210	Stadt | Substantiv | 4		Zentrum eines Ortes mit Geschäften, zum Beispiel: Wir fahren heute in die …	
-210	Stadtzentrum | Substantiv | 1		Teil in der Mitte eines Ortes, wo viele Geschäfte und Ämter sind	
-210	Innenstadt | Substantiv | 1		Teil in der Mitte eines Ortes, wo man einkauft und viele Leute unterwegs sind	
-210	Zentrum | Substantiv | 9		Teil in der Mitte von etwas, zum Beispiel einer Stadt	
-210	Stadtmitte | Substantiv | 1		Zentrum eines großen Ortes mit vielen Geschäften, Restaurants und Ämtern	
+210	Stadt | Substantiv | 4	1	Zentrum eines Ortes mit Geschäften, zum Beispiel: Wir fahren heute in die …	Gegend eines großen Ortes mit vielen Geschäften, Restaurants und Ämtern
+210	Stadtzentrum | Substantiv | 1	2	Teil in der Mitte eines Ortes, wo viele Geschäfte und Ämter sind	Gegend eines großen Ortes mit vielen Geschäften, Restaurants und Ämtern
+210	Innenstadt | Substantiv | 1	3	Teil in der Mitte eines Ortes, wo man einkauft und viele Leute unterwegs sind	Gegend eines großen Ortes mit vielen Geschäften, Restaurants und Ämtern
+210	Zentrum | Substantiv | 9	4	Teil in der Mitte von etwas, zum Beispiel einer Stadt	Gegend eines großen Ortes mit vielen Geschäften, Restaurants und Ämtern
+210	Stadtmitte | Substantiv | 1	5	Zentrum eines großen Ortes mit vielen Geschäften, Restaurants und Ämtern	Gegend eines großen Ortes mit vielen Geschäften, Restaurants und Ämtern
 211	an | Adverb | 1	1	so, dass Licht oder Feuer brennt, zum Beispiel eine Lampe oder Kerze	angeschaltet sein und Licht geben, wie eine Lampe
 211	brennen | Verb | 4	2	angeschaltet sein und Licht geben, wie eine Lampe	angeschaltet sein und Licht geben, wie eine Lampe
 212	Bahn | Substantiv | 4	1	Fahrzeug, das auf Gleisen fährt, zum Beispiel ein Zug	langes Fahrzeug aus mehreren Teilen, das auf Gleisen von Bahnhof zu Bahnhof fährt
@@ -475,8 +475,8 @@ group	key	synonym_number	definition	shared_definition
 219	Rad | Substantiv | 2	2	Fahrzeug, auf dem man sitzt und das man mit den Beinen bewegt	Verkehrsmittel mit zwei runden Teilen hintereinander, das man mit den Füßen bewegt
 220	aussteigen | Verb | 1	1	ein Verkehrsmittel wie Bus oder Zug verlassen	ein Verkehrsmittel wie Bus oder Zug verlassen
 220	steigen | Verb | 3	2	mit „in“ oder „aus“: in ein Fahrzeug wie den Bus gehen oder es verlassen	ein Verkehrsmittel wie Bus oder Zug verlassen
-221	Weg | Substantiv | 2		Richtung und Strecke, auf der man von einem Ort zu einem anderen kommt	
-221	Strecke | Substantiv | 1		Stück Weg von einem Ort zu einem anderen	
+221	Weg | Substantiv | 2	1	Richtung und Strecke, auf der man von einem Ort zu einem anderen kommt	Länge und Richtung, auf der man von einem Ort zu einem anderen kommt
+221	Strecke | Substantiv | 1	2	Stück Weg von einem Ort zu einem anderen	Länge und Richtung, auf der man von einem Ort zu einem anderen kommt
 222	Haltestelle | Substantiv | 1	1	Ort, wo Busse oder Straßenbahnen nach Fahrplan stehen bleiben und Leute einsteigen	Ort, wo Busse oder Straßenbahnen nach Fahrplan stehen bleiben und Leute einsteigen
 222	Station | Substantiv | 1	2	Ort, wo Bus oder Bahn regelmäßig hält	Ort, wo Busse oder Straßenbahnen nach Fahrplan stehen bleiben und Leute einsteigen
 223	rechts | Adverb | 1	1	auf der Seite, die das Gegenteil von links ist	auf der Seite, die das Gegenteil von links ist
@@ -501,9 +501,9 @@ group	key	synonym_number	definition	shared_definition
 232	Medikament | Substantiv | 1	1	Mittel vom Arzt oder aus der Apotheke, das gegen eine Krankheit hilft	Stoff, den man nimmt, damit man wieder gesund wird, zum Beispiel eine Tablette
 232	Medizin | Substantiv | 2	2	Mittel, das man gegen eine Krankheit nimmt, oft eine Flüssigkeit	Stoff, den man nimmt, damit man wieder gesund wird, zum Beispiel eine Tablette
 232	Arzneimittel | Substantiv | 1	3	Stoff, den man nimmt, damit man wieder gesund wird, zum Beispiel eine Tablette	Stoff, den man nimmt, damit man wieder gesund wird, zum Beispiel eine Tablette
-233	wehtun | Verb | 2		Schmerzen machen	
-233	ziehen | Verb | 12		leicht, aber lange und nicht stechend wehtun, zum Beispiel im Rücken	
-233	schmerzen | Verb | 1		an einer Stelle des Körpers wehtun	
+233	wehtun | Verb | 2	1	Schmerzen machen	sich an einer Stelle des Körpers schlecht und schlimm anfühlen
+233	ziehen | Verb | 12	2	leicht, aber lange und nicht stechend wehtun, zum Beispiel im Rücken	sich an einer Stelle des Körpers schlecht und schlimm anfühlen
+233	schmerzen | Verb | 1	3	an einer Stelle des Körpers wehtun	sich an einer Stelle des Körpers schlecht und schlimm anfühlen
 234	Arbeit | Substantiv | 3	1	Tätigkeit, die man regelmäßig macht, um Geld zu verdienen	Tätigkeit, die man regelmäßig macht, um Geld zu verdienen
 234	Job | Substantiv | 1	2	Arbeit, für die man Geld bekommt, oft nur für kurze Zeit	Tätigkeit, die man regelmäßig macht, um Geld zu verdienen
 234	Stelle | Substantiv | 1	3	feste Arbeit bei einer Firma oder einem Amt, für die man Lohn bekommt	Tätigkeit, die man regelmäßig macht, um Geld zu verdienen
@@ -517,8 +517,8 @@ group	key	synonym_number	definition	shared_definition
 238	hübsch | Adjektiv | 1	2	schön und angenehm anzusehen	so, dass man es gern ansieht oder anhört
 239	schön | Adjektiv | 4	1	als zufriedene Antwort: gut, einverstanden; auch das Wort für hübsch	Antwort auf einen Vorschlag: ja, so machen wir es
 239	einverstanden | Adjektiv | 2	2	Antwort auf einen Vorschlag: ja, so machen wir es	Antwort auf einen Vorschlag: ja, so machen wir es
-240	schön | Adjektiv | 3		vor einem Nomen: ziemlich groß oder viel, wie bei Geld; auch das Wort für hübsch	
-240	hübsch | Adjektiv | 4		nicht wenig, sondern schon ziemlich viel, vor allem bei einem Betrag an Geld	
+240	schön | Adjektiv | 3	1	vor einem Nomen: ziemlich groß oder viel, wie bei Geld; auch das Wort für hübsch	ziemlich groß oder viel, vor allem bei einem Betrag Geld
+240	hübsch | Adjektiv | 4	2	nicht wenig, sondern schon ziemlich viel, vor allem bei einem Betrag an Geld	ziemlich groß oder viel, vor allem bei einem Betrag Geld
 241	Film | Substantiv | 1	1	dünne Schicht auf einer Oberfläche, zum Beispiel aus Öl	Material, das flach über, unter oder zwischen anderem liegt, zum Beispiel Schnee
 241	Schicht | Substantiv | 2	2	Material, das flach über, unter oder zwischen anderem liegt, zum Beispiel Schnee	Material, das flach über, unter oder zwischen anderem liegt, zum Beispiel Schnee
 242	Hobby | Substantiv | 1	1	etwas, das man in der Freizeit gern und freiwillig macht	etwas, das man in der Freizeit gern und freiwillig macht
@@ -536,8 +536,8 @@ group	key	synonym_number	definition	shared_definition
 246	Freude | Substantiv | 1	3	schönes Gefühl, wenn etwas Gutes passiert und man glücklich ist	gutes, frohes Gefühl, wenn man etwas gern tut
 247	schwimmen | Verb | 2	1	sich zum Spaß oder als Sport im Wasser bewegen	sich zum Spaß oder als Sport im Wasser bewegen
 247	baden | Verb | 4	2	in einem See, Fluss, Meer oder in einer Schwimmhalle sein und meist schwimmen	sich zum Spaß oder als Sport im Wasser bewegen
-248	warm | Adjektiv | 4		so freundlich und voller Gefühl, dass es sich wie Sonne im Herzen anfühlt	
-248	herzlich | Adjektiv | 1		sehr freundlich und warm zu anderen Menschen	
+248	warm | Adjektiv | 4	1	so freundlich und voller Gefühl, dass es sich wie Sonne im Herzen anfühlt	sehr freundlich und voller Gefühl zu anderen Menschen
+248	herzlich | Adjektiv | 1	2	sehr freundlich und warm zu anderen Menschen	sehr freundlich und voller Gefühl zu anderen Menschen
 249	warm | Adjektiv | 3	1	mit Nebenkosten und Heizung, wenn es um die Miete geht	Geld, das man jeden Monat für die Wohnung zahlt, mit allen Nebenkosten wie Heizung
 249	Warmmiete | Substantiv | 1	2	Geld, das man jeden Monat für die Wohnung zahlt, mit allen Nebenkosten wie Heizung	Geld, das man jeden Monat für die Wohnung zahlt, mit allen Nebenkosten wie Heizung
 250	kalt | Adjektiv | 2	1	so, dass jemand kein Gefühl für andere zeigt, wie aus Eis	so, dass jemand kein Gefühl für andere zeigt, wie aus Eis
@@ -620,8 +620,8 @@ group	key	synonym_number	definition	shared_definition
 285	Augenblick | Substantiv | 1	2	sehr kurze Zeit, nur wenige Sekunden	sehr kurze Zeit, nur wenige Sekunden lang
 286	Moment | Interjektion | 1	1	so sagt man, wenn der andere kurz warten soll	so sagt man, wenn der andere kurz warten soll
 286	Augenblick | Interjektion | 1	2	sagt man, wenn jemand kurz warten soll	so sagt man, wenn der andere kurz warten soll
-287	früher | Adverb | 1		vor der normalen oder geplanten Zeit; eher	
-287	eher | Adverb | 1		früher als ein anderer Zeitpunkt, wie in „Je …, desto besser.“	
+287	früher | Adverb | 1	1	vor der normalen oder geplanten Zeit; eher	vor der normalen oder geplanten Zeit
+287	eher | Adverb | 1	2	früher als ein anderer Zeitpunkt, wie in „Je …, desto besser.“	vor der normalen oder geplanten Zeit
 288	früher | Adjektiv | 2	1	so, dass jemand es einmal war, aber jetzt nicht mehr ist	so, dass jemand es einmal war, aber jetzt nicht mehr ist
 288	ehemalig | Adjektiv | 1	2	früher, aber jetzt nicht mehr	so, dass jemand es einmal war, aber jetzt nicht mehr ist
 289	vorher | Adverb | 1	1	früher als der Zeitpunkt oder das Ereignis, von dem man spricht	früher als der Zeitpunkt oder das Ereignis, von dem man spricht
@@ -633,13 +633,13 @@ group	key	synonym_number	definition	shared_definition
 291	entsprechend | Adverb | 1	2	in passender Weise, so wie es die Situation verlangt	so, wie es die genannte Regel, der Plan oder die Information verlangt
 292	zuerst | Adverb | 1	1	vor allen anderen Sachen oder Personen; am Anfang	vor allen anderen Sachen oder Personen; am Anfang
 292	zunächst | Adverb | 1	2	am Anfang, bevor etwas anderes kommt	vor allen anderen Sachen oder Personen; am Anfang
-293	Anfang | Substantiv | 1		Zeitpunkt oder Ort, an dem etwas beginnt	
-293	Beginn | Substantiv | 1		Zeitpunkt, an dem etwas anfängt	
+293	Anfang | Substantiv | 1	1	Zeitpunkt oder Ort, an dem etwas beginnt	Zeitpunkt oder Ort, an dem etwas startet
+293	Beginn | Substantiv | 1	2	Zeitpunkt, an dem etwas anfängt	Zeitpunkt oder Ort, an dem etwas startet
 294	Niederlande | Eigenname | 1	1	Staat im Westen von Europa, Nachbar von Deutschland und Belgien	Staat im Westen von Europa, Nachbar von Deutschland und Belgien
 294	Holland | Eigenname | 2	2	Staat am Meer, westlich von Deutschland und nördlich von Belgien	Staat im Westen von Europa, Nachbar von Deutschland und Belgien
-295	ander | Adjektiv | 1		nicht derselbe, sondern ein weiterer oder unterschiedlicher	
-295	verschieden | Adjektiv | 2		nicht derselbe, sondern ein anderer	
-295	unterschiedlich | Adjektiv | 1		von verschiedener Art, nicht gleich	
+295	ander | Adjektiv | 1	1	nicht derselbe, sondern ein weiterer oder unterschiedlicher	nicht gleich, sondern von einer weiteren Art
+295	verschieden | Adjektiv | 2	2	nicht derselbe, sondern ein anderer	nicht gleich, sondern von einer weiteren Art
+295	unterschiedlich | Adjektiv | 1	3	von verschiedener Art, nicht gleich	nicht gleich, sondern von einer weiteren Art
 296	Heimat | Substantiv | 1	1	Ort oder Land, wo man groß geworden ist und sich zu Hause fühlt	Staat, in dem man geboren oder groß geworden ist
 296	Heimatland | Substantiv | 1	2	Staat, in dem man geboren oder groß geworden ist	Staat, in dem man geboren oder groß geworden ist
 297	schwer | Adjektiv | 2	1	nicht leicht, wie eine Prüfung, die nur wenige bestehen	nicht leicht, wie eine Prüfung, die nur wenige bestehen
@@ -675,14 +675,14 @@ group	key	synonym_number	definition	shared_definition
 309	irgendwann | Adverb | 1	2	an einem Tag oder zu einer Zeit, die man nicht genau weiß	zu einem Zeitpunkt, den man nicht nennt, wie in: Ich war … in Berlin
 310	USA | Eigenname | 1	1	großes Land aus fünfzig Bundesstaaten zwischen Kanada und Mexiko	großes Land aus fünfzig Bundesstaaten zwischen Kanada und Mexiko
 310	Amerika | Eigenname | 2	2	Land aus fünfzig Bundesstaaten zwischen Kanada und Mexiko	großes Land aus fünfzig Bundesstaaten zwischen Kanada und Mexiko
-311	aufschreiben | Verb | 1		etwas auf Papier notieren, damit man es nicht vergisst	
-311	notieren | Verb | 1		etwas kurz aufschreiben, damit man es nicht vergisst	
-312	beantworten | Verb | 3		auf etwas mit einer Handlung reagieren, zum Beispiel auf einen Kuss mit einem Lächeln	
-312	reagieren | Verb | 1		auf etwas, das passiert, mit einem bestimmten Verhalten antworten	
+311	aufschreiben | Verb | 1	1	etwas auf Papier notieren, damit man es nicht vergisst	etwas mit dem Kuli auf Papier bringen, damit man es nicht vergisst
+311	notieren | Verb | 1	2	etwas kurz aufschreiben, damit man es nicht vergisst	etwas mit dem Kuli auf Papier bringen, damit man es nicht vergisst
+312	beantworten | Verb | 3	1	auf etwas mit einer Handlung reagieren, zum Beispiel auf einen Kuss mit einem Lächeln	auf etwas, das passiert, mit einem bestimmten Verhalten handeln
+312	reagieren | Verb | 1	2	auf etwas, das passiert, mit einem bestimmten Verhalten antworten	auf etwas, das passiert, mit einem bestimmten Verhalten handeln
 313	versuchen | Verb | 8	1	eine neue Sache ausprobieren, ohne sie schon gut zu können	etwas benutzen, das man noch nicht kennt, um zu sehen, ob es gut ist
 313	ausprobieren | Verb | 1	2	etwas benutzen, das man noch nicht kennt, um zu sehen, ob es gut ist	etwas benutzen, das man noch nicht kennt, um zu sehen, ob es gut ist
-314	Seite | Substantiv | 13		Art, wie sich jemand oder etwas zeigt: Jeder hat eine gute und schlechte …	
-314	Gesicht | Substantiv | 6		Art, wie sich jemand oder etwas zeigt, wie in „Die Stadt hat viele …“	
+314	Seite | Substantiv | 13	1	Art, wie sich jemand oder etwas zeigt: Jeder hat eine gute und schlechte …	bestimmte Eigenschaft, die man an einer Person oder Sache erkennen kann
+314	Gesicht | Substantiv | 6	2	Art, wie sich jemand oder etwas zeigt, wie in „Die Stadt hat viele …“	bestimmte Eigenschaft, die man an einer Person oder Sache erkennen kann
 315	Artikel | Substantiv | 1	1	Ware einer bestimmten Sorte, die man in einem Geschäft kaufen kann	Sachen, die man in einem Geschäft kaufen oder verkaufen kann
 315	Ware | Substantiv | 1	2	Sachen, die man in einem Geschäft kaufen oder verkaufen kann	Sachen, die man in einem Geschäft kaufen oder verkaufen kann
 316	ruhig | Adjektiv | 4	1	ohne Lärm, zum Beispiel eine Straße, ein Zimmer oder ein Ort	ohne Lärm, zum Beispiel eine Straße, ein Zimmer oder ein Ort
@@ -694,15 +694,15 @@ group	key	synonym_number	definition	shared_definition
 318	still | Adverb | 1	3	ohne Lärm zu machen, zum Beispiel beim Gehen oder Arbeiten	ohne Lärm zu machen, wie in: Die Kinder spielen …, das Baby schläft
 319	Glück | Substantiv | 1	1	etwas Gutes, das zufällig passiert, ohne dass man etwas dafür tut	etwas Gutes, das zufällig passiert, ohne dass man etwas dafür tut
 319	Schwein | Substantiv | 6	2	Glück, das man zufällig hat, meist mit dem Verb haben	etwas Gutes, das zufällig passiert, ohne dass man etwas dafür tut
-320	erzählen | Verb | 1		jemandem ein Erlebnis oder eine Geschichte mit vielen Details berichten	
-320	berichten | Verb | 1		jemandem genau erzählen, was passiert ist, zum Beispiel in der Zeitung	
-321	traurig | Adjektiv | 1		unglücklich und ohne Freude, oft so, dass man weint	
-321	unglücklich | Adjektiv | 1		sehr traurig und ohne Freude	
+320	erzählen | Verb | 1	1	jemandem ein Erlebnis oder eine Geschichte mit vielen Details berichten	jemandem sagen, was passiert ist
+320	berichten | Verb | 1	2	jemandem genau erzählen, was passiert ist, zum Beispiel in der Zeitung	jemandem sagen, was passiert ist
+321	traurig | Adjektiv | 1	1	unglücklich und ohne Freude, oft so, dass man weint	ohne Freude und voller Schmerz im Herzen
+321	unglücklich | Adjektiv | 1	2	sehr traurig und ohne Freude	ohne Freude und voller Schmerz im Herzen
 322	wünschen | Verb | 2	1	etwas höflich verlangen, wie der Kellner fragt: Was … Sie?	etwas höflich verlangen, wie der Kellner fragt: Was … Sie?
 322	bitten | Verb | 1	2	höflich sagen, dass jemand etwas tun oder geben soll	etwas höflich verlangen, wie der Kellner fragt: Was … Sie?
-323	denken | Verb | 8		annehmen, dass etwas so ist, wie in: Das habe ich mir schon …	
-323	glauben | Verb | 2		denken, dass etwas wahr ist, aber es nicht sicher wissen	
-323	annehmen | Verb | 1		denken, dass etwas wahr ist, ohne es sicher zu wissen	
+323	denken | Verb | 8	1	annehmen, dass etwas so ist, wie in: Das habe ich mir schon …	der Meinung sein, dass etwas stimmt, ohne es sicher zu wissen
+323	glauben | Verb | 2	2	denken, dass etwas wahr ist, aber es nicht sicher wissen	der Meinung sein, dass etwas stimmt, ohne es sicher zu wissen
+323	annehmen | Verb | 1	3	denken, dass etwas wahr ist, ohne es sicher zu wissen	der Meinung sein, dass etwas stimmt, ohne es sicher zu wissen
 324	treffen | Verb | 1	1	mit jemandem zusammenkommen, zum Beispiel nach einer Verabredung oder zufällig	mit jemandem zusammenkommen, zum Beispiel nach einer Verabredung oder zufällig
 324	begegnen | Verb | 1	2	jemanden zufällig treffen, zum Beispiel auf der Straße	mit jemandem zusammenkommen, zum Beispiel nach einer Verabredung oder zufällig
 325	treffen | Verb | 9	1	mit bestimmten Nomen: das tun, was das Nomen sagt, wie eine Entscheidung	nach dem Überlegen wählen, was man tun will
@@ -711,15 +711,15 @@ group	key	synonym_number	definition	shared_definition
 326	passen | Verb | 2	2	jemandem recht sein, für jemanden gut möglich sein, zum Beispiel ein Termin	jemandem recht sein, für jemanden gut möglich sein, zum Beispiel ein Termin
 327	natürlich | Adverb | 4	1	so, wie es jeder erwartet; ganz sicher, ja klar	so, wie es jeder erwartet; ganz sicher, ja klar
 327	normal | Interjektion | 1	2	kurze Antwort, oft von jungen Leuten: natürlich, das ist doch ganz gewöhnlich	so, wie es jeder erwartet; ganz sicher, ja klar
-328	natürlich | Adjektiv | 4		so klar und normal, dass man es nicht erklären muss	
-328	klar | Adverb | 1		natürlich, sicher (eine Aussage bestätigend)	
-329	anders | Adverb | 1		verschieden; nicht so wie jemand oder etwas, nicht auf die gleiche Weise	
-329	verschieden | Adjektiv | 1		nicht gleich, mit anderen Eigenschaften	
-329	unterscheiden | Verb | 2		anders sein als jemand oder etwas, mit dem man es vergleicht	
+328	natürlich | Adjektiv | 4	1	so klar und normal, dass man es nicht erklären muss	so normal, dass man darüber nicht reden muss
+328	klar | Adverb | 1	2	natürlich, sicher (eine Aussage bestätigend)	so normal, dass man darüber nicht reden muss
+329	anders | Adverb | 1	1	verschieden; nicht so wie jemand oder etwas, nicht auf die gleiche Weise	nicht gleich oder ähnlich
+329	verschieden | Adjektiv | 1	2	nicht gleich, mit anderen Eigenschaften	nicht gleich oder ähnlich
+329	unterscheiden | Verb | 2	3	anders sein als jemand oder etwas, mit dem man es vergleicht	nicht gleich oder ähnlich
 330	anders | Adverb | 3	1	sonst, nach Wörtern wie jemand oder irgendwo, wie in: Das macht jemand …	außer dem, was man schon genannt hat, oft mit „noch“ in Fragen
 330	sonst | Adverb | 2	2	außer dem, was man schon genannt hat, oft mit „noch“ in Fragen	außer dem, was man schon genannt hat, oft mit „noch“ in Fragen
-331	genau | Adverb | 1		zeigt, dass etwas ganz so ist: eben, gerade; als Antwort: ja, richtig	
-331	eben | Interjektion | 1		genau, so ist es, das habe ich doch gesagt	
+331	genau | Adverb | 1	1	zeigt, dass etwas ganz so ist: eben, gerade; als Antwort: ja, richtig	so ist es, das habe ich doch gesagt
+331	eben | Interjektion | 1	2	genau, so ist es, das habe ich doch gesagt	so ist es, das habe ich doch gesagt
 332	echt | Adjektiv | 1	1	nicht künstlich und nicht falsch, sondern wirklich so, wie es aussieht	nicht künstlich und nicht falsch, sondern wirklich so, wie es aussieht
 332	recht | Adjektiv | 7	2	so, dass etwas wirklich ganz das ist, was sein Name sagt	nicht künstlich und nicht falsch, sondern wirklich so, wie es aussieht
 333	echt | Interjektion | 1	1	man sagt es, wenn man etwas Neues kaum glauben kann: wirklich?	man sagt es, wenn man etwas Neues kaum glauben kann: wirklich?
@@ -732,8 +732,8 @@ group	key	synonym_number	definition	shared_definition
 336	stark | Adjektiv | 8	2	so dick wie angegeben, zum Beispiel eine zwanzig Zentimeter dicke Wand	nicht dünn; von einer Seite zur anderen weit, wie ein großes Buch
 337	dick | Adjektiv | 6	1	sehr eng, seit langer Zeit (von Freunden oder Freundschaft)	sehr nah und mit viel Vertrauen, wie bei guten Freunden
 337	eng | Adjektiv | 3	2	sehr nah und mit viel Vertrauen, wie bei guten Freunden	sehr nah und mit viel Vertrauen, wie bei guten Freunden
-338	dünn | Adjektiv | 1		nicht dick, wie ein Blatt Papier oder ein schlanker Arm	
-338	schlank | Adjektiv | 1		in der Form dünn und schmal, nicht dick oder breit, zum Beispiel ein Körper	
+338	dünn | Adjektiv | 1	1	nicht dick, wie ein Blatt Papier oder ein schlanker Arm	nicht dick, mit wenig Fett am Körper
+338	schlank | Adjektiv | 1	2	in der Form dünn und schmal, nicht dick oder breit, zum Beispiel ein Körper	nicht dick, mit wenig Fett am Körper
 339	allein | Adjektiv | 2	1	nur dieser eine und kein anderer, wie in: Er … ist schuld	nur dieser eine und kein anderer, wie in: Er … ist schuld
 339	einzig | Adjektiv | 4	2	ganz allein, sonst nichts und niemand	nur dieser eine und kein anderer, wie in: Er … ist schuld
 339	ausschließlich | Adverb | 1	3	nur, und nichts oder niemand anderes	nur dieser eine und kein anderer, wie in: Er … ist schuld
@@ -757,19 +757,19 @@ group	key	synonym_number	definition	shared_definition
 348	lustig | Adjektiv | 2	1	gut gelaunt und fröhlich, oder so, dass andere gute Laune bekommen	in guter Stimmung, so, dass man gern lacht
 348	fröhlich | Adjektiv | 1	2	in guter Stimmung, so, dass man gern lacht	in guter Stimmung, so, dass man gern lacht
 348	froh | Adjektiv | 3	3	lustig und voller Freude, wie bei einem schönen Fest	in guter Stimmung, so, dass man gern lacht
-349	Idee | Substantiv | 5		Gedanke, wie man etwas machen könnte	
-349	Gedanke | Substantiv | 2		Idee, die einem in den Kopf kommt	
-350	stimmen | Verb | 2		bei einer Wahl sagen, für wen oder was man ist	
-350	wählen | Verb | 3		seine Stimme für eine Partei oder einen Politiker abgeben	
-351	glauben | Verb | 6		sicher sein, dass es etwas wirklich gibt, oder jemandem fest vertrauen	
-351	vertrauen | Verb | 1		fest glauben, dass jemand oder etwas gut ist und man sich darauf verlassen kann	
+349	Idee | Substantiv | 5	1	Gedanke, wie man etwas machen könnte	etwas, das einem plötzlich in den Kopf kommt
+349	Gedanke | Substantiv | 2	2	Idee, die einem in den Kopf kommt	etwas, das einem plötzlich in den Kopf kommt
+350	stimmen | Verb | 2	1	bei einer Wahl sagen, für wen oder was man ist	auf einem Zettel ankreuzen, welche Partei oder Person man unterstützt
+350	wählen | Verb | 3	2	seine Stimme für eine Partei oder einen Politiker abgeben	auf einem Zettel ankreuzen, welche Partei oder Person man unterstützt
+351	glauben | Verb | 6	1	sicher sein, dass es etwas wirklich gibt, oder jemandem fest vertrauen	fest sicher sein, dass jemand oder etwas gut ist
+351	vertrauen | Verb | 1	2	fest glauben, dass jemand oder etwas gut ist und man sich darauf verlassen kann	fest sicher sein, dass jemand oder etwas gut ist
 352	Kita | Substantiv | 1	1	Ort, wo Babys und kleine Kinder am Tag betreut werden	Ort, wo Babys und kleine Kinder am Tag betreut werden
 352	Krippe | Substantiv | 3	2	Ort, wo kleine Kinder unter drei Jahren am Tag betreut werden	Ort, wo Babys und kleine Kinder am Tag betreut werden
 353	Verwandte | Substantiv | 1	1	Frau, die zur gleichen Familie gehört, zum Beispiel durch Geburt oder Ehe	Frau, die zur gleichen Familie gehört, zum Beispiel durch Geburt oder Ehe
 353	Angehörige | Substantiv | 2	2	Frau aus der eigenen Familie, zum Beispiel Mutter, Schwester oder Tante	Frau, die zur gleichen Familie gehört, zum Beispiel durch Geburt oder Ehe
-354	einladen | Verb | 1		jemanden bitten, als Gast zu kommen, zum Beispiel zu einer Feier	
-354	bitten | Verb | 2		jemanden höflich einladen, zum Beispiel an den Tisch oder ins Zimmer	
-354	laden | Verb | 6		jemanden offiziell bitten zu kommen, wie in „als Gast …“ oder „vor Gericht …“	
+354	einladen | Verb | 1	1	jemanden bitten, als Gast zu kommen, zum Beispiel zu einer Feier	jemanden fragen, ob er als Gast zu uns kommen möchte
+354	bitten | Verb | 2	2	jemanden höflich einladen, zum Beispiel an den Tisch oder ins Zimmer	jemanden fragen, ob er als Gast zu uns kommen möchte
+354	laden | Verb | 6	3	jemanden offiziell bitten zu kommen, wie in „als Gast …“ oder „vor Gericht …“	jemanden fragen, ob er als Gast zu uns kommen möchte
 355	einladen | Verb | 3	1	für einen anderen das Essen oder Getränk im Restaurant bezahlen	für einen anderen das Essen oder Getränk im Restaurant bezahlen
 355	ausgeben | Verb | 3	2	für andere Essen oder Getränke bezahlen, zum Beispiel ein Bier in der Kneipe	für einen anderen das Essen oder Getränk im Restaurant bezahlen
 356	einladen | Verb | 5	1	Gepäck oder Waren in ein Auto oder einen Lkw bringen, bevor die Fahrt beginnt	Gepäck oder Waren in ein Auto oder einen Lkw bringen, bevor die Fahrt beginnt
@@ -782,14 +782,14 @@ group	key	synonym_number	definition	shared_definition
 359	Sorge | Substantiv | 1	2	Gefühl von Angst und Stress, weil etwas Schlimmes passieren kann	Gefühl, wenn man denkt, dass etwas Schlimmes passiert
 360	schenken | Verb | 6	1	sich etwas sparen: es nicht tun, weil es keinen Sinn hat	etwas nicht tun oder sagen, weil es nicht nötig ist
 360	sparen | Verb | 4	2	etwas nicht tun oder sagen, weil es nicht nötig ist	etwas nicht tun oder sagen, weil es nicht nötig ist
-361	wirklich | Adjektiv | 1		tatsächlich da und nicht nur gedacht oder geträumt	
-361	tatsächlich | Adjektiv | 1		wahr, wirklich vorhanden, nicht nur gedacht	
+361	wirklich | Adjektiv | 1	1	tatsächlich da und nicht nur gedacht oder geträumt	wahr und vorhanden, nicht nur gedacht
+361	tatsächlich | Adjektiv | 1	2	wahr, wirklich vorhanden, nicht nur gedacht	wahr und vorhanden, nicht nur gedacht
 362	schrecklich | Adjektiv | 2	1	sehr schlecht und gar nicht angenehm	sehr schlecht und gar nicht angenehm
 362	hässlich | Adjektiv | 5	2	so schlecht, dass man es nicht gern erlebt, zum Beispiel ein Streit oder kaltes Wetter	sehr schlecht und gar nicht angenehm
 363	klar | Adjektiv | 2	1	leicht zu verstehen	leicht zu verstehen
 363	verständlich | Adjektiv | 2	2	so klar, dass man den Sinn leicht erkennen kann	leicht zu verstehen
-364	egal | Adjektiv | 1		für jemanden nicht wichtig, so dass es keinen Unterschied macht	
-364	unwichtig | Adjektiv | 1		so, dass es egal ist und keine Bedeutung hat	
+364	egal | Adjektiv | 1	1	für jemanden nicht wichtig, so dass es keinen Unterschied macht	ohne Bedeutung für jemanden
+364	unwichtig | Adjektiv | 1	2	so, dass es egal ist und keine Bedeutung hat	ohne Bedeutung für jemanden
 365	Gespräch | Substantiv | 1	1	Reden von zwei oder mehr Menschen miteinander	Reden von zwei oder mehr Menschen miteinander
 365	Dialog | Substantiv | 1	2	Gespräch zwischen zwei oder mehr Personen	Reden von zwei oder mehr Menschen miteinander
 366	abholen | Verb | 1	1	zu einem Ort gehen oder fahren und jemanden oder etwas von dort mitnehmen	zu einem Ort gehen oder fahren und jemanden oder etwas von dort mitnehmen
@@ -804,9 +804,9 @@ group	key	synonym_number	definition	shared_definition
 370	selbstbewusst | Adjektiv | 1	2	voll Vertrauen in die eigenen Fähigkeiten und den eigenen Wert	voll Vertrauen in die eigenen Fähigkeiten, ohne Angst und ohne Zweifel
 371	Bescheinigung | Substantiv | 1	1	Papier, auf dem offiziell steht, dass etwas wahr ist	Papier, auf dem offiziell steht, dass etwas wahr ist
 371	Schein | Substantiv | 2	2	Dokument als Nachweis, zum Beispiel Quittung, oder Geld aus Papier	Papier, auf dem offiziell steht, dass etwas wahr ist
-372	Behörde | Substantiv | 1		öffentliche Stelle des Staates, die Aufgaben für Bürger erledigt, zum Beispiel das Bürgeramt	
-372	Amt | Substantiv | 5		Behörde, die für ein bestimmtes Thema zuständig ist, zum Beispiel die Ausländerbehörde	
-372	Stelle | Substantiv | 11		Amt oder Behörde, die für eine bestimmte Aufgabe zuständig ist	
+372	Behörde | Substantiv | 1	1	öffentliche Stelle des Staates, die Aufgaben für Bürger erledigt, zum Beispiel das Bürgeramt	öffentliche Einrichtung des Staates, die für bestimmte Aufgaben zuständig ist
+372	Amt | Substantiv | 5	2	Behörde, die für ein bestimmtes Thema zuständig ist, zum Beispiel die Ausländerbehörde	öffentliche Einrichtung des Staates, die für bestimmte Aufgaben zuständig ist
+372	Stelle | Substantiv | 11	3	Amt oder Behörde, die für eine bestimmte Aufgabe zuständig ist	öffentliche Einrichtung des Staates, die für bestimmte Aufgaben zuständig ist
 373	Aufenthaltserlaubnis | Substantiv | 1	1	Genehmigung vom Staat, für eine bestimmte Zeit im Land bleiben zu dürfen	Genehmigung vom Staat, für eine bestimmte Zeit im Land bleiben zu dürfen
 373	Aufenthaltstitel | Substantiv | 1	2	offizielles Dokument, das sagt, ob und wie lange ein Ausländer im Land bleiben darf	Genehmigung vom Staat, für eine bestimmte Zeit im Land bleiben zu dürfen
 374	Wohnsitz | Substantiv | 1	1	Ort, an dem jemand ständig lebt und gemeldet ist	Ort, an dem jemand ständig lebt und gemeldet ist
@@ -829,9 +829,9 @@ group	key	synonym_number	definition	shared_definition
 382	verändern | Verb | 2	2	mit der Zeit nicht mehr so sein wie vorher	nicht mehr so bleiben, wie es vorher war
 383	ziehen | Verb | 7	1	an einen anderen Ort gehen, um dort zu wohnen	an einen anderen Ort gehen, um dort zu wohnen
 383	umziehen | Verb | 1	2	die Wohnung wechseln und an einem neuen Ort wohnen	an einen anderen Ort gehen, um dort zu wohnen
-384	anmachen | Verb | 4		ein Gerät oder Licht anschalten, damit es funktioniert	
-384	anschalten | Verb | 1		ein Gerät durch Drücken auf einen Knopf anmachen, zum Beispiel das Licht	
-384	einschalten | Verb | 1		ein Gerät anmachen, so dass es funktioniert, zum Beispiel den Fernseher	
+384	anmachen | Verb | 4	1	ein Gerät oder Licht anschalten, damit es funktioniert	Licht oder Gerät starten, damit es funktioniert
+384	anschalten | Verb | 1	2	ein Gerät durch Drücken auf einen Knopf anmachen, zum Beispiel das Licht	Licht oder Gerät starten, damit es funktioniert
+384	einschalten | Verb | 1	3	ein Gerät anmachen, so dass es funktioniert, zum Beispiel den Fernseher	Licht oder Gerät starten, damit es funktioniert
 385	ausmachen | Verb | 1	1	ein Gerät oder Licht ausschalten oder ein Feuer beenden	ein Gerät wie den Wecker, den Herd oder die Heizung nicht mehr laufen lassen
 385	ausstellen | Verb | 3	2	ein Gerät wie den Wecker, den Herd oder die Heizung nicht mehr laufen lassen	ein Gerät wie den Wecker, den Herd oder die Heizung nicht mehr laufen lassen
 385	ausschalten | Verb | 1	3	ein Gerät ausmachen, so dass es nicht mehr funktioniert	ein Gerät wie den Wecker, den Herd oder die Heizung nicht mehr laufen lassen
@@ -850,8 +850,8 @@ group	key	synonym_number	definition	shared_definition
 391	Erde | Substantiv | 1	2	der feste Boden draußen, auf dem man steht und geht	Fläche, auf der man steht oder geht, im Haus oder draußen
 392	Loch | Substantiv | 4	1	Gefängnis, wenn man nicht formell spricht	Gebäude, in dem Menschen nach einem Verbrechen leben müssen und nicht weggehen dürfen
 392	Gefängnis | Substantiv | 1	2	Gebäude, in dem Menschen nach einem Verbrechen leben müssen und nicht weggehen dürfen	Gebäude, in dem Menschen nach einem Verbrechen leben müssen und nicht weggehen dürfen
-393	oben | Adverb | 1		an einer hohen Stelle, nicht unten	
-393	hoch | Adjektiv | 1		weit oben, weit über dem Boden	
+393	oben | Adverb | 1	1	an einer hohen Stelle, nicht unten	weit über dem Boden
+393	hoch | Adjektiv | 1	2	weit oben, weit über dem Boden	weit über dem Boden
 394	praktisch | Adjektiv | 1	1	so, dass man es leicht und gut benutzen kann	so, dass man es leicht und gut benutzen kann
 394	nützlich | Adjektiv | 1	2	so, dass es einem hilft und man es gut brauchen kann	so, dass man es leicht und gut benutzen kann
 395	rund | Adjektiv | 4	1	meist mit „laufen“: ohne Probleme und Fehler, wie bei einer guten Maschine	meist mit „laufen“: ohne Probleme und Fehler, wie bei einer guten Maschine
@@ -860,12 +860,12 @@ group	key	synonym_number	definition	shared_definition
 396	weit | Adjektiv | 3	2	in der Breite groß, nicht eng, zum Beispiel eine Hose	mit viel Platz von links nach rechts, nicht schmal
 397	bequem | Adjektiv | 2	1	ein bisschen faul: man möchte nichts Anstrengendes tun	ohne Lust, zu arbeiten oder etwas zu tun
 397	faul | Adjektiv | 2	2	ohne Lust, zu arbeiten oder etwas zu tun	ohne Lust, zu arbeiten oder etwas zu tun
-398	waschen | Verb | 1		mit Wasser oder einer anderen Flüssigkeit sauber machen	
-398	saubermachen | Verb | 1		etwas oder jemanden waschen oder putzen, damit es nicht mehr schmutzig ist	
+398	waschen | Verb | 1	1	mit Wasser oder einer anderen Flüssigkeit sauber machen	putzen, so dass etwas nicht mehr schmutzig ist
+398	saubermachen | Verb | 1	2	etwas oder jemanden waschen oder putzen, damit es nicht mehr schmutzig ist	putzen, so dass etwas nicht mehr schmutzig ist
 399	Wäsche | Substantiv | 5	1	Kleidung, die man direkt auf der Haut trägt, wie Unterhosen	Kleidung, die man direkt auf der Haut trägt, wie Unterhosen
 399	Unterwäsche | Substantiv | 1	2	Kleidung, die man ganz innen direkt auf der Haut trägt, zum Beispiel ein BH	Kleidung, die man direkt auf der Haut trägt, wie Unterhosen
-400	Bild | Substantiv | 2		Foto oder etwas, das man gemalt hat, um jemanden oder etwas zu zeigen	
-400	Foto | Substantiv | 1		Bild, das man mit einer Kamera oder einem Handy macht	
+400	Bild | Substantiv | 2	1	Foto oder etwas, das man gemalt hat, um jemanden oder etwas zu zeigen	Seite oder Datei, die zeigt, wie jemand oder etwas aussieht
+400	Foto | Substantiv | 1	2	Bild, das man mit einer Kamera oder einem Handy macht	Seite oder Datei, die zeigt, wie jemand oder etwas aussieht
 401	Bild | Substantiv | 5	1	Vorstellung, die man im Kopf von jemandem oder etwas hat	Vorstellung, die man im Kopf von jemandem oder etwas hat
 401	Eindruck | Substantiv | 1	2	Bild oder Gefühl, das man von jemandem oder etwas bekommt	Vorstellung, die man im Kopf von jemandem oder etwas hat
 402	klingeln | Verb | 5	1	einen hellen, lauten Ton machen, wie ein Telefon oder ein Wecker	einen hellen, lauten Ton machen, wie ein Telefon oder ein Wecker
@@ -900,8 +900,8 @@ group	key	synonym_number	definition	shared_definition
 416	ignorieren | Verb | 1	2	jemanden oder etwas mit Absicht nicht beachten	jemanden mit Absicht wie Luft behandeln und ihm so zeigen, dass man ihn nicht mag
 417	Dose | Substantiv | 4	1	Stelle mit zwei Löchern in der Wand, in die man das Kabel eines Geräts steckt	Stelle mit zwei Löchern in der Wand, in die man das Kabel eines Geräts steckt
 417	Steckdose | Substantiv | 1	2	Stelle an der Wand, an der man Geräte an den Strom anschließt	Stelle mit zwei Löchern in der Wand, in die man das Kabel eines Geräts steckt
-418	hart | Adjektiv | 1		so fest, dass man es mit der Hand kaum drücken kann, wie Stein	
-418	fest | Adjektiv | 3		so hart und stark, dass es nicht leicht kaputt geht	
+418	hart | Adjektiv | 1	1	so fest, dass man es mit der Hand kaum drücken kann, wie Stein	nicht weich, sondern wie Stein oder Metall
+418	fest | Adjektiv | 3	2	so hart und stark, dass es nicht leicht kaputt geht	nicht weich, sondern wie Stein oder Metall
 419	hart | Adverb | 1	1	so, dass es viel Kraft kostet und anstrengend ist, zum Beispiel arbeiten oder trainieren	so, dass es viel Kraft braucht und müde macht
 419	anstrengend | Adjektiv | 1	2	so, dass es viel Kraft braucht und müde macht	so, dass es viel Kraft braucht und müde macht
 420	hart | Adverb | 2	1	auf strenge, unfreundliche Weise, ohne Verständnis für den anderen	so, dass man genau darauf achtet, dass jeder die Regeln beachtet
@@ -947,10 +947,10 @@ group	key	synonym_number	definition	shared_definition
 439	Maß | Substantiv | 3	2	Zahlen, die sagen, wie lang, breit und hoch etwas ist	Zahlen, die sagen, wie lang, breit und hoch etwas ist
 440	Größe | Substantiv | 2	1	sehr bekannte und wichtige Person in einem Bereich, zum Beispiel ein Star	sehr berühmte Person, zum Beispiel aus Film oder Musik
 440	Star | Substantiv | 5	2	sehr berühmte Person, zum Beispiel aus Film oder Musik	sehr berühmte Person, zum Beispiel aus Film oder Musik
-441	Stoff | Substantiv | 1		Material, aus dem etwas besteht, zum Beispiel Wasser, Metall oder Gas	
-441	Material | Substantiv | 1		Stoff, aus dem etwas gemacht ist, wie Holz, Metall oder Plastik	
-442	ausgeben | Verb | 2		Dinge an mehrere Personen verteilen, zum Beispiel Essen oder Bücher	
-442	verteilen | Verb | 1		etwas an mehrere Personen geben, so dass jeder etwas davon bekommt	
+441	Stoff | Substantiv | 1	1	Material, aus dem etwas besteht, zum Beispiel Wasser, Metall oder Gas	Sache, aus der etwas gemacht ist, wie Holz oder Metall
+441	Material | Substantiv | 1	2	Stoff, aus dem etwas gemacht ist, wie Holz, Metall oder Plastik	Sache, aus der etwas gemacht ist, wie Holz oder Metall
+442	ausgeben | Verb | 2	1	Dinge an mehrere Personen verteilen, zum Beispiel Essen oder Bücher	Dinge an mehrere Personen bringen, so dass jeder etwas bekommt
+442	verteilen | Verb | 1	2	etwas an mehrere Personen geben, so dass jeder etwas davon bekommt	Dinge an mehrere Personen bringen, so dass jeder etwas bekommt
 443	Sorte | Substantiv | 1	1	Art innerhalb einer Gruppe von ähnlichen Dingen, zum Beispiel beim Tee oder Käse	Gruppe von Dingen oder Tieren mit den gleichen Eigenschaften
 443	Art | Substantiv | 1	2	Gruppe von Dingen oder Tieren mit den gleichen Eigenschaften	Gruppe von Dingen oder Tieren mit den gleichen Eigenschaften
 443	Typ | Substantiv | 1	3	Art oder Sorte von Dingen mit gleichen Eigenschaften, zum Beispiel bei Autos	Gruppe von Dingen oder Tieren mit den gleichen Eigenschaften
@@ -958,9 +958,9 @@ group	key	synonym_number	definition	shared_definition
 444	Pulli | Substantiv | 1	2	warmes Kleidungsstück aus Wolle, das man über dem Hemd trägt	warmes Kleidungsstück aus Wolle, das man über den Kopf anzieht
 445	tragen | Verb | 7	1	die Kosten für etwas übernehmen	für eine Aufgabe oder Stelle ab jetzt selbst verantwortlich sein, statt einer anderen Person
 445	übernehmen | Verb | 1	2	für eine Aufgabe oder Stelle ab jetzt selbst verantwortlich sein, statt einer anderen Person	für eine Aufgabe oder Stelle ab jetzt selbst verantwortlich sein, statt einer anderen Person
-446	tragen | Verb | 4		länger über die Idee nachdenken, etwas vielleicht zu tun, zum Beispiel umzuziehen	
-446	nachdenken | Verb | 1		lange und genau über etwas oder jemanden überlegen	
-446	überlegen | Verb | 5		gut und genau nachdenken, um eine Entscheidung zu finden	
+446	tragen | Verb | 4	1	länger über die Idee nachdenken, etwas vielleicht zu tun, zum Beispiel umzuziehen	etwas lange und genau im Kopf prüfen
+446	nachdenken | Verb | 1	2	lange und genau über etwas oder jemanden überlegen	etwas lange und genau im Kopf prüfen
+446	überlegen | Verb | 5	3	gut und genau nachdenken, um eine Entscheidung zu finden	etwas lange und genau im Kopf prüfen
 447	Markt | Substantiv | 1	1	Platz, an dem man an bestimmten Tagen Obst, Gemüse und andere Waren kauft	Platz, an dem man an bestimmten Tagen Obst, Gemüse und andere Waren kauft
 447	Wochenmarkt | Substantiv | 1	2	Platz, wo an einem festen Tag, zum Beispiel samstags, frische Lebensmittel verkauft werden	Platz, an dem man an bestimmten Tagen Obst, Gemüse und andere Waren kauft
 448	sonst | Adverb | 3	1	wenn nicht, im anderen Fall	wenn nicht, im anderen Fall
@@ -973,9 +973,9 @@ group	key	synonym_number	definition	shared_definition
 451	stehen | Verb | 14	2	eine bestimmte Art von Menschen oder Dingen sehr mögen, zum Beispiel scharfes Essen	ganz verrückt nach jemandem oder etwas sein (nicht formell)
 452	liegen | Verb | 5	1	von jemandem oder etwas abhängig sein; jemanden oder etwas als Grund haben	von jemandem oder etwas abhängig sein; jemanden oder etwas als Grund haben
 452	führen | Verb | 4	2	der Grund dafür sein, dass etwas passiert oder entsteht	von jemandem oder etwas abhängig sein; jemanden oder etwas als Grund haben
-453	Ort | Substantiv | 1		bestimmte Stelle oder Fläche, wo etwas ist oder passiert	
-453	Stelle | Substantiv | 6		bestimmter Ort, Punkt oder Platz, zum Beispiel auf dem Körper oder im Text	
-453	Punkt | Substantiv | 9		bestimmter Ort, den man ganz genau angeben kann	
+453	Ort | Substantiv | 1	1	bestimmte Stelle oder Fläche, wo etwas ist oder passiert	bestimmter Platz, wo etwas ist oder passiert
+453	Stelle | Substantiv | 6	2	bestimmter Ort, Punkt oder Platz, zum Beispiel auf dem Körper oder im Text	bestimmter Platz, wo etwas ist oder passiert
+453	Punkt | Substantiv | 9	3	bestimmter Ort, den man ganz genau angeben kann	bestimmter Platz, wo etwas ist oder passiert
 454	ankommen | Verb | 1	1	an einem Ort oder Ziel sein, nachdem man unterwegs war	an einem Ort oder Ziel sein, nachdem man unterwegs war
 454	erreichen | Verb | 1	2	an einem Ort oder bei jemandem ankommen	an einem Ort oder Ziel sein, nachdem man unterwegs war
 455	ankommen | Verb | 3	1	bei anderen gut oder schlecht wirken, zum Beispiel beim Publikum	einen bestimmten Eindruck machen, zum Beispiel müde oder freundlich
@@ -1009,14 +1009,14 @@ group	key	synonym_number	definition	shared_definition
 468	stürzen | Verb | 1	2	plötzlich und ohne Absicht zu Boden fallen	plötzlich und hart auf den Boden fallen, zum Beispiel vom Fahrrad oder auf die Nase
 469	Flugzeug | Substantiv | 1	1	großes Fahrzeug, mit dem Menschen durch die Luft in andere Länder reisen	großes Fahrzeug, mit dem Menschen durch die Luft in andere Länder reisen
 469	Maschine | Substantiv | 4	2	Flugzeug, so sagt man oft am Flughafen: Die … aus Berlin ist gelandet	großes Fahrzeug, mit dem Menschen durch die Luft in andere Länder reisen
-470	aufpassen | Verb | 1		sich konzentrieren und genau zuhören und schauen, was geschieht	
-470	konzentrieren | Verb | 1		nur an eine Sache denken und gut aufpassen	
+470	aufpassen | Verb | 1	1	sich konzentrieren und genau zuhören und schauen, was geschieht	ganz genau zuhören und schauen und an nichts anderes denken
+470	konzentrieren | Verb | 1	2	nur an eine Sache denken und gut aufpassen	ganz genau zuhören und schauen und an nichts anderes denken
 471	aufpassen | Verb | 2	1	jemanden oder etwas betreuen und schützen, zum Beispiel Kinder	sich um jemanden kümmern und ihm helfen, weil er es allein nicht kann
 471	betreuen | Verb | 1	2	sich um jemanden kümmern und ihm helfen, weil er es allein nicht kann	sich um jemanden kümmern und ihm helfen, weil er es allein nicht kann
 472	Platz | Substantiv | 5	1	Stelle, wo jemand sitzen oder stehen kann, zum Beispiel im Kino	Stuhl oder Stelle für eine Person im Zug, Bus oder Kino, oft reserviert
 472	Sitzplatz | Substantiv | 1	2	Stuhl oder Stelle für eine Person im Zug, Bus oder Kino, oft reserviert	Stuhl oder Stelle für eine Person im Zug, Bus oder Kino, oft reserviert
-473	Platz | Substantiv | 3		freier Raum, den man für etwas oder jemanden nutzen kann, zum Beispiel im Auto	
-473	Raum | Substantiv | 3		Platz, den man für etwas nutzen kann	
+473	Platz | Substantiv | 3	1	freier Raum, den man für etwas oder jemanden nutzen kann, zum Beispiel im Auto	freie Fläche, die man für etwas oder jemanden nutzen kann
+473	Raum | Substantiv | 3	2	Platz, den man für etwas nutzen kann	freie Fläche, die man für etwas oder jemanden nutzen kann
 474	Ecke | Substantiv | 5	1	kleiner Teil einer Stadt oder eines Landes, wie in „Aus welcher … kommst du?“	kleiner Teil einer Stadt oder eines Landes, wie in „Aus welcher … kommst du?“
 474	Gegend | Substantiv | 1	2	Teil eines Landes ohne genaue Grenzen; die Landschaft um einen Ort	kleiner Teil einer Stadt oder eines Landes, wie in „Aus welcher … kommst du?“
 475	untersuchen | Verb | 1	1	etwas oder jemanden sehr genau ansehen oder prüfen, um es zu verstehen	etwas oder jemanden sehr genau ansehen oder prüfen, um es zu verstehen
@@ -1049,9 +1049,9 @@ group	key	synonym_number	definition	shared_definition
 488	Berufserfahrung | Substantiv | 1	2	Wissen und Können, die man durch lange Arbeit in einem bestimmten Job sammelt	Wissen und Können, das man durch viel Üben in einem Bereich bekommt
 489	Arbeitsplatz | Substantiv | 2	1	bezahlte Stelle, wie in „Die Firma schafft hundert neue …“	Job, den man bei einer Firma oder in einem Betrieb hat
 489	Arbeitsstelle | Substantiv | 1	2	Job, den man bei einer Firma oder in einem Betrieb hat	Job, den man bei einer Firma oder in einem Betrieb hat
-490	Firma | Substantiv | 2		Unternehmen, das mit Produkten oder Leistungen Geld verdient	
-490	Betrieb | Substantiv | 2		Firma oder Ort, wo Menschen arbeiten und etwas herstellen	
-490	Unternehmen | Substantiv | 1		Firma, die Produkte herstellt, verkauft oder etwas für Kunden macht	
+490	Firma | Substantiv | 2	1	Unternehmen, das mit Produkten oder Leistungen Geld verdient	Geschäft, das Produkte herstellt oder verkauft und so Geld verdient
+490	Betrieb | Substantiv | 2	2	Firma oder Ort, wo Menschen arbeiten und etwas herstellen	Geschäft, das Produkte herstellt oder verkauft und so Geld verdient
+490	Unternehmen | Substantiv | 1	3	Firma, die Produkte herstellt, verkauft oder etwas für Kunden macht	Geschäft, das Produkte herstellt oder verkauft und so Geld verdient
 491	ausgehen | Verb | 2	1	abends die Wohnung verlassen und zum Spaß Bars oder Partys besuchen	abends die Wohnung verlassen und zum Spaß Bars oder Partys besuchen
 491	weggehen | Verb | 3	2	abends mit Freunden eine Bar, Disco oder Party besuchen	abends die Wohnung verlassen und zum Spaß Bars oder Partys besuchen
 492	wunderbar | Adjektiv | 2	1	so schön und gut, dass man sich sehr freut	so schön und gut, dass man sich sehr freut
@@ -1070,8 +1070,8 @@ group	key	synonym_number	definition	shared_definition
 497	anschauen | Verb | 1	1	genau auf jemanden oder etwas sehen	genau auf jemanden oder etwas sehen
 497	gucken | Verb | 1	2	mit den Augen auf etwas sehen	genau auf jemanden oder etwas sehen
 497	schauen | Verb | 1	3	mit Absicht in eine Richtung sehen, zum Beispiel aus dem Fenster	genau auf jemanden oder etwas sehen
-498	anschauen | Verb | 2		als Publikum etwas sehen, zum Beispiel einen Film oder Bilder	
-498	ansehen | Verb | 2		etwas genau anschauen, um es kennenzulernen, zum Beispiel einen Film oder eine Wohnung	
+498	anschauen | Verb | 2	1	als Publikum etwas sehen, zum Beispiel einen Film oder Bilder	mit den Augen genau gucken, um etwas kennenzulernen, zum Beispiel einen Film
+498	ansehen | Verb | 2	2	etwas genau anschauen, um es kennenzulernen, zum Beispiel einen Film oder eine Wohnung	mit den Augen genau gucken, um etwas kennenzulernen, zum Beispiel einen Film
 499	Zoo | Substantiv | 1	1	Park, in dem wilde Tiere leben und Leute sie ansehen können	Ort, an dem man viele verschiedene Lebewesen wie Vögel oder Pferde ansehen kann
 499	Tierpark | Substantiv | 1	2	Ort, an dem man viele verschiedene Lebewesen wie Vögel oder Pferde ansehen kann	Ort, an dem man viele verschiedene Lebewesen wie Vögel oder Pferde ansehen kann
 500	Spiel | Substantiv | 12	1	Aktivität nach Regeln, bei der man gewinnen oder verlieren kann, wie Fußball oder Schach	Aktivität nach Regeln, bei der man gewinnen oder verlieren kann, wie Fußball oder Schach
@@ -1166,10 +1166,10 @@ group	key	synonym_number	definition	shared_definition
 542	bestehen | Verb | 1	1	eine Prüfung oder einen Test mit Erfolg machen	eine Prüfung oder einen Test mit Erfolg machen
 542	packen | Verb | 5	2	etwas Schweres am Ende doch bestehen oder fertig machen, zum Beispiel eine Prüfung	eine Prüfung oder einen Test mit Erfolg machen
 542	schaffen | Verb | 2	3	eine schwere Aufgabe oder Prüfung mit Erfolg zu Ende bringen	eine Prüfung oder einen Test mit Erfolg machen
-543	bestehen | Verb | 2		aus bestimmten Teilen zusammengesetzt sein	
-543	zusammensetzen | Verb | 3		aus mehreren Teilen bestehen	
-544	Sinn | Substantiv | 4		Bedeutung von einem Wort oder einem Satz	
-544	Bedeutung | Substantiv | 1		Sinn, den etwas hat, zum Beispiel ein Wort oder eine Handlung	
+543	bestehen | Verb | 2	1	aus bestimmten Teilen zusammengesetzt sein	aus bestimmten Teilen gemacht sein
+543	zusammensetzen | Verb | 3	2	aus mehreren Teilen bestehen	aus bestimmten Teilen gemacht sein
+544	Sinn | Substantiv | 4	1	Bedeutung von einem Wort oder einem Satz	das, was ein Wort, ein Satz oder eine Handlung sagen will
+544	Bedeutung | Substantiv | 1	2	Sinn, den etwas hat, zum Beispiel ein Wort oder eine Handlung	das, was ein Wort, ein Satz oder eine Handlung sagen will
 545	nennen | Verb | 3	1	jemanden oder etwas so bezeichnen, zum Beispiel als dumm	jemanden oder etwas so bezeichnen, zum Beispiel als dumm
 545	angeben | Verb | 2	2	viel und laut erzählen, wie toll man ist oder was man hat	jemanden oder etwas so bezeichnen, zum Beispiel als dumm
 546	nennen | Verb | 6	1	jemandem eine Information sagen, zum Beispiel einen Namen oder eine Zahl	jemandem eine Information sagen, zum Beispiel einen Namen oder eine Zahl
@@ -1178,8 +1178,8 @@ group	key	synonym_number	definition	shared_definition
 547	Begriff | Substantiv | 3	2	Wort oder Ausdruck mit einer bestimmten Bedeutung, oft aus einem Fach	Wort oder Gruppe von Wörtern mit einer bestimmten Bedeutung
 548	Ausdruck | Substantiv | 9	1	Zeichen, das etwas zeigt, wie Blumen als Zeichen der Liebe	Hinweis auf etwas, den man sieht oder hört, zum Beispiel eine Bewegung der Hand
 548	Zeichen | Substantiv | 1	2	Hinweis auf etwas, den man sieht oder hört, zum Beispiel eine Bewegung der Hand	Hinweis auf etwas, den man sieht oder hört, zum Beispiel eine Bewegung der Hand
-549	Art | Substantiv | 7		Weg oder Weise, wie man etwas tut	
-549	Weise | Substantiv | 1		Art, wie etwas passiert oder wie jemand etwas macht	
+549	Art | Substantiv | 7	1	Weg oder Weise, wie man etwas tut	Form, wie etwas passiert oder wie man etwas tut
+549	Weise | Substantiv | 1	2	Art, wie etwas passiert oder wie jemand etwas macht	Form, wie etwas passiert oder wie man etwas tut
 550	erkennen | Verb | 8	1	klar verstehen, wie etwas wirklich ist, zum Beispiel einen Fehler	klar verstehen, wie etwas wirklich ist, zum Beispiel einen Fehler
 550	feststellen | Verb | 2	2	plötzlich merken oder erkennen, dass etwas so ist	klar verstehen, wie etwas wirklich ist, zum Beispiel einen Fehler
 551	markieren | Verb | 1	1	etwas Wichtiges in einem Text mit Farbe oder einem Zeichen zeigen	etwas Wichtiges in einem Text mit Farbe oder einem Zeichen zeigen
@@ -1192,8 +1192,8 @@ group	key	synonym_number	definition	shared_definition
 554	dabei | Adverb | 2	2	zur gleichen Zeit, während man etwas anderes tut	während man lange mit dieser Sache beschäftigt ist, so dass man zum Beispiel einschläft
 555	Bedeutung | Substantiv | 2	1	wie wichtig etwas für jemanden oder für etwas ist	wie wichtig etwas für jemanden oder für etwas ist
 555	Gewicht | Substantiv | 5	2	große Bedeutung, zum Beispiel von einem Argument oder einer Meinung	wie wichtig etwas für jemanden oder für etwas ist
-556	ergänzen | Verb | 2		das, was fehlt, zu etwas geben, damit es vollständig ist	
-556	vervollständigen | Verb | 1		das ergänzen, was noch fehlt, damit etwas komplett ist	
+556	ergänzen | Verb | 2	1	das, was fehlt, zu etwas geben, damit es vollständig ist	das, was fehlt, dazu geben, damit etwas komplett ist
+556	vervollständigen | Verb | 1	2	das ergänzen, was noch fehlt, damit etwas komplett ist	das, was fehlt, dazu geben, damit etwas komplett ist
 557	darum | Adverb | 3	1	in einem Kreis an allen Seiten von dem Ding, von dem man gerade spricht	in einem Kreis an allen Seiten von dem Ding, von dem man gerade spricht
 557	herum | Adverb | 1	2	in einem Kreis um etwas	in einem Kreis an allen Seiten von dem Ding, von dem man gerade spricht
 558	völlig | Adjektiv | 1	1	total und komplett, vor einem Nomen, wie „totaler Quatsch“	in jeder Weise komplett, wie eine Ruhe, in der man nichts hört
@@ -1244,11 +1244,11 @@ group	key	synonym_number	definition	shared_definition
 578	blöd | Adjektiv | 2	1	so, dass man sich ärgert, weil etwas schiefgegangen ist, wie ein verpasster Bus	so, dass man sich ärgert, weil etwas schiefgegangen ist, wie ein verpasster Bus
 578	dumm | Adjektiv | 3	2	schade und mit schlechten Folgen, zum Beispiel wenn man den Schlüssel verloren hat	so, dass man sich ärgert, weil etwas schiefgegangen ist, wie ein verpasster Bus
 578	unglücklich | Adjektiv | 2	3	nicht gut für jemanden, mit Pech, zum Beispiel eine Situation	so, dass man sich ärgert, weil etwas schiefgegangen ist, wie ein verpasster Bus
-579	Kontakt | Substantiv | 1		Verbindung zwischen Menschen oder Dingen, zum Beispiel durch Sprechen oder Berühren	
-579	Verbindung | Substantiv | 8		Kontakt mit jemandem, zum Beispiel über Telefon, Internet oder Brief	
-580	böse | Adjektiv | 2		sauer und wütend auf jemanden	
-580	sauer | Adjektiv | 3		ärgerlich und böse auf jemanden	
-580	wütend | Adjektiv | 1		sehr böse und sauer auf jemanden oder über etwas	
+579	Kontakt | Substantiv | 1	1	Verbindung zwischen Menschen oder Dingen, zum Beispiel durch Sprechen oder Berühren	Beziehung zu jemandem, mit dem man spricht oder schreibt
+579	Verbindung | Substantiv | 8	2	Kontakt mit jemandem, zum Beispiel über Telefon, Internet oder Brief	Beziehung zu jemandem, mit dem man spricht oder schreibt
+580	böse | Adjektiv | 2	1	sauer und wütend auf jemanden	ärgerlich auf jemanden oder über etwas
+580	sauer | Adjektiv | 3	2	ärgerlich und böse auf jemanden	ärgerlich auf jemanden oder über etwas
+580	wütend | Adjektiv | 1	3	sehr böse und sauer auf jemanden oder über etwas	ärgerlich auf jemanden oder über etwas
 581	böse | Adverb | 1	1	auf eine Weise, mit der man anderen wehtun will	auf eine Weise, mit der man anderen wehtun will
 581	wütend | Adverb | 1	2	auf sehr böse Art, wie ein Mensch, der sehr sauer ist	auf eine Weise, mit der man anderen wehtun will
 582	austauschen | Verb | 3	1	sich gegenseitig erzählen, was man über ein Thema denkt oder erlebt hat	sich gegenseitig erzählen, was man über ein Thema denkt oder erlebt hat
@@ -1261,12 +1261,12 @@ group	key	synonym_number	definition	shared_definition
 585	wahnsinnig | Adverb | 1	2	sehr, sehr; extrem, zum Beispiel teuer oder schön	extrem, in einem Maß, das man kaum für möglich hält
 586	recht | Adjektiv | 3	1	für jemanden angenehm, so wie er es sich wünscht	für jemanden angenehm, so wie er es sich wünscht
 586	passend | Adjektiv | 1	2	geeignet oder richtig für etwas, zum Beispiel eine Jacke, die zur Hose gut aussieht	für jemanden angenehm, so wie er es sich wünscht
-587	Pech | Substantiv | 3		Situation, in der zufällig etwas Schlechtes passiert; Gegenteil von Glück	
-587	Unglück | Substantiv | 4		Pech und Schlechtes, das einem im Leben passiert	
+587	Pech | Substantiv | 3	1	Situation, in der zufällig etwas Schlechtes passiert; Gegenteil von Glück	Sache, die einem zufällig passiert und schlimm ist
+587	Unglück | Substantiv | 4	2	Pech und Schlechtes, das einem im Leben passiert	Sache, die einem zufällig passiert und schlimm ist
 588	Sorge | Substantiv | 2	1	Arbeit und Verantwortung dafür, dass es jemandem oder etwas gut geht, wie bei Eltern	Pflicht, sich um jemanden oder etwas zu kümmern und die Folgen zu tragen
 588	Verantwortung | Substantiv | 1	2	Pflicht, sich um jemanden oder etwas zu kümmern und die Folgen zu tragen	Pflicht, sich um jemanden oder etwas zu kümmern und die Folgen zu tragen
-589	Rat | Substantiv | 1		Idee oder Tipp von jemandem, was man in einer Situation tun soll	
-589	Tipp | Substantiv | 1		kurzer, hilfreicher Rat, wie man etwas besser machen kann	
+589	Rat | Substantiv | 1	1	Idee oder Tipp von jemandem, was man in einer Situation tun soll	Idee von jemandem, was man in einer Situation tun soll
+589	Tipp | Substantiv | 1	2	kurzer, hilfreicher Rat, wie man etwas besser machen kann	Idee von jemandem, was man in einer Situation tun soll
 590	Streit | Substantiv | 1	1	laute, böse Diskussion zwischen Menschen mit verschiedenen Meinungen oder Interessen	laute, böse Diskussion zwischen Menschen mit verschiedenen Meinungen oder Interessen
 590	Konflikt | Substantiv | 1	2	Streit zwischen Personen oder Gruppen, die verschiedene Meinungen oder Interessen haben	laute, böse Diskussion zwischen Menschen mit verschiedenen Meinungen oder Interessen
 591	trennen | Verb | 5	1	eine Beziehung beenden und den Partner oder eine Gruppe verlassen	die Beziehung zu einem Partner beenden und nicht mehr mit ihm leben
@@ -1285,8 +1285,8 @@ group	key	synonym_number	definition	shared_definition
 597	Versammlung | Substantiv | 1	2	Treffen von vielen Personen an einem Ort für einen gemeinsamen Zweck	Zusammenkommen von Menschen an einem Ort zu einem bestimmten Zweck
 598	unsicher | Adjektiv | 3	1	nicht selbstbewusst, ohne Vertrauen in die eigene Person	nicht selbstbewusst, ohne Vertrauen in die eigene Person
 598	schüchtern | Adjektiv | 1	2	unsicher und still, wenn man mit anderen Menschen zusammen ist	nicht selbstbewusst, ohne Vertrauen in die eigene Person
-599	schuld | Adjektiv | 1		verantwortlich für etwas Schlechtes, das passiert ist	
-599	verantwortlich | Adjektiv | 1		für etwas zuständig und schuld, wenn etwas schiefgeht	
+599	schuld | Adjektiv | 1	1	verantwortlich für etwas Schlechtes, das passiert ist	der Grund für etwas Schlechtes, das passiert ist
+599	verantwortlich | Adjektiv | 1	2	für etwas zuständig und schuld, wenn etwas schiefgeht	der Grund für etwas Schlechtes, das passiert ist
 600	Nachweis | Substantiv | 1	1	etwas, das zeigt, dass eine Aussage richtig ist, zum Beispiel ein Dokument	etwas, das zeigt, dass eine Aussage richtig ist, zum Beispiel ein Dokument
 600	Beweis | Substantiv | 1	2	etwas, das zeigt, dass eine Aussage wahr oder falsch ist	etwas, das zeigt, dass eine Aussage richtig ist, zum Beispiel ein Dokument
 601	prüfen | Verb | 1	1	genau ansehen, ob etwas richtig ist oder gut funktioniert	genau ansehen, ob etwas richtig ist oder gut funktioniert
@@ -1302,8 +1302,8 @@ group	key	synonym_number	definition	shared_definition
 605	bestimmen | Verb | 3	2	entscheiden, was passiert, und anderen sagen, was sie tun sollen	entscheiden, was passiert, und anderen sagen, was sie tun sollen
 606	informieren | Verb | 1	1	jemandem Nachrichten geben oder sagen, damit er etwas weiß	jemandem offiziell und genau Bescheid geben, zum Beispiel dem Chef über einen Unfall
 606	unterrichten | Verb | 2	2	jemandem offiziell und genau Bescheid geben, zum Beispiel dem Chef über einen Unfall	jemandem offiziell und genau Bescheid geben, zum Beispiel dem Chef über einen Unfall
-607	ausstellen | Verb | 2		ein offizielles Dokument wie einen Pass schreiben und jemandem geben	
-607	ausschreiben | Verb | 3		ein Dokument wie ein Rezept oder eine Rechnung ausstellen und jemandem geben	
+607	ausstellen | Verb | 2	1	ein offizielles Dokument wie einen Pass schreiben und jemandem geben	ein offizielles Dokument wie einen Pass oder ein Rezept machen und jemandem geben
+607	ausschreiben | Verb | 3	2	ein Dokument wie ein Rezept oder eine Rechnung ausstellen und jemandem geben	ein offizielles Dokument wie einen Pass oder ein Rezept machen und jemandem geben
 608	Schalter | Substantiv | 1	1	kleines Teil, mit dem man Licht oder ein Gerät anmacht oder ausmacht	kleines Teil, mit dem man Licht oder ein Gerät anmacht oder ausmacht
 608	Knopf | Substantiv | 2	2	kleiner Teil an einem Gerät, den man drückt oder dreht, damit es etwas tut	kleines Teil, mit dem man Licht oder ein Gerät anmacht oder ausmacht
 609	verschieben | Verb | 1	1	etwas, zum Beispiel einen Schrank, an einen anderen Platz bewegen	etwas, zum Beispiel einen Schrank, an einen anderen Platz bewegen
@@ -1367,8 +1367,8 @@ group	key	synonym_number	definition	shared_definition
 637	unterschiedlich | Adverb | 1	2	auf verschiedene Weise, nicht immer gleich	auf andere Weise, nicht gleich
 638	besorgen | Verb | 1	1	etwas suchen und holen oder kaufen, weil man es braucht	etwas suchen und holen oder kaufen, weil man es braucht
 638	organisieren | Verb | 3	2	etwas auf einem nicht ganz ehrlichen Weg besorgen	etwas suchen und holen oder kaufen, weil man es braucht
-639	schick | Adjektiv | 1		modern, elegant und schön, besonders bei Kleidung	
-639	elegant | Adjektiv | 1		schick und mit gutem Geschmack angezogen	
+639	schick | Adjektiv | 1	1	modern, elegant und schön, besonders bei Kleidung	schön, modern und mit gutem Geschmack, besonders bei Kleidung
+639	elegant | Adjektiv | 1	2	schick und mit gutem Geschmack angezogen	schön, modern und mit gutem Geschmack, besonders bei Kleidung
 640	steigen | Verb | 2	1	zu Fuß nach oben oder über etwas gehen, oft auch mit den Händen	zu Fuß nach oben oder über etwas gehen, oft auch mit den Händen
 640	klettern | Verb | 1	2	mit Händen und Füßen nach oben oder unten steigen, zum Beispiel auf einen Baum	zu Fuß nach oben oder über etwas gehen, oft auch mit den Händen
 641	eng | Adjektiv | 1	1	schmal, mit wenig Platz, zum Beispiel eine Straße oder eine Hose	nicht breit, zum Beispiel eine Straße, auf der nur ein Auto Platz hat
@@ -1395,8 +1395,8 @@ group	key	synonym_number	definition	shared_definition
 651	dahin | Adverb | 2	2	zu dem Zeitpunkt in der Zukunft, von dem man spricht, meist nach bis	noch als Zeit übrig, bis etwas in der Zukunft passiert
 652	verlassen | Verb | 3	1	fest damit rechnen, dass jemand tut, was er gesagt hat, oder etwas funktioniert	fest damit rechnen, dass jemand tut, was er gesagt hat, oder etwas funktioniert
 652	trauen | Verb | 1	2	glauben, dass jemand ehrlich ist oder dass etwas gut funktioniert	fest damit rechnen, dass jemand tut, was er gesagt hat, oder etwas funktioniert
-653	folgen | Verb | 4		sich als Ergebnis aus etwas ergeben	
-653	ergeben | Verb | 4		als Folge aus etwas entstehen oder passieren	
+653	folgen | Verb | 4	1	sich als Ergebnis aus etwas ergeben	durch etwas anderes entstehen, das der Grund dafür ist
+653	ergeben | Verb | 4	2	als Folge aus etwas entstehen oder passieren	durch etwas anderes entstehen, das der Grund dafür ist
 654	behandeln | Verb | 2	1	als Arzt versuchen, einen Patienten wieder gesund zu machen	als Arzt versuchen, einen Patienten wieder gesund zu machen
 654	versorgen | Verb | 4	2	einen Verletzten oder eine Verletzung behandeln, zum Beispiel nach einem Unfall	als Arzt versuchen, einen Patienten wieder gesund zu machen
 655	berühren | Verb | 3	1	so wirken, dass jemand ein starkes Gefühl hat, zum Beispiel traurig ist	so wirken, dass jemand ein starkes Gefühl hat, zum Beispiel traurig ist
@@ -1427,8 +1427,8 @@ group	key	synonym_number	definition	shared_definition
 667	ergeben | Verb | 3	2	im Krieg die Waffen hinlegen und sagen, dass man nicht mehr kämpft	mit etwas aufhören, weil man nicht mehr an den Erfolg glaubt
 668	führen | Verb | 2	1	als Chef bestimmen, was eine Gruppe oder Firma macht	als Chef bestimmen, was eine Gruppe oder Firma macht
 668	leiten | Verb | 1	2	eine Gruppe, Firma oder Abteilung führen und dafür verantwortlich sein	als Chef bestimmen, was eine Gruppe oder Firma macht
-669	annehmen | Verb | 3		ein Angebot, eine Einladung oder Hilfe akzeptieren und ja dazu sagen	
-669	akzeptieren | Verb | 1		etwas annehmen und damit einverstanden sein, zum Beispiel einen Vorschlag	
+669	annehmen | Verb | 3	1	ein Angebot, eine Einladung oder Hilfe akzeptieren und ja dazu sagen	zu einem Angebot, einer Einladung oder einem Vorschlag ja sagen
+669	akzeptieren | Verb | 1	2	etwas annehmen und damit einverstanden sein, zum Beispiel einen Vorschlag	zu einem Angebot, einer Einladung oder einem Vorschlag ja sagen
 670	Fähigkeit | Substantiv | 1	1	Eigenschaft, dass man etwas tun kann, zum Beispiel schnell rechnen	Eigenschaft, dass man etwas tun kann, zum Beispiel schnell rechnen
 670	Kunst | Substantiv | 2	2	Fähigkeit, etwas sehr gut zu machen	Eigenschaft, dass man etwas tun kann, zum Beispiel schnell rechnen
 671	Ziel | Substantiv | 4	1	Ort, an dem eine Reise oder Fahrt endet	Ort, zu dem man im Urlaub fahren oder fliegen will
@@ -1449,9 +1449,9 @@ group	key	synonym_number	definition	shared_definition
 678	Absicht | Substantiv | 1	2	Plan oder Wille, etwas Bestimmtes zu tun	gut überlegte Idee, wie und wann man etwas machen will
 679	Chance | Substantiv | 1	1	gute Gelegenheit, die jemandem etwas möglich macht	günstiger Moment, in dem man etwas machen kann
 679	Gelegenheit | Substantiv | 2	2	günstiger Moment, in dem man etwas machen kann	günstiger Moment, in dem man etwas machen kann
-680	Uni | Substantiv | 1		große Hochschule, an der man viele verschiedene Fächer studieren kann	
-680	Universität | Substantiv | 1		große Hochschule, an der man viele verschiedene Fächer studieren kann	
-680	Hochschule | Substantiv | 1		Einrichtung für Bildung nach dem Abitur, an der man studiert, wie die Universität	
+680	Uni | Substantiv | 1	1	große Hochschule, an der man viele verschiedene Fächer studieren kann	Einrichtung für Bildung nach dem Abitur, an der man studiert
+680	Universität | Substantiv | 1	2	große Hochschule, an der man viele verschiedene Fächer studieren kann	Einrichtung für Bildung nach dem Abitur, an der man studiert
+680	Hochschule | Substantiv | 1	3	Einrichtung für Bildung nach dem Abitur, an der man studiert, wie die Universität	Einrichtung für Bildung nach dem Abitur, an der man studiert
 681	Mathematik | Substantiv | 1	1	Fach über Zahlen, Formen und Mengen, in dem man viel rechnet	Fach über Zahlen, Formen und Mengen, in dem man viel rechnet
 681	Mathe | Substantiv | 1	2	Fach in der Schule, in dem man mit Zahlen rechnet	Fach über Zahlen, Formen und Mengen, in dem man viel rechnet
 682	streng | Adverb | 1	1	ganz genau und immer, wie in: Rauchen ist hier … verboten	ganz genau und immer, wie in: Rauchen ist hier … verboten
@@ -1464,8 +1464,8 @@ group	key	synonym_number	definition	shared_definition
 685	klingen | Verb | 5	2	einen bestimmten Ton haben oder einen bestimmten Eindruck machen	einen bestimmten Ton haben oder einen bestimmten Eindruck machen
 686	Karneval | Substantiv | 1	1	Zeit im Februar mit Festen, bei denen Leute Kostüme und Masken tragen	Zeit im Februar mit Festen, bei denen Leute Kostüme und Masken tragen
 686	Fasching | Substantiv | 1	2	Zeit einige Wochen vor Ostern, in der man mit Kostümen feiert	Zeit im Februar mit Festen, bei denen Leute Kostüme und Masken tragen
-687	mitmachen | Verb | 3		schlimme Dinge erleben und aushalten müssen, zum Beispiel einen Krieg oder eine Krankheit	
-687	erleben | Verb | 1		eine Erfahrung machen; bei etwas dabei sein, wenn es passiert	
+687	mitmachen | Verb | 3	1	schlimme Dinge erleben und aushalten müssen, zum Beispiel einen Krieg oder eine Krankheit	bei etwas dabei sein, wenn es passiert
+687	erleben | Verb | 1	2	eine Erfahrung machen; bei etwas dabei sein, wenn es passiert	bei etwas dabei sein, wenn es passiert
 688	planen | Verb | 1	1	vorher genau überlegen, wie und wann man etwas machen will	vorher genau überlegen, wie und wann man etwas machen will
 688	vorhaben | Verb | 1	2	etwas in der Zukunft tun wollen, weil man es schon plant	vorher genau überlegen, wie und wann man etwas machen will
 689	anhängen | Verb | 7	1	etwas zusätzlich mit etwas verbinden, zum Beispiel eine Datei mit einer E-Mail	etwas zusätzlich mit etwas verbinden, zum Beispiel eine Datei mit einer E-Mail
@@ -1498,16 +1498,16 @@ group	key	synonym_number	definition	shared_definition
 702	Änderung | Substantiv | 1	2	Wechseln von einem Zustand in einen neuen	Prozess, bei dem etwas neu wird oder nicht mehr so ist wie früher
 703	Bundesregierung | Substantiv | 1	1	Gruppe von Politikern mit dem Kanzler, die ganz Deutschland leitet	Gruppe von Politikern mit dem Kanzler, die ganz Deutschland leitet
 703	Bund | Substantiv | 2	2	Regierung des ganzen Landes, nicht der einzelnen Länder, zum Beispiel in Deutschland	Gruppe von Politikern mit dem Kanzler, die ganz Deutschland leitet
-704	Verfassung | Substantiv | 2		wichtigstes Gesetz eines Staates, auf dem alle anderen Gesetze basieren	
-704	Grundgesetz | Substantiv | 1		Verfassung der Bundesrepublik Deutschland mit den wichtigsten Regeln für den Staat	
+704	Verfassung | Substantiv | 2	1	wichtigstes Gesetz eines Staates, auf dem alle anderen Gesetze basieren	höchstes Recht eines Staates, auf dem alle anderen Regeln basieren
+704	Grundgesetz | Substantiv | 1	2	Verfassung der Bundesrepublik Deutschland mit den wichtigsten Regeln für den Staat	höchstes Recht eines Staates, auf dem alle anderen Regeln basieren
 705	EU | Substantiv | 1	1	Gruppe von Staaten in Europa mit gemeinsamer Politik, Wirtschaft und gemeinsamen Gesetzen	Gruppe von Staaten in Europa mit gemeinsamer Politik, Wirtschaft und gemeinsamen Gesetzen
 705	Bund | Substantiv | 1	2	Gruppe von Staaten, die zusammen eine gemeinsame Politik machen	Gruppe von Staaten in Europa mit gemeinsamer Politik, Wirtschaft und gemeinsamen Gesetzen
 706	rasieren | Verb | 4	1	jemanden im Spiel total schlagen, so wie man Haare ganz kurz macht	gegen jemanden gewinnen, zum Beispiel in einem Spiel oder Sport
 706	schlagen | Verb | 2	2	gegen jemanden gewinnen, zum Beispiel in einem Spiel oder Sport	gegen jemanden gewinnen, zum Beispiel in einem Spiel oder Sport
 707	Durchschnitt | Substantiv | 1	1	berechneter Wert: alle Zahlen zusammen, geteilt in so viele Teile, wie es Zahlen gibt	berechneter Wert: alle Zahlen zusammen, geteilt in so viele Teile, wie es Zahlen gibt
 707	Mittel | Substantiv | 3	2	Wert, den man aus mehreren Zahlen berechnet, oft in: „Im … waren es zehn Grad“	berechneter Wert: alle Zahlen zusammen, geteilt in so viele Teile, wie es Zahlen gibt
-708	Arbeitsheft | Substantiv | 2		dünnes Buch mit Übungen, in das Schüler direkt schreiben	
-708	Arbeitsbuch | Substantiv | 1		Heft mit Übungen, die man im Kurs oder zu Hause macht	
+708	Arbeitsheft | Substantiv | 2	1	dünnes Buch mit Übungen, in das Schüler direkt schreiben	Seiten mit Übungen für den Unterricht, in die man selbst schreibt
+708	Arbeitsbuch | Substantiv | 1	2	Heft mit Übungen, die man im Kurs oder zu Hause macht	Seiten mit Übungen für den Unterricht, in die man selbst schreibt
 709	Zusammenhang | Substantiv | 1	1	Beziehung zwischen Dingen: Ändert sich das eine, ändert sich auch das andere	Beziehung zwischen Dingen: Ändert sich das eine, ändert sich auch das andere
 709	Verbindung | Substantiv | 12	2	Zusammenhang oder Beziehung zwischen zwei Dingen oder Menschen	Beziehung zwischen Dingen: Ändert sich das eine, ändert sich auch das andere
 710	Aufbau | Substantiv | 1	1	Vorgang, bei dem man etwas wie ein Haus oder eine Firma entstehen lässt	Vorgang, bei dem man etwas wie ein Haus oder eine Firma entstehen lässt

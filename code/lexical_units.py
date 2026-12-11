@@ -107,6 +107,9 @@ def notation(lemma, pos, pattern, p):
         for v in pattern.split(" | "):
             v = f"{art} {v}".strip()
             if g == ["pl"]:
+                pl = p.get("plural", [lemma])[0]
+                if pl != lemma:         # a plural-only use of a noun
+                    v = " ".join(pl if w == lemma else w for w in v.split())
                 v += " (Pl.)"
             out.append(v)
         return " | ".join(out)

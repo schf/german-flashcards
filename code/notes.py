@@ -33,6 +33,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import forms  # noqa: E402
+import lexical_units  # noqa: E402
 import inflection  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -76,6 +77,12 @@ def main():
     units = {u["unit"]: u for u in tsv(BUILD / "lexical-units.tsv")}
     defs = tsv(J / "definitions.tsv")
     gen, ein = genitives(), ein_forms()
+    # the card shows the pattern written for the sense alone; the joined
+    # pattern of the unit can hold parts that this sense does not take
+    own = {(r["lemma"], r["pos"], r["sense"]): r["pattern"]
+           for r in tsv(J / "pattern-frames.tsv")}
+    title = {(r["unit"], r["sense"]): r["lemma"]
+             for r in tsv(BUILD / "unit-senses.tsv")}
     number = defaultdict(int)
     unit_id, infl = {}, {}          # unit -> id; (lemma, pos, paradigm) -> row
     by_line = {}
@@ -114,7 +121,12 @@ def main():
         infl[key]["numbers"].append(n)
         fid = infl[key]["id"]
         numbering.append([sid, uid, fid, lemma, u["notation"], n])
-        senses.append([sid, f"{lemma} - {n}", f"{u['notation']} - {n}",
+        t = title[(d["unit"], d["sense"])]
+        pat = own.get((t, u["pos"], d["sense"]))
+        shown = lexical_units.notation(
+            lemma, u["pos"], pat, forms.paradigm_dict(u["paradigm"])) \
+            if pat else u["notation"]
+        senses.append([sid, f"{lemma} - {n}", f"{shown} - {n}",
                        d["definition"], d["synonym_number"], d["helper"],
                        d["usage"]])
     out(BUILD / "numbering.tsv",

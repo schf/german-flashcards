@@ -1,0 +1,95 @@
+members	definition
+gut | Adjektiv | 1 ;; positiv | Adjektiv | 1	so, dass man zufrieden ist; Gegenteil von schlecht
+sein | Verb | 2 ;; stecken | Verb | 4 ;; befinden | Verb | 1	an einem bestimmten Ort liegen oder stehen
+haben | Verb | 16 ;; mögen | Verb | 6	jemanden oder etwas toll finden
+wohnen | Verb | 1 ;; leben | Verb | 3	an einem Ort zu Hause sein
+finden | Verb | 1 ;; entdecken | Verb | 1	etwas oder jemanden zufällig oder nach der Suche sehen
+finden | Verb | 6 ;; meinen | Verb | 1	eine bestimmte Ansicht über etwas oder jemanden haben
+freuen | Verb | 1 ;; froh | Adjektiv | 1	über etwas glücklich sein
+kommen | Verb | 11 ;; stammen | Verb | 1	aus einem bestimmten Land oder Ort sein
+aus | Adjektiv | 1 ;; vorbei | Adjektiv | 1	für immer zu Ende
+sagen | Verb | 1 ;; mitteilen | Verb | 1	jemandem etwas in Worten erklären, damit er es weiß
+noch | Adverb | 13 ;; dazu | Adverb | 1 ;; zusätzlich | Adverb | 1	außerdem, neben dem anderen
+auch | Adverb | 10 ;; selbst | Adverb | 1	sogar
+verstehen | Verb | 8 ;; auskommen | Verb | 3	mit jemandem eine gute Beziehung haben und nicht streiten
+machen | Verb | 4 ;; tun | Verb | 1 ;; treiben | Verb | 7	bei einer Tätigkeit aktiv sein, zum Beispiel beim Sport
+machen | Verb | 30 ;; herstellen | Verb | 1	etwas entstehen lassen, zum Beispiel ein Produkt
+machen | Verb | 8 ;; schlafen | Verb | 3	mit jemandem ins Bett gehen
+wollen | Verb | 2 ;; wünschen | Verb | 1	gern etwas haben oder bekommen möchten
+zusammen | Adverb | 1 ;; gemeinsam | Adverb | 1	mit anderen, nicht allein
+zusammen | Adverb | 4 ;; insgesamt | Adverb | 1	wenn man alle Teile zählt
+hören | Verb | 2 ;; erkennen | Verb | 1	mit den Sinnen merken, dass etwas da ist
+jetzt | Adverb | 1 ;; momentan | Adverb | 1 ;; zurzeit | Adverb | 1	in diesem Augenblick
+nächst | Adjektiv | 1 ;; folgend | Adjektiv | 1	direkt danach kommend
+schlafen | Verb | 2 ;; übernachten | Verb | 1	von abends bis morgens an einem Ort bleiben
+wieder | Adverb | 1 ;; nochmal | Adverb | 1 ;; erneut | Adverb | 1	wie schon vorher
+später | Adverb | 3 ;; nachher | Adverb | 2	nicht jetzt, sondern erst in einiger Zeit
+später | Adjektiv | 1 ;; danach | Adverb | 1	dann, wenn etwas anderes vorbei ist
+Land | Substantiv | 2 ;; Staat | Substantiv | 3	unabhängiges Gebiet mit eigener Regierung, eigenen Gesetzen und Grenzen
+Land | Substantiv | 3 ;; Bundesland | Substantiv | 1 ;; Bundesstaat | Substantiv | 1	Teil eines größeren Gebiets mit eigener Regierung, zum Beispiel Bayern oder Hessen
+einfach | Adjektiv | 1 ;; leicht | Adjektiv | 2	nicht schwierig, ohne Probleme zu machen oder zu verstehen
+Mann | Substantiv | 6 ;; Person | Substantiv | 1	einzelner Mensch
+freundlich | Adjektiv | 1 ;; nett | Adjektiv | 1 ;; lieb | Adjektiv | 1	höflich, angenehm und gut zu anderen Menschen
+Herr | Substantiv | 4 ;; Gott | Eigenname | 1	höchste Macht, an die man im Christentum, Judentum und Islam glaubt
+Toilette | Substantiv | 2 ;; Klo | Substantiv | 1	kleiner Raum, in den man geht, wenn man Wasser lassen muss
+Zimmer | Substantiv | 1 ;; Raum | Substantiv | 2	Teil eines Gebäudes mit Wänden, Boden, Decke und Tür
+schließen | Verb | 1 ;; zumachen | Verb | 1	etwas so bewegen, dass es nicht mehr offen ist
+Licht | Substantiv | 11 ;; Lampe | Substantiv | 2	Gerät, das mit Strom einen Raum hell macht
+Essen | Substantiv | 1 ;; Gericht | Substantiv | 3 ;; Speise | Substantiv | 1	gekochte oder fertig gemachte Mahlzeit, die man auf den Tisch bringt
+nehmen | Verb | 1 ;; packen | Verb | 2	jemanden oder etwas schnell mit der Hand fest halten
+Stück | Substantiv | 1 ;; Teil | Substantiv | 4	kleine Menge von einer Sache, nicht die ganze Sache, zum Beispiel vom Kuchen
+Stadt | Substantiv | 4 ;; Stadtzentrum | Substantiv | 1 ;; Innenstadt | Substantiv | 1 ;; Zentrum | Substantiv | 9 ;; Stadtmitte | Substantiv | 1	Gegend eines großen Ortes mit vielen Geschäften, Restaurants und Ämtern
+Weg | Substantiv | 2 ;; Strecke | Substantiv | 1	Länge und Richtung, auf der man von einem Ort zu einem anderen kommt
+wehtun | Verb | 2 ;; ziehen | Verb | 12 ;; schmerzen | Verb | 1	sich an einer Stelle des Körpers schlecht und schlimm anfühlen
+schön | Adjektiv | 3 ;; hübsch | Adjektiv | 4	ziemlich groß oder viel, vor allem bei einem Betrag Geld
+warm | Adjektiv | 4 ;; herzlich | Adjektiv | 1	sehr freundlich und voller Gefühl zu anderen Menschen
+früher | Adverb | 1 ;; eher | Adverb | 1	vor der normalen oder geplanten Zeit
+Anfang | Substantiv | 1 ;; Beginn | Substantiv | 1	Zeitpunkt oder Ort, an dem etwas startet
+ander | Adjektiv | 1 ;; verschieden | Adjektiv | 2 ;; unterschiedlich | Adjektiv | 1	nicht gleich, sondern von einer weiteren Art
+aufschreiben | Verb | 1 ;; notieren | Verb | 1	etwas mit dem Kuli auf Papier bringen, damit man es nicht vergisst
+beantworten | Verb | 3 ;; reagieren | Verb | 1	auf etwas, das passiert, mit einem bestimmten Verhalten handeln
+Seite | Substantiv | 13 ;; Gesicht | Substantiv | 6	bestimmte Eigenschaft, die man an einer Person oder Sache erkennen kann
+erzählen | Verb | 1 ;; berichten | Verb | 1	jemandem sagen, was passiert ist
+traurig | Adjektiv | 1 ;; unglücklich | Adjektiv | 1	ohne Freude und voller Schmerz im Herzen
+denken | Verb | 8 ;; glauben | Verb | 2 ;; annehmen | Verb | 1	der Meinung sein, dass etwas stimmt, ohne es sicher zu wissen
+natürlich | Adjektiv | 4 ;; klar | Adverb | 1	so normal, dass man darüber nicht reden muss
+anders | Adverb | 1 ;; verschieden | Adjektiv | 1 ;; unterscheiden | Verb | 2	nicht gleich oder ähnlich
+genau | Adverb | 1 ;; eben | Interjektion | 1	so ist es, das habe ich doch gesagt
+dünn | Adjektiv | 1 ;; schlank | Adjektiv | 1	nicht dick, mit wenig Fett am Körper
+Idee | Substantiv | 5 ;; Gedanke | Substantiv | 2	etwas, das einem plötzlich in den Kopf kommt
+stimmen | Verb | 2 ;; wählen | Verb | 3	auf einem Zettel ankreuzen, welche Partei oder Person man unterstützt
+glauben | Verb | 6 ;; vertrauen | Verb | 1	fest sicher sein, dass jemand oder etwas gut ist
+einladen | Verb | 1 ;; bitten | Verb | 2 ;; laden | Verb | 6	jemanden fragen, ob er als Gast zu uns kommen möchte
+wirklich | Adjektiv | 1 ;; tatsächlich | Adjektiv | 1	wahr und vorhanden, nicht nur gedacht
+egal | Adjektiv | 1 ;; unwichtig | Adjektiv | 1	ohne Bedeutung für jemanden
+Behörde | Substantiv | 1 ;; Amt | Substantiv | 5 ;; Stelle | Substantiv | 11	öffentliche Einrichtung des Staates, die für bestimmte Aufgaben zuständig ist
+anmachen | Verb | 4 ;; anschalten | Verb | 1 ;; einschalten | Verb | 1	Licht oder Gerät starten, damit es funktioniert
+oben | Adverb | 1 ;; hoch | Adjektiv | 1	weit über dem Boden
+waschen | Verb | 1 ;; saubermachen | Verb | 1	putzen, so dass etwas nicht mehr schmutzig ist
+Bild | Substantiv | 2 ;; Foto | Substantiv | 1	Seite oder Datei, die zeigt, wie jemand oder etwas aussieht
+hart | Adjektiv | 1 ;; fest | Adjektiv | 3	nicht weich, sondern wie Stein oder Metall
+Stoff | Substantiv | 1 ;; Material | Substantiv | 1	Sache, aus der etwas gemacht ist, wie Holz oder Metall
+ausgeben | Verb | 2 ;; verteilen | Verb | 1	Dinge an mehrere Personen bringen, so dass jeder etwas bekommt
+tragen | Verb | 4 ;; nachdenken | Verb | 1 ;; überlegen | Verb | 5	etwas lange und genau im Kopf prüfen
+Ort | Substantiv | 1 ;; Stelle | Substantiv | 6 ;; Punkt | Substantiv | 9	bestimmter Platz, wo etwas ist oder passiert
+aufpassen | Verb | 1 ;; konzentrieren | Verb | 1	ganz genau zuhören und schauen und an nichts anderes denken
+Platz | Substantiv | 3 ;; Raum | Substantiv | 3	freie Fläche, die man für etwas oder jemanden nutzen kann
+Firma | Substantiv | 2 ;; Betrieb | Substantiv | 2 ;; Unternehmen | Substantiv | 1	Geschäft, das Produkte herstellt oder verkauft und so Geld verdient
+anschauen | Verb | 2 ;; ansehen | Verb | 2	mit den Augen genau gucken, um etwas kennenzulernen, zum Beispiel einen Film
+bestehen | Verb | 2 ;; zusammensetzen | Verb | 3	aus bestimmten Teilen gemacht sein
+Sinn | Substantiv | 4 ;; Bedeutung | Substantiv | 1	das, was ein Wort, ein Satz oder eine Handlung sagen will
+Art | Substantiv | 7 ;; Weise | Substantiv | 1	Form, wie etwas passiert oder wie man etwas tut
+ergänzen | Verb | 2 ;; vervollständigen | Verb | 1	das, was fehlt, dazu geben, damit etwas komplett ist
+Kontakt | Substantiv | 1 ;; Verbindung | Substantiv | 8	Beziehung zu jemandem, mit dem man spricht oder schreibt
+böse | Adjektiv | 2 ;; sauer | Adjektiv | 3 ;; wütend | Adjektiv | 1	ärgerlich auf jemanden oder über etwas
+Pech | Substantiv | 3 ;; Unglück | Substantiv | 4	Sache, die einem zufällig passiert und schlimm ist
+Rat | Substantiv | 1 ;; Tipp | Substantiv | 1	Idee von jemandem, was man in einer Situation tun soll
+schuld | Adjektiv | 1 ;; verantwortlich | Adjektiv | 1	der Grund für etwas Schlechtes, das passiert ist
+ausstellen | Verb | 2 ;; ausschreiben | Verb | 3	ein offizielles Dokument wie einen Pass oder ein Rezept machen und jemandem geben
+schick | Adjektiv | 1 ;; elegant | Adjektiv | 1	schön, modern und mit gutem Geschmack, besonders bei Kleidung
+folgen | Verb | 4 ;; ergeben | Verb | 4	durch etwas anderes entstehen, das der Grund dafür ist
+annehmen | Verb | 3 ;; akzeptieren | Verb | 1	zu einem Angebot, einer Einladung oder einem Vorschlag ja sagen
+Uni | Substantiv | 1 ;; Universität | Substantiv | 1 ;; Hochschule | Substantiv | 1	Einrichtung für Bildung nach dem Abitur, an der man studiert
+mitmachen | Verb | 3 ;; erleben | Verb | 1	bei etwas dabei sein, wenn es passiert
+Verfassung | Substantiv | 2 ;; Grundgesetz | Substantiv | 1	höchstes Recht eines Staates, auf dem alle anderen Regeln basieren
+Arbeitsheft | Substantiv | 2 ;; Arbeitsbuch | Substantiv | 1	Seiten mit Übungen für den Unterricht, in die man selbst schreibt

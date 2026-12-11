@@ -466,6 +466,9 @@ def synonym_groups(cs, defs, own):
                 and by[a]["unit"]["lemma"] != by[b]["unit"]["lemma"]:
             edge[a].add(b)
             edge[b].add(a)
+    wp = J / "synonym-shared-definitions.tsv"   # code/shared_definitions.py
+    written = {r["members"]: r["definition"] for r in tsv(wp)} \
+        if wp.exists() else {}
     groups, of = {}, {}
     for k in by:                            # the order of the deck
         if k in of or not edge[k]:
@@ -485,8 +488,9 @@ def synonym_groups(cs, defs, own):
         if len(members) < 2:
             continue
         g += 1
-        shared = next((defs[k][0] for k in members if not any(
-            own_problem(by[m], defs[k][0], own) for m in members)), "")
+        shared = next((d for d in [written.get(" ;; ".join(members), "")]
+                       + [defs[k][0] for k in members] if d and not any(
+            own_problem(by[m], d, own) for m in members)), "")
         for n, k in enumerate(members, 1):
             if shared:
                 out[k] = (str(n), shared)
