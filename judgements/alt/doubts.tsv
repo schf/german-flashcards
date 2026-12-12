@@ -114,3 +114,91 @@ n	word	about	question
 1748	Erklärung	senses	Is Erklärung in the sense "official declaration" stylistically marked as formal rather than neutral, as in "Sie müssen eine schriftliche Erklärung unterschreiben."?
 1757	mitteilen	senses	Is mitteilen stylistically marked as formal rather than neutral, as in "Bitte teilen Sie uns Ihre neue Adresse mit."?
 1769	eintragen	senses	Is in+D (Ich trage den Termin im Kalender ein.) also standard beside in+A, as in "Tragen Sie bitte Ihren Namen in das Formular ein."?
+1843	werfen	senses	Is werfen also used without an object in this sense, as in "Wer wirft als Nächster?", so that the object is optional?
+1865	riechen	senses	Is "etw(A) riechen" in the sense "ahnen, im Voraus wissen" common in everyday colloquial German, as in "Das konnte ich doch nicht riechen!"?
+1867	Geruch	senses	Is "Geruch" commonly used with "nach+D", as in "ein komischer Geruch nach Gas"?
+1875	Chips	senses	Is the snack "Chips" listed in dictionaries under the lemma "Chip" (rather than as a separate plural noun "Chips"), as in "Zum Film gibt es Chips und Cola"?
+1889	Mahnung	senses	Is „Mahnung“ in the sense of "warning, admonition" common today outside elevated or written style, as in „Der Unfall war eine Mahnung für alle Fahrer.“?
+1890	Schulden	senses	Is „bei+D“ a complement of „Schulden“ itself (and not only of „haben“), as in „Er hat hohe Schulden bei der Bank.“?
+1901	tauschen	senses	Is a dative object of the person wrong with "tauschen", so that "Ich tausche dir den Platz" is not correct German and only "mit dir" is used?
+1905	besorgen	senses	Is the dative in "Kannst du mir Brot besorgen?" a free dative, replaceable by "für mich", rather than an object fixed by "besorgen"?
+1908	Marke	senses	Is "Marke" alone, meaning "Briefmarke", still common in everyday German today, as in "Ich brauche noch eine Marke für diesen Brief"?
+1930	reichen	senses	Is "reichen" in the sense "hand, pass" neutral rather than formal (Kannst du mir bitte das Salz reichen?)?
+1931	Klamotten	senses	Is the dictionary lemma of "Klamotten" in the sense "clothes" the singular "Klamotte" (Ich muss meine Klamotten noch einpacken)?
+1937	aussuchen	senses	Kann „aussuchen“ in diesem Sinn ohne Objekt stehen, z. B. „Du darfst aussuchen.“?
+1940	auswählen	senses	Kann „auswählen“ in diesem Sinn ohne Objekt stehen, z. B. „Bitte wählen Sie aus.“?
+1941	verlieren	senses	Ist das Akkusativobjekt im Sinn „etwas nicht mehr haben“ obligatorisch, sodass „Ich habe verloren.“ nur „ein Spiel verloren“ bedeutet?
+1946	bieten	senses	Is the dative in `sich(A) (jdm) bieten` correct, as in "Plötzlich bot sich mir eine gute Gelegenheit"?
+1948	eröffnen	senses	Is intransitive eröffnen standard German, with the shop as subject, as in "Neben unserem Haus hat ein neues Café eröffnet"?
+1967	hin	senses	Is "hin" in "Mein Handy ist hin" classed as an adjective, rather than as an adverb?
+1979	übernachten	senses	Can „übernachten“ stand without any place adverbial, as in „Möchtest du heute übernachten?“, so that the adverbial is optional and not required?
+1988	losgehen	senses	Is „losgehen“ in the sense "anfangen" colloquial rather than neutral, as in „Wann geht der Film los?“?
+2004	herum	senses	Is „verkehrt herum“ written as two words, as in „Du hast den Pullover verkehrt herum an.“?
+2017	positiv	senses	Is "auf+A" a complement of the adjective "positiv" itself (e.g. "Der Test war positiv auf Corona"), rather than only of "getestet" in "positiv auf Corona getestet"?
+2018	negativ	senses	Is "auf+A" a complement of the adjective "negativ" itself (e.g. "Der Test war negativ auf Corona"), rather than only of "getestet" in "negativ auf Corona getestet"?
+2031	vermeiden	senses	Can vermeiden take a zu-infinitive (with correlate es), as in "Ich vermeide es, abends spät zu essen"?
+2037	brechen	senses	Is brechen in the sense "vomit" colloquial rather than neutral, as in "Das Kind hat in der Nacht zweimal gebrochen"?
+2079	schützen	senses	Can schützen be used without an accusative object in the same sense, as in "Diese Creme schützt vor Sonnenbrand."?
+2083	überzeugen	senses	Can überzeugen in the sense "to convince" be used without an object, as in "Der neue Bewerber hat im Gespräch überzeugt."?
+2090	Vorteil	senses	Is "gegenüber+D" a complement fixed by Vorteil, as in "Er hat einen Vorteil gegenüber den anderen Bewerbern."?
+2091	Nachteil	senses	Is "gegenüber+D" a complement fixed by Nachteil, as in "Kleine Firmen haben einen Nachteil gegenüber großen Konzernen."?
+2101	besprechen	senses	Is "jdm etw besprechen" (with a dative object, meaning "discuss something with someone") wrong in modern German, so that only "etw mit jdm besprechen" is correct, as in "Ich muss das noch mit meinem Chef besprechen."?
+2112	Vorschlag	senses	Is "zu+D" a complement fixed by "Vorschlag" (as in "Haben Sie einen Vorschlag zur Lösung des Problems?"), rather than a free addition?
+2113	Kenntnis	senses	Is "in+D" the usual complement of "Kenntnisse" in the sense "skills", as in "Für die Stelle brauchen Sie gute Kenntnisse in Englisch."?
+2118	lösen	senses	Is "eine Fahrkarte lösen" still in neutral everyday use today, as in "Sie müssen vor der Fahrt am Automaten eine Fahrkarte lösen."?
+2183	leihen	senses	In the sense "borrow", is `leihen` without the dative reflexive also normal, as in "Ich leihe Geld von meinem Bruder."?
+2189	Schulsache	senses	Is "Schulsache" in the sense "things for school" used only in the plural, as in "Pack bitte deine Schulsachen für morgen ein!"?
+2212	anhören	senses	Can the dative reflexive in the sense "listen to attentively" be left out without changing the meaning, as in "Der Chef hat die Mitarbeiter angehört" beside "Ich höre mir das Lied an"?
+2218	treiben	senses	Must "treiben" in the sense "drift" have a place or direction adverbial, so that "Das Boot treibt." alone is incomplete (Ein leeres Boot treibt auf dem See)?
+2222	zeichnen	senses	Is "zeichnen" in the sense "sign" common enough outside business language for a learner to need it (Der Chef zeichnet jeden Vertrag selbst)?
+2231	Krimi	senses	Is "Krimi" in the sense "crime novel or film" stylistically neutral rather than colloquial today (Am Sonntagabend sehen wir immer einen Krimi im Fernsehen)?
+2236	stattfinden	senses	Is „stattfinden“ complete without a place or time adverbial, as in „Das Konzert findet trotz Regen statt.“?
+2242	genießen	senses	Can „genießen“ be used without an object, as in „Er kann einfach nicht genießen.“?
+2248	ausprobieren	senses	Can „ausprobieren“ take an ob-clause, as in „Ich probiere aus, ob das Programm funktioniert.“?
+2249	planen	senses	Can „planen“ be used without an object, as in „Wir müssen besser planen.“?
+2262	nutzen	senses	Is "jdn nutzen" (a person as object, meaning "to make use of someone") common enough in neutral German to belong in the pattern, as in "Er nutzt seine Kollegen nur"?
+2263	erfahren	senses	Does the adjective "erfahren" take the preposition "in+D", as in "Unsere Kollegin ist in der Buchhaltung sehr erfahren"?
+2307	entstehen	senses	Is "aus" a fixed preposition of "entstehen" (not a free adverbial) in "Aus der kleinen Idee ist eine große Firma entstanden"?
+2326	wild	senses	Is "wild" in the sense "unauthorized" neutral rather than colloquial in "Wildes Parken kostet hier ein Bußgeld"?
+2327	stechen	senses	Is "die Sonne sticht" neutral rather than colloquial in "Die Sonne sticht heute schon am Morgen"?
+2373	stehlen	senses	Is "sich irgendwohin stehlen" (Er stahl sich leise aus dem Zimmer.) in common everyday use rather than only literary?
+2377	fliehen	senses	Is "aus+D" with fliehen only a free directional adverbial and not a fixed complement, as in "Sie ist aus ihrem Land geflohen"?
+2403	Krieg	senses	Does the noun "Krieg" take "gegen+A" as a typical prepositional complement (as in "Das Land führt seit zwei Jahren Krieg gegen seinen Nachbarn.")?
+2410	auswandern	senses	Can "auswandern" be used without a direction adverbial, as in "Seine Eltern sind ausgewandert."?
+2419	Gewalt	senses	Does "Gewalt" in the sense "violence" take "gegen+A" as a typical prepositional complement (as in "Gewalt gegen Kinder ist verboten.")?
+2428	einwandern	senses	Is the direction complement optional with "einwandern", so that "Seine Eltern sind 1995 eingewandert." is a complete, natural sentence?
+2450	kämmen	senses	Is "kämmen" normally used only with an object, so that the absolute use "Sie kämmt gerade." is unusual?
+2457	erneut	senses	Is "erneut" classed as an adjective (used attributively and adverbially) rather than as an adverb only, as in "Der Zug hatte heute erneut Verspätung"?
+2467	desto	senses	Is "desto" in "Je früher du kommst, desto besser ist es" an adverb rather than a conjunction?
+2471	soweit	senses	Is the adverb in "Mir geht es so weit gut" and "Bist du so weit?" written as two words, so that one-word "soweit" is only a conjunction?
+2483	belegen	senses	Is "mit+D" a complement fixed by "belegen" in the sense "top (bread)", and not merely a free instrumental, as in "Sie belegt das Brot mit Käse"?
+2487	bilden	senses	Is "sich bilden" (= entstehen) best treated as a separate sense from transitive "etw bilden", as in "Vor der Kasse bildete sich eine lange Schlange"?
+2511	ausschließlich	senses	Is "ausschließlich" in "Der Parkplatz ist ausschließlich für Kunden" an adverb rather than the adverbial use of the adjective?
+2560	grundsätzlich	senses	Is "grundsätzlich" in "Das ist grundsätzlich möglich" an adjective used adverbially, rather than an adverb?
+2676	Aussage	senses	Can Aussage take both über+A and zu+D, as in "eine Aussage über den Unfall" and "eine Aussage zum Unfall machen"?
+2677	zutreffend	senses	Is the adjective used with auf+A, as in "die auf Sie zutreffenden Angaben"?
+2727	beschädigen	senses	Is "beschädigen" used with a person as object (jdn beschädigen) in normal German, or only with things, as in "Die Helfer haben den Schrank beschädigt"?
+2779	reif	senses	Is "reif für+A" in the sense "ready for (a task)" a separate common use, apart from "in need of", as in "Er ist reif für eine neue Aufgabe"?
+2851	befinden	senses	Is "über etw(A) befinden" (to decide officially) common enough outside legal language to teach, as in "Die Behörde befindet in den nächsten Wochen über Ihren Antrag."?
+2884	unwohl	senses	Is the dative in "Mir ist heute etwas unwohl." a complement that "unwohl" itself calls for, so that it should be written as "(jdm) unwohl"?
+2903	anfühlen	senses	Is the transitive use "etw(A) anfühlen" (to touch something to check it) common today, as in "Fühl mal die Heizung an, sie ist kalt."?
+2906	Folge	senses	Is "Folge" in the sense "sequence, series" common in everyday German, as in "Es gab eine Folge von Unfällen auf dieser Straße."?
+2921	Betriebsrat	senses	Is "Betriebsrat" commonly used for a single member of the works council, as in "Herr Weber ist seit drei Jahren Betriebsrat in unserer Firma."?
+2944	verlangen	senses	Is "verlangen nach+D" neutral in register, not elevated, in "Der Kranke verlangt nach einem Arzt."?
+2950	einschreiben	senses	Is "einen Brief einschreiben (lassen)" in common use today as a verb for sending a letter by registered mail?
+2969	Lehrstelle	senses	Is "als+N" a complement fixed by the noun Lehrstelle, as in "eine Lehrstelle als Elektriker"?
+2988	klettern	senses	Can klettern stand without a direction in the same sense, as in "Ich klettere gern."?
+2997	segeln	senses	Can segeln stand without a direction, as in "Wir segeln gern."?
+3013	verkleiden	senses	Does the noun after "als" agree in the accusative with the reflexive object, so that "Ich verkleide mich als Piraten" is the standard form (rather than "als Pirat")?
+3027	Christkind	senses	Is "Christkind" in the sense "infant Jesus" in common use today, as in "In der Krippe liegt das Christkind."?
+3031	Probe	senses	Is "Probe" in the sense "trial, test" a sense in common use beyond fixed phrases like "auf Probe", as in "Er arbeitet die ersten sechs Monate auf Probe."?
+3036	fantastisch	senses	Is "fantastisch" in the sense "unreal, imaginary" in common use today, as in "Er erzählt den Kindern fantastische Geschichten von Drachen und Zauberern."?
+3046	abschalten	senses	Is "abschalten" also used intransitively with a device as subject in the same sense, as in "Die Maschine schaltet automatisch ab."?
+3076	live	senses	Is "live" in "Das Spiel wird heute Abend live im Fernsehen gezeigt" an adverb rather than an adjective?
+3077	weitergeben	senses	Is a dative object also usual with "weitergeben" (e.g. "Er gibt mir die Information weiter") besides "an+A" in "Ihre Daten werden nicht an Dritte weitergegeben"?
+3096	vermutlich	senses	Is "vermutlich" in "Der Zug hat vermutlich wieder Verspätung" an adjective used adverbially, with the same meaning as attributive "der vermutliche Täter"?
+3097	Celsius	senses	Is "Celsius" in "25 Grad Celsius" classed as a noun (Substantiv) rather than a proper name (Eigenname)?
+3122	Pessach	senses	Is "Pessach" listed in dictionaries as an ordinary noun (Substantiv, like "Ostern") rather than as a proper name, as in "Die Familie feiert Pessach mit einem großen Essen."?
+3160	Bund	senses	Is "Bund" in the sense "bunch" neuter, so that "Ich kaufe ein Bund Petersilie" is correct (rather than "einen Bund")?
+3169	kritisieren	senses	Is "jdn für etw(A) kritisieren" standard German, so that für+A belongs in the pattern, as in "Die Opposition kritisiert die Regierung für ihre Politik."?
+3208	Kapitulation	senses	Is "Kapitulation vor+D" a usual construction, as in "die Kapitulation vor dem Feind"?

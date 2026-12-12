@@ -1,0 +1,918 @@
+lemma	pos	property	ours	wiktionary
+gut	Adjektiv	comparative	- | besser	besser
+gut	Adjektiv	superlative	- | besten	besten
+gut	Adjektiv	declines	no | yes	yes
+Morgen	Substantiv	gender	m	m | n
+Morgen	Substantiv	plural	Morgen	- | Morgen
+Tag	Substantiv	gender	m	m | n | pl
+Tag	Substantiv	plural	Tage	- | Tage | Tags
+heißen	Verb	preterite	hieß	heißte | hieß
+heißen	Verb	participle	geheißen	geheißen | geheißt | heißen
+alt	Adjektiv	comparative	- | älter	älter
+alt	Adjektiv	superlative	- | ältesten	ältesten
+alt	Adjektiv	declines	yes	no | yes
+sehr	Adverb	comparative	- | mehr	mehr
+sehr	Adverb	superlative	- | meisten	meisten
+brauchen	Verb	participle	brauchen | gebraucht	gebraucht
+okay	Adjektiv	comparative	-	okayer
+okay	Adjektiv	superlative	-	okaysten
+Hilfe	Substantiv	plural	- | Hilfen	Hilfen
+Uhr	Substantiv	plural	- | Uhren	Uhren
+Mittag	Substantiv	gender	m	m | n
+Zeit	Substantiv	plural	- | Zeiten	Zeiten
+lang	Adjektiv	use	both	attributive | both
+Viertel	Substantiv	gender	n	f | n
+halb	Adjektiv	declines	no | yes	yes
+halb	Adjektiv	use	attributive | predicative	attributive
+später	Adjektiv	use	attributive	attributive | both
+Deutschland	Eigenname	article	no	no | yes
+richtig	Adjektiv	comparative	- | richtiger	richtiger
+richtig	Adjektiv	superlative	- | richtigsten	richtigsten
+richtig	Adjektiv	declines	no | yes	yes
+richtig	Adjektiv	use	attributive | both | predicative	attributive | both
+falsch	Adjektiv	comparative	- | falscher	-
+falsch	Adjektiv	superlative	- | falschesten	-
+deutsch	Adjektiv	comparative	-	deutscher
+deutsch	Adjektiv	superlative	-	deutschesten
+Alphabet	Substantiv	gender	n	m | n
+Alphabet	Substantiv	plural	Alphabete	Alphabete | Alphabeten
+Alphabet	Substantiv	class	strong	strong | weak
+Übung	Substantiv	plural	- | Übungen	Übungen
+einfach	Adjektiv	comparative	- | einfacher	einfacher
+einfach	Adjektiv	superlative	- | einfachsten	einfachsten
+einfach	Adjektiv	declines	yes	no | yes
+Deutsche	Substantiv	plural	- | Deutschen	- | Deutsche | Deutschen
+müde	Adjektiv	declines	yes	no | yes
+müde	Adjektiv	use	both	both | predicative
+Frau	Substantiv	plural	- | Frauen	Frauen
+Mensch	Substantiv	gender	m	m | n
+Mensch	Substantiv	plural	Menschen	Menschen | Menscher
+Mensch	Substantiv	class	weak	strong | weak
+jung	Adjektiv	use	both	attributive | both
+Geschwister	Substantiv	gender	pl	n
+Opa	Substantiv	gender	m	m | n
+Opa	Substantiv	plural	Opas	- | Opas
+Junge	Substantiv	gender	m | n	m
+Junge	Substantiv	plural	Jungen	Jungen | Jungs
+Junge	Substantiv	class	adjectival | weak	weak
+Post	Substantiv	gender	f | m | n	f | m
+Post	Substantiv	plural	- | Posts	- | Posten | Posts
+unterschreiben	Verb	present	unterschreibt	schreibt unter | unterschreibt
+unterschreiben	Verb	preterite	unterschrieb	schrieb unter | unterschrieb
+unterschreiben	Verb	participle	unterschrieben	untergeschrieben | unterschrieben
+unterschreiben	Verb	separable	no	no | yes
+Stuhl	Substantiv	plural	- | Stühle	Stühle
+kaputt	Adjektiv	comparative	- | kaputter	kaputter
+kaputt	Adjektiv	superlative	- | kaputtesten	kaputtesten
+kaputt	Adjektiv	declines	no | yes	yes
+kaputt	Adjektiv	use	both | predicative	both
+groß	Adjektiv	comparative	- | größer	größer
+groß	Adjektiv	declines	no | yes	yes
+groß	Adjektiv	use	both | predicative	attributive | both
+Licht	Substantiv	plural	Lichter	- | Lichter
+Nachbar	Substantiv	class	strong | weak	weak
+Salat	Substantiv	gender	m	f | m | n
+Salat	Substantiv	plural	Salate	- | Salate | Salats
+Cola	Substantiv	gender	f	f | n
+Cola	Substantiv	plural	Colas	Cola | Colas
+Kaffee	Substantiv	gender	m	m | n
+mögen	Verb	present	mag | möchte	mag
+Gemüse	Substantiv	plural	- | Gemüse	Gemüse
+Käse	Substantiv	plural	- | Käse	Käse
+Essen	Substantiv	plural	- | Essen	Essen
+Butter	Substantiv	gender	f	f | n
+Butter	Substantiv	plural	-	- | Butters
+Milch	Substantiv	plural	-	- | Milche | Milchen
+Saft	Substantiv	plural	- | Säfte	Säfte
+Tee	Substantiv	gender	m	m | n
+lecker	Adjektiv	declines	yes	no | yes
+lecker	Adjektiv	use	both	both | predicative
+Reis	Substantiv	gender	m	m | n
+Reis	Substantiv	plural	-	- | Reiser
+Zucker	Substantiv	plural	-	Zucker
+Bier	Substantiv	plural	Biere	- | Bier | Biere
+rot	Adjektiv	superlative	- | rotesten | rötesten	rotesten | rötesten
+blau	Adjektiv	comparative	- | blauer	blauer
+blau	Adjektiv	superlative	- | blauesten | blausten	blauesten | blausten
+blau	Adjektiv	use	both | predicative	attributive | both | predicative
+braun	Adjektiv	comparative	- | brauner	brauner
+braun	Adjektiv	superlative	- | braunsten	braunsten
+Euro	Substantiv	gender	m	f | m
+Euro	Substantiv	plural	Euro | Euros	- | Euro | Euros
+schwarz	Adjektiv	comparative	- | schwärzer	schwärzer
+Stück	Substantiv	plural	- | Stücke	- | Stück | Stücke
+Bus	Substantiv	gender	m	f | m
+laufen	Verb	auxiliary	sein	haben | sein
+Zug	Substantiv	plural	- | Züge	Züge
+Taxi	Substantiv	plural	Taxis	Taxen | Taxis
+Polizei	Substantiv	plural	-	Polizeien
+krank	Adjektiv	comparative	kränker	- | kränker
+krank	Adjektiv	superlative	kränksten	- | kränksten
+gesund	Adjektiv	comparative	gesunder | gesünder	gesünder
+Hand	Substantiv	gender	f	f | n
+weh	Adjektiv	comparative	-	weher
+weh	Adjektiv	superlative	-	wehesten | wehsten
+weh	Adjektiv	declines	no | yes	yes
+weh	Adjektiv	use	both | predicative	both
+Fieber	Substantiv	plural	-	Fieber
+Husten	Substantiv	gender	m	m | n
+Husten	Substantiv	plural	-	Husten
+schön	Adjektiv	declines	yes	no | yes
+schön	Adjektiv	use	both	attributive | both | predicative
+Musik	Substantiv	plural	-	Musiken
+Spaß	Substantiv	plural	- | Späße	Späße
+Freizeit	Substantiv	plural	-	Freizeiten
+Sport	Substantiv	plural	-	Sporte
+Fußball	Substantiv	plural	- | Fußbälle	Fußbälle
+warm	Adjektiv	comparative	- | wärmer	wärmer
+warm	Adjektiv	superlative	- | wärmsten	wärmsten
+kalt	Adjektiv	comparative	- | kälter	kälter
+kalt	Adjektiv	superlative	- | kältesten	kältesten
+Wetter	Substantiv	gender	n	m | n | pl
+Wetter	Substantiv	plural	-	Wetter
+Regen	Substantiv	plural	-	Regen
+schneien	Verb	auxiliary	haben	haben | sein
+angenehm	Adjektiv	declines	yes	no | yes
+angenehm	Adjektiv	use	both	both | predicative
+los	Adjektiv	comparative	-	- | loser
+los	Adjektiv	superlative	-	- | losesten
+herzlich	Adjektiv	comparative	- | herzlicher	herzlicher
+herzlich	Adjektiv	superlative	- | herzlichsten	herzlichsten
+herzlich	Adjektiv	use	both | predicative	both
+bald	Adverb	comparative	eher	- | eher
+bald	Adverb	superlative	ehesten	- | ehesten
+Mitternacht	Substantiv	plural	-	Mitternächte
+kurz	Adjektiv	use	both	attributive | both
+oft	Adverb	superlative	- | öftesten	öftesten
+selten	Adjektiv	comparative	seltener	- | seltener
+selten	Adjektiv	superlative	seltensten	- | seltensten
+selten	Adjektiv	use	both	attributive | both
+frei	Adjektiv	comparative	- | freier	freier
+frei	Adjektiv	superlative	- | freiesten | freisten	freiesten | freisten
+frei	Adjektiv	use	attributive | both	both
+gleich	Adjektiv	declines	no | yes	yes
+gleich	Adjektiv	use	both | predicative	both
+ungefähr	Adjektiv	use	attributive | both	attributive
+gerade	Adjektiv	comparative	- | gerader	gerader
+gerade	Adjektiv	superlative	- | geradesten	geradesten
+Mal	Substantiv	plural	Male	Mal | Male
+anziehen	Verb	auxiliary	haben	haben | sein
+Moment	Substantiv	gender	m	m | n
+früh	Adjektiv	superlative	frühesten	frühesten | frühsten
+früher	Adjektiv	use	attributive	attributive | both
+Meter	Substantiv	gender	m | n	m
+Zentimeter	Substantiv	gender	m | n	m
+Europa	Eigenname	gender	n	f | n
+Herkunft	Substantiv	plural	-	Herkünfte
+Irak	Eigenname	gender	m	m | n
+Iran	Eigenname	gender	m	m | n
+Iran	Eigenname	article	no | yes	yes
+Niederlande	Eigenname	gender	pl	-
+werden	Verb	preterite	- | wurde	wurde
+werden	Verb	participle	- | geworden	geworden | worden
+werden	Verb	auxiliary	- | sein	sein
+sollen	Verb	participle	- | gesollt | sollen	gesollt | sollen
+sollen	Verb	auxiliary	- | haben	haben
+Heimat	Substantiv	plural	-	Heimaten
+schwer	Adjektiv	declines	yes	no | yes
+schwer	Adjektiv	use	both	attributive | both
+Aussprache	Substantiv	plural	- | Aussprachen	Aussprachen
+dürfen	Verb	present	darf | dürfte	darf
+dürfen	Verb	preterite	- | durfte	durfte
+dürfen	Verb	participle	- | dürfen | gedurft	dürfen | gedurft
+dürfen	Verb	auxiliary	- | haben	haben
+Aufgabe	Substantiv	plural	- | Aufgaben	Aufgaben
+Unterricht	Substantiv	plural	-	Unterrichte
+ziemlich	Adjektiv	comparative	-	ziemlicher
+ziemlich	Adjektiv	superlative	-	ziemlichsten
+ziemlich	Adjektiv	use	attributive	attributive | both
+gar	Adjektiv	declines	yes	no | yes
+gar	Adjektiv	use	both	both | predicative
+Test	Substantiv	plural	Tests	Teste | Tests
+USA	Eigenname	gender	pl	-
+wiederholen	Verb	present	wiederholt	holt wieder | wiederholt
+wiederholen	Verb	preterite	wiederholte	holte wieder | wiederholte
+wiederholen	Verb	participle	wiederholt	wiedergeholt | wiederholt
+wiederholen	Verb	separable	no	no | yes
+übersetzen	Verb	present	übersetzt	setzt über | übersetzt
+übersetzen	Verb	preterite	übersetzte	setzte über | übersetzte
+übersetzen	Verb	participle	übersetzt	übergesetzt | übersetzt
+übersetzen	Verb	auxiliary	haben	haben | sein
+übersetzen	Verb	separable	no	no | yes
+ruhig	Adjektiv	declines	yes	no | yes
+ruhig	Adjektiv	use	both	both | predicative
+Liebe	Substantiv	plural	- | Lieben	Lieben
+lieb	Adjektiv	declines	no | yes	yes
+lieb	Adjektiv	use	attributive | both | predicative	attributive | both
+glücklich	Adjektiv	declines	yes	no | yes
+bekannt	Adjektiv	comparative	- | bekannter	bekannter
+bekannt	Adjektiv	superlative	- | bekanntesten	bekanntesten
+bekannt	Adjektiv	declines	no | yes	yes
+bekannt	Adjektiv	use	both | predicative	both
+Bekannte	Substantiv	gender	f | m	f
+Bekannte	Substantiv	plural	Bekannten	Bekannte | Bekannten
+natürlich	Adjektiv	use	both	attributive | both
+echt	Adjektiv	comparative	- | echter	echter
+echt	Adjektiv	superlative	- | echtesten	echtesten
+echt	Adjektiv	use	both	attributive | both
+Erwachsene	Substantiv	plural	Erwachsenen	Erwachsene | Erwachsenen
+Grund	Substantiv	plural	- | Gründe	Gründe
+bestimmt	Adjektiv	comparative	- | bestimmter	bestimmter
+bestimmt	Adjektiv	superlative	- | bestimmtesten	bestimmtesten
+eigentlich	Adjektiv	use	attributive	attributive | both
+lustig	Adjektiv	declines	yes	no | yes
+lustig	Adjektiv	use	both	both | predicative
+Idee	Substantiv	plural	- | Ideen	Ideen
+Jugendliche	Substantiv	gender	f | m	f
+Jugendliche	Substantiv	plural	Jugendlichen	Jugendliche | Jugendlichen
+Dame	Substantiv	plural	Damen	- | Damen
+Verwandte	Substantiv	gender	f | m	f
+Verwandte	Substantiv	plural	Verwandten	Verwandte | Verwandten
+sympathisch	Adjektiv	use	both	attributive | both
+Besuch	Substantiv	plural	- | Besuche	Besuche
+Gast	Substantiv	plural	Gäste	Gasten | Gäste
+wirklich	Adjektiv	comparative	-	wirklicher
+wirklich	Adjektiv	superlative	-	wirklichsten
+wirklich	Adjektiv	use	both	attributive | both
+schrecklich	Adjektiv	comparative	- | schrecklicher	schrecklicher
+schrecklich	Adjektiv	superlative	- | schrecklichsten	schrecklichsten
+schrecklich	Adjektiv	declines	no | yes	yes
+schrecklich	Adjektiv	use	attributive | both | predicative	both
+Stress	Substantiv	plural	-	Stresse
+klar	Adjektiv	declines	yes	no | yes
+klar	Adjektiv	use	both	both | predicative
+egal	Adjektiv	comparative	-	egaler
+egal	Adjektiv	superlative	-	egalsten
+egal	Adjektiv	declines	no	no | yes
+egal	Adjektiv	use	predicative	both | predicative
+hübsch	Adjektiv	comparative	- | hübscher	hübscher
+hübsch	Adjektiv	superlative	- | hübschesten	hübschesten
+hübsch	Adjektiv	declines	yes	no | yes
+hübsch	Adjektiv	use	attributive | both	attributive | both | predicative
+Gefühl	Substantiv	plural	- | Gefühle	Gefühle
+sicher	Adjektiv	declines	no | yes	yes
+sicher	Adjektiv	use	both | predicative	both
+Angabe	Substantiv	plural	- | Angaben	Angaben
+männlich	Adjektiv	comparative	-	männlicher
+männlich	Adjektiv	superlative	-	männlichsten
+weiblich	Adjektiv	comparative	-	weiblicher
+weiblich	Adjektiv	superlative	-	weiblichsten
+Familienstand	Substantiv	plural	-	Familienstände
+ledig	Adjektiv	comparative	-	lediger
+ledig	Adjektiv	superlative	-	ledigsten
+ledig	Adjektiv	declines	yes	no | yes
+ledig	Adjektiv	use	both	attributive | both | predicative
+scheiden	Verb	auxiliary	haben	haben | sein
+Ordnung	Substantiv	plural	-	Ordnungen
+Quadratmeter	Substantiv	gender	m	m | n
+Spiegel	Eigenname	gender	m	n
+Spiegel	Eigenname	article	yes	no
+Regal	Substantiv	plural	Regale	Regale | Regalien
+fertig	Adjektiv	comparative	-	fertiger
+fertig	Adjektiv	superlative	-	fertigsten
+sitzen	Verb	auxiliary	haben	haben | sein
+WG	Substantiv	gender	f	f | m | n
+WG	Substantiv	plural	WGs	- | WGs
+umziehen	Verb	present	zieht um	umzieht | zieht um
+umziehen	Verb	preterite	zog um	umzog | zog um
+umziehen	Verb	participle	umgezogen	umgezogen | umzogen
+umziehen	Verb	separable	yes	no | yes
+Loch	Substantiv	gender	n	m | n
+Loch	Substantiv	plural	Löcher	Lochs | Löcher
+Metall	Substantiv	gender	m | n	n
+Plastik	Substantiv	gender	n	f | n
+Plastik	Substantiv	plural	-	- | Plastiken
+praktisch	Adjektiv	comparative	- | praktischer	praktischer
+praktisch	Adjektiv	superlative	- | praktischsten	praktischsten
+breit	Adjektiv	declines	yes	no | yes
+breit	Adjektiv	use	both	both | predicative
+Geschirr	Substantiv	plural	-	Geschirre
+Wäsche	Substantiv	plural	-	Wäschen
+Aufzug	Substantiv	plural	- | Aufzüge	Aufzüge
+Stock	Substantiv	plural	Stock | Stöcke	- | Stock | Stöcke
+Toilettenpapier	Substantiv	plural	-	Toilettenpapiere
+sauber	Adjektiv	superlative	- | saubersten	saubersten
+Strom	Substantiv	plural	- | Ströme	Ströme
+Mineralwasser	Substantiv	plural	Mineralwässer	Mineralwasser | Mineralwässer
+Messer	Substantiv	gender	n	m | n
+backen	Verb	participle	gebacken	gebacken | gebackt
+hart	Adjektiv	use	both	attributive | both
+weich	Adjektiv	use	both	attributive | both
+Pommes	Substantiv	gender	pl	f
+Orange	Substantiv	gender	f	f | n
+Orange	Substantiv	plural	Orangen	Orange | Orangen | Oranges
+orange	Adjektiv	comparative	-	oranger
+Müsli	Substantiv	gender	n	f | m | n
+Schnitzel	Substantiv	gender	n	m | n
+Mehl	Substantiv	plural	-	Mehle
+voll	Adjektiv	comparative	- | voller	voller
+voll	Adjektiv	superlative	- | vollsten	vollsten
+voll	Adjektiv	use	attributive | both | predicative	both | predicative
+satt	Adjektiv	comparative	- | satter	satter
+satt	Adjektiv	superlative	- | sattesten	sattesten
+satt	Adjektiv	use	both | predicative	attributive | both | predicative
+Quittung	Substantiv	plural	- | Quittungen	Quittungen
+Bargeld	Substantiv	plural	-	Bargelder
+grau	Adjektiv	superlative	grauesten | grausten	- | grauesten | grausten
+grau	Adjektiv	use	both	attributive | both
+hell	Adjektiv	use	both	attributive | both
+offen	Adjektiv	comparative	- | offener	offener
+offen	Adjektiv	superlative	- | offensten	offensten
+Konto	Substantiv	plural	Konten | Kontos	Konten
+IBAN	Substantiv	plural	IBANs	-
+Kunde	Substantiv	gender	m	f | m
+Kunde	Substantiv	class	weak	strong | weak
+Pfand	Substantiv	plural	- | Pfänder	Pfänder
+Kleidung	Substantiv	plural	-	Kleidungen
+Schein	Substantiv	plural	- | Scheine	Scheine
+Laden	Substantiv	gender	m	m | n
+Laden	Substantiv	plural	Läden	- | Läden
+Jeans	Substantiv	gender	f | pl	f | n
+Jeans	Substantiv	plural	Jeans	- | Jeans
+Rock	Substantiv	plural	- | Röcke	- | Rocks | Röcke
+Kilogramm	Substantiv	plural	Kilogramm | Kilogramme	Kilogramme
+Gramm	Substantiv	plural	Gramm | Gramme	Gramme
+geschlossen	Adjektiv	comparative	- | geschlossener	geschlossener
+geschlossen	Adjektiv	superlative	- | geschlossensten	geschlossensten
+geschlossen	Adjektiv	use	both	attributive | both
+abfahren	Verb	auxiliary	sein	haben | sein
+liegen	Verb	auxiliary	haben	haben | sein
+Ort	Substantiv	gender	m	m | n
+Ort	Substantiv	plural	Orte	Ort | Orte | Örter
+weit	Adjektiv	declines	yes	no | yes
+weit	Adjektiv	use	both	attributive | both | predicative
+reisen	Verb	preterite	reiste	reiste | ries
+reisen	Verb	participle	gereist	gereist | geriesen
+landen	Verb	auxiliary	sein	haben | sein
+Verkehr	Substantiv	plural	-	Verkehre
+Mitte	Substantiv	plural	-	Mitten
+Platz	Substantiv	plural	- | Plätze	Plätze
+abbiegen	Verb	auxiliary	sein	haben | sein
+Zahnpasta	Substantiv	plural	Zahnpasten	Zahnpastas | Zahnpasten
+Herz	Substantiv	plural	Herzen	Herz | Herzen
+Herz	Substantiv	class	weak	strong | weak
+allergisch	Adjektiv	comparative	-	allergischer
+allergisch	Adjektiv	superlative	-	allergischsten
+Gesicht	Substantiv	plural	Gesichter	- | Gesichte | Gesichter
+Magen	Substantiv	plural	Magen | Mägen	Mägen
+Blut	Substantiv	plural	-	Blute
+schwindelig	Adjektiv	declines	no | yes	yes
+schwindelig	Adjektiv	use	both | predicative	both
+Schnupfen	Substantiv	gender	m	m | n
+Praxis	Substantiv	plural	- | Praxen	- | Praktiken | Praxen
+Mund	Substantiv	gender	m	f | m
+Mund	Substantiv	plural	Münder	- | Münder
+möglich	Adjektiv	use	both	attributive | both
+beschäftigt	Adjektiv	comparative	- | beschäftigter	beschäftigter
+beschäftigt	Adjektiv	superlative	- | beschäftigtsten	beschäftigtsten
+Angestellte	Substantiv	gender	f | m	f
+Angestellte	Substantiv	plural	Angestellten	Angestellte | Angestellten
+Teilzeit	Substantiv	plural	-	Teilzeiten
+Steuer	Substantiv	plural	Steuer | Steuern	- | Steuer | Steuern
+Geschichte	Substantiv	plural	- | Geschichten	Geschichten
+Klasse	Substantiv	plural	- | Klassen	Klassen
+Lust	Substantiv	plural	- | Lüste	Lüste
+tanzen	Verb	auxiliary	haben	haben | sein
+Theater	Substantiv	plural	- | Theater	Theater
+SMS	Substantiv	gender	f	f | m | n
+SMS	Substantiv	plural	SMS	- | SMS
+Foto	Substantiv	gender	n	m | n
+Himmel	Substantiv	plural	- | Himmel	Himmel
+Feuer	Substantiv	plural	- | Feuer	Feuer
+Gras	Substantiv	plural	- | Gräser	Gräser
+Luft	Substantiv	plural	-	Lüfte
+Natur	Substantiv	plural	- | Naturen	Naturen
+Erde	Substantiv	plural	- | Erden	Erden
+hoch	Adjektiv	declines	yes	no | yes
+hoch	Adjektiv	use	both	attributive | both | predicative
+Temperatur	Substantiv	plural	- | Temperaturen	Temperaturen
+Grad	Substantiv	plural	Grade	Grad | Grade
+komplett	Adjektiv	use	both	attributive | both
+Anzahl	Substantiv	plural	-	- | Anzahlen
+Dauer	Substantiv	plural	-	Dauern
+Alltag	Substantiv	plural	-	Alltage
+rechtzeitig	Adjektiv	comparative	- | rechtzeitiger	-
+rechtzeitig	Adjektiv	superlative	- | rechtzeitigsten	-
+wach	Adjektiv	comparative	- | wacher	wacher
+wach	Adjektiv	superlative	- | wachsten	wachsten
+wöchentlich	Adjektiv	use	attributive	both
+Punkt	Substantiv	plural	- | Punkte	Punkte
+Höhe	Substantiv	plural	- | Höhen	Höhen
+Zukunft	Substantiv	plural	-	Zukünfte
+gewöhnlich	Adjektiv	comparative	- | gewöhnlicher	gewöhnlicher
+gewöhnlich	Adjektiv	superlative	- | gewöhnlichsten	gewöhnlichsten
+gewöhnlich	Adjektiv	use	both	attributive | both
+einzig	Adjektiv	declines	yes	no | yes
+einzig	Adjektiv	use	attributive	attributive | both
+Maß	Substantiv	gender	n	f | n
+Maß	Substantiv	plural	- | Maße	Maß | Maße | Maßen
+Schluss	Substantiv	plural	- | Schlüsse	Schlüsse
+gleichzeitig	Adjektiv	use	both	attributive | both
+Prozent	Substantiv	plural	Prozent | Prozente	Prozente
+vergangen	Adjektiv	use	attributive	attributive | both
+Beginn	Substantiv	plural	-	Beginne
+Vergangenheit	Substantiv	plural	-	Vergangenheiten
+ähnlich	Adjektiv	declines	yes	no | yes
+Reihe	Substantiv	plural	- | Reihen	Reihen
+relativ	Adjektiv	comparative	-	relativer
+relativ	Adjektiv	superlative	-	relativsten
+relativ	Adjektiv	declines	yes	no | yes
+relativ	Adjektiv	use	both	attributive | both
+eher	Adverb	superlative	ehesten	-
+Sinn	Substantiv	plural	- | Sinne	Sinne
+Neutrum	Substantiv	plural	Neutra | Neutren	- | Neutra | Neutren
+Art	Substantiv	plural	- | Arten	Arten
+Form	Substantiv	plural	- | Formen	Formen
+Bedeutung	Substantiv	plural	- | Bedeutungen	Bedeutungen
+Präsens	Substantiv	plural	- | Präsentia	- | Präsentia | Präsenzien
+völlig	Adjektiv	comparative	-	völliger
+völlig	Adjektiv	superlative	-	völligsten
+wohl	Adverb	comparative	- | wohler	- | besser | wohler
+wohl	Adverb	superlative	- | wohlsten	- | besten | wohlsten
+maskulin	Adjektiv	comparative	- | maskuliner	maskuliner
+maskulin	Adjektiv	superlative	- | maskulinsten	maskulinsten
+feminin	Adjektiv	comparative	- | femininer	femininer
+feminin	Adjektiv	superlative	- | femininsten	femininsten
+perfekt	Adjektiv	comparative	- | perfekter	perfekter
+perfekt	Adjektiv	superlative	- | perfektesten	perfektesten
+Teilnahme	Substantiv	plural	-	Teilnahmen
+fremd	Adjektiv	comparative	- | fremder	fremder
+fremd	Adjektiv	superlative	- | fremdesten	fremdesten
+Ahnung	Substantiv	plural	- | Ahnungen	Ahnungen
+unterstützen	Verb	present	unterstützt	stützt unter | unterstützt
+unterstützen	Verb	preterite	unterstützte	stützte unter | unterstützte
+unterstützen	Verb	participle	unterstützt	untergestützt | unterstützt
+unterstützen	Verb	separable	no	no | yes
+faul	Adjektiv	comparative	- | fauler	fauler
+faul	Adjektiv	superlative	- | faulsten	faulsten
+einsam	Adjektiv	use	both	attributive | both
+gemeinsam	Adjektiv	declines	no | yes	yes
+gemeinsam	Adjektiv	use	attributive | both | predicative	attributive | both
+sportlich	Adjektiv	use	both	attributive | both
+absolut	Adjektiv	use	both	attributive | both
+verrückt	Adjektiv	declines	no | yes	yes
+verrückt	Adjektiv	use	both | predicative	both
+Kindheit	Substantiv	plural	-	Kindheiten
+Kindergeld	Substantiv	plural	-	Kindergelder
+Elternzeit	Substantiv	plural	- | Elternzeiten	Elternzeiten
+blöd	Adjektiv	use	both	attributive | both
+doof	Adjektiv	superlative	doofsten	doofsten | döfsten
+dumm	Adjektiv	declines	yes	no | yes
+dumm	Adjektiv	use	both	both | predicative
+komisch	Adjektiv	use	both	attributive | both
+unmöglich	Adjektiv	comparative	- | unmöglicher	unmöglicher
+unmöglich	Adjektiv	superlative	- | unmöglichsten	unmöglichsten
+froh	Adjektiv	declines	yes	no | yes
+froh	Adjektiv	use	both	attributive | both | predicative
+unbedingt	Adjektiv	use	attributive	both
+Witz	Substantiv	plural	- | Witze	Witze
+überlegen	Verb	present	überlegt	legt über | überlegt
+überlegen	Verb	preterite	überlegte	legte über | überlegte
+überlegen	Verb	participle	überlegt	übergelegt | überlegt
+überlegen	Verb	separable	no	no | yes
+recht	Adjektiv	comparative	- | rechter	rechter
+recht	Adjektiv	superlative	- | rechtesten	rechtesten
+recht	Adjektiv	declines	no | yes	yes
+recht	Adjektiv	use	attributive | predicative	attributive | both
+Pech	Substantiv	plural	-	Peche
+privat	Adjektiv	comparative	- | privater	privater
+privat	Adjektiv	superlative	- | privatesten	privatesten
+Humor	Substantiv	plural	-	- | Humores
+Streit	Substantiv	plural	- | Streite	Streite
+unterhalten	Verb	present	unterhält	hält unter | unterhält
+unterhalten	Verb	preterite	unterhielt	hielt unter | unterhielt
+unterhalten	Verb	participle	unterhalten	untergehalten | unterhalten
+unterhalten	Verb	separable	no	no | yes
+einverstanden	Adjektiv	declines	no	no | yes
+einverstanden	Adjektiv	use	predicative	both | predicative
+wahr	Adjektiv	comparative	- | wahrer	wahrer
+wahr	Adjektiv	superlative	- | wahrsten	wahrsten
+stolz	Adjektiv	comparative	- | stolzer	stolzer
+stolz	Adjektiv	superlative	- | stolzesten	stolzesten
+furchtbar	Adjektiv	comparative	- | furchtbarer	furchtbarer
+furchtbar	Adjektiv	superlative	- | furchtbarsten	furchtbarsten
+furchtbar	Adjektiv	declines	no | yes	yes
+furchtbar	Adjektiv	use	both | predicative	both
+Bestätigung	Substantiv	plural	- | Bestätigungen	Bestätigungen
+Wohngeld	Substantiv	plural	-	Wohngelder
+Beamte	Substantiv	plural	Beamten	Beamte | Beamten
+Asyl	Substantiv	plural	-	Asyle
+freiwillig	Adjektiv	comparative	-	freiwilliger
+freiwillig	Adjektiv	superlative	-	freiwilligsten
+offiziell	Adjektiv	comparative	-	offizieller
+offiziell	Adjektiv	superlative	-	offiziellsten
+fällig	Adjektiv	declines	yes	no | yes
+fällig	Adjektiv	use	both	both | predicative
+persönlich	Adjektiv	use	both	attributive | both
+gesetzlich	Adjektiv	use	attributive | both	attributive
+Fall	Substantiv	gender	m	m | n
+Fall	Substantiv	plural	- | Fälle	- | Fallen | Fälle
+Arbeitslosengeld	Substantiv	plural	-	Arbeitslosengelder
+Grundsicherung	Substantiv	plural	-	Grundsicherungen
+Bescheid	Substantiv	plural	- | Bescheide	Bescheide
+Zwischenmiete	Substantiv	plural	- | Zwischenmieten	Zwischenmieten
+Regel	Substantiv	plural	- | Regeln	Regeln
+fest	Adjektiv	use	both	attributive | both
+Rand	Substantiv	plural	Ränder	Rand | Ränder
+Ding	Substantiv	plural	Dinge	Dinge | Dinger
+Leitung	Substantiv	plural	- | Leitungen	Leitungen
+Bettwäsche	Substantiv	plural	-	Bettwäschen
+Suche	Substantiv	plural	- | Suchen	Suchen
+eigen	Adjektiv	comparative	- | eigener	eigener
+eigen	Adjektiv	declines	no | yes	yes
+eigen	Adjektiv	use	attributive | both | predicative	attributive | both
+still	Adjektiv	comparative	- | stiller	stiller
+still	Adjektiv	superlative	- | stillsten	stillsten
+setzen	Verb	auxiliary	haben	haben | sein
+Altpapier	Substantiv	plural	-	Altpapiere
+Haushalt	Substantiv	plural	- | Haushalte	Haushalte
+Müllabfuhr	Substantiv	plural	- | Müllabfuhren	Müllabfuhren
+heizen	Verb	auxiliary	haben	haben | sein
+spitz	Adjektiv	declines	yes	no | yes
+spitz	Adjektiv	use	both	both | predicative
+Geschmack	Substantiv	plural	Geschmäcke | Geschmäcker	- | Geschmäcker
+Abendbrot	Substantiv	plural	-	Abendbrote
+Honig	Substantiv	plural	-	Honige
+Quark	Substantiv	gender	m	m | n
+Quark	Substantiv	plural	-	- | Quarks
+Alkohol	Substantiv	plural	-	Alkohole
+Mehrwertsteuer	Substantiv	plural	-	Mehrwertsteuern
+Girokonto	Substantiv	plural	Girokonten | Girokontos	Girokonten
+verschieden	Adjektiv	superlative	- | verschiedensten	verschiedensten
+Wolle	Substantiv	plural	-	Wollen
+Faden	Substantiv	plural	Fäden	Faden | Fäden
+Leder	Substantiv	plural	-	Leder
+Hut	Substantiv	gender	m	f | m
+Hut	Substantiv	plural	Hüte	- | Hüte
+Schal	Substantiv	plural	Schale | Schals	Schals
+Unterwäsche	Substantiv	plural	-	Unterwäschen
+eng	Adjektiv	declines	yes	no | yes
+eng	Adjektiv	use	both	both | predicative
+passend	Adjektiv	comparative	- | passender	passender
+passend	Adjektiv	superlative	- | passendsten	passendsten
+Auswahl	Substantiv	plural	-	Auswahlen
+zusätzlich	Adjektiv	use	attributive	attributive | both
+Umgebung	Substantiv	plural	- | Umgebungen	Umgebungen
+Rad	Substantiv	plural	Räder	Rad | Räder
+Boot	Substantiv	gender	n	m | n
+Boot	Substantiv	plural	Boote	Boote | Boots
+schmal	Adjektiv	comparative	schmaler | schmäler	- | schmaler | schmäler
+Gepäck	Substantiv	plural	-	Gepäcke
+verlassen	Adjektiv	comparative	- | verlassener	verlassener
+verlassen	Adjektiv	superlative	- | verlassensten	verlassensten
+folgen	Verb	auxiliary	sein	haben | sein
+Benzin	Substantiv	plural	- | Benzine	Benzine
+Medizin	Substantiv	plural	- | Medizinen	Medizinen
+positiv	Adjektiv	comparative	- | positiver	positiver
+positiv	Adjektiv	superlative	- | positivsten	positivsten
+negativ	Adjektiv	comparative	- | negativer	negativer
+negativ	Adjektiv	superlative	- | negativsten	negativsten
+Schlaf	Substantiv	plural	-	Schläfe
+Kondom	Substantiv	gender	n	m | n
+behindert	Adjektiv	comparative	-	behinderter
+behindert	Adjektiv	superlative	-	behindertsten
+fit	Adjektiv	declines	yes	no | yes
+fit	Adjektiv	use	both	both | predicative
+dringend	Adjektiv	use	both	attributive | both
+Gewicht	Substantiv	plural	- | Gewichte	Gewichte
+Bewegung	Substantiv	plural	- | Bewegungen	Bewegungen
+übergeben	Verb	present	übergibt	gibt über | übergibt
+übergeben	Verb	preterite	übergab	gab über | übergab
+übergeben	Verb	participle	übergeben	übergeben | übergegeben
+übergeben	Verb	separable	no	no | yes
+Tod	Substantiv	plural	- | Tode	Tode
+Wirtschaft	Substantiv	plural	- | Wirtschaften	Wirtschaften
+Betrieb	Substantiv	plural	- | Betriebe	Betriebe
+Kenntnis	Substantiv	plural	- | Kenntnisse	Kenntnisse
+Berufserfahrung	Substantiv	plural	-	Berufserfahrungen
+Arbeitslose	Substantiv	plural	Arbeitslosen	- | Arbeitslose | Arbeitslosen
+Koch	Substantiv	gender	m	m | n
+Koch	Substantiv	plural	Köche	- | Köche
+Verantwortung	Substantiv	plural	-	Verantwortungen
+selbstständig	Adjektiv	comparative	- | selbstständiger	selbstständiger
+selbstständig	Adjektiv	superlative	- | selbstständigsten	selbstständigsten
+Anerkennung	Substantiv	plural	- | Anerkennungen	Anerkennungen
+verantwortlich	Adjektiv	comparative	-	verantwortlicher
+verantwortlich	Adjektiv	superlative	-	verantwortlichsten
+verantwortlich	Adjektiv	use	both	attributive | both
+Auszubildende	Substantiv	plural	Auszubildenden	Auszubildende | Auszubildenden
+Plan	Substantiv	plural	Pläne	- | Pläne
+Uni	Substantiv	gender	f	f | n
+Chemie	Substantiv	plural	-	Chemien
+Studium	Substantiv	plural	- | Studien	Studien
+Nachhilfe	Substantiv	plural	-	Nachhilfen
+Note	Substantiv	plural	- | Noten	Noten
+Schulpflicht	Substantiv	plural	-	Schulpflichten
+Abitur	Substantiv	plural	- | Abiture	Abiture
+allgemein	Adjektiv	comparative	- | allgemeiner	allgemeiner
+allgemein	Adjektiv	superlative	- | allgemeinsten	allgemeinsten
+Literatur	Substantiv	plural	- | Literaturen	Literaturen
+Kultur	Substantiv	plural	- | Kulturen	Kulturen
+treiben	Verb	auxiliary	haben | hat | ist | sein	haben | sein
+Basketball	Substantiv	plural	- | Basketbälle	Basketbälle
+Schach	Substantiv	gender	n	m | n
+Schach	Substantiv	plural	-	- | Schache | Schachs
+Ausstellung	Substantiv	plural	- | Ausstellungen	Ausstellungen
+Neujahr	Substantiv	plural	-	Neujahre
+Lied	Substantiv	plural	Lieder	Liede | Lieder
+unternehmen	Verb	present	unternimmt	nimmt unter | unternimmt
+unternehmen	Verb	preterite	unternahm	nahm unter | unternahm
+unternehmen	Verb	participle	unternommen	untergenommen | unternommen
+unternehmen	Verb	separable	no	no | yes
+Zelt	Substantiv	gender	n	m | n
+Zelt	Substantiv	plural	Zelte	- | Zelte
+wunderschön	Adjektiv	comparative	- | wunderschöner	wunderschöner
+wunderschön	Adjektiv	superlative	- | wunderschönsten	wunderschönsten
+Bar	Substantiv	gender	f	f | n
+Bar	Substantiv	plural	Bars	Bar | Bars
+anhängen	Verb	preterite	hängte an	hing an | hängte an
+anhängen	Verb	participle	angehängt	angehangen | angehängt
+Anhang	Substantiv	plural	- | Anhänge	Anhänge
+automatisch	Adjektiv	comparative	-	- | automatischer
+automatisch	Adjektiv	superlative	-	- | automatischsten
+Werbung	Substantiv	plural	-	Werbungen
+Ton	Substantiv	plural	- | Tone | Töne	Tone | Töne
+wachsen	Verb	present	wächst	wachst | wächst
+wachsen	Verb	preterite	wuchs	wachste | wuchs
+wachsen	Verb	participle	gewachsen	gewachsen | gewachst
+wachsen	Verb	auxiliary	sein	haben | sein
+Klima	Substantiv	gender	n	f | n
+Landschaft	Substantiv	plural	- | Landschaften	Landschaften
+Stern	Eigenname	gender	m	-
+bewölkt	Adjektiv	comparative	- | bewölkter	bewölkter
+bewölkt	Adjektiv	superlative	- | bewölktesten	bewölktesten
+extrem	Adjektiv	comparative	extremer	- | extremer
+extrem	Adjektiv	superlative	extremsten	- | extremsten
+Sand	Substantiv	plural	-	Sande | Sände
+wild	Adjektiv	comparative	- | wilder	wilder
+wild	Adjektiv	superlative	- | wildesten	wildesten
+wild	Adjektiv	declines	no | yes	yes
+wild	Adjektiv	use	attributive | both | predicative	both
+Energie	Substantiv	plural	- | Energien	Energien
+Umwelt	Substantiv	plural	-	Umwelten
+Bevölkerung	Substantiv	plural	- | Bevölkerungen	Bevölkerungen
+ausländisch	Adjektiv	use	attributive | both	both
+Migrationshintergrund	Substantiv	plural	- | Migrationshintergründe	Migrationshintergründe
+Integration	Substantiv	plural	-	Integrationen
+international	Adjektiv	comparative	internationaler	-
+international	Adjektiv	superlative	internationalsten	-
+Staat	Substantiv	plural	Staaten	- | Staaten
+Gott	Substantiv	plural	- | Götter	Götter
+historisch	Adjektiv	comparative	-	historischer
+historisch	Adjektiv	superlative	-	historischsten
+historisch	Adjektiv	use	both	attributive | both
+europäisch	Adjektiv	comparative	-	europäischer
+europäisch	Adjektiv	superlative	-	europäischsten
+sozial	Adjektiv	comparative	- | sozialer	sozialer
+sozial	Adjektiv	superlative	- | sozialsten	sozialsten
+Wahl	Substantiv	plural	- | Wahlen	Wahlen
+Recht	Substantiv	plural	- | Rechte	Rechte
+Wahlrecht	Substantiv	plural	-	Wahlrechte
+Einheit	Substantiv	plural	- | Einheiten	Einheiten
+heilig	Adjektiv	use	both	attributive | both
+Bayern	Eigenname	gender	- | n	n
+katholisch	Adjektiv	comparative	-	katholischer
+katholisch	Adjektiv	superlative	-	katholischsten
+evangelisch	Adjektiv	comparative	-	evangelischer
+evangelisch	Adjektiv	superlative	-	evangelischsten
+jüdisch	Adjektiv	comparative	-	jüdischer
+jüdisch	Adjektiv	superlative	-	jüdischsten
+Ramadan	Substantiv	plural	- | Ramadane	Ramadane
+kulturell	Adjektiv	comparative	-	kultureller
+kulturell	Adjektiv	superlative	-	kulturellsten
+fliehen	Verb	auxiliary	sein	haben | sein
+Flucht	Substantiv	plural	-	Fluchten
+Gerechtigkeit	Substantiv	plural	-	Gerechtigkeiten
+Glaube	Substantiv	plural	-	Glauben
+Sicherheit	Substantiv	plural	-	Sicherheiten
+Toleranz	Substantiv	plural	-	Toleranzen
+politisch	Adjektiv	comparative	- | politischer	politischer
+politisch	Adjektiv	superlative	- | politischsten	politischsten
+Gleichberechtigung	Substantiv	plural	-	Gleichberechtigungen
+Meinungsfreiheit	Substantiv	plural	-	Meinungsfreiheiten
+Würde	Substantiv	plural	-	Würden
+Religion	Substantiv	plural	- | Religionen	Religionen
+Religionsfreiheit	Substantiv	plural	-	Religionsfreiheiten
+Christentum	Substantiv	plural	-	Christentümer
+Islam	Substantiv	plural	-	Islame
+Judentum	Substantiv	plural	-	Judentümer
+Politik	Substantiv	plural	-	Politiken
+demokratisch	Adjektiv	use	both	attributive | both
+öffentlich	Adjektiv	comparative	-	öffentlicher
+öffentlich	Adjektiv	superlative	-	öffentlichsten
+öffentlich	Adjektiv	use	attributive | both	both
+Frieden	Substantiv	plural	-	- | Frieden
+Frieden	Substantiv	class	strong | weak	strong
+Mauer	Substantiv	plural	- | Mauern	Mauern
+Wiedervereinigung	Substantiv	plural	-	Wiedervereinigungen
+Gewalt	Substantiv	plural	-	Gewalten
+Gesellschaft	Substantiv	plural	- | Gesellschaften	Gesellschaften
+Verfassung	Substantiv	plural	- | Verfassungen	Verfassungen
+Grundgesetz	Substantiv	plural	-	Grundgesetze
+arm	Adjektiv	comparative	- | ärmer	ärmer
+arm	Adjektiv	superlative	- | ärmsten	ärmsten
+Holocaust	Substantiv	gender	m	m | n
+Holocaust	Substantiv	plural	-	- | Holocauste | Holocausts
+Bundestag	Substantiv	plural	-	Bundestage
+Abgeordnete	Substantiv	plural	Abgeordneten	Abgeordnete | Abgeordneten
+Bundesrat	Substantiv	plural	-	Bundesräte
+ewig	Adjektiv	comparative	-	ewiger
+ewig	Adjektiv	superlative	-	ewigsten
+ewig	Adjektiv	use	both	attributive | both
+Anteil	Substantiv	gender	m	m | n
+Kleinschreibung	Substantiv	plural	-	Kleinschreibungen
+bloß	Adjektiv	comparative	-	bloßer
+bloß	Adjektiv	superlative	-	bloßesten
+bloß	Adjektiv	use	attributive | both	attributive
+Aufbau	Substantiv	plural	-	Aufbauten
+österreichisch	Adjektiv	comparative	-	österreichischer
+österreichisch	Adjektiv	superlative	-	österreichischsten
+amerikanisch	Adjektiv	comparative	-	amerikanischer
+amerikanisch	Adjektiv	superlative	-	amerikanischsten
+amerikanisch	Adjektiv	use	both	attributive | both
+grammatikalisch	Adjektiv	comparative	-	grammatikalischer
+grammatikalisch	Adjektiv	superlative	-	grammatikalischsten
+Wortbildung	Substantiv	plural	- | Wortbildungen	Wortbildungen
+grundsätzlich	Adjektiv	comparative	- | grundsätzlicher	grundsätzlicher
+grundsätzlich	Adjektiv	superlative	- | grundsätzlichsten	grundsätzlichsten
+britisch	Adjektiv	comparative	-	britischer
+britisch	Adjektiv	superlative	-	britischsten
+Weise	Substantiv	gender	f	f | m
+Weise	Substantiv	plural	Weisen	Weise | Weisen
+Weise	Substantiv	class	strong	adjectival | strong
+Fantasie	Substantiv	plural	- | Fantasien	Fantasien
+oberflächlich	Adjektiv	comparative	- | oberflächlicher	oberflächlicher
+oberflächlich	Adjektiv	superlative	- | oberflächlichsten	oberflächlichsten
+Wirklichkeit	Substantiv	plural	-	Wirklichkeiten
+Neffe	Substantiv	gender	m	f | m
+Neffe	Substantiv	class	weak	strong | weak
+Wille	Substantiv	plural	-	Willen
+Verlobte	Substantiv	gender	f | m	f
+Verlobte	Substantiv	plural	Verlobten	Verlobte | Verlobten
+nervig	Adjektiv	use	both	attributive | both
+gegenseitig	Adjektiv	use	both	attributive | both
+Panik	Substantiv	plural	-	Paniken
+eingebildet	Adjektiv	comparative	- | eingebildeter	eingebildeter
+eingebildet	Adjektiv	superlative	- | eingebildetsten	eingebildetsten
+Verständnis	Substantiv	plural	-	Verständnisse
+Ehrlichkeit	Substantiv	plural	-	Ehrlichkeiten
+Höflichkeit	Substantiv	plural	-	Höflichkeiten
+selbstbewusst	Adjektiv	comparative	selbstbewusster	- | selbstbewusster
+selbstbewusst	Adjektiv	superlative	selbstbewusstesten	- | selbstbewusstesten
+peinlich	Adjektiv	use	both	attributive | both
+Verhalten	Substantiv	plural	-	Verhalten
+Angehörige	Substantiv	plural	Angehörigen	Angehörige | Angehörigen
+Hauptsache	Substantiv	plural	- | Hauptsachen	Hauptsachen
+Aufmerksamkeit	Substantiv	plural	- | Aufmerksamkeiten	Aufmerksamkeiten
+wahnsinnig	Adjektiv	comparative	- | wahnsinniger	wahnsinniger
+wahnsinnig	Adjektiv	superlative	- | wahnsinnigsten	wahnsinnigsten
+wahnsinnig	Adjektiv	use	attributive | both	both
+Einrichtung	Substantiv	plural	- | Einrichtungen	Einrichtungen
+zutreffend	Adjektiv	comparative	- | zutreffender	zutreffender
+zutreffend	Adjektiv	superlative	- | zutreffendsten	zutreffendsten
+formell	Adjektiv	comparative	- | formeller	formeller
+formell	Adjektiv	superlative	- | formellsten	formellsten
+Versicherte	Substantiv	gender	f | m	f
+Versicherte	Substantiv	plural	Versicherten	Versicherte | Versicherten
+Sozialhilfe	Substantiv	plural	-	Sozialhilfen
+Kiste	Substantiv	gender	f	f | m
+Kiste	Substantiv	class	strong	strong | weak
+Hammer	Substantiv	plural	- | Hämmer	- | Hammer | Hämmer
+Aussicht	Substantiv	plural	- | Aussichten	Aussichten
+Eimer	Substantiv	gender	m	f | m
+Eimer	Substantiv	plural	Eimer	- | Eimer
+Fleck	Substantiv	plural	Flecke | Flecken	Fleck | Flecke | Flecken
+ordentlich	Adjektiv	comparative	- | ordentlicher	ordentlicher
+ordentlich	Adjektiv	superlative	- | ordentlichsten	ordentlichsten
+Espresso	Substantiv	gender	m	m | n
+Kakao	Substantiv	plural	- | Kakaos	Kakaos
+Brokkoli	Substantiv	plural	- | Brokkolis	- | Brokkoli | Brokkolis
+Zimt	Substantiv	gender	m	m | n
+Zimt	Substantiv	plural	-	Zimte
+Speck	Substantiv	plural	-	Specke
+Toast	Substantiv	plural	Toaste | Toasts	Toasts
+Aubergine	Substantiv	gender	f	f | n
+Aubergine	Substantiv	plural	Auberginen	- | Auberginen
+Mais	Substantiv	plural	-	Maise
+Kiwi	Substantiv	gender	f	f | m
+Ananas	Substantiv	plural	Ananas | Ananasse	- | Ananas | Ananasse
+Keks	Substantiv	plural	Kekse	- | Kekse
+künstlich	Adjektiv	comparative	- | künstlicher	künstlicher
+künstlich	Adjektiv	superlative	- | künstlichsten	künstlichsten
+Blumenkohl	Substantiv	plural	- | Blumenkohle	Blumenkohle
+Rotkohl	Substantiv	plural	-	Rotkohle
+Senf	Substantiv	plural	- | Senfe	Senfe
+reif	Adjektiv	comparative	- | reifer	reifer
+reif	Adjektiv	superlative	- | reifsten	reifsten
+reif	Adjektiv	declines	no | yes	yes
+reif	Adjektiv	use	both | predicative	both
+beige	Adjektiv	declines	no	yes
+Kredit	Substantiv	gender	m	m | n
+Kredit	Substantiv	plural	Kredite	- | Kredite | Kredits
+Shorts	Substantiv	gender	pl	f
+BH	Substantiv	gender	m	f | m | n
+BH	Substantiv	plural	BH | BHs	- | BH | BHs
+silbern	Adjektiv	use	both	attributive | both
+wert	Adjektiv	comparative	-	werter
+wert	Adjektiv	superlative	-	wertesten
+wert	Adjektiv	declines	no	no | yes
+wert	Adjektiv	use	predicative	attributive | predicative
+Reisende	Substantiv	plural	Reisenden	Reisende | Reisenden
+Stadtmitte	Substantiv	plural	- | Stadtmitten	Stadtmitten
+hektisch	Adjektiv	use	both	attributive | both
+östlich	Adjektiv	comparative	- | östlicher	östlicher
+östlich	Adjektiv	superlative	- | östlichsten	östlichsten
+übersehen	Verb	present	übersieht	sieht über | übersieht
+übersehen	Verb	preterite	übersah	sah über | übersah
+übersehen	Verb	participle	übersehen	übergesehen | übersehen
+übersehen	Verb	separable	no	no | yes
+Einsatz	Substantiv	plural	- | Einsätze	Einsätze
+Behandlung	Substantiv	plural	- | Behandlungen	Behandlungen
+Creme	Substantiv	plural	Cremes	- | Cremes
+Verletzte	Substantiv	gender	f | m	f
+Verletzte	Substantiv	plural	Verletzten	Verletzte | Verletzten
+unwohl	Adjektiv	comparative	- | unwohler	unwohler
+unwohl	Adjektiv	superlative	- | unwohlsten	unwohlsten
+Lunge	Substantiv	plural	Lungen	Lungen | Lunges
+Ohnmacht	Substantiv	plural	- | Ohnmachten	Ohnmachten
+Mittel	Substantiv	gender	n | pl	f | n | pl
+Unglück	Substantiv	plural	- | Unglücke	Unglücke
+Bauer	Substantiv	gender	m	m | n
+Bauer	Substantiv	plural	Bauern	Bauer | Bauern
+Bauer	Substantiv	class	weak	strong | weak
+hervorragend	Adjektiv	comparative	- | hervorragender	hervorragender
+hervorragend	Adjektiv	superlative	- | hervorragendsten	hervorragendsten
+Schwäche	Substantiv	plural	- | Schwächen	Schwächen
+Beförderung	Substantiv	plural	- | Beförderungen	Beförderungen
+entscheidend	Adjektiv	comparative	- | entscheidender	entscheidender
+entscheidend	Adjektiv	superlative	- | entscheidendsten	entscheidendsten
+Stärke	Substantiv	plural	- | Stärken	Stärken
+Architektur	Substantiv	plural	- | Architekturen	Architekturen
+Geographie	Substantiv	plural	-	Geographien
+Jura	Substantiv	gender	n	m | n
+Psychologie	Substantiv	plural	-	Psychologien
+ausreichend	Adjektiv	comparative	-	ausreichender
+ausreichend	Adjektiv	superlative	-	ausreichendsten
+mangelhaft	Adjektiv	comparative	- | mangelhafter	mangelhafter
+mangelhaft	Adjektiv	superlative	- | mangelhaftesten	mangelhaftesten
+ungenügend	Adjektiv	comparative	-	ungenügender
+ungenügend	Adjektiv	superlative	-	ungenügendsten
+ungenügend	Adjektiv	declines	yes	no | yes
+ungenügend	Adjektiv	use	both	both | predicative
+theoretisch	Adjektiv	comparative	-	theoretischer
+theoretisch	Adjektiv	superlative	-	theoretischsten
+weiterführend	Adjektiv	use	attributive	both
+turnen	Verb	auxiliary	haben	haben | sein
+Disco	Substantiv	gender	f	f | m
+Disco	Substantiv	plural	Discos	- | Discos
+klettern	Verb	auxiliary	haben | sein	sein
+klassisch	Adjektiv	comparative	- | klassischer	klassischer
+klassisch	Adjektiv	superlative	- | klassischsten	klassischsten
+Volleyball	Substantiv	plural	- | Volleybälle	Volleybälle
+segeln	Verb	auxiliary	sein	haben | sein
+Star	Substantiv	plural	Stare | Stars	- | Stare | Stars
+raten	Verb	present	rät	ratet | rät
+raten	Verb	preterite	riet	ratete | riet
+raten	Verb	participle	geraten	geraten | geratet
+Führung	Substantiv	plural	- | Führungen	Führungen
+Fasching	Substantiv	plural	- | Faschinge | Faschings	Faschinge | Faschings
+Allerheiligen	Substantiv	plural	-	Allerheiligen
+Advent	Substantiv	plural	- | Advente	Advente
+Wettbewerb	Substantiv	plural	- | Wettbewerbe	Wettbewerbe
+Band	Substantiv	plural	Bands | Bände | Bänder	Bande | Bands | Bände | Bänder
+Rolle	Substantiv	gender	f	f | m | n
+Rolle	Substantiv	plural	Rollen	- | Rolle | Rollen
+Alpen	Eigenname	gender	pl	n | pl
+Alpen	Eigenname	article	yes	no | yes
+ökologisch	Adjektiv	use	attributive | both	both
+Donner	Substantiv	plural	-	Donner
+Samen	Substantiv	plural	- | Samen	Samen
+alternativ	Adjektiv	comparative	- | alternativer	alternativer
+alternativ	Adjektiv	superlative	- | alternativsten	alternativsten
+alternativ	Adjektiv	use	attributive | both	both
+Celsius	Substantiv	plural	-	Celsius
+glatt	Adjektiv	comparative	- | glatter | glätter	- | glatter
+glatt	Adjektiv	superlative	- | glattesten | glättesten	- | glattesten
+Blick	Substantiv	plural	- | Blicke	Blicke
+Pessach	Substantiv	gender	m | n	n
+ursprünglich	Adjektiv	comparative	- | ursprünglicher	ursprünglicher
+ursprünglich	Adjektiv	superlative	- | ursprünglichsten	ursprünglichsten
+Rede	Substantiv	plural	- | Reden	Reden
+Unabhängigkeit	Substantiv	plural	-	Unabhängigkeiten
+Nachkriegszeit	Substantiv	plural	-	Nachkriegszeiten
+Opposition	Substantiv	plural	- | Oppositionen	Oppositionen
+Organisation	Substantiv	plural	- | Organisationen	Organisationen
+aktiv	Adjektiv	use	both	attributive | both
+Volk	Substantiv	plural	- | Völker	Völker
+Wehrdienst	Substantiv	plural	-	Wehrdienste
+Zuwanderung	Substantiv	plural	-	Zuwanderungen
+multikulturell	Adjektiv	comparative	- | multikultureller	-
+multikulturell	Adjektiv	superlative	- | multikulturellsten	-
+abhängig	Adjektiv	comparative	- | abhängiger	abhängiger
+abhängig	Adjektiv	superlative	- | abhängigsten	abhängigsten
+Macht	Substantiv	plural	- | Mächte	Mächte
+Bundesverfassungsgericht	Substantiv	plural	-	Bundesverfassungsgerichte
+Ossi	Substantiv	gender	m	f | m
+Alliierte	Substantiv	plural	Alliierten	Alliierte | Alliierten
+Union	Substantiv	plural	- | Unionen	Unionen
+verhaften	Verb	auxiliary	haben	haben | sein

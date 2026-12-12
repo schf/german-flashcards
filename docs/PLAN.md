@@ -490,6 +490,41 @@ English helper (S8)
 - [ ] a sample of cards has been reviewed by the user, for the amount of
 information and the look
 
+## D13 alternative source
+
+needs: D1
+
+The data that the deck takes from Wiktionary, written a second time by
+workers from their own knowledge of German, without Wiktionary
+(`code/alt.py`, `code/alt_chain.sh`, prompts `code/prompts/alt-*.md`, results
+in `judgements/alt/`). It is not yet used by the deck: D4 to D12 still run on
+Wiktionary.
+
+- [x] senses with part of speech, rank, pattern, register, an English and a
+German gloss and an example, for every word of the word list: three
+independent drafts, by Sonnet 5.5 (medium effort), Opus 5.5 (high effort) and
+Fable 5.2 (medium effort) (`senses.tsv`)
+- [x] final senses (`senses-final.tsv`): where the drafts of Sonnet and Opus
+hold the same parts of speech and patterns, the draft of Opus; otherwise an
+Opus 5.5 worker at high effort, given the drafts, writes the senses and puts
+its doubts about the German as questions for a teacher (`doubts.tsv`)
+- [x] the words on which the third draft differs from the final senses are
+listed (`third-draft-differs.tsv`)
+- [x] forms for every final sense (gender, genitive, plural, class; present,
+preterite, participle, auxiliary, separable; comparative, superlative,
+declines, use; article), written by Sonnet 5.5 and by Opus 5.5 at medium
+effort independently (`forms.tsv`, with the state of each value: same,
+differ, unsure)
+- [x] the forms are compared with the paradigms taken from Wiktionary, by
+lemma, part of speech and property (`forms-vs-wiktionary.tsv`)
+- [x] the final senses are compared with the entries of Wiktionary by an
+Opus 5.5 worker at medium effort, only to name what a person should check
+(`wiktionary-flags.tsv`)
+- [ ] the differing and unsure forms are decided
+- [ ] the findings and the doubts are decided, by a teacher or a third worker
+- [ ] synonyms and the map from word to lemma are taken from this source
+- [ ] the deck is built on this source (units, definitions, notes)
+
 # Open decisions
 
 Each entry: what is to decide; where it stands; what to see in the data first;
@@ -674,6 +709,22 @@ compared exactly as written.
   counterpart.
 - Synonyms: the sources name 2,916 pairs of list words as synonyms, touching
   1,919 words; the fields are loose (`Abend` and `Westen`).
+
+**Alternative source** (`judgements/alt/`)
+
+- 3,213 words; 89 have no sense in a part of speech of the deck. The other
+  3,124 have 4,628 final senses: 2,108 words one, 680 two, 229 three, 107
+  four or more (at most eight).
+- The drafts of Sonnet and Opus held the same parts of speech and patterns
+  for 2,161 words; 1,052 were decided, with 203 doubts on 198 words. The
+  third draft differs from the final senses for 733 words.
+- Forms: 18,283 values for 4,490 senses; the two drafts differ on 219 and one
+  marks 349 as unsure. Of 10,484 properties that Wiktionary also gives, 917
+  hold other values over all senses of the word (330 plural, 244 comparison,
+  103 use, 90 gender).
+- Check against Wiktionary: 2,567 words without finding; 622 with one: 467
+  findings of a common sense missing, 187 unsupported, 49 wrong, 44
+  contradiction.
 
 # later
 

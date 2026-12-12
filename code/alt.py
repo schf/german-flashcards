@@ -210,8 +210,10 @@ def split_words():
         have = {m: d[w] for m, d in ds.items() if w in d}
         if not have:
             continue
-        shapes = {json.dumps(shape(rs)) for rs in have.values()}
-        if len(have) > 1 and len(shapes) == 1:
+        # the two full drafts decide; a third draft is a further opinion
+        pair = [have[m] for m in ("sonnet", "opus") if m in have]
+        shapes = {json.dumps(shape(rs)) for rs in pair}
+        if len(pair) > 1 and len(shapes) == 1:
             agreed[w] = have.get("opus") or next(iter(have.values()))
         else:
             differ.append((w, have))
@@ -417,6 +419,26 @@ def compare_forms():
           "Wiktionary,", n, "differ")
 
 
+def third():
+    """Words on which the third draft differs from the final senses."""
+    ds = drafts().get("fable", {})
+    final = defaultdict(list)
+    for r in tsv(ALT / "senses-final.tsv"):
+        final[r["word"]].append(None if r["pos"] == "-" else
+                                [r["lemma"], r["pos"], r["sense"], r["rank"],
+                                 r["pattern"]])
+    n = 0
+    with open(ALT / "third-draft-differs.tsv", "w") as f:
+        f.write("word\tfinal\tthird_draft\n")
+        for w, rs in final.items():
+            if w in ds and shape(rs) != shape(ds[w]):
+                n += 1
+                show = lambda x: " ;; ".join(f"{p}: {t}" for _, p, t in
+                                             shape(x)) or "-"
+                f.write(f"{w}\t{show(rs)}\t{show(ds[w])}\n")
+    print(len(ds), "words with a third draft,", n, "differ from the final")
+
+
 def review():
     """Markdown files for a person: build/review/alt-*.md"""
     import review as R
@@ -598,6 +620,7 @@ if __name__ == "__main__":
           ("collect", "forms"): collect_forms,
           ("compare", "forms"): compare_forms,
           ("review", ""): review,
+          ("third", ""): third,
           ("messages", "check"): messages_check,
           ("validate", "check"): lambda: validate("check"),
           ("collect", "check"): collect_check}.get((a[0], a[1]))
