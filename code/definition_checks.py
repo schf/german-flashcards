@@ -56,7 +56,7 @@ PER = {"german": 40, "guess": 60, "match": 25, "find": 60, "decide": 30}
 
 
 def work(kind):
-    return BUILD / f"work/def-{kind}"
+    return BUILD / f"work/alt-def-{kind}"
 
 
 def cards():
@@ -120,7 +120,7 @@ def messages(kind):
         system = (P / "def-synonym-find.md").read_text() \
             + ", ".join(lemma_list(cs)) + "\n"
         write(kind, blocks, system, "\n")
-        w2 = BUILD / "work/def-find2"
+        w2 = BUILD / "work/alt-def-find2"
         w2.mkdir(parents=True, exist_ok=True)
     elif kind == "match":
         by = defaultdict(list)
@@ -263,7 +263,7 @@ def pairs():
         by[c["unit"]["lemma"]].append(c)
     cand = defaultdict(set)         # (key of A, lemma of B) -> found by
     for name in ("find", "find2"):
-        for need, text in replies("find", folder=BUILD / f"work/def-{name}"):
+        for need, text in replies("find", folder=BUILD / f"work/alt-def-{name}"):
             cur = {i: k for i, k, d in need
                    if k in now and now[k]["def"] == d}
             for p in rows(text, 2):

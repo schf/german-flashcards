@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""D7: a definition in simple German and a usage helper for every sense of
-the deck (S5.1, S5.2, S6.3). The English helper (S5.3) is the English gloss
-of the sense, as checked in the alternative source.
+"""D7: a definition in simple German for every sense of the deck (S5.1,
+S5.2). The English helper (S5.3) is the English gloss of the sense, as
+checked in the alternative source, with `(colloquial)` or `(formal)` before
+it where the sense has that register. The usage helper (S6.3) is read from
+judgements/alt/usage.tsv, which the reader of the source wrote.
 
 Usage: definitions.py vocabulary       -> build/simple-german.txt
        definitions.py prompt           -> build/work/alt-def/write.md
@@ -14,18 +16,18 @@ Usage: definitions.py vocabulary       -> build/simple-german.txt
 
 Round 1 gives every sense (code/alt_units.py) to a worker, 20 to a message,
 in the order of the deck (S3.2). A program then checks every line
-(`problems`): the words of the definition and of the example in the usage
-helper against simple German (S1), the length, the lemma and words that look
-built on its stem, digits, the form of the usage helper. A later round N
+(`problems`): the words of the definition against simple German (S1), the
+length, the lemma and words that look built on its stem, digits. A later
+round N
 gives the senses that have a problem back to a worker, each with its line
 and its problems; the line of the latest round counts. The words outside
 simple German that are left after the last round are the exceptions (S5.2).
 
 Simple German (`vocabulary`): the words of the word list, their lemmas,
 every form that the kaikki entries of a lemma list, in any part of speech
-(code/forms.py), the declined forms of the participles and of the
-comparison by rule, the contractions of S1, and the infinitive of a verb
-written with a capital (`das Essen`). A word with a capital is also accepted
+(code/forms.py), the declined forms of the participles, of the comparison
+and of the ordinal numbers by rule, the contractions of S1, and the
+infinitive of a verb written with a capital (`das Essen`). A word with a capital is also accepted
 when it is in the list with a small first letter: the start of a text, and
 an adjective used as a noun (`etwas Neues`). Of the forms of the lemma, those
 of up to three letters (`an` of `rufe an`, `zu`) do not count as the word
@@ -77,7 +79,7 @@ PREFIX = ("zurück", "zusammen", "entgegen", "herunter", "hinunter", "herein",
           "hin", "auf", "aus", "ein", "mit", "vor", "weg", "bei", "los",
           "ab", "an", "um", "zu", "be", "ent", "er", "ge", "ver", "zer", "emp",
           "miss")
-HELPERS = ("meist reflexiv: ", "oft mit Dativ der Person: ", "ohne e: ")
+REGISTER = {"colloquial": "(colloquial) ", "formal": "(formal) "}
 DECLINED = {"nominative", "genitive", "dative", "accusative", "strong",
             "weak", "mixed"}
 WORD = re.compile(r"[A-Za-zÄÖÜäöüßéèàç]+(?:-[A-Za-zÄÖÜäöüßéèàç]+)*")
@@ -141,8 +143,15 @@ def build_vocabulary():
 
 
 def vocabulary():
-    return set((BUILD / "simple-german.txt").read_text().split()), \
-        json.loads((BUILD / "lemma-forms.json").read_text())
+    """Simple German and the forms of each lemma. The ordinal numbers of the
+    deck (`erst`, `zweit`, ...) are lemmas without an entry that lists their
+    declined forms; those are added here."""
+    vocab = set((BUILD / "simple-german.txt").read_text().split())
+    for r in alt_units.tsv(alt_units.ALT / "senses-checked.tsv"):
+        if r["pos"] == "Numerale" and r["lemma"].endswith("t") \
+                and r["lemma"] != "hundert":
+            vocab.update(r["lemma"] + e for e in ("e", "er", "es", "en", "em"))
+    return vocab, json.loads((BUILD / "lemma-forms.json").read_text())
 
 
 def outside(text, vocab):
@@ -237,13 +246,6 @@ def block(c, before=None, probs=()):
         lines.append("OTHER CARDS OF THE LEMMA: " + "; ".join(
             f"{o['unit']['notation']}: {o['english'][:70]}"
             for o in c["others"][:8]))
-    lemma = u["lemma"]
-    comp = c["par"].get("comparative", [])
-    if u["pos"] == "Adjektiv" and any(
-            lemma.endswith(e) and x == lemma[:-2] + e[1] + "er"
-            for e in ("el", "er", "en") for x in comp):
-        lines.append("NOTE: drops an e when it takes an ending ("
-                     + comp[0] + ")")
     if before:
         lines.append("BEFORE: " + before)
         lines += ["PROBLEM: " + p for p in probs]
@@ -290,17 +292,16 @@ def write_messages(n, blocks):
 
 
 def read_lines(text, need):
-    """{key: [definition, usage helper]}"""
+    """{key: definition}"""
     got = {}
     for line in text.splitlines():
         if not line.strip():
             continue
         p = [x.strip() for x in line.split("\t")]
         p[0] = p[0].removeprefix("## ")
-        if len(p) != 3 or p[0] not in need or p[0] in got or not p[1] \
-                or not p[2]:
+        if len(p) != 2 or p[0] not in need or p[0] in got or not p[1]:
             return None, "line not understood or doubled: " + line[:80]
-        got[p[0]] = p[1:3]
+        got[p[0]] = p[1].rstrip(".")
     if len(got) != len(need):
         return None, "no line for " + sorted(set(need) - set(got))[0]
     return got, None
@@ -314,10 +315,21 @@ def validate():
         sys.exit(err)
 
 
+def usage_helpers():
+    """{key: usage helper} (S6.3), from the reader's table."""
+    return {f"{r['word']} | {r['pos']} | {r['sense']}": r["text"]
+            for r in tsv(J / "alt/usage.tsv")}
+
+
 def latest():
     """{key: (definition, helper, usage, round)}; the helper is the English
-    gloss of the sense."""
-    english = {r["key"]: r["english"] for r in alt_units.senses()}
+    gloss of the sense, the usage helper `-` where there is none."""
+    english = {r["key"]: REGISTER.get(r["register"], "") + r["english"]
+               for r in alt_units.senses()}
+    usage = usage_helpers()
+    stray = set(usage) - set(english)
+    if stray:
+        sys.exit(f"usage helper for a sense that is not there: {stray}")
     out = {}
     for d in sorted(WORK.glob("r[0-9]*"), key=lambda p: int(p.name[1:])):
         for f in sorted((d / "msgs").glob("*.txt")):
@@ -330,7 +342,7 @@ def latest():
                 sys.exit(f"{rf}: {err}")
             for k, v in got.items():
                 if k in english:
-                    out[k] = (v[0], english[k], v[1], d.name)
+                    out[k] = (v, english[k], usage.get(k, "-"), d.name)
     return out
 
 
@@ -364,18 +376,6 @@ def find_problems(cs=None, defs=None):
                 "is this built on the same stem as the lemma, or does it "
                 "contain it? " + ", ".join(st))
         bad = outside(d, vocab)
-        if us != "-":
-            pre = next((x for x in HELPERS if us.startswith(x)), None)
-            if not pre:
-                probs[c["key"]].append("the usage helper does not have one "
-                                       "of the three forms")
-            else:
-                ub = [w for w in outside(us[len(pre):], vocab)
-                      if w not in mine]
-                if ub:
-                    probs[c["key"]].append("the usage helper has words that "
-                                           "are not in the list: "
-                                           + ", ".join(ub))
         if bad:
             probs[c["key"]].append("words that are not in the list: "
                                    + ", ".join(bad))
@@ -399,8 +399,7 @@ def messages(n):
     for c in cs:
         if probs.get(c["key"]):
             d = defs[c["key"]]
-            blocks.append((c["key"], block(c, d[0] + "\t" + d[2],
-                                           probs[c["key"]])))
+            blocks.append((c["key"], block(c, d[0], probs[c["key"]])))
     write_messages(n, blocks)
 
 

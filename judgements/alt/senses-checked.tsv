@@ -27,7 +27,7 @@ n	word	how	lemma	pos	sense	rank	pattern	register	english	german	example	changed
 19	gehen	decided	gehen	Verb	1	1	(irgendwohin) gehen | Inf gehen	neutral	to go, to walk, to leave	sich zu Fuß fortbewegen; sich an einen Ort begeben	Morgen gehe ich zum Arzt.	
 19	gehen	decided	gehen	Verb	2	2	es jdm irgendwie gehen	neutral	to be, to feel (well, badly)	sich in einem bestimmten Zustand befinden	Wie geht es Ihnen heute?	
 19	gehen	decided	gehen	Verb	3	3	es gehen um+A	neutral	to be about, to concern	sich um ein bestimmtes Thema handeln	In dem Brief geht es um die Miete.	
-19	gehen	decided	gehen	Verb	4	4	gehen	colloquial	to be possible, to be okay	möglich sein, sich machen lassen	Am Montag geht es leider nicht, aber am Dienstag habe ich Zeit.	example
+19	gehen	decided	gehen	Verb	4	4	gehen	neutral	to be possible, to be okay	möglich sein, sich machen lassen	Am Montag geht es leider nicht, aber am Dienstag habe ich Zeit.	example register
 19	gehen	decided	gehen	Verb	5	5	gehen	neutral	to work (of a device)	in Betrieb sein, funktionieren	Die Heizung in meiner Wohnung geht nicht.	
 20	finden	decided	finden	Verb	1	1	jdn/etw(A) finden	neutral	to find (after looking or by chance)	nach Suchen oder zufällig auf jemanden oder etwas stoßen	Ich habe endlich eine Wohnung gefunden.	
 20	finden	decided	finden	Verb	2	2	jdn/etw(A) Präd finden | dass… finden	neutral	to think, to find (have an opinion)	eine bestimmte Meinung über jemanden oder etwas haben	Ich finde den neuen Kollegen sehr nett.	
@@ -332,7 +332,7 @@ n	word	how	lemma	pos	sense	rank	pattern	register	english	german	example	changed
 230	Deutsche	decided	Deutsche	Substantiv	1	1	Deutsche	neutral	German (person)	Person mit deutscher Staatsangehörigkeit oder Herkunft	Viele Deutsche fahren im Sommer in den Urlaub.	
 230	Deutsche	decided	Deutsche	Substantiv	2	2	Deutsche	neutral	German (the language, with article "das")	die deutsche Sprache	Können Sie den Brief ins Deutsche übersetzen?	
 231	erklären	decided	erklären	Verb	1	1	(jdm) etw(A)/w… erklären	neutral	to explain	jemandem etwas verständlich machen, deutlich darlegen	Kannst du mir erklären, wie der Automat funktioniert?	
-231	erklären	decided	erklären	Verb	2	2	etw(A)/dass… erklären	formal	to declare, to state (officially)	etwas offiziell mitteilen oder verkünden	Der Minister erklärte gestern seinen Rücktritt.	
+231	erklären	decided	erklären	Verb	2	2	etw(A)/dass… erklären	neutral	to declare, to state (officially)	etwas offiziell mitteilen oder verkünden	Der Minister erklärte gestern seinen Rücktritt.	register
 232	Buchstabe	agreed	Buchstabe	Substantiv	1	1	Buchstabe	neutral	letter (of the alphabet)	einzelnes Schriftzeichen eines Alphabets	Mein Name beginnt mit dem Buchstaben K.	
 233	müde	agreed	müde	Adjektiv	1	1	müde	neutral	tired, sleepy	erschöpft und mit dem Bedürfnis nach Schlaf oder Ruhe	Nach der Arbeit bin ich immer sehr müde.	
 234	Geburtstag	agreed	Geburtstag	Substantiv	1	1	Geburtstag	neutral	birthday	Jahrestag der Geburt eines Menschen	Am Samstag feiere ich meinen Geburtstag.	
@@ -395,14 +395,14 @@ n	word	how	lemma	pos	sense	rank	pattern	register	english	german	example	changed
 276	Vorname	agreed	Vorname	Substantiv	1	1	Vorname	neutral	first name	persönlicher Name, der vor dem Familiennamen steht	Mein Vorname ist Ahmed.	
 277	Nachname	agreed	Nachname	Substantiv	1	1	Nachname	neutral	surname, last name	Name der Familie, der nach dem persönlichen Namen steht	Wie ist Ihr Nachname?	
 278	Geburtsort	agreed	Geburtsort	Substantiv	1	1	Geburtsort	neutral	place of birth	Ort, an dem jemand geboren ist	Als Geburtsort steht in meinem Pass Damaskus.	
-279	Staatsangehörigkeit	agreed	Staatsangehörigkeit	Substantiv	1	1	Staatsangehörigkeit	formal	nationality, citizenship	rechtliche Zugehörigkeit einer Person zu einem Staat	Sie hat die deutsche Staatsangehörigkeit.	
+279	Staatsangehörigkeit	agreed	Staatsangehörigkeit	Substantiv	1	1	Staatsangehörigkeit	neutral	nationality, citizenship	rechtliche Zugehörigkeit einer Person zu einem Staat	Sie hat die deutsche Staatsangehörigkeit.	register
 280	Bürgeramt	agreed	Bürgeramt	Substantiv	1	1	Bürgeramt	neutral	citizens' office (local registration office)	Behörde der Stadt, bei der man zum Beispiel seinen Wohnsitz meldet oder einen Ausweis beantragt	Nach dem Umzug muss ich zum Bürgeramt gehen.	
 281	E-Mail-Adresse	agreed	E-Mail-Adresse	Substantiv	1	1	E-Mail-Adresse	neutral	email address	Anschrift, unter der man elektronische Nachrichten empfängt	Bitte schreiben Sie Ihre E-Mail-Adresse in das Formular.	
 282	Unterschrift	agreed	Unterschrift	Substantiv	1	1	Unterschrift	neutral	signature	eigenhändig geschriebener Name unter einem Schriftstück	Der Vertrag ist ohne Ihre Unterschrift nicht gültig.	
 283	Formular	agreed	Formular	Substantiv	1	1	Formular	neutral	form (document to fill in)	Vordruck zum Ausfüllen	Sie müssen dieses Formular ausfüllen und unterschreiben.	
 284	Post	decided	Post	Substantiv	1	1	Post	neutral	mail, post (letters and parcels)	zugestellte Briefe, Pakete und andere Sendungen	Heute war keine Post im Briefkasten.	
 284	Post	decided	Post	Substantiv	2	2	Post	neutral	post office, postal service	Einrichtung oder Filiale, die Briefe und Pakete befördert	Ich bringe das Paket morgen zur Post.	
-284	Post	decided	Post	Substantiv	3	3	Post	colloquial	post (on social media)	Beitrag in einem sozialen Netzwerk oder Forum	Sein letzter Post hat viele Kommentare bekommen.	
+284	Post	decided	Post	Substantiv	3	3	Post	neutral	post (on social media)	Beitrag in einem sozialen Netzwerk oder Forum	Sein letzter Post hat viele Kommentare bekommen.	register
 285	unterschreiben	agreed	unterschreiben	Verb	1	1	(etw(A)) unterschreiben	neutral	to sign	mit dem eigenen Namen unterzeichnen	Bitte unterschreiben Sie den Antrag hier unten.	
 286	Brief	agreed	Brief	Substantiv	1	1	Brief	neutral	letter (written message)	schriftliche Mitteilung, die meist in einem Umschlag verschickt wird	Ich habe einen Brief vom Jobcenter bekommen.	
 287	verheiratet	agreed	verheiratet	Adjektiv	1	1	verheiratet (mit+D)	neutral	married	in einer Ehe lebend	Meine Schwester ist mit einem Lehrer verheiratet.	
@@ -1308,7 +1308,7 @@ n	word	how	lemma	pos	sense	rank	pattern	register	english	german	example	changed
 934	Heizung	agreed	Heizung	Substantiv	1	1	Heizung	neutral	heating (system), radiator	Anlage zum Heizen von Räumen	Im Winter läuft die Heizung den ganzen Tag.	
 935	einziehen	decided	einziehen	Verb	1	1	einziehen (in+A/bei+D)	neutral	to move in (into a home)	eine Wohnung oder ein Haus beziehen	Wir ziehen nächsten Monat in eine neue Wohnung ein.	
 935	einziehen	decided	einziehen	Verb	2	2	etw(A) einziehen	neutral	to collect (a payment, e.g. by direct debit)	einen fälligen Geldbetrag kassieren, z. B. vom Konto abbuchen	Die Miete wird jeden Monat vom Konto eingezogen.	
-935	einziehen	decided	einziehen	Verb	3	3	etw(A) einziehen	formal	to confiscate, to withdraw (officially)	von Amts wegen wegnehmen	Die Polizei hat seinen Führerschein eingezogen.	
+935	einziehen	decided	einziehen	Verb	3	3	etw(A) einziehen	neutral	to confiscate, to withdraw (officially)	von Amts wegen wegnehmen	Die Polizei hat seinen Führerschein eingezogen.	register
 935	einziehen	decided	einziehen	Verb	4	4	einziehen (in+A)	neutral	to soak in (cream, liquid)	in etwas eindringen und aufgenommen werden	Die Creme zieht schnell in die Haut ein.	
 936	hängen	decided	hängen	Verb	1	1	irgendwo hängen	neutral	to hang (be suspended)	oben befestigt sein und nach unten reichen	Das Bild hängt an der Wand.	
 936	hängen	decided	hängen	Verb	2	2	etw(A) irgendwohin hängen	neutral	to hang (put up)	etwas so befestigen, dass es nach unten hängt	Ich hänge die Jacke an den Haken.	
@@ -1605,7 +1605,7 @@ n	word	how	lemma	pos	sense	rank	pattern	register	english	german	example	changed
 1136	Gesicht	agreed	Gesicht	Substantiv	1	1	Gesicht	neutral	face	vordere Seite des Kopfes mit Augen, Nase und Mund	Sie wäscht sich jeden Morgen das Gesicht.	
 1137	Unfall	agreed	Unfall	Substantiv	1	1	Unfall	neutral	accident	unerwartetes Ereignis, bei dem jemand verletzt oder etwas beschädigt wird	Auf der Autobahn hat es einen schweren Unfall gegeben.	
 1138	verletzen	agreed	verletzen	Verb	1	1	jdn/etw(A) verletzen	neutral	to injure, to hurt (body or feelings)	jemandem eine Wunde oder seelischen Schmerz zufügen	Ich habe mich beim Fußball am Knie verletzt.	
-1138	verletzen	agreed	verletzen	Verb	2	2	etw(A) verletzen	formal	to violate (a rule, law or right)	gegen eine Regel oder ein Recht verstoßen	Die Firma hat den Datenschutz verletzt.	
+1138	verletzen	agreed	verletzen	Verb	2	2	etw(A) verletzen	neutral	to violate (a rule, law or right)	gegen eine Regel oder ein Recht verstoßen	Die Firma hat den Datenschutz verletzt.	register
 1139	Erkältung	agreed	Erkältung	Substantiv	1	1	Erkältung	neutral	cold (illness)	leichte Krankheit mit Schnupfen, Husten und Halsschmerzen	Ich habe eine Erkältung und bleibe heute zu Hause.	
 1140	Grippe	agreed	Grippe	Substantiv	1	1	Grippe	neutral	flu, influenza	ansteckende Krankheit mit Fieber, Husten und Gliederschmerzen	Im Winter haben viele Kollegen die Grippe.	
 1141	Krankschreibung	agreed	Krankschreibung	Substantiv	1	1	Krankschreibung	neutral	sick note (doctor's certificate of being unfit for work)	ärztliche Bescheinigung über die Arbeitsunfähigkeit	Ich muss die Krankschreibung bis Mittwoch bei meinem Arbeitgeber abgeben.	
@@ -1659,7 +1659,7 @@ n	word	how	lemma	pos	sense	rank	pattern	register	english	german	example	changed
 1182	beschäftigt	decided	beschäftigt	Adjektiv	2	2	(irgendwo) beschäftigt	neutral	employed (at a company)	bei einem Arbeitgeber angestellt	Mein Bruder ist bei der Deutschen Bahn beschäftigt.	
 1183	Stelle	agreed	Stelle	Substantiv	1	1	Stelle	neutral	job, position (employment)	Arbeitsplatz, berufliche Position	Ich habe eine neue Stelle als Krankenpfleger gefunden.	
 1183	Stelle	agreed	Stelle	Substantiv	2	2	Stelle	neutral	place, spot (location)	bestimmter Ort oder Punkt	An dieser Stelle ist die Straße gesperrt.	
-1183	Stelle	agreed	Stelle	Substantiv	3	3	Stelle	formal	office, authority (administrative body)	Behörde oder Dienststelle, die für etwas zuständig ist	Wenden Sie sich bitte an die zuständige Stelle im Rathaus.	
+1183	Stelle	agreed	Stelle	Substantiv	3	3	Stelle	neutral	office, authority (administrative body)	Behörde oder Dienststelle, die für etwas zuständig ist	Wenden Sie sich bitte an die zuständige Stelle im Rathaus.	register
 1184	aufhören	decided	aufhören	Verb	1	1	(zu+Inf) aufhören | aufhören (mit+D)	neutral	to stop, to end	etwas nicht weiter tun; zu Ende gehen	Es hat endlich aufgehört zu regnen.	
 1185	Problem	decided	Problem	Substantiv	1	1	Problem (mit+D)	neutral	problem	schwierige Sache oder Lage, die gelöst werden muss	Wir haben ein Problem mit der Heizung.	
 1186	verdienen	agreed	verdienen	Verb	1	1	(etw(A)) verdienen	neutral	to earn (money)	durch Arbeit Geld bekommen	In seinem neuen Job verdient er mehr Geld.	
@@ -1830,7 +1830,7 @@ n	word	how	lemma	pos	sense	rank	pattern	register	english	german	example	changed
 1313	Wald	agreed	Wald	Substantiv	1	1	Wald	neutral	forest, woods	größeres Gebiet, auf dem viele Bäume wachsen	Am Sonntag gehen wir im Wald spazieren.	
 1314	Grad	decided	Grad	Substantiv	1	1	Grad	neutral	degree (unit of temperature or angle)	Maßeinheit für Temperatur und Winkel	Heute sind es draußen nur zwei Grad.	
 1314	Grad	decided	Grad	Substantiv	2	2	Grad	neutral	degree, level (extent)	Maß, Stärke oder Ausmaß von etwas	Im Bescheid steht der Grad der Behinderung.	
-1314	Grad	decided	Grad	Substantiv	3	3	Grad	formal	degree (academic title)	Titel, den man nach einem abgeschlossenen Studium erhält	Ihr ausländischer akademischer Grad wird in Deutschland anerkannt.	
+1314	Grad	decided	Grad	Substantiv	3	3	Grad	neutral	degree (academic title)	Titel, den man nach einem abgeschlossenen Studium erhält	Ihr ausländischer akademischer Grad wird in Deutschland anerkannt.	register
 1315	Tier	agreed	Tier	Substantiv	1	1	Tier	neutral	animal	Lebewesen, das sich bewegen kann und kein Mensch ist	In unserer Wohnung sind keine Tiere erlaubt.	
 1316	Bundesland	agreed	Bundesland	Substantiv	1	1	Bundesland	neutral	federal state (of Germany or Austria)	einzelnes Land eines Bundesstaates wie Deutschland	Die Schulferien sind in jedem Bundesland anders.	
 1317	wählen	decided	wählen	Verb	1	1	(jdn/etw(A)) wählen | wählen zwischen+D	neutral	to choose, to select	sich für eine von mehreren Möglichkeiten entscheiden	Sie können zwischen Fisch und Fleisch wählen.	
@@ -3453,7 +3453,7 @@ n	word	how	lemma	pos	sense	rank	pattern	register	english	german	example	changed
 2667	Standesamt	agreed	Standesamt	Substantiv	1	1	Standesamt	neutral	registry office (births, marriages, deaths)	Behörde, die Geburten, Ehen und Todesfälle beurkundet	Wir haben am Freitag auf dem Standesamt geheiratet.	
 2668	Einrichtung	agreed	Einrichtung	Substantiv	1	1	Einrichtung	neutral	institution, facility	öffentliche oder private Institution mit bestimmter Aufgabe	Der Kindergarten ist eine städtische Einrichtung.	
 2668	Einrichtung	agreed	Einrichtung	Substantiv	2	2	Einrichtung	neutral	furnishings (furniture of a room or flat)	Möbel und Ausstattung eines Raumes	Die Einrichtung der Wohnung ist ganz modern.	
-2669	Niederlassungserlaubnis	agreed	Niederlassungserlaubnis	Substantiv	1	1	Niederlassungserlaubnis	formal	permanent residence permit	unbefristeter Aufenthaltstitel für Ausländer	Nach fünf Jahren hat sie die Niederlassungserlaubnis bekommen.	german
+2669	Niederlassungserlaubnis	agreed	Niederlassungserlaubnis	Substantiv	1	1	Niederlassungserlaubnis	neutral	permanent residence permit	unbefristeter Aufenthaltstitel für Ausländer	Nach fünf Jahren hat sie die Niederlassungserlaubnis bekommen.	german register
 2670	Einbürgerungstest	agreed	Einbürgerungstest	Substantiv	1	1	Einbürgerungstest	neutral	citizenship test (for naturalization)	Prüfung über Staat und Gesellschaft für die Einbürgerung	Er hat den Einbürgerungstest bestanden.	
 2671	ausschreiben	decided	ausschreiben	Verb	1	1	etw(A) ausschreiben	neutral	to advertise (a job, a contract), to put out to tender	öffentlich bekannt geben und zur Bewerbung oder zum Angebot auffordern	Die Firma hat drei neue Stellen ausgeschrieben.	
 2671	ausschreiben	decided	ausschreiben	Verb	2	2	etw(A) ausschreiben	neutral	to write out in full (a word, a number)	vollständig und ohne Abkürzung schreiben	Bitte schreiben Sie Ihren Vornamen aus.	
@@ -3474,7 +3474,7 @@ n	word	how	lemma	pos	sense	rank	pattern	register	english	german	example	changed
 2682	Beratung	decided	Beratung	Substantiv	1	1	Beratung	neutral	advice, counselling (given by an expert)	das Erteilen von Rat und Auskunft durch Fachleute	Die Beratung beim Jobcenter ist kostenlos.	
 2683	formell	decided	formell	Adjektiv	1	1	formell	neutral	formal (official, following the prescribed rules; also of manner: polite and distant)	den vorgeschriebenen Regeln und Formen entsprechend, offiziell	Sie müssen den Antrag formell beim Amt stellen.	english
 2684	Körpergröße	agreed	Körpergröße	Substantiv	1	1	Körpergröße	neutral	height (of a person)	Größe eines Menschen vom Kopf bis zu den Füßen	Bitte geben Sie Ihre Körpergröße in Zentimetern an.	
-2685	Versicherte	agreed	Versicherte	Substantiv	1	1	Versicherte	formal	insured person	Person, die bei einer Versicherung versichert ist	Alle Versicherten bekommen eine neue Gesundheitskarte.	
+2685	Versicherte	agreed	Versicherte	Substantiv	1	1	Versicherte	neutral	insured person	Person, die bei einer Versicherung versichert ist	Alle Versicherten bekommen eine neue Gesundheitskarte.	register
 2686	Sozialhilfe	agreed	Sozialhilfe	Substantiv	1	1	Sozialhilfe	neutral	social assistance, welfare (money from the state)	staatliche Unterstützung für Menschen, die ihren Lebensunterhalt nicht selbst sichern können	Seit ihrer Krankheit bekommt sie Sozialhilfe vom Sozialamt.	
 2687	sonstig	agreed	sonstig	Adjektiv	1	1	sonstig	neutral	other, further	außerdem noch vorhanden, übrig	Haben Sie sonstige Fragen zu dem Formular?	
 2688	Rechtsanwalt	agreed	Rechtsanwalt	Substantiv	1	1	Rechtsanwalt	neutral	lawyer, attorney	Jurist, der andere in rechtlichen Fragen berät und vor Gericht vertritt	Wegen der Kündigung hat er sich einen Rechtsanwalt genommen.	
