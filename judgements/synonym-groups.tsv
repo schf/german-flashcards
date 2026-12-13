@@ -11,8 +11,8 @@ group	key	synonym_number	definition	shared_definition
 5	funktionieren | Verb | 1	2	richtig laufen und so arbeiten, wie es soll	richtig laufen und so arbeiten, wie es soll
 6	zu | Adverb | 2	1	nicht offen, zum Beispiel ein Geschäft am Sonntag	nicht offen, zum Beispiel ein Geschäft am Sonntag
 6	geschlossen | Adjektiv | 1	2	nicht offen, zum Beispiel ein Geschäft am Sonntag	nicht offen, zum Beispiel ein Geschäft am Sonntag
-7	kommen | Verb | 2	1	aus einem Land oder einer Stadt stammen	in einem Land oder Ort geboren oder groß geworden sein: „Ich … aus Spanien“
-7	stammen | Verb | 1	2	ursprünglich aus einem Land, Ort oder einer Familie kommen	in einem Land oder Ort geboren oder groß geworden sein: „Ich … aus Spanien“
+7	kommen | Verb | 2	1	aus einem Land oder einer Stadt stammen	an einem Ort geboren oder gemacht sein: „Ich … aus Spanien“, „Der Wein … aus Italien“
+7	stammen | Verb | 1	2	ursprünglich aus einem Land, Ort oder einer Familie kommen	an einem Ort geboren oder gemacht sein: „Ich … aus Spanien“, „Der Wein … aus Italien“
 8	warum | Adverb | 1	1	aus welchem Grund	aus welchem Grund
 8	wieso | Adverb | 1	2	aus welchem Grund	aus welchem Grund
 9	helfen | Verb | 2	1	gut wirken, wie zum Beispiel ein Medikament gegen Schmerzen	gut gegen ein Problem sein, zum Beispiel ein Medikament gegen Schmerzen
@@ -60,8 +60,8 @@ group	key	synonym_number	definition	shared_definition
 29	Ehefrau | Substantiv | 1	2	weibliche Person, mit der jemand verheiratet ist	weibliche Person, mit der jemand verheiratet ist
 30	Staatsangehörigkeit | Substantiv | 1	1	offizielle Beziehung einer Person zu dem Land, dessen Bürger sie ist	offizielle Beziehung einer Person zu dem Land, dessen Bürger sie ist
 30	Nationalität | Substantiv | 1	2	Eigenschaft, Bürger eines bestimmten Staates zu sein, zum Beispiel deutsch oder österreichisch	offizielle Beziehung einer Person zu dem Land, dessen Bürger sie ist
-31	schließen | Verb | 1	1	eine Tür, ein Fenster oder eine Dose zumachen	eine Tür oder ein Fenster so bewegen, dass sie nicht mehr offen sind
-31	zumachen | Verb | 1	2	etwas schließen, zum Beispiel eine Tür oder ein Fenster	eine Tür oder ein Fenster so bewegen, dass sie nicht mehr offen sind
+31	schließen | Verb | 1	1	eine Tür, ein Fenster oder eine Dose zumachen	etwas so bewegen, dass es nicht mehr offen ist: eine Tür, ein Fenster, ein Buch
+31	zumachen | Verb | 1	2	etwas schließen, zum Beispiel eine Tür oder ein Fenster	etwas so bewegen, dass es nicht mehr offen ist: eine Tür, ein Fenster, ein Buch
 32	schließen | Verb | 3	1	mit jemandem einen Vertrag machen, der für beide gilt	mit jemandem einen Vertrag machen, der für beide gilt
 32	abschließen | Verb | 3	2	einen Vertrag mit jemandem machen, zum Beispiel für eine Versicherung	mit jemandem einen Vertrag machen, der für beide gilt
 33	Bad | Substantiv | 1	1	Zimmer in der Wohnung mit Dusche, Waschbecken und oft Toilette	Raum in der Wohnung mit Dusche und Waschbecken, wo man sich wäscht
@@ -200,8 +200,8 @@ group	key	synonym_number	definition	shared_definition
 96	Sonderangebot | Substantiv | 1	2	Ware, die für kurze Zeit billiger verkauft wird	Ware, die für kurze Zeit billiger ist als sonst
 97	Kleidung | Substantiv | 1	1	alles, was man am Körper trägt, wie Hose, Hemd oder Jacke	alles, was man am Körper trägt, wie Hose, Hemd oder Jacke
 97	Klamotte | Substantiv | 1	2	Sachen, die man am Körper trägt, wie Hosen, Jacken oder Pullover	alles, was man am Körper trägt, wie Hose, Hemd oder Jacke
-98	Pullover | Substantiv | 1	1	warmes Kleidungsstück aus Wolle, das man über den Kopf anzieht	warmes Kleidungsstück aus Wolle, das man über den Kopf anzieht
-98	Pulli | Substantiv | 1	2	warmes Kleidungsstück, oft aus Wolle, das man über den Kopf anzieht	warmes Kleidungsstück aus Wolle, das man über den Kopf anzieht
+98	Pullover | Substantiv | 1	1	warmes Kleidungsstück, oft aus Wolle, das man über den Kopf anzieht	warmes Kleidungsstück, oft aus Wolle, das man über den Kopf anzieht
+98	Pulli | Substantiv | 1	2	warmes Kleidungsstück, oft aus Wolle, das man über den Kopf anzieht	warmes Kleidungsstück, oft aus Wolle, das man über den Kopf anzieht
 99	kostenlos | Adjektiv | 1	1	so, dass man nichts dafür bezahlen muss	so, dass man nichts dafür bezahlen muss
 99	umsonst | Adverb | 1	2	ohne dass man Geld bezahlen muss	so, dass man nichts dafür bezahlen muss
 100	weiter | Adverb | 1	1	so, dass etwas nicht aufhört, sondern so wie bisher bleibt	so, dass etwas nicht aufhört, sondern so wie bisher bleibt
@@ -217,10 +217,10 @@ group	key	synonym_number	definition	shared_definition
 104	Stadtmitte | Substantiv | 1	3	Zentrum eines Ortes, wo oft das Rathaus und viele Geschäfte sind	Teil eines Ortes mit den meisten Geschäften, Restaurants und oft dem Rathaus
 105	Platz | Substantiv | 1	1	freier Raum, den man für Personen oder Sachen nutzen kann	freie Stelle oder Fläche für Personen oder Sachen, zum Beispiel „Das Sofa braucht viel …“
 105	Raum | Substantiv | 2	2	freier Platz, den man für etwas hat oder braucht	freie Stelle oder Fläche für Personen oder Sachen, zum Beispiel „Das Sofa braucht viel …“
-106	Platz | Substantiv | 2	1	Stelle zum Sitzen für eine Person, zum Beispiel im Zug oder Kino	Stelle mit einem Stuhl für eine Person, zum Beispiel im Zug oder Kino
-106	Sitzplatz | Substantiv | 1	2	Stelle mit einem Stuhl für eine Person, zum Beispiel im Zug oder Kino	Stelle mit einem Stuhl für eine Person, zum Beispiel im Zug oder Kino
-107	passieren | Verb | 1	1	geschehen, zum Beispiel ein Unfall oder etwas Schönes	Wirklichkeit werden, zum Beispiel ein Unfall oder ein Fehler; oft in der Frage „Was ist …?“
-107	geschehen | Verb | 1	2	passieren, vorkommen	Wirklichkeit werden, zum Beispiel ein Unfall oder ein Fehler; oft in der Frage „Was ist …?“
+106	Platz | Substantiv | 2	1	Stelle zum Sitzen für eine Person, zum Beispiel im Zug oder Kino	Stelle für eine Person, zum Beispiel im Zug oder Kino: „Ist dieser … noch frei?“
+106	Sitzplatz | Substantiv | 1	2	Stelle mit einem Stuhl für eine Person, zum Beispiel im Zug oder Kino	Stelle für eine Person, zum Beispiel im Zug oder Kino: „Ist dieser … noch frei?“
+107	passieren | Verb | 1	1	geschehen, zum Beispiel ein Unfall oder etwas Schönes	plötzlich da sein und etwas ändern: „Es ist ein Unfall …“, „Was ist …?“
+107	geschehen | Verb | 1	2	passieren, vorkommen	plötzlich da sein und etwas ändern: „Es ist ein Unfall …“, „Was ist …?“
 108	Praxis | Substantiv | 1	1	Räume, in denen ein Arzt Patienten untersucht und behandelt	Räume, in denen ein Doktor Patienten untersucht und behandelt
 108	Arztpraxis | Substantiv | 1	2	Räume, in denen ein Doktor Patienten untersucht und behandelt	Räume, in denen ein Doktor Patienten untersucht und behandelt
 109	Stelle | Substantiv | 1	1	Arbeit, die man bei einem Arbeitgeber hat, zum Beispiel als Koch	Job, den jemand bei einer Firma hat, zum Beispiel als Koch
@@ -303,8 +303,8 @@ group	key	synonym_number	definition	shared_definition
 145	Führung | Substantiv | 1	2	das Leiten einer Firma oder Gruppe; auch die Personen, die sie leiten	Verantwortung für eine Firma oder Gruppe; auch die Personen, die sagen, was gemacht wird
 146	verschieden | Adjektiv | 1	1	so, dass Menschen oder Dinge nicht gleich, sondern anders sind	so, dass Menschen oder Dinge nicht gleich, sondern anders sind
 146	unterschiedlich | Adjektiv | 1	2	nicht gleich, sondern jeweils anders	so, dass Menschen oder Dinge nicht gleich, sondern anders sind
-147	kriegen | Verb | 2	1	einen Bus oder Zug gerade noch erreichen; auch: jemanden fangen	einen Bus oder Zug gerade noch erreichen; auch: jemanden fangen
-147	erwischen | Verb | 1	2	jemanden oder etwas gerade noch erreichen oder bekommen, zum Beispiel den Bus	einen Bus oder Zug gerade noch erreichen; auch: jemanden fangen
+147	kriegen | Verb | 2	1	einen Bus oder Zug gerade noch erreichen; auch: jemanden fangen	einen Bus oder Zug gerade noch erreichen; auch: jemanden fangen, der etwas Verbotenes getan hat
+147	erwischen | Verb | 1	2	jemanden oder etwas gerade noch erreichen oder bekommen, zum Beispiel den Bus	einen Bus oder Zug gerade noch erreichen; auch: jemanden fangen, der etwas Verbotenes getan hat
 148	steigen | Verb | 2	1	höher oder mehr werden, zum Beispiel Preise oder die Temperatur	mehr oder größer werden, zum Beispiel Preise, Zahlen oder die Temperatur
 148	erhöhen | Verb | 2	2	größer werden oder steigen, zum Beispiel ein Preis	mehr oder größer werden, zum Beispiel Preise, Zahlen oder die Temperatur
 149	allerdings | Adverb | 1	1	aber, jedoch; danach kommt ein Nachteil oder eine Grenze	aber; danach sagt man, was anders oder nicht so gut ist

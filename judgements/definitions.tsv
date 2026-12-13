@@ -54,7 +54,7 @@ leidtun | Verb | 2	leidtun	Verb	2	2	jdm leidtun	jemanden traurig machen, weil ma
 ja | Adverb | 1	ja	Adverb	1	1	ja	das sagt man als Antwort, wenn man etwas will oder richtig findet		yes		r1	
 nein | Adverb | 1	nein	Adverb	1	1	nein	das sagt man als Antwort, wenn man etwas nicht will oder falsch findet		no		r1	
 kommen | Verb | 1	kommen	Verb	1	1	(irgendwohin) kommen	sich hierher oder zu jemandem bewegen; einen Ort erreichen		to come; to arrive; to get (somewhere)		reader	
-kommen | Verb | 2	kommen	Verb	2	2	irgendwoher kommen	in einem Land oder Ort geboren oder groß geworden sein: „Ich … aus Spanien“	1	to come from, to be from (origin)		r1	
+kommen | Verb | 2	kommen	Verb	2	2	irgendwoher kommen	an einem Ort geboren oder gemacht sein: „Ich … aus Spanien“, „Der Wein … aus Italien“	1	to come from, to be from (origin)		r1	
 kommen | Verb | 3	kommen	Verb	3	3	es kommen zu+D	passieren, zum Beispiel „Es … zu einem Unfall“		to happen, to occur (an event)		reader	
 kommen | Verb | 4	kommen	Verb	4	4	kommen auf+A	eine Idee oder einen Namen finden, zum Beispiel „Ich … nicht auf seinen Namen“		to think of, to hit on (a name, an idea)		reader	
 kommen | Verb | 5	kommen	Verb	5	5	kommen zu+D	die Zeit finden, etwas zu tun		to get around to (doing something)		r1	
@@ -264,7 +264,7 @@ wieder | Adverb | 1	wieder	Adverb	1	1	wieder	ein zweites Mal oder öfter; auch: 
 früh | Adjektiv | 1	früh	Adjektiv	1	1	früh	nicht spät; am Anfang einer Zeit, zum Beispiel des Tages		early		r1	
 früh | Adverb | 1	früh	Adverb	1	2	früh	am Morgen, nach Wörtern wie heute, morgen, gestern oder Montag		in the morning (after heute, morgen, gestern or a weekday)		r1	
 später | Adverb | 1	später	Adverb	1	1	später	nicht jetzt, sondern nach einiger Zeit		later (at a later time)		r1	
-später | Adjektiv | 1	später	Adjektiv	1	2	später	in der Zeit, die noch kommt, zum Beispiel „zu einem … Zeitpunkt“ oder „in … Jahren“		later, future (who or which came later)		reader	
+später | Adjektiv | 1	später	Adjektiv	1	2	später	so, dass es erst nach einiger Zeit kommt oder kam: „zu einem … Zeitpunkt“, „seine … Frau“		later, future (who or which came later)		reader	
 zweit | Numerale | 1	zweit	Numerale	1	1	zweit	in einer Reihenfolge direkt nach dem ersten		second (in order)		r1	
 zweit | Numerale | 2	zweit	Numerale	2	2	zweit	zusammen, als Gruppe aus einer Person und noch einer anderen		two together (zu zweit)		r1	
 dritt | Numerale | 1	dritt	Numerale	1	1	dritt	in einer Reihenfolge direkt nach dem zweiten		third (in order)		r1	
@@ -418,7 +418,7 @@ zu Hause | Adverb | 1	zu Hause	Adverb	1	1	zu Hause	in der eigenen Wohnung		at ho
 Zimmer | Substantiv | 1	Zimmer	Substantiv	1	1	das Zimmer	einzelner Raum in einer Wohnung, einem Haus oder Hotel		room		r1	
 öffnen | Verb | 1	öffnen	Verb	1	1	etw(A) öffnen | sich(A) öffnen	eine Tür, ein Fenster oder eine Dose so bewegen, dass sie nicht mehr zu ist		to open (a door, window, container, file)		r1	
 öffnen | Verb | 2	öffnen	Verb	2	2	öffnen	als Geschäft oder Amt beginnen, Kunden hereinkommen zu lassen		to open (of a shop or office: for business)		r1	
-schließen | Verb | 1	schließen	Verb	1	1	etw(A) schließen | sich(A) schließen	eine Tür oder ein Fenster so bewegen, dass sie nicht mehr offen sind	1	to close, to shut (a door, window, container)		r1	
+schließen | Verb | 1	schließen	Verb	1	1	etw(A) schließen | sich(A) schließen	etwas so bewegen, dass es nicht mehr offen ist: eine Tür, ein Fenster, ein Buch	1	to close, to shut (a door, window, container)		r1	
 schließen | Verb | 2	schließen	Verb	2	2	schließen	für Kunden nicht mehr offen sein, zum Beispiel ein Geschäft am Abend		to close (of a shop or office: for business)		r1	
 schließen | Verb | 3	schließen	Verb	3	3	etw(A) schließen (mit+D)	mit jemandem einen Vertrag machen, der für beide gilt	1	to conclude, to enter into (a contract, an agreement)		r1	
 schließen | Verb | 4	schließen	Verb	4	4	etw(A)/dass… schließen (aus+D) | schließen auf+A (aus+D)	aus dem, was man sieht oder hört, durch Nachdenken ein Ergebnis finden		to conclude, to infer		r4	
@@ -552,7 +552,7 @@ bekommen | Verb | 2	bekommen	Verb	2	2	jdn bekommen	ein Baby erwarten oder zur We
 bekommen | Verb | 3	bekommen	Verb	3	3	jdm irgendwie bekommen	für den Körper von jemandem gut oder schlecht sein, zum Beispiel Essen oder Klima		to agree with (food, climate)		r1	
 Karte | Substantiv | 1	Karte	Substantiv	1	1	die Karte	festes Stück Papier oder Plastik zum Bezahlen, als Ausweis, als Gruß oder zum Spielen		card (bank or ID card; postcard, greeting card; playing card)		r4	
 Karte | Substantiv | 2	Karte	Substantiv	2	2	die Karte	Papier, mit dem man Bahn fahren oder ins Konzert gehen darf	1	ticket		reader	
-Karte | Substantiv | 3	Karte	Substantiv	3	3	die Karte	Liste mit Speisen und Getränken im Restaurant; sonst auch das Wort für ein Ticket		menu (in a restaurant)		reader	
+Karte | Substantiv | 3	Karte	Substantiv	3	3	die Karte	Liste mit Speisen und Getränken im Restaurant; kurzes Wort		menu (in a restaurant)		reader	
 Karte | Substantiv | 4	Karte	Substantiv	4	4	die Karte	Bild auf Papier, das Orte, Straßen, Flüsse und Berge eines Gebiets zeigt	1	map		r1	
 suchen | Verb | 1	suchen	Verb	1	1	(jdn/etw(A)) suchen | suchen nach+D	an vielen Orten schauen, um jemanden oder etwas zu finden		to look for, to search		r1	
 kaufen | Verb | 1	kaufen	Verb	1	1	(etw(A)) kaufen	Geld für etwas bezahlen, damit es einem gehört		to buy		r1	
@@ -1304,7 +1304,7 @@ Strom | Substantiv | 2	Strom	Substantiv	2	2	der Strom	großer, breiter Fluss; au
 Mülltonne | Substantiv | 1	Mülltonne	Substantiv	1	1	die Mülltonne	großer Behälter am Haus, in den man den Abfall wirft		dustbin, wheelie bin, garbage can		r1	
 lüften | Verb | 1	lüften	Verb	1	1	(etw(A)) lüften	die Fenster eine Zeit lang öffnen, damit es im Zimmer frisch wird		to air (a room), to ventilate		r2	
 WC | Substantiv | 1	WC	Substantiv	1	1	das WC	kleiner Raum mit Toilette; kurzes Wort, das oft an der Tür steht		toilet (room)		reader	
-zumachen | Verb | 1	zumachen	Verb	1	1	(etw(A)) zumachen	eine Tür oder ein Fenster so bewegen, dass sie nicht mehr offen sind	2	(colloquial) to close, to shut		r1	
+zumachen | Verb | 1	zumachen	Verb	1	1	(etw(A)) zumachen	etwas so bewegen, dass es nicht mehr offen ist: eine Tür, ein Fenster, ein Buch	2	(colloquial) to close, to shut		r1	
 Heizung | Substantiv | 1	Heizung	Substantiv	1	1	die Heizung	Gerät, das im Winter die Räume warm macht		heating (system), radiator		r1	
 einziehen | Verb | 1	einziehen	Verb	1	1	einziehen (in+A/bei+D)	in eine neue Wohnung kommen, um dort zu wohnen		to move in (into a home)		r1	
 einziehen | Verb | 2	einziehen	Verb	2	2	etw(A) einziehen	Geld per Lastschrift vom Konto eines anderen nehmen, zum Beispiel die Miete		to collect (a payment, e.g. by direct debit)		r4	
@@ -1450,7 +1450,7 @@ Hemd | Substantiv | 1	Hemd	Substantiv	1	1	das Hemd	Kleidungsstück mit Knöpfen,
 Jeans | Substantiv | 1	Jeans	Substantiv	1	1	die Jeans	Hose aus festem, meist blauem Stoff		jeans		r1	
 Kleid | Substantiv | 1	Kleid	Substantiv	1	1	das Kleid	etwas zum Anziehen für Frauen, wie Bluse und Rock in einem Stück		dress (garment)		r1	
 Mantel | Substantiv | 1	Mantel	Substantiv	1	1	der Mantel	lange, warme Jacke für draußen, besonders im Winter		coat (overcoat)		r1	
-Pullover | Substantiv | 1	Pullover	Substantiv	1	1	der Pullover	warmes Kleidungsstück aus Wolle, das man über den Kopf anzieht	1	pullover, sweater		r1	
+Pullover | Substantiv | 1	Pullover	Substantiv	1	1	der Pullover	warmes Kleidungsstück, oft aus Wolle, das man über den Kopf anzieht	1	pullover, sweater		reader	
 Rock | Substantiv | 1	Rock	Substantiv	1	1	der Rock	Kleidungsstück für Frauen, das unten am Körper hängt, aber keine Hose ist		skirt		r1	
 Rock | Substantiv | 2	Rock	Substantiv	2	2	der Rock	Art von lauter, moderner Musik, meistens mit Gitarren		rock (music)		r5	
 Socke | Substantiv | 1	Socke	Substantiv	1	1	die Socke	Kleidungsstück für den Fuß, das man im Schuh trägt		sock		r1	
@@ -1570,7 +1570,7 @@ Station | Substantiv | 1	Station	Substantiv	1	1	die Station	Ort, an dem Bus oder
 Station | Substantiv | 2	Station	Substantiv	2	2	die Station	Abteilung in einem Krankenhaus, in der Patienten im Bett liegen		ward (in a hospital)		r1	
 Straßenbahn | Substantiv | 1	Straßenbahn	Substantiv	1	1	die Straßenbahn	kleiner Zug, der mit Strom zwischen den Autos durch die Stadt fährt		tram, streetcar		r1	
 Platz | Substantiv | 1	Platz	Substantiv	1	1	der Platz (für+A)	freie Stelle oder Fläche für Personen oder Sachen, zum Beispiel „Das Sofa braucht viel …“	1	space, room (available space)		r1	
-Platz | Substantiv | 2	Platz	Substantiv	2	2	der Platz	Stelle mit einem Stuhl für eine Person, zum Beispiel im Zug oder Kino	1	seat, place (for a person, e.g. in a train or course)		r1	
+Platz | Substantiv | 2	Platz	Substantiv	2	2	der Platz	Stelle für eine Person, zum Beispiel im Zug oder Kino: „Ist dieser … noch frei?“	1	seat, place (for a person, e.g. in a train or course)		r1	
 Platz | Substantiv | 3	Platz	Substantiv	3	3	der Platz	offene Fläche zwischen Häusern in einer Stadt, zum Beispiel vor dem Rathaus		square (open area in a town)		r1	
 Platz | Substantiv | 4	Platz	Substantiv	4	4	der Platz	Stelle in einer Reihenfolge nach einem Wettbewerb, zum Beispiel die erste oder zweite		place, position (in a ranking or competition)		r4	
 gegenüber | Adverb | 1	gegenüber	Adverb	1	1	gegenüber	auf der anderen Seite, zum Beispiel der Straße		opposite (on the other side)		r1	
@@ -1596,7 +1596,7 @@ Herz | Substantiv | 1	Herz	Substantiv	1	1	das Herz	Organ in der Brust, das das B
 Herz | Substantiv | 2	Herz	Substantiv	2	2	das Herz	Teil des Menschen, in dem seine Gefühle wie Liebe und Freude sind		heart (feelings)		r1	
 Gesundheit | Substantiv | 1	Gesundheit	Substantiv	1	1	die Gesundheit	Zustand, in dem man nicht krank ist		health		r1	
 Gesundheit | Interjektion | 1	Gesundheit	Interjektion	1	2	Gesundheit	das sagt man, wenn bei jemandem plötzlich laut Luft aus der Nase kommt		bless you (after a sneeze)		r3	
-passieren | Verb | 1	passieren	Verb	1	1	(jdm) passieren	Wirklichkeit werden, zum Beispiel ein Unfall oder ein Fehler; oft in der Frage „Was ist …?“	1	to happen		r1	
+passieren | Verb | 1	passieren	Verb	1	1	(jdm) passieren	plötzlich da sein und etwas ändern: „Es ist ein Unfall …“, „Was ist …?“	1	to happen		r1	
 passieren | Verb | 2	passieren	Verb	2	2	etw(A) passieren	an etwas vorbei oder durch etwas fahren oder gehen, zum Beispiel über eine Grenze		(formal) to pass (go past or through a place)		r1	
 schwanger | Adjektiv | 1	schwanger	Adjektiv	1	1	schwanger	mit einem Kind im Bauch		pregnant		r1	
 Brille | Substantiv | 1	Brille	Substantiv	1	1	die Brille	Ding mit zwei Gläsern, das man vor den Augen trägt, um besser zu sehen		glasses, spectacles		r1	
@@ -1997,7 +1997,7 @@ konzentrieren | Verb | 1	konzentrieren	Verb	1	1	sich(A) konzentrieren (auf+A) | 
 daher | Adverb | 1	daher	Adverb	1	1	daher	aus diesem Grund	3	therefore, that's why		r1	
 daher | Adverb | 2	daher	Adverb	2	2	daher	von dort, von diesem Ort oder aus dieser Situation		from there (source, origin)		r1	
 dazu | Adverb | 1	dazu	Adverb	1	1	dazu	zusätzlich, zusammen mit dieser Sache		in addition, with it		r1	
-dazu | Adverb | 2	dazu	Adverb	2	2	dazu	für diesen Zweck, zum Beispiel „Ich habe keine Lust …“ oder „… braucht man Zeit“		for that (purpose)		reader	
+dazu | Adverb | 2	dazu	Adverb	2	2	dazu	für diesen Zweck, zum Beispiel „… braucht man Zeit“; sonst das Wort für zusätzlich		for that (purpose)		reader	
 dazu | Adverb | 3	dazu	Adverb	3	3	dazu	zu diesem Thema, wenn man eine Meinung sagt, zum Beispiel „Was meinst du …?“		about that (opinion, comment)		reader	
 Italiener | Substantiv | 1	Italiener	Substantiv	1	1	der Italiener	Mann aus dem Land in Europa, aus dem die Pizza kommt		Italian (man from Italy)		r2	
 Italiener | Substantiv | 2	Italiener	Substantiv	2	2	der Italiener	Restaurant mit Essen aus dem Land in Europa, aus dem die Pizza kommt		(colloquial) Italian restaurant		r2	
@@ -2024,7 +2024,7 @@ Amerikaner | Substantiv | 1	Amerikaner	Substantiv	1	1	der Amerikaner	Person aus 
 Neutrum | Substantiv | 1	Neutrum	Substantiv	1	1	das Neutrum	Genus von Nomen mit dem Artikel „das“, wie bei „Kind“		neuter (grammatical gender)		r1	
 Komma | Substantiv | 1	Komma	Substantiv	1	1	das Komma	Zeichen in einem Satz, das zum Beispiel vor „dass“ steht		comma (punctuation)		r1	
 Komma | Substantiv | 2	Komma	Substantiv	2	2	das Komma	Zeichen in einer Zahl vor dem Teil, der kleiner als eins ist		point (decimal)		r1	
-stammen | Verb | 1	stammen	Verb	1	1	stammen aus+D/von+D	in einem Land oder Ort geboren oder groß geworden sein: „Ich … aus Spanien“	2	to come from, to originate (from)		r1	
+stammen | Verb | 1	stammen	Verb	1	1	stammen aus+D/von+D	an einem Ort geboren oder gemacht sein: „Ich … aus Spanien“, „Der Wein … aus Italien“	2	to come from, to originate (from)		r1	
 Reihenfolge | Substantiv | 1	Reihenfolge	Substantiv	1	1	die Reihenfolge	Ordnung, in der Personen oder Dinge hintereinander kommen		order, sequence		r1	
 vorkommen | Verb | 1	vorkommen	Verb	1	1	(jdm) vorkommen	passieren, auch mehrmals, zum Beispiel „So ein Fehler … manchmal vor“		to happen, to occur		reader	
 vorkommen | Verb | 2	vorkommen	Verb	2	2	jdm irgendwie vorkommen | jdm vorkommen wie+N	auf jemanden so wirken, zum Beispiel bekannt oder komisch		to seem (to someone)		r1	
@@ -2588,7 +2588,7 @@ verschieden | Adjektiv | 2	verschieden	Adjektiv	2	2	verschieden	mehrere, die nic
 tauschen | Verb | 1	tauschen	Verb	1	1	(etw(A)) tauschen (mit+D) (gegen+A)	jemandem etwas geben und dafür etwas anderes von ihm bekommen		to swap, to exchange (one thing for another)		r1	
 umtauschen | Verb | 1	umtauschen	Verb	1	1	etw(A) umtauschen (gegen+A/in+A)	eine gekaufte Sache zurückbringen und dafür eine andere bekommen; auch Geld wechseln		to exchange (goods in a shop, money into another currency)		r1	
 kriegen | Verb | 1	kriegen	Verb	1	1	etw(A) kriegen	etwas haben, weil jemand es einem gegeben oder geschickt hat	2	(colloquial) to get, to receive		r1	
-kriegen | Verb | 2	kriegen	Verb	2	2	jdn/etw(A) kriegen	einen Bus oder Zug gerade noch erreichen; auch: jemanden fangen	1	(colloquial) to catch (a bus or train, a person)		r1	
+kriegen | Verb | 2	kriegen	Verb	2	2	jdn/etw(A) kriegen	einen Bus oder Zug gerade noch erreichen; auch: jemanden fangen, der etwas Verbotenes getan hat	1	(colloquial) to catch (a bus or train, a person)		r1	
 kriegen | Verb | 3	kriegen	Verb	3	3	etw(A) Präd kriegen	es schaffen, dass etwas so wird, wie man möchte, zum Beispiel sauber		(colloquial) to get (something into a state), to manage to make		r1	
 Wert | Substantiv | 1	Wert	Substantiv	1	1	der Wert	Preis einer Sache; auch: wie gut oder nützlich sie für jemanden ist		value, worth (price or importance)		reader	
 Wert | Substantiv | 2	Wert	Substantiv	2	2	der Wert	Zahl, die man beim Messen bekommt, zum Beispiel beim Arzt im Blut		reading, measured value (e.g. in a blood test)		r1	
@@ -2668,7 +2668,7 @@ schmal | Adjektiv | 1	schmal	Adjektiv	1	1	schmal	nicht breit, mit wenig Platz vo
 her | Adverb | 1	her	Adverb	1	1	her	an den Ort, wo die sprechende Person ist	1	here (towards the speaker)		r1	
 her | Adverb | 2	her	Adverb	2	2	her	seit einer bestimmten Zeit vorbei, in der Vergangenheit		ago (time that has passed)		r1	
 hin | Adverb | 1	hin	Adverb	1	1	hin	von der sprechenden Person weg, an einen anderen Ort		there (away from the speaker)		r1	
-Sitzplatz | Substantiv | 1	Sitzplatz	Substantiv	1	1	der Sitzplatz	Stelle mit einem Stuhl für eine Person, zum Beispiel im Zug oder Kino	2	seat (place to sit)		r1	
+Sitzplatz | Substantiv | 1	Sitzplatz	Substantiv	1	1	der Sitzplatz	Stelle für eine Person, zum Beispiel im Zug oder Kino: „Ist dieser … noch frei?“	2	seat (place to sit)		r1	
 Strafzettel | Substantiv | 1	Strafzettel	Substantiv	1	1	der Strafzettel	Papier, auf dem steht, dass man Geld zahlen muss, zum Beispiel für falsches Parken		(parking or traffic) ticket		r4	
 Region | Substantiv | 1	Region	Substantiv	1	1	die Region	großes Gebiet mit gemeinsamen Eigenschaften, zum Beispiel Landschaft oder Kultur		region (area)		r1	
 nördlich | Adjektiv | 1	nördlich	Adjektiv	1	1	nördlich (von+D)	auf der Landkarte weiter oben als ein anderer Ort		northern; to the north (of)		r1	
@@ -2843,7 +2843,7 @@ bearbeiten | Verb | 2	bearbeiten	Verb	2	2	etw(A) bearbeiten	einen Text, ein Bild
 annehmen | Verb | 1	annehmen	Verb	1	1	etw(A) annehmen	ein Angebot, ein Geschenk oder ein Paket bekommen und nicht ablehnen		to accept, to take (an offer, a gift, a parcel)		r1	
 annehmen | Verb | 2	annehmen	Verb	2	2	etw(A)/dass… annehmen	denken, dass etwas wahrscheinlich so ist, ohne es sicher zu wissen	1	to assume, to suppose		r4	
 annehmen | Verb | 3	annehmen	Verb	3	3	etw(A) annehmen	etwas Neues wie einen Namen oder eine Staatsangehörigkeit für sich wählen und ab jetzt haben		to adopt, to take on (a name, a citizenship, a habit)		r1	
-Möglichkeit | Substantiv | 1	Möglichkeit	Substantiv	1	1	die Möglichkeit (zu+D/zu+Inf)	das, was man tun oder wählen kann; auch: etwas, das vielleicht passiert		possibility, option, opportunity		reader	
+Möglichkeit | Substantiv | 1	Möglichkeit	Substantiv	1	1	die Möglichkeit (zu+D/zu+Inf)	etwas, das man tun kann oder das vielleicht passiert: „Es gibt noch eine andere …“		possibility, option, opportunity		reader	
 beenden | Verb | 1	beenden	Verb	1	1	etw(A) beenden	mit etwas aufhören und es fertig machen		to end, to finish		r1	
 Betrieb | Substantiv | 1	Betrieb	Substantiv	1	1	der Betrieb	Firma, in der Menschen arbeiten und Waren herstellen oder verkaufen		company, firm (workplace)		r1	
 Betrieb | Substantiv | 2	Betrieb	Substantiv	2	2	der Betrieb	Zustand, in dem eine Maschine läuft und funktioniert		operation (of a machine or facility)		r1	
@@ -3050,7 +3050,7 @@ tatsächlich | Adjektiv | 1	tatsächlich	Adjektiv	1	2	tatsächlich	nicht nur ged
 Sendung | Substantiv | 1	Sendung	Substantiv	1	1	die Sendung	Teil vom Programm im Fernsehen oder Radio, zum Beispiel die Nachrichten		programme, broadcast (TV/radio)		r1	
 Sendung | Substantiv | 2	Sendung	Substantiv	2	2	die Sendung	Paket oder Brief, den man mit der Post schickt oder bekommt		shipment, parcel (post)		r4	
 eingeben | Verb | 1	eingeben	Verb	1	1	etw(A) eingeben	Zahlen oder Wörter mit Tasten in ein Gerät schreiben, zum Beispiel den PIN-Code		to enter (data into a device)		r1	
-Ton | Substantiv | 1	Ton	Substantiv	1	1	der Ton	alles, was man bei einem Film oder im Fernsehen hört, nicht das Bild		sound (of a voice, music, TV)		reader	
+Ton | Substantiv | 1	Ton	Substantiv	1	1	der Ton	das, was man von einem Instrument oder Sänger hört; im Fernsehen alles außer dem Bild		sound (of a voice, music, TV)		reader	
 klingen | Verb | 1	klingen	Verb	1	1	irgendwie klingen | klingen wie+N | klingen nach+D	für die Ohren einen bestimmten Eindruck machen, zum Beispiel gut oder komisch	2	to sound (seem, give an impression)		r1	
 Haustier | Substantiv | 1	Haustier	Substantiv	1	1	das Haustier	Lebewesen wie Hund oder Katze, das man in der Wohnung hat		pet, domestic animal		r1	
 Insel | Substantiv | 1	Insel	Substantiv	1	1	die Insel	Stück Land im Meer oder See, das überall Wasser um sich herum hat		island		r1	
@@ -3596,7 +3596,7 @@ Haarschnitt | Substantiv | 1	Haarschnitt	Substantiv	1	1	der Haarschnitt	Arbeit d
 Schreibware | Substantiv | 1	Schreibware	Substantiv	1	1	die Schreibwaren (Pl.)	Hefte, Kulis, Bleistifte, Papier und andere Sachen für Schule und Büro		stationery		r1	
 Einkaufszettel | Substantiv | 1	Einkaufszettel	Substantiv	1	1	der Einkaufszettel	Blatt, auf dem man notiert, was man im Supermarkt holen will		shopping list		r1	
 Badeanzug | Substantiv | 1	Badeanzug	Substantiv	1	1	der Badeanzug	Kleidungsstück für Frauen aus einem Teil, das man zum Schwimmen trägt		swimsuit (one-piece, for women)		r1	
-Pulli | Substantiv | 1	Pulli	Substantiv	1	1	der Pulli	warmes Kleidungsstück aus Wolle, das man über den Kopf anzieht	2	(colloquial) jumper, sweater		r1	
+Pulli | Substantiv | 1	Pulli	Substantiv	1	1	der Pulli	warmes Kleidungsstück, oft aus Wolle, das man über den Kopf anzieht	2	(colloquial) jumper, sweater		r1	
 Gürtel | Substantiv | 1	Gürtel	Substantiv	1	1	der Gürtel	langes Stück Leder, das man um den Bauch trägt, damit die Hose hält		belt (worn round the waist)		r1	
 modisch | Adjektiv | 1	modisch	Adjektiv	1	1	modisch	aktuell und so, wie viele Leute es gerade gern tragen, zum Beispiel Kleidung oder Schuhe		fashionable, stylish		reader	
 herausgeben | Verb | 1	herausgeben	Verb	1	1	(jdm) (etw(A)) herausgeben (auf+A)	dem Kunden an der Kasse das Geld zahlen, das er zu viel bezahlt hat		to give change (money back)		r1	
@@ -3639,7 +3639,7 @@ Mietwagen | Substantiv | 1	Mietwagen	Substantiv	1	1	der Mietwagen	Auto, das man 
 Landkarte | Substantiv | 1	Landkarte	Substantiv	1	1	die Landkarte	Bild auf Papier, das Orte, Straßen, Flüsse und Berge eines Gebiets zeigt	2	map		r1	
 Reiseführer | Substantiv | 1	Reiseführer	Substantiv	1	1	der Reiseführer	Buch mit Informationen und Tipps über eine Stadt oder ein Land für Touristen		guidebook, travel guide (the book; also the person: tour guide)		r1	
 Fahrradweg | Substantiv | 1	Fahrradweg	Substantiv	1	1	der Fahrradweg	Strecke an der Straße für Verkehrsmittel mit zwei Reifen, die man mit den Füßen bewegt		cycle path, bike lane		reader	
-erwischen | Verb | 1	erwischen	Verb	1	1	jdn/etw(A) erwischen (bei+D)	einen Bus oder Zug gerade noch erreichen; auch: jemanden fangen	2	(colloquial) to catch (just reach: the bus; also catch someone doing something wrong)		r1	
+erwischen | Verb | 1	erwischen	Verb	1	1	jdn/etw(A) erwischen (bei+D)	einen Bus oder Zug gerade noch erreichen; auch: jemanden fangen, der etwas Verbotenes getan hat	2	(colloquial) to catch (just reach: the bus; also catch someone doing something wrong)		r1	
 Souvenir | Substantiv | 1	Souvenir	Substantiv	1	1	das Souvenir	kleine Sache, die man als Erinnerung von einer Reise mitbringt		souvenir		r1	
 besichtigen | Verb | 1	besichtigen	Verb	1	1	etw(A) besichtigen	etwas genau anschauen, um es kennenzulernen, zum Beispiel eine Wohnung oder Kirche		to visit, to view (a sight, a flat)		r1	
 ausgebucht | Adjektiv | 1	ausgebucht	Adjektiv	1	1	ausgebucht	so, dass keine Plätze oder Termine mehr frei sind		fully booked		r1	
@@ -4005,7 +4005,7 @@ Baden-Württemberg | Eigenname | 1	Baden-Württemberg	Eigenname	1	1	Baden-Württ
 Wehrdienst | Substantiv | 1	Wehrdienst	Substantiv	1	1	der Wehrdienst	Zeit, in der man für den Staat als Soldat in der Armee arbeitet		military service		r1	
 Armut | Substantiv | 1	Armut	Substantiv	1	1	die Armut	Zustand, in dem jemand zu wenig Geld zum Leben hat		poverty		r1	
 Ereignis | Substantiv | 1	Ereignis	Substantiv	1	1	das Ereignis	wichtige Sache, die passiert, zum Beispiel eine Hochzeit oder ein Fest		event (something that happens)		r1	
-geschehen | Verb | 1	geschehen	Verb	1	1	(jdm) geschehen	Wirklichkeit werden, zum Beispiel ein Unfall oder ein Fehler; oft in der Frage „Was ist …?“	2	to happen		r1	
+geschehen | Verb | 1	geschehen	Verb	1	1	(jdm) geschehen	plötzlich da sein und etwas ändern: „Es ist ein Unfall …“, „Was ist …?“	2	to happen		r1	
 kritisieren | Verb | 1	kritisieren	Verb	1	1	(jdn/etw(A)/dass…) kritisieren	sagen, was an jemandem oder etwas schlecht oder falsch ist		to criticize		r1	
 Wirtschaftskrise | Substantiv | 1	Wirtschaftskrise	Substantiv	1	1	die Wirtschaftskrise	Zeit, in der Firmen wenig verkaufen und viele Menschen ihre Arbeit verlieren		economic crisis		r1	
 kämpfen | Verb | 1	kämpfen	Verb	1	1	kämpfen (gegen+A/für+A/um+A/mit+D)	sich mit aller Kraft gegen jemanden oder für ein Ziel einsetzen		to fight, to struggle		r1	

@@ -1,10 +1,3 @@
 key	check	definition	finding	proposal
 klingeln | Verb | 1	german	als Telefon oder Wecker einen Ton machen; an der Tür den Knopf drücken	The UNIT line has "es klingeln", which is wrong German. With "es" the verb must be third person singular. (The DEF itself is correct.)	UNIT: klingeln | es klingelt
 Pronomen | Substantiv | 1	stem	Wort wie „er“, „dieser“, „mein“ oder „wer“, das statt eines Nomens steht	The definition uses „Nomens“, the same stem that „Pronomen“ is built on.	Wort wie „er“, „dieser“, „mein“ oder „wer“, das statt eines Substantivs steht
-Karte | Substantiv | 2	guess	Papier, mit dem man Bahn fahren oder ins Konzert gehen darf	a reader who was given only the definition named: Ticket, Fahrkarte, Eintrittskarte	
-Arbeitsplatz | Substantiv | 1	guess	Stelle, die jemand in einer Firma hat, zum Beispiel als Koch	a reader who was given only the definition named: Stelle, Arbeitsstelle, Job	
-doof | Adjektiv | 2	guess	schade und ein bisschen ärgerlich, zum Beispiel wenn ein Freund nicht kommen kann	a reader who was given only the definition named: schade, leider, ärgerlich	
-annehmen | Verb | 2	guess	denken, dass etwas wahrscheinlich so ist, ohne es sicher zu wissen	a reader who was given only the definition named: vermuten, glauben, meinen	
-kaputt | Adjektiv | 2	guess	sehr müde und ohne Kraft, wie in „Nach der Arbeit bin ich total …“	a reader who was given only the definition named: fertig, müde, schwach	
-also | Adverb | 1	guess	aus diesem Grund; zeigt, was aus dem Satz davor folgt	a reader who was given only the definition named: deshalb, daher, deswegen	
-schenken | Verb | 2	guess	etwas nicht tun oder sagen, weil es keinen Sinn hat oder nichts bringt	a reader who was given only the definition named: lassen, sparen, aufgeben	

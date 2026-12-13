@@ -1,6 +1,5 @@
 members	definition
 wohnen | Verb | 1 ;; leben | Verb | 1	an einem Ort zu Hause sein, zum Beispiel in einer Stadt oder einem Land
-kommen | Verb | 2 ;; stammen | Verb | 1	in einem Land oder Ort geboren oder groß geworden sein: „Ich … aus Spanien“
 helfen | Verb | 2 ;; wirken | Verb | 1	gut gegen ein Problem sein, zum Beispiel ein Medikament gegen Schmerzen
 schon | Adverb | 1 ;; bereits | Adverb | 1	zu diesem Zeitpunkt oder vorher, oft früher als man denkt
 brauchen | Verb | 1 ;; benötigen | Verb | 1	jemanden oder etwas haben müssen, zum Beispiel für eine Arbeit oder zum Leben
@@ -9,7 +8,6 @@ sehen | Verb | 2 ;; gucken | Verb | 1 ;; schauen | Verb | 1	die Augen in eine be
 ganz | Adverb | 1 ;; völlig | Adjektiv | 1	zu hundert Prozent, zum Beispiel „etwas … vergessen“ oder „… allein sein“
 Land | Substantiv | 3 ;; Bundesland | Substantiv | 1	Teil eines Staates mit eigener Regierung, zum Beispiel Bayern oder Hessen
 Mann | Substantiv | 2 ;; Ehemann | Substantiv | 1	Partner, mit dem jemand verheiratet ist; nicht sie, sondern er
-schließen | Verb | 1 ;; zumachen | Verb | 1	eine Tür oder ein Fenster so bewegen, dass sie nicht mehr offen sind
 Frühling | Substantiv | 1 ;; Frühjahr | Substantiv | 1	Zeit zwischen Winter und Sommer, von März bis Mai
 letzt | Adjektiv | 2 ;; vorig | Adjektiv | 1 ;; vergangen | Adjektiv | 1	gerade zu Ende, zum Beispiel „… Woche war ich krank“ oder „im … Jahr“
 bald | Adverb | 1 ;; demnächst | Adverb | 1	in kurzer Zeit, schon in wenigen Tagen oder Wochen
@@ -27,7 +25,6 @@ bringen | Verb | 2 ;; nutzen | Verb | 2	für jemanden gut sein oder ihm helfen, 
 Müll | Substantiv | 1 ;; Abfall | Substantiv | 1	Sachen, die man nicht mehr braucht und loswerden will, zum Beispiel leere Dosen
 Stadtzentrum | Substantiv | 1 ;; Innenstadt | Substantiv | 1 ;; Stadtmitte | Substantiv | 1	Teil eines Ortes mit den meisten Geschäften, Restaurants und oft dem Rathaus
 Platz | Substantiv | 1 ;; Raum | Substantiv | 2	freie Stelle oder Fläche für Personen oder Sachen, zum Beispiel „Das Sofa braucht viel …“
-passieren | Verb | 1 ;; geschehen | Verb | 1	Wirklichkeit werden, zum Beispiel ein Unfall oder ein Fehler; oft in der Frage „Was ist …?“
 Stelle | Substantiv | 1 ;; Arbeitsplatz | Substantiv | 1 ;; Arbeitsstelle | Substantiv | 1	Job, den jemand bei einer Firma hat, zum Beispiel als Koch
 Firma | Substantiv | 1 ;; Unternehmen | Substantiv | 1	Organisation, die Waren herstellt oder verkauft, Mitarbeiter hat und damit Geld verdient
 anschauen | Verb | 1 ;; ansehen | Verb | 1	mit den Augen in Ruhe kennenlernen oder erleben: „Wir … uns einen Film an“
@@ -47,3 +44,8 @@ Arbeitsheft | Substantiv | 1 ;; Arbeitsbuch | Substantiv | 1	Material aus Papier
 toll | Adjektiv | 1 ;; super | Adjektiv | 1 ;; klasse | Adjektiv | 1	sehr gut, wunderbar; Wort aus dem Alltag
 Veränderung | Substantiv | 1 ;; Änderung | Substantiv | 1	Fall, in dem etwas nicht mehr so ist wie früher, oder das Ergebnis davon
 Behörde | Substantiv | 1 ;; Amt | Substantiv | 1	Büro des Staates, wo man Anträge stellt und Dokumente bekommt, zum Beispiel einen Pass
+kommen | Verb | 2 ;; stammen | Verb | 1	an einem Ort geboren oder gemacht sein: „Ich … aus Spanien“, „Der Wein … aus Italien“
+schließen | Verb | 1 ;; zumachen | Verb | 1	etwas so bewegen, dass es nicht mehr offen ist: eine Tür, ein Fenster, ein Buch
+Platz | Substantiv | 2 ;; Sitzplatz | Substantiv | 1	Stelle für eine Person, zum Beispiel im Zug oder Kino: „Ist dieser … noch frei?“
+passieren | Verb | 1 ;; geschehen | Verb | 1	plötzlich da sein und etwas ändern: „Es ist ein Unfall …“, „Was ist …?“
+kriegen | Verb | 2 ;; erwischen | Verb | 1	einen Bus oder Zug gerade noch erreichen; auch: jemanden fangen, der etwas Verbotenes getan hat

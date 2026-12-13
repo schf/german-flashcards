@@ -16,12 +16,18 @@ german  every card (the unit, an English gloss, the definition, the usage
         the stem and for the usage helper (prompt: def-german.md).
 guess   a worker is given only the definitions, in a mixed order, and the
         lemmas that have a card, and names three lemmas for each
-        (def-guess.md). The definition passes when its lemma is among them.
+        (def-guess.md). The definition passes when its lemma is among them;
+        a shared definition (S5.4) is given once and passes when the lemma
+        of any of its senses is among them.
 match   for each lemma with more than one card, a worker is given the
         senses in English and the definitions in a mixed order, and says
         which sense each definition defines (def-match.md).
 find    a worker is given each definition with its lemma and names the
         other lemmas of which it is just as true (def-synonym-find.md).
+
+These three read the definition that the card shows: the shared one where
+the sense is in a group of synonyms, else the sense's own. `find` and the
+decisions on synonyms below read the senses' own definitions.
 
 A digit after german, guess or match (`german2`, `guess3`, ...) is a later
 pass of that check: its messages hold only the cards whose definition, as it
@@ -109,14 +115,24 @@ def work(kind):
     return BUILD / f"work/alt-def-{kind}"
 
 
-def cards():
-    """The chosen senses with their current line, in the order of the deck."""
+def cards(shown=True):
+    """The chosen senses with their current line, in the order of the deck.
+    `def` is the definition that the card shows: the shared one where the
+    sense is in a group of synonyms (S5.4), else its own. `group` holds the
+    keys of the senses that share it and `names` their lemmas. With
+    shown=False, `def` is the sense's own definition: the search for
+    synonyms compares those."""
     defs = D.latest()
-    out = []
-    for c in D.chosen():
-        if c["key"] in defs:
-            c["def"], c["helper"], c["usage"], c["round"] = defs[c["key"]]
-            out.append(c)
+    out = [c for c in D.chosen() if c["key"] in defs]
+    text = D.card_texts(out, defs, D.vocabulary()[1]) if shown else {}
+    by = {c["key"]: c for c in out}
+    for c in out:
+        c["def"], c["helper"], c["usage"], c["round"] = defs[c["key"]]
+        c["group"] = [c["key"]]
+        if shown:
+            c["def"], _, c["group"] = text[c["key"]]
+        c["names"] = {x for k in c["group"]
+                      for x in (by[k]["unit"]["lemma"], by[k]["title"])}
     return out
 
 
@@ -147,7 +163,7 @@ def write(kind, blocks, system, sep="\n\n"):
 
 
 def messages(kind):
-    cs = cards()
+    cs = cards(base(kind) != "find")
     every = cs
     if kind != base(kind):
         done = read_before(kind)
@@ -155,8 +171,12 @@ def messages(kind):
         if base(kind) == "match":
             lem = {c["unit"]["lemma"] for c in cs if c["key"] in new}
             cs = [c for c in cs if c["unit"]["lemma"] in lem]
+        elif base(kind) == "guess":     # a shared definition is read once
+            cs = [c for c in cs if all(k in new for k in c["group"])]
         else:
             cs = [c for c in cs if c["key"] in new]
+    if base(kind) == "guess":
+        cs = [c for c in cs if c["key"] == c["group"][0]]
     name, kind = kind, base(kind)
     if kind == "german":
         blocks = []
@@ -269,15 +289,16 @@ def collect():
             k = p[0].removeprefix("## ")
             if k in cur:
                 found.append((k, p[1], p[2], p[3]))
+    guessed = set()                 # a shared definition counts once
     for need, text in all_replies("guess"):
         cur = {i: k for i, k, d in need if k in now and now[k]["def"] == d}
-        seen["guess"] += len(cur)
+        guessed |= {now[k]["group"][0] for k in cur.values()}
         for p in rows(text, 4):
             k = cur.get(p[0])
-            if k and now[k]["unit"]["lemma"] not in p[1:4] \
-                    and now[k]["title"] not in p[1:4]:
+            if k and not now[k]["names"] & set(p[1:4]):
                 found.append((k, "guess", "a reader who was given only the "
                               "definition named: " + ", ".join(p[1:4]), ""))
+    seen["guess"] = len(guessed)
     for need, text in all_replies("match"):
         cur = {}
         for lemma, nds in need:
@@ -353,7 +374,7 @@ def decide_blocks(cand, now, by):
 
 
 def pairs():
-    cs = cards()
+    cs = cards(False)
     now = {c["key"]: c for c in cs}
     by = defaultdict(list)
     for c in cs:
@@ -394,7 +415,7 @@ def pairs():
 
 def pairs2():
     """The pairs inside a chain of synonyms that no worker has decided."""
-    cs = cards()
+    cs = cards(False)
     now = {c["key"]: c for c in cs}
     by = defaultdict(list)
     for c in cs:

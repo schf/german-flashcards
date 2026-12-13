@@ -199,7 +199,6 @@ rot | Adjektiv | 2	politisch links; sonst das Wort für die Farbe von Blut	hint 
 braun | Adjektiv | 2	politisch ganz rechts, für den Nationalsozialismus; sonst das Wort für die Farbe von Schokolade	hint on the main sense with "sonst", so that it cannot be read as part of the meaning
 Kasse | Substantiv | 2	Krankenversicherung, die zum Beispiel den Arzt bezahlt; sonst das Wort für den Ort zum Bezahlen	hint on the main sense with "sonst", so that it cannot be read as part of the meaning
 kosten | Verb | 2	ein bisschen von einem Essen probieren; sonst das Verb für den Preis von etwas	hint on the main sense with "sonst", so that it cannot be read as part of the meaning
-Karte | Substantiv | 3	Liste mit Speisen und Getränken im Restaurant; sonst auch das Wort für ein Ticket	hint on another sense with "sonst", so that it cannot be read as part of the meaning
 neu | Adjektiv | 2	noch einmal von Anfang an; sonst das Gegenteil von alt	hint on the main sense with "sonst", so that it cannot be read as part of the meaning
 Stadt | Substantiv | 2	Ämter im Rathaus von einem großen Ort; sonst das Wort für diesen Ort	hint on the main sense with "sonst", as on the other cards
 Zug | Substantiv | 2	kalte Luft, die sich bei offenem Fenster im Zimmer bewegt; sonst das Wort für Bahn	hint on the main sense with "sonst", as on the other cards
@@ -238,7 +237,6 @@ Verabschiedung | Substantiv | 1	freundliche Worte, wenn jemand weggeht, zum Beis
 vorkommen | Verb | 1	passieren, auch mehrmals, zum Beispiel „So ein Fehler … manchmal vor“	synonym reading: own example beside passieren and geschehen
 wofür | Adverb | 1	für welche Sache, zum Beispiel „… interessierst du dich?“ oder „… brauchst du das?“	synonym reading: own examples beside wozu
 dafür | Adverb | 1	für diese Sache, zum Beispiel „Vielen Dank …!“ oder „Ich habe kein Geld …“	synonym reading: own examples beside dazu
-dazu | Adverb | 2	für diesen Zweck, zum Beispiel „Ich habe keine Lust …“ oder „… braucht man Zeit“	synonym reading: own examples beside dafür
 Sinn | Substantiv | 1	Grund, warum etwas gut oder nützlich ist, zum Beispiel „Das hat keinen …“	synonym reading: without "Zweck", which names this word
 hinsetzen | Verb | 1	ins Sitzen kommen oder jemanden ins Sitzen bringen, zum Beispiel „Bitte … Sie sich hin!“	synonym reading: own example beside setzen
 nämlich | Adverb | 2	damit sagt man genauer, was man meint: „zwei Tiere, … einen Hund und eine Katze“	synonym reading: without "und zwar"; zwar names this word
@@ -268,7 +266,6 @@ traurig | Adjektiv | 1	mit einem schlechten Gefühl im Herzen, so dass man weine
 klug | Adjektiv | 1	so, dass man gut nachdenkt und richtig entscheidet	mutual naming: without "intelligent", which names this word
 gemeinsam | Adjektiv | 1	von mehreren Personen zusammen gemacht oder benutzt, zum Beispiel „eine … Wohnung“	mutual naming: without "miteinander", which names this word
 Rede | Substantiv | 1	das, was jemand vor vielen Menschen zu einem Thema sagt, zum Beispiel ein Politiker	mutual naming: without "Vortrag", which names this word
-Möglichkeit | Substantiv | 1	das, was man tun oder wählen kann; auch: etwas, das vielleicht passiert	mutual naming: without "Chance", which names this word
 Information | Substantiv | 1	etwas Neues, das man über eine Sache hört oder liest und danach weiß	mutual naming: without "Angabe", which names this word
 Teil | Substantiv | 2	etwas Einzelnes, aus dem ein Gerät oder eine Maschine gebaut ist, zum Beispiel ein Rad	mutual naming: without "Stück", which names this word
 Material | Substantiv | 1	das, aus dem man etwas macht, wie Holz oder Metall; auch Dinge für eine Arbeit	mutual naming: without "Stoff", which names this word
@@ -279,12 +276,10 @@ Vertrauen | Substantiv | 1	sicheres Gefühl, dass jemand ehrlich ist und einem n
 bedeuten | Verb | 2	für jemanden einen großen Wert haben, zum Beispiel „Meine Familie … mir sehr viel“	mutual naming: without "wichtig", which names this word
 Haus | Substantiv | 1	etwas mit Wänden, Dach, Türen und Fenstern, in dem Menschen wohnen oder arbeiten	mutual naming: without "Gebäude", which names this word
 Übung | Substantiv | 3	Test für einen Notfall, zum Beispiel Feuer: alle tun so, als wäre er echt	mutual naming: without "Probe", which names this word
-später | Adjektiv | 1	in der Zeit, die noch kommt, zum Beispiel „zu einem … Zeitpunkt“ oder „in … Jahren“	mutual naming: without "danach", which names this word
 gern | Adverb | 1	mit Freude, weil es einem gefällt	mutual naming: without "mag"; mögen names this word
 Fläche | Substantiv | 1	ebener Bereich oder glatte Seite von etwas; ihre Größe misst man in Quadratmetern	mutual naming: without "Gebiet", which names this word
 Bild | Substantiv | 1	etwas, das jemand gemalt, gezeichnet oder mit einer Kamera gemacht hat	mutual naming: without "Foto", which names this word
 Buchstabe | Substantiv | 1	kleinster Teil eines Wortes beim Schreiben, zum Beispiel A oder B	mutual naming: without "Zeichen", which names this word
-Ton | Substantiv | 1	alles, was man bei einem Film oder im Fernsehen hört, nicht das Bild	mutual naming: without "Musik" and "Stimmen", which name this word
 Unterricht | Substantiv | 1	Zeit in der Schule oder im Kurs, in der man mit einem Lehrer lernt	mutual naming: without "Stunden"; Stunde 2 names this word
 sagen | Verb | 1	Worte benutzen, damit jemand etwas weiß: „Kannst du mir …, wie spät es ist?“	mutual naming: without "mitteilen", which names this word
 Erde | Substantiv | 1	Planet, auf dem wir leben und der sich um die Sonne dreht	mutual naming: without "Welt", which names this word
@@ -304,3 +299,9 @@ Nähe | Substantiv | 1	Platz nicht weit weg von jemandem oder etwas: „Gibt es 
 aufpassen | Verb | 2	bei jemandem oder etwas bleiben, damit nichts Schlimmes geschieht, zum Beispiel abends bei den Kindern	mutual naming: without "kümmern", which names this word
 stark | Adjektiv | 2	in hohem Maß, zum Beispiel „Es regnet sehr …“ oder „… Schmerzen haben“	mutual naming: without "intensiv", which names this word
 Zeichen | Substantiv | 2	einzelner Buchstabe, einzelne Zahl oder etwas Ähnliches beim Schreiben, zum Beispiel ein Punkt oder Komma	mutual naming: without "Symbol", which names this word
+Möglichkeit | Substantiv | 1	etwas, das man tun kann oder das vielleicht passiert: „Es gibt noch eine andere …“	mutual naming: without "Chance" and "wählen", which name this word
+Karte | Substantiv | 3	Liste mit Speisen und Getränken im Restaurant; kurzes Wort	hint "kurzes Wort" beside Speisekarte; a hint on the ticket could not be told from that sense of the lemma
+später | Adjektiv | 1	so, dass es erst nach einiger Zeit kommt oder kam: „zu einem … Zeitpunkt“, „seine … Frau“	also of what came later than something in the past; without "danach", which names this word
+dazu | Adverb | 2	für diesen Zweck, zum Beispiel „… braucht man Zeit“; sonst das Wort für zusätzlich	the example with "Lust" showed no purpose; hint on the main sense, because "dafür" fits the example too
+Ton | Substantiv | 1	das, was man von einem Instrument oder Sänger hört; im Fernsehen alles außer dem Bild	also the sound of an instrument and of a voice; without "Musik" and "Stimme", which name this word
+Pullover | Substantiv | 1	warmes Kleidungsstück, oft aus Wolle, das man über den Kopf anzieht	not only of wool

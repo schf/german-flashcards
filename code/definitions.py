@@ -422,9 +422,10 @@ def find_problems(cs=None, defs=None):
                                    + ", ".join(bad))
         out[c["key"]] = (bad, st)
     ep = BUILD / "definition-extra-problems.tsv"
-    if ep.exists():                 # findings of code/definition_checks.py
+    if ep.exists():                 # findings of code/definition_checks.py,
+        shown = card_texts(cs, defs, own)       # on the text the card shows
         for r in tsv(ep):
-            if r["key"] in defs and defs[r["key"]][0] == r["definition"] \
+            if r["key"] in shown and shown[r["key"]][0] == r["definition"] \
                     and (r["key"], r["definition"]) not in accepted:
                 probs[r["key"]].append(r["problem"])
     return probs, out
@@ -522,6 +523,22 @@ def synonym_groups(cs, defs, own):
             rows.append("\t".join([str(g), k, str(n) if shared else "",
                                    defs[k][0], shared]))
     return out, rows
+
+
+def card_texts(cs, defs, own):
+    """{key: (the definition that the card shows, its synonym number, the
+    keys of the senses that share it)}: the shared definition where the
+    sense is in a group of synonyms (S5.4), else its own."""
+    syn, rows = synonym_groups(cs, defs, own)
+    group = defaultdict(list)
+    for r in rows:
+        g, k = r.split("\t")[:2]
+        if k in syn:
+            group[g].append(k)
+    of = {k: ks for ks in group.values() for k in ks}
+    return {c["key"]: (syn[c["key"]][1], syn[c["key"]][0], of[c["key"]])
+            if c["key"] in syn else (defs[c["key"]][0], "", [c["key"]])
+            for c in cs if c["key"] in defs}
 
 
 def collect():
