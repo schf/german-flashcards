@@ -95,7 +95,8 @@ CREATE INDEX ix_notes_csum on notes (csum);
 
 
 def tsv(path):
-    return list(csv.DictReader(open(path), delimiter="\t"))
+    return list(csv.DictReader(open(path), delimiter="\t",
+                               quoting=csv.QUOTE_NONE))
 
 
 def model(mid, name, fields, cards):

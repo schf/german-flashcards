@@ -41,19 +41,9 @@ def work(kind, part):
 
 
 def words():
-    """[(n, word, hard)] in the order of the word list."""
-    notes = Counter(r["lemma"] for r in tsv(J / "definitions.tsv"))
-    senses = Counter(r["lemma"] for r in tsv(J / "sense-choice.tsv"))
-    units = Counter(r["lemma"] for r in tsv(BUILD / "lexical-units.tsv"))
-    out, seen = [], set()
-    for r in tsv(BUILD / "word-lemmas.tsv"):
-        w, l = r["word"], r["lemma"] or r["word"]
-        if w in seen:
-            continue
-        seen.add(w)
-        out.append((r["n"], w, notes[l] >= 4 or senses[l] >= 8
-                    or units[l] >= 3))
-    return out
+    """[(n, word)] in the order of the word list."""
+    return [(r["n"], r["word"])
+            for r in tsv(ROOT / "data/word-list/word-list.tsv")]
 
 
 def write(kind, part, items, system):
@@ -79,7 +69,7 @@ def messages_senses():
     system = (P / "alt-senses.md").read_text()
     ws = words()
     for part in WRITERS:
-        write("senses", part, [(f"## {w}", w) for _, w, _ in ws], system)
+        write("senses", part, [(f"## {w}", w) for _, w in ws], system)
 
 
 def parse_senses(text, need):
@@ -144,7 +134,7 @@ def validate(kind):
 
 
 def collect_senses():
-    order = {w: int(n) for n, w, _ in words()}
+    order = {w: int(n) for n, w in words()}
     rows = []
     for part in WRITERS:
         w = work("senses", part)
@@ -208,7 +198,7 @@ def split_words():
     """(agreed {word: rows}, differing [(word, {writer: rows})])"""
     ds = drafts()
     agreed, differ = {}, []
-    for _, w, _ in words():
+    for _, w in words():
         have = {m: d[w] for m, d in ds.items() if w in d}
         if not have:
             continue
@@ -265,7 +255,7 @@ def parse_decide(text, need):
 
 def collect_decide():
     agreed, differ = split_words()
-    order = {w: int(n) for n, w, _ in words()}
+    order = {w: int(n) for n, w in words()}
     final = {w: ("agreed", rs) for w, rs in agreed.items()}
     doubts = []
     for f in sorted(x for d in decide_dirs()
@@ -586,7 +576,7 @@ def parse_check(text, need):
 
 
 def collect_check():
-    order = {w: int(n) for n, w, _ in words()}
+    order = {w: int(n) for n, w in words()}
     rows, c = [], Counter()
     w = work("senses", "check")
     for f in sorted((w / "msgs").glob("*.txt")):
@@ -687,7 +677,7 @@ def parse_audit(text, need):
 
 
 def collect_audit():
-    order = {w: int(n) for n, w, _ in words()}
+    order = {w: int(n) for n, w in words()}
     rows, c = [], Counter()
     w = work("senses", "audit")
     for f in sorted((w / "msgs").glob("*.txt")):

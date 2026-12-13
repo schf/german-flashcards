@@ -58,7 +58,7 @@ the order of the deck, a sense joins the first group of which it is a
 synonym of every member, or starts a group. A chain (a with b, b with c, but
 not a with c) therefore does not make one group. The group shares the
 definition written for it (judgements/synonym-shared-definitions.tsv,
-code/shared_definitions.py), or else the definition of its first member, in
+code/definition_fix.py), or else the definition of its first member, in
 the order of the deck, that holds neither the lemma of any member nor a word
 that the program marks as built on one of their stems; the members take the
 synonym numbers 1, 2, ... in the order of the deck.
@@ -492,7 +492,7 @@ def synonym_groups(cs, defs, own):
                     and by[a]["unit"]["lemma"] != by[b]["unit"]["lemma"]:
                 edge[a].add(b)
                 edge[b].add(a)
-    wp = J / "synonym-shared-definitions.tsv"   # code/shared_definitions.py
+    wp = J / "synonym-shared-definitions.tsv"   # code/definition_fix.py
     written = {r["members"]: r["definition"] for r in tsv(wp)} \
         if wp.exists() else {}
     groups, of = {}, {}
