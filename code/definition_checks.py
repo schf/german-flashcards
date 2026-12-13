@@ -39,7 +39,9 @@ wrote the usage helpers (judgements/alt/usage.tsv) and corrects them.
 `pairs` puts together the candidates for synonyms (S5.4): a lemma that a
 reader of `guess` named before the right one, or in its place; a lemma named
 by `find`; and two lemmas with cards that OpenThesaurus holds in one set of
-synonyms (build/reference/openthesaurus.tsv, code/reference.py). Each
+synonyms (build/reference/openthesaurus.tsv, code/reference.py). A lemma
+named for an earlier wording of a definition stays a candidate: the worker
+who decides reads the definitions as they stand now. Each
 candidate is a card A and the cards of the other lemma B; a worker decides
 (def-synonym-decide.md, `validate decide`). `pairs2` adds, for the senses
 that the verdicts so far join in a chain (a with b, b with c), the pairs
@@ -358,7 +360,7 @@ def pairs():
         by[c["unit"]["lemma"]].append(c)
     cand = defaultdict(set)         # (key of A, lemma of B) -> found by
     for need, text in all_replies("guess"):
-        cur = {i: k for i, k, d in need if k in now and now[k]["def"] == d}
+        cur = {i: k for i, k, d in need if k in now}
         for p in rows(text, 4):
             k = cur.get(p[0])
             if not k:
@@ -370,8 +372,7 @@ def pairs():
                 if w in by and w != lemma:
                     cand[(k, w)].add("guess")
     for need, text in replies("find"):
-        cur = {i: k for i, k, d in need
-               if k in now and now[k]["def"] == d}
+        cur = {i: k for i, k, d in need if k in now}
         for p in rows(text, 2):
             k = cur.get(p[0])
             if not k or p[1] == "-":

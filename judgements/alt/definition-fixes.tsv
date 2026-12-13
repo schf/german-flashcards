@@ -87,8 +87,6 @@ Jahrzehnt | Substantiv | 1	Zeitraum von hundertzwanzig Monaten	one number is cle
 darstellen | Verb | 2	etwas sein oder bedeuten, zum Beispiel ein Problem oder eine Gefahr	the sense is "to be"; "für jemanden" was not part of it
 Zusatz | Substantiv | 1	etwas Weiteres, das man in ein Lebensmittel mischt oder an einen Text hängt	the sense is wider than an additive in food
 Nationalität | Substantiv | 1	Eigenschaft, Bürger eines bestimmten Staates zu sein, zum Beispiel deutsch oder österreichisch	a nationality is not a state
-Grad | Substantiv | 1	Einheit, in der man die Temperatur misst, zum Beispiel von Wasser oder Luft	without "Winkel", a word outside simple German
-gut | Adjektiv | 2	nur ein bisschen mehr als, vor einer Zahl, zum Beispiel „… eine Stunde“	quotation marks of the example
 sein | Verb | 3	sich auf eine Art fühlen, mit Dativ, zum Beispiel „Mir … kalt“	quotation marks of the example
 sein | Verb | 4	getan werden müssen oder können, mit zu und Infinitiv: „Das … bis morgen zu machen“	quotation marks of the example
 haben | Verb | 2	mit zu und Infinitiv: etwas tun müssen, zum Beispiel „Ich … viel zu tun“	quotation marks of the example
@@ -134,7 +132,6 @@ sollen | Verb | 2	angeblich etwas sein oder tun, so sagen es andere, wie in „E
 schwer | Adjektiv | 3	sehr schlimm und ernst, wie in „… krank“ oder „… verletzt“	quotation marks of the examples
 Fehler | Substantiv | 2	schlechte Eigenschaft eines Menschen oder einer Sache, wie in „Jeder hat seine …“	quotation marks of the example
 Antrag | Substantiv | 2	das, was man dem Partner macht, wenn man fragt: „Willst du mich heiraten?“	quotation marks of the question
-Natur | Substantiv | 2	Art, wie ein Mensch seit der Geburt ist, zum Beispiel ruhig; oft in „von … aus“	quotation marks of the example
 See | Substantiv | 2	Meer, besonders in „Urlaub an der …“; Wort mit Artikel „die“, nicht „der“	quotation marks
 rechnen | Verb | 1	etwas für wahrscheinlich halten und sich darauf vorbereiten, zum Beispiel „mit Regen …“	quotation marks of the example
 darauf | Adverb | 3	in der Zeit danach; oft in „kurz …“, „am Tag …“	quotation marks of the examples
@@ -182,3 +179,33 @@ Fahrradweg | Substantiv | 1	Strecke an der Straße für Verkehrsmittel mit zwei 
 Verletzte | Substantiv | 1	Person, der bei einem Unfall oder Angriff etwas am Körper passiert ist	"Schaden genommen" is an idiom the learner does not know
 leben | Verb | 3	alles, was man im Alltag braucht, mit etwas bezahlen, zum Beispiel „Er … von seiner Rente“	an example with "von", so that the word can be named
 Karte | Substantiv | 2	Papier, mit dem man Bahn fahren oder ins Konzert gehen darf	the text of round 1 again: Ticket is defined with Karte, so Karte cannot be defined with Ticket; the two are synonyms
+warm | Adjektiv | 2	bei einer Miete: mit Heizung und Nebenkosten, zum Beispiel „Die Wohnung kostet tausend Euro …“	"nach dem Preis" read as "according to the price"; the example shows where the word stands
+kalt | Adjektiv | 2	bei einer Miete: ohne Heizung und Nebenkosten, zum Beispiel „Die Wohnung kostet tausend Euro …“	"nach dem Preis" read as "according to the price"; the example shows where the word stands
+Natur | Substantiv | 2	Art, wie ein Mensch oder eine Sache von Anfang an ist; oft in „von … aus“	the text fitted persons only
+Grad | Substantiv | 1	Einheit für die Temperatur, zum Beispiel von Wasser oder Luft; auch Einheit für Winkel	the angle was missing; "Winkel" is outside simple German and cannot be said otherwise
+weitergehen | Verb | 1	nicht aufhören oder nach einer Pause wieder beginnen; auch: nicht stehen bleiben, sondern laufen	to go on needs no pause before it
+Titel | Substantiv | 1	Name eines Buches oder Films; auch „Doktor“ vor dem Namen; im Sport der erste Platz	the academic title and the title in sport were missing
+Wettbewerb | Substantiv | 1	Veranstaltung, bei der jeder gewinnen will; auch der Kampf von Firmen um Kunden	the competition between businesses was missing
+Schloss | Substantiv | 2	Teil an einer Tür oder einem Fahrrad, das Fremde nicht öffnen können	the text fitted doors only
+Postkarte | Substantiv | 1	festes Papier, oft mit Bild, auf dem man Grüße schickt, zum Beispiel aus dem Urlaub	not every postcard has a picture or comes from a holiday; the relative clause pointed to "Bild"
+gut | Adjektiv | 2	ein bisschen mehr als, vor einer Zahl: „… eine Stunde“; sonst das Gegenteil von schlecht	a reader named über and etwa; the main sense of the word tells them apart
+glücklich | Adjektiv | 2	gut für jemanden, ohne dass man es geplant hat; sonst das Wort für sehr froh	a reader named zufällig and günstig; the main sense of the word tells them apart
+heiß | Adjektiv | 2	so, dass viele mit starken Gefühlen darüber streiten, wie in „eine … Diskussion“	an example, so that the word can be named
+einführen | Verb | 3	etwas in ein passendes Loch schieben; so steht es auf Automaten: „Bitte Karte …“	a reader named stecken and schieben; where the word is met tells them apart
+aufladen | Verb | 2	Sachen auf ein Fahrzeug heben, zum Beispiel „Wir … die Kisten auf und fahren los“	a reader named the plain verb laden; the example shows the particle
+einladen | Verb | 3	Sachen in ein Fahrzeug bringen, zum Beispiel „Wir … die Koffer ins Auto ein“	a reader named the plain verb laden; the example shows the particle
+Käse | Substantiv | 2	dumme Sachen ohne Sinn, die jemand sagt; sonst das Wort für ein Essen aus Milch	hint on the main sense with "sonst", so that it cannot be read as part of the meaning
+Saft | Substantiv | 2	Strom, zum Beispiel im Akku vom Handy; sonst das Wort für ein Getränk aus Obst	hint on the main sense with "sonst", so that it cannot be read as part of the meaning
+bestellen | Verb | 3	Grüße an jemanden weitergeben; sonst benutzt man das Verb für Essen im Restaurant	hint on the main sense with "sonst", so that it cannot be read as part of the meaning
+rot | Adjektiv | 2	politisch links; sonst das Wort für die Farbe von Blut	hint on the main sense with "sonst", so that it cannot be read as part of the meaning
+braun | Adjektiv | 2	politisch ganz rechts, für den Nationalsozialismus; sonst das Wort für die Farbe von Schokolade	hint on the main sense with "sonst", so that it cannot be read as part of the meaning
+Kasse | Substantiv | 2	Krankenversicherung, die zum Beispiel den Arzt bezahlt; sonst das Wort für den Ort zum Bezahlen	hint on the main sense with "sonst", so that it cannot be read as part of the meaning
+kosten | Verb | 2	ein bisschen von einem Essen probieren; sonst das Verb für den Preis von etwas	hint on the main sense with "sonst", so that it cannot be read as part of the meaning
+Karte | Substantiv | 3	Liste mit Speisen und Getränken im Restaurant; sonst auch das Wort für ein Ticket	hint on another sense with "sonst", so that it cannot be read as part of the meaning
+neu | Adjektiv | 2	noch einmal von Anfang an; sonst das Gegenteil von alt	hint on the main sense with "sonst", so that it cannot be read as part of the meaning
+Stadt | Substantiv | 2	Ämter im Rathaus von einem großen Ort; sonst das Wort für diesen Ort	hint on the main sense with "sonst", as on the other cards
+Zug | Substantiv | 2	kalte Luft, die sich bei offenem Fenster im Zimmer bewegt; sonst das Wort für Bahn	hint on the main sense with "sonst", as on the other cards
+Arbeit | Substantiv | 2	schriftlicher Test in der Schule oder an der Uni; sonst das Wort für Job	hint on the main sense with "sonst", as on the other cards
+schön | Adverb | 1	ziemlich, sehr, oft nach ganz; sonst das Gegenteil von hässlich	hint on the main sense with "sonst", as on the other cards
+super | Adverb | 1	sehr, vor einem Adjektiv wie nett; sonst das Wort für toll	hint on the main sense with "sonst", as on the other cards
+Gelegenheit | Substantiv | 2	wichtiges Ereignis, zum Beispiel eine Hochzeit; sonst das Wort für eine gute Möglichkeit	a reader named Anlass, which is not in the deck; the main sense of the word tells them apart
