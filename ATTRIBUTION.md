@@ -72,6 +72,20 @@ Ngram data, which were used only through wordfreq. No frequency value, rank or
 word list of wordfreq is part of the word list, and no word was placed in it by
 its frequency.
 
+## References used for comparison only
+
+The forms were also compared with:
+
+- the word lists of the Goethe-Institut for the examinations A1, A2 and B1
+  (copyright of the Goethe-Institut);
+- Ding, the German-English dictionary of TU Chemnitz, by Frank Richter (GNU
+  General Public License, version 2 or later);
+- E-VALBU, the valency dictionary of the Leibniz-Institut für Deutsche Sprache
+  (https://grammis.ids-mannheim.de/verbvalenz).
+
+Nothing of them is on a card or in a table.
+
 Neither Wiktionary, kaikki.org, the author and the publisher of "Deutsch im
-Blick" nor the author of wordfreq endorse this deck or have any connection to
-it.
+Blick", the author of wordfreq, the Goethe-Institut, the authors of Ding nor the
+Leibniz-Institut für Deutsche Sprache endorse this deck or have any connection
+to it.

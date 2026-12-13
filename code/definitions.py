@@ -1,25 +1,25 @@
 #!/usr/bin/env python3
-"""D7: a definition in simple German, an English helper and a usage helper
-for every chosen sense (S5.1 to S5.3, S6.3).
+"""D7: a definition in simple German and a usage helper for every sense of
+the deck (S5.1, S5.2, S6.3). The English helper (S5.3) is the English gloss
+of the sense, as checked in the alternative source.
 
 Usage: definitions.py vocabulary       -> build/simple-german.txt
-       definitions.py prompt           -> build/work/definitions/write.md
-       definitions.py messages N       -> build/work/definitions/rN/msgs/
+       definitions.py prompt           -> build/work/alt-def/write.md
+       definitions.py messages N       -> build/work/alt-def/rN/msgs/
        definitions.py validate         (for run_agents.py --check)
        definitions.py problems         -> build/definition-problems.tsv
        definitions.py collect          -> judgements/definitions.tsv,
                                           judgements/exceptions.tsv,
                                           judgements/synonym-groups.tsv
 
-Round 1 gives every chosen sense (judgements/sense-choice.tsv) to a worker,
-20 to a message, in the order of the deck (S3.2). A program then checks
-every line (`problems`): the words of the definition and of the example in
-the usage helper against simple German (S1), the length, the lemma and
-words that look built on its stem, digits, the form of the usage helper. A
-later round N gives the senses that have a problem back to a worker, each
-with its line and its problems; the line of the latest round counts. The
-words outside simple German that are left after the last round are the
-exceptions (S5.2).
+Round 1 gives every sense (code/alt_units.py) to a worker, 20 to a message,
+in the order of the deck (S3.2). A program then checks every line
+(`problems`): the words of the definition and of the example in the usage
+helper against simple German (S1), the length, the lemma and words that look
+built on its stem, digits, the form of the usage helper. A later round N
+gives the senses that have a problem back to a worker, each with its line
+and its problems; the line of the latest round counts. The words outside
+simple German that are left after the last round are the exceptions (S5.2).
 
 Simple German (`vocabulary`): the words of the word list, their lemmas,
 every form that the kaikki entries of a lemma list, in any part of speech
@@ -44,13 +44,13 @@ Synonyms (S5.4): `collect` reads judgements/synonyms.tsv
 different lemmas in which every two are joined by a verdict `synonym`: in
 the order of the deck, a sense joins the first group of which it is a
 synonym of every member, or starts a group. A chain (a with b, b with c, but
-not a with c) therefore does not make one group. The group shares the definition of
-its first member, in the order of the deck, that holds neither the lemma of
-any member nor a word that the program marks as built on one of their
-stems; the members take the synonym numbers 1, 2, ... in the order of the
-deck. A group for which no member's definition passes keeps its own
-definitions and has no numbers; judgements/synonym-groups.tsv lists every
-group.
+not a with c) therefore does not make one group. The group shares the
+definition written for it (judgements/synonym-shared-definitions.tsv,
+code/shared_definitions.py), or else the definition of its first member, in
+the order of the deck, that holds neither the lemma of any member nor a word
+that the program marks as built on one of their stems; the members take the
+synonym numbers 1, 2, ... in the order of the deck.
+judgements/synonym-groups.tsv lists every group.
 """
 import csv
 import json
@@ -62,10 +62,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import forms  # noqa: E402
+import alt_units  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build"
-WORK = BUILD / "work/definitions"
+WORK = BUILD / "work/alt-def"
 J = ROOT / "judgements"
 PER, MAX_CHARS = 20, 12000
 LETTER = {"de": "D", "en": "E", "written": "W", "written-new": "W"}
@@ -199,39 +200,19 @@ def same_stem(lemma, pos, text):
 # ------------------------------------------------------------------- senses
 
 def chosen():
-    """The chosen senses in the order of the deck (S3.2)."""
-    units = {u["unit"]: u for u in tsv(BUILD / "lexical-units.tsv")}
-    title = {(r["unit"], r["sense"]): r["lemma"]
-             for r in tsv(BUILD / "unit-senses.tsv")}
-    src = {}
-    for line in open(BUILD / "source-senses.jsonl"):
-        r = json.loads(line)
-        src[(r["entry"], r["sense"])] = r
-    words = defaultdict(list)
-    for r in tsv(J / "wordings.tsv"):
-        words[(r["lemma"], r["pos"], r["sense"])].append(
-            (LETTER[r["origin"]], r["text"]))
-    rows = tsv(J / "sense-choice.tsv")
-    grouped = defaultdict(list)
-    for r in rows:
-        if r["decision"] == "grouped":
-            grouped[(r["unit"], r["group"])].append(r["sense"])
+    """The senses of the deck, in its order (S3.2)."""
     out = []
-    for r in rows:
-        if r["decision"] != "chosen":
-            continue
-        u = units[r["unit"]]
-        t = title[(r["unit"], r["sense"])]
+    for r in alt_units.senses():
         out.append({
-            "key": f"{t} | {u['pos']} | {r['sense']}",
-            "title": t, "sense": r["sense"], "unit": u,
-            "n": int(u["n"] or 10**6), "unit_rank": int(r["unit_rank"]),
-            "rank": int(r["rank"]),
-            "words": words[(t, u["pos"], r["sense"])],
-            "grouped": [words[(t, u["pos"], s)] for s in
-                        grouped[(r["unit"], r["sense"])]]})
-    out.sort(key=lambda c: (c["n"], c["unit"]["lemma"], c["unit_rank"],
-                            c["rank"]))
+            "key": r["key"], "title": r["lemma"], "sense": r["sense"],
+            "unit": {"unit": r["unit"], "lemma": r["lemma"], "pos": r["pos"],
+                     "pattern": r["pattern"], "paradigm": r["paradigm"],
+                     "notation": r["notation"], "n": r["n"]},
+            "n": int(r["n"]), "unit_rank": 0, "rank": int(r["rank"]),
+            "english": r["english"], "german": r["german"],
+            "example": r["example"], "par": r["par"],
+            "words": [("E", r["english"]), ("D", r["german"])],
+            "grouped": []})
     by = defaultdict(list)
     for c in out:
         by[c["unit"]["lemma"]].append(c)
@@ -244,33 +225,25 @@ def first_en(ws):
     for l, t in ws:
         if l == "E":
             return t
-    return next((t for l, t in ws if l == "W"), ws[0][1])
+    return ws[0][1]
 
 
 def block(c, before=None, probs=()):
     u = c["unit"]
-    lines = [f"## {c['key']}",
-             f"UNIT: {u['notation']}" + (f"  ({u['paradigm']})"
-                                         if u["paradigm"] else ""),
-             "SENSE:"]
-    show = [w for w in c["words"] if w[0] != "W"][:4]
-    show += [w for w in c["words"] if w[0] == "W"][:2]
-    lines += [f"  {l} {t[:260]}" for l, t in show]
-    if c["grouped"]:
-        lines.append("UNDERSTOOD FROM IT: " + "; ".join(
-            first_en(g)[:90] for g in c["grouped"][:4]))
+    lines = [f"## {c['key']}", f"UNIT: {u['notation']}",
+             f"SENSE: {c['english']}", f"GLOSS: {c['german']}",
+             f"EXAMPLE: {c['example']}"]
     if c["others"]:
         lines.append("OTHER CARDS OF THE LEMMA: " + "; ".join(
-            f"{o['unit']['notation']}: {first_en(o['words'])[:70]}"
+            f"{o['unit']['notation']}: {o['english'][:70]}"
             for o in c["others"][:8]))
-    par = forms.paradigm_dict(u["paradigm"])
     lemma = u["lemma"]
+    comp = c["par"].get("comparative", [])
     if u["pos"] == "Adjektiv" and any(
-            lemma.endswith(e) and comp == lemma[:-2] + e[1] + "er"
-            for e in ("el", "er", "en") for comp in par.get("comparative",
-                                                           [])):
+            lemma.endswith(e) and x == lemma[:-2] + e[1] + "er"
+            for e in ("el", "er", "en") for x in comp):
         lines.append("NOTE: drops an e when it takes an ending ("
-                     + par["comparative"][0] + ")")
+                     + comp[0] + ")")
     if before:
         lines.append("BEFORE: " + before)
         lines += ["PROBLEM: " + p for p in probs]
@@ -282,8 +255,9 @@ def block(c, before=None, probs=()):
 def prompt():
     WORK.mkdir(parents=True, exist_ok=True)
     ws = [r["word"] for r in tsv(ROOT / "data/word-list/word-list.tsv")]
-    extra = sorted({r["lemma"] for r in tsv(BUILD / "word-lemmas.tsv")
-                    if r["lemma"]} - set(ws))
+    extra = sorted(({r["lemma"] for r in tsv(BUILD / "word-lemmas.tsv")
+                     if r["lemma"]} | {c["unit"]["lemma"] for c in chosen()})
+                   - set(ws))
     (WORK / "write.md").write_text(
         (ROOT / "code/prompts/definitions-head.md").read_text()
         + ", ".join(ws + extra) + "\n")
@@ -316,16 +290,17 @@ def write_messages(n, blocks):
 
 
 def read_lines(text, need):
+    """{key: [definition, usage helper]}"""
     got = {}
     for line in text.splitlines():
         if not line.strip():
             continue
         p = [x.strip() for x in line.split("\t")]
         p[0] = p[0].removeprefix("## ")
-        if len(p) < 4 or p[0] not in need or p[0] in got or not p[1] \
+        if len(p) != 3 or p[0] not in need or p[0] in got or not p[1] \
                 or not p[2]:
             return None, "line not understood or doubled: " + line[:80]
-        got[p[0]] = p[1:4]
+        got[p[0]] = p[1:3]
     if len(got) != len(need):
         return None, "no line for " + sorted(set(need) - set(got))[0]
     return got, None
@@ -340,7 +315,9 @@ def validate():
 
 
 def latest():
-    """{key: (definition, helper, usage, round)}"""
+    """{key: (definition, helper, usage, round)}; the helper is the English
+    gloss of the sense."""
+    english = {r["key"]: r["english"] for r in alt_units.senses()}
     out = {}
     for d in sorted(WORK.glob("r[0-9]*"), key=lambda p: int(p.name[1:])):
         for f in sorted((d / "msgs").glob("*.txt")):
@@ -352,7 +329,8 @@ def latest():
             if err:
                 sys.exit(f"{rf}: {err}")
             for k, v in got.items():
-                out[k] = (*v, d.name)
+                if k in english:
+                    out[k] = (v[0], english[k], v[1], d.name)
     return out
 
 
@@ -421,7 +399,7 @@ def messages(n):
     for c in cs:
         if probs.get(c["key"]):
             d = defs[c["key"]]
-            blocks.append((c["key"], block(c, "\t".join(d[:3]),
+            blocks.append((c["key"], block(c, d[0] + "\t" + d[2],
                                            probs[c["key"]])))
     write_messages(n, blocks)
 
@@ -504,7 +482,7 @@ def collect():
     defs = latest()
     probs, det = find_problems(cs, defs)
     syn, syn_rows = synonym_groups(cs, defs, vocabulary()[1])
-    out = ["unit\tlemma\tpattern\tsense\tunit_rank\trank\tdefinition"
+    out = ["key\tlemma\tpos\tsense\trank\tnotation\tdefinition"
            "\tsynonym_number\thelper\tusage\tround\topen_problems"]
     exc = ["lemma\tsense\tword\tdefinition"]
     for c in cs:
@@ -514,9 +492,8 @@ def collect():
         number, d = syn.get(c["key"], ("", d))
         u = c["unit"]
         out.append("\t".join([
-            u["unit"], u["lemma"], u["pattern"], c["sense"],
-            str(c["unit_rank"]), str(c["rank"]), d, number, h,
-            "" if us == "-" else us, rnd,
+            c["key"], u["lemma"], u["pos"], c["sense"], str(c["rank"]),
+            u["notation"], d, number, h, "" if us == "-" else us, rnd,
             " ;; ".join(p for p in probs.get(c["key"], [])
                         if not p.startswith("words that are not"))]))
         for w in det[c["key"]][0]:

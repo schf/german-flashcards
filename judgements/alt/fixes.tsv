@@ -1,0 +1,230 @@
+word	pos	sense	field	value	note
+Morgen	Substantiv	1	german	früher Teil des Tages, etwa vom Sonnenaufgang bis zum Vormittag	the gloss tied the morning to getting up
+sein	Verb	4	register	neutral	in everyday use too (Das ist nicht zu glauben)
+gehen	Verb	4	example	Am Montag geht es leider nicht, aber am Dienstag habe ich Zeit.	the example had no subject
+danke	Verb	1	delete		S3.1 rule 3: danke has a sense of its own; danken is a word of the list
+bitte	Verb	1	delete		S3.1 rule 3: bitte has senses of its own; bitten is a word of the list
+so	Adverb	4	add	2.5 ;; so ;; neutral ;; as (in comparisons: so … wie, "as … as") ;; in gleichem Maße (in Vergleichen mit „wie“) ;; Mein Bruder ist so groß wie ich.	basic use that the other senses do not explain
+müssen	Verb	1	form:participle	gemusst	the participle; the infinitive in its place (hat gehen müssen) is syntax
+müssen	Verb	3	form:participle	gemusst	the participle; the infinitive in its place is syntax
+können	Verb	1	form:participle	gekonnt	the participle; the infinitive in its place is syntax
+wollen	Verb	1	form:participle	gewollt	the participle; the infinitive in its place is syntax
+wollen	Verb	2	form:participle	gewollt	the participle; the infinitive in its place is syntax
+sehen	Verb	1	form:participle	gesehen	the participle; the infinitive in its place is syntax
+hören	Verb	1	form:participle	gehört	the participle; the infinitive in its place is syntax
+schon	Adverb	1	form:comparative	-	no forms were written; not compared
+schon	Adverb	1	form:superlative	-	no forms were written; not compared
+nur	Adverb	1	form:comparative	-	no forms were written; not compared
+nur	Adverb	1	form:superlative	-	no forms were written; not compared
+schlecht	Adjektiv	1	form:comparative	schlechter	no forms were written
+schlecht	Adjektiv	1	form:superlative	schlechtesten	no forms were written
+schlecht	Adjektiv	2	form:comparative	-	no forms were written; mir ist schlecht is not compared
+schlecht	Adjektiv	2	form:superlative	-	no forms were written
+möchten	Verb	1	delete		S3.1 rule 4: möchten is replaced by mögen, whose sense 2 is this one
+mögen	Verb	1	word	möchten	S3.1: the lemma takes the first position that leads to it
+mögen	Verb	2	word	möchten	S3.1: the lemma takes the first position that leads to it
+mögen	Verb	3	word	möchten	S3.1: the lemma takes the first position that leads to it
+elf	Numerale	1	example	Wir sind elf Personen.	the example was garbled
+lang	Adjektiv	2	add	1.5 ;; etw(A) lang ;; neutral ;; for (after a stated time: drei Wochen lang) ;; während der genannten Zeit (nach einer Zeitangabe) ;; Ich war drei Wochen lang krank.	everyday use that "long" does not explain
+lang	Adjektiv	2	form:comparative	-	
+lang	Adjektiv	2	form:superlative	-	
+aufstehen	Verb	2	delete		marginal and partly regional; its perfect with haben would stand beside ist aufgestanden
+vor	Adverb	1	delete		not in common use outside "vor und zurück"
+bisschen	Adverb	1	add	1 ;; bisschen ;; neutral ;; a bit, a little (as "ein bisschen") ;; ein wenig, etwas (in der Verbindung „ein bisschen“) ;; Ich bin heute ein bisschen müde.	needed every day
+bisschen	Adverb	1	form:comparative	-	
+bisschen	Adverb	1	form:superlative	-	
+wieder	Adverb	1	example	Er ist schon wieder zu spät gekommen.	the example used wieder where German says noch einmal
+früh	Adverb	1	add	2 ;; früh ;; neutral ;; in the morning (after heute, morgen, gestern or a weekday) ;; am Morgen (nach „heute“, „morgen“, „gestern“ oder einem Wochentag) ;; Ich habe morgen früh einen Termin beim Arzt.	met every week; "early" does not explain it
+früh	Adverb	1	form:comparative	-	
+früh	Adverb	1	form:superlative	-	
+lernen	Verb	2	register	colloquial	Mein Sohn lernt Elektriker is colloquial
+lesen	Verb	1	form:present	liest	no forms were written
+lesen	Verb	1	form:preterite	las	no forms were written
+lesen	Verb	1	form:participle	gelesen	no forms were written
+lesen	Verb	1	form:auxiliary	haben	no forms were written
+lesen	Verb	1	form:separable	no	no forms were written
+Wort	Substantiv	1	form:plural	Wörter	Worte is the plural of the sense "what someone says", not of the word as a unit
+Wort	Substantiv	1	german	kleinste selbstständige sprachliche Einheit mit eigener Bedeutung	the gloss mixed in the sense "utterance"
+Wort	Substantiv	3	add	1.5 ;; Wort ;; neutral ;; words (something said; plural: Worte) ;; Äußerung; das, was jemand sagt ;; Der Chef hat zum Abschied ein paar Worte gesagt.	common sense with its own plural
+Wort	Substantiv	3	form:gender	n	
+Wort	Substantiv	3	form:genitive	Wortes | Worts	
+Wort	Substantiv	3	form:plural	Worte	
+Wort	Substantiv	3	form:class	strong	
+Mann	Substantiv	1	form:gender	m	no forms were written
+Mann	Substantiv	1	form:genitive	Mannes | Manns	no forms were written
+Mann	Substantiv	1	form:plural	Männer	no forms were written
+Mann	Substantiv	1	form:class	strong	no forms were written
+Mann	Substantiv	2	form:gender	m	no forms were written
+Mann	Substantiv	2	form:genitive	Mannes | Manns	no forms were written
+Mann	Substantiv	2	form:plural	Männer	no forms were written
+Mann	Substantiv	2	form:class	strong	no forms were written
+freundlich	Adjektiv	1	form:comparative	freundlicher	no forms were written
+freundlich	Adjektiv	1	form:superlative	freundlichsten	no forms were written
+Freund	Substantiv	1	example	Ein Freund hilft mir am Samstag beim Umzug.	mein Freund reads as "my boyfriend", which is sense 2
+Kind	Substantiv	2	delete		one sense with 1: English child covers both
+Kind	Substantiv	1	english	child (young person; also son or daughter)	takes in the sense dropped
+Herr	Substantiv	3	delete		religious sense; marginal for this learner
+Oma	Substantiv	2	delete		marginal and slightly disrespectful
+Opa	Substantiv	2	delete		marginal and slightly disrespectful
+Schwester	Substantiv	3	delete		marginal for this learner
+Junge	Interjektion	1	delete		marginal
+Hausnummer	Substantiv	1	example	Welche Hausnummer haben Sie?	a house number belongs to the house, not the flat
+anmelden	Verb	2	pattern	jdn anmelden (bei+D)	the reflexive is an ordinary one here (S2.4): ich melde dich an
+Brief	Substantiv	1	form:gender	m	no forms were written
+Brief	Substantiv	1	form:genitive	Briefes | Briefs	no forms were written
+Brief	Substantiv	1	form:plural	Briefe	no forms were written
+Brief	Substantiv	1	form:class	strong	no forms were written
+geboren	Verb	1	delete		S3.1 rule 3: geboren has senses of its own as an adjective; gebären is not a word of the list
+geboren	Adjektiv	2	add	0.5 ;; geboren ;; neutral ;; born ;; zur Welt gekommen (mit „sein“ oder „werden“) ;; Ich bin 1990 in Hamburg geboren.	the main use of the word
+geboren	Adjektiv	2	form:comparative	-	
+geboren	Adjektiv	2	form:superlative	-	
+Möbel	Substantiv	1	english	furniture (usually plural: die Möbel)	the singular for one piece is rare
+Schlüssel	Substantiv	1	form:gender	m	no forms were written
+Schlüssel	Substantiv	1	form:genitive	Schlüssels	no forms were written
+Schlüssel	Substantiv	1	form:plural	Schlüssel	no forms were written
+Schlüssel	Substantiv	1	form:class	strong	no forms were written
+Nachbar	Substantiv	1	form:genitive	Nachbarn	weak noun; Nachbars is rare
+Eis	Substantiv	2	form:plural	-	"zwei Eis" is a count without ending, not a plural to learn
+Glas	Substantiv	1	form:gender	n	no forms were written
+Glas	Substantiv	1	form:genitive	Glases	no forms were written
+Glas	Substantiv	1	form:plural	Gläser	no forms were written
+Glas	Substantiv	1	form:class	strong	no forms were written
+Glas	Substantiv	2	form:gender	n	no forms were written
+Glas	Substantiv	2	form:genitive	Glases	no forms were written
+Glas	Substantiv	2	form:plural	-	no forms were written; the material has no plural
+Glas	Substantiv	2	form:class	strong	no forms were written
+Schokolade	Substantiv	1	form:gender	f	no forms were written
+Schokolade	Substantiv	1	form:genitive	Schokolade	no forms were written
+Schokolade	Substantiv	1	form:plural	Schokoladen	no forms were written
+Schokolade	Substantiv	1	form:class	strong	no forms were written
+möchten	Verb	2	form:present	mag	principal parts of the lemma; the sense itself uses the form möchte
+möchten	Verb	2	form:participle	gemocht	principal parts of the lemma
+möchten	Verb	3	form:participle	gemocht	principal parts of the lemma
+möchten	Verb	2	english	would like (to) (in the form möchte)	
+Gemüse	Substantiv	1	form:plural	-	used as a mass noun; the plural means kinds of vegetables
+Essen	Eigenname	1	delete		the name of the city is no card for this learner
+Flasche	Substantiv	2	delete		marginal slang
+Brot	Substantiv	1	form:gender	n	no forms were written
+Brot	Substantiv	1	form:genitive	Brotes | Brots	no forms were written
+Brot	Substantiv	1	form:plural	Brote	no forms were written
+Brot	Substantiv	1	form:class	strong	no forms were written
+Brot	Substantiv	2	form:gender	n	no forms were written
+Brot	Substantiv	2	form:genitive	Brotes | Brots	no forms were written
+Brot	Substantiv	2	form:plural	Brote	no forms were written
+Brot	Substantiv	2	form:class	strong	no forms were written
+Ei	Substantiv	1	german	rundliches Gebilde mit Schale, das von Vögeln, besonders Hühnern, gelegt wird; auch als Nahrungsmittel	the gloss defined Ei with Ei
+rot	Adjektiv	2	form:comparative	-	rarely compared in the political sense; the forms of sense 1 stand on the card
+rot	Adjektiv	2	form:superlative	-	
+schwarz	Adjektiv	3	form:comparative	-	rarely compared in the political sense; the forms of sense 1 stand on the card
+schwarz	Adjektiv	3	form:superlative	-	
+nehmen	Verb	2	delete		one sense with 1 for a learner: the object changes, not the meaning
+nehmen	Verb	3	delete		one sense with 1 for a learner: the object changes, not the meaning
+nehmen	Verb	4	delete		one sense with 1 for a learner: the object changes, not the meaning
+nehmen	Verb	1	english	to take (in the hand; choose in a shop or restaurant; a bus or route; medicine)	takes in the senses dropped
+nehmen	Verb	1	german	etwas ergreifen; sich für etwas entscheiden; ein Verkehrsmittel oder einen Weg benutzen; ein Medikament einnehmen	takes in the senses dropped
+weiß	Verb	1	delete		S3.1 rule 3: weiß has a sense of its own; wissen is a word of the list
+Karte	Substantiv	5	delete		one sense with 1: English card covers it
+Karte	Substantiv	6	delete		one sense with 1: English card covers it
+Karte	Substantiv	1	english	card (bank or ID card; postcard, greeting card; playing card)	takes in the senses dropped
+Karte	Substantiv	1	german	kleines, festes Stück Papier oder Plastik für einen bestimmten Zweck, zum Beispiel zum Bezahlen, als Ausweis, als Gruß oder zum Spielen	takes in the senses dropped
+billig	Adjektiv	2	example	Das Regal sieht billig aus und wackelt schon.	the example showed another sense (a lame excuse)
+neu	Adjektiv	1	form:comparative	neuer	no forms were written
+neu	Adjektiv	1	form:superlative	neuesten	no forms were written
+neu	Adjektiv	2	form:comparative	-	no forms were written
+neu	Adjektiv	2	form:superlative	-	no forms were written
+fahren	Verb	2	pattern	etw(A) fahren	with the vehicle as object the perfect takes haben; without object it is sense 1
+fahren	Verb	2	form:auxiliary	haben	with an object (Wer hat das Auto gefahren?)
+an	Adverb	4	delete		a timetable abbreviation, no card for this learner
+Ticket	Substantiv	1	form:gender	n	no forms were written
+Ticket	Substantiv	1	form:genitive	Tickets	no forms were written
+Ticket	Substantiv	1	form:plural	Tickets	no forms were written
+Ticket	Substantiv	1	form:class	strong	no forms were written
+laufen	Verb	5	delete		one sense with 4: something is running
+laufen	Verb	6	delete		understood from "to run"
+laufen	Verb	4	english	to run, to be on (machine, device; film, programme)	takes in the sense dropped
+laufen	Verb	4	german	in Betrieb sein; gezeigt oder gesendet werden	takes in the sense dropped
+Zug	Substantiv	4	delete		marginal for this learner
+Zug	Substantiv	5	delete		marginal for this learner
+Notruf	Substantiv	1	german	Anruf bei Polizei, Feuerwehr oder Rettungsdienst in einer Notlage; auch die Telefonnummer dafür	the gloss left out the number
+fühlen	Verb	3	delete		marginal (the usual word is mitfühlen)
+krank	Adjektiv	2	delete		slang; marginal for this learner
+Kopf	Substantiv	2	delete		understood from "head"
+Kopf	Substantiv	1	form:gender	m	no forms were written
+Kopf	Substantiv	1	form:genitive	Kopfes | Kopfs	no forms were written
+Kopf	Substantiv	1	form:plural	Köpfe	no forms were written
+Kopf	Substantiv	1	form:class	strong	no forms were written
+gesund	Adjektiv	1	form:superlative	gesündesten	the usual form, beside the comparative gesünder
+weh	Verb	1	delete		S3.1: wehtun is a word of the list
+weh	Adjektiv	1	delete		childish and regional; the everyday word is wehtun
+Hals	Substantiv	1	form:gender	m	no forms were written
+Hals	Substantiv	1	form:genitive	Halses	no forms were written
+Hals	Substantiv	1	form:plural	Hälse	no forms were written
+Hals	Substantiv	1	form:class	strong	no forms were written
+Medikament	Substantiv	1	form:gender	n	no forms were written
+Medikament	Substantiv	1	form:genitive	Medikaments | Medikamentes	no forms were written
+Medikament	Substantiv	1	form:plural	Medikamente	no forms were written
+Medikament	Substantiv	1	form:class	strong	no forms were written
+Tablette	Substantiv	1	form:gender	f	no forms were written
+Tablette	Substantiv	1	form:genitive	Tablette	no forms were written
+Tablette	Substantiv	1	form:plural	Tabletten	no forms were written
+Tablette	Substantiv	1	form:class	strong	no forms were written
+Job	Substantiv	1	register	neutral	ordinary everyday word today (Jobcenter, job adverts)
+Film	Substantiv	1	form:gender	m	no forms were written
+Film	Substantiv	1	form:genitive	Films | Filmes	no forms were written
+Film	Substantiv	1	form:plural	Filme	no forms were written
+Film	Substantiv	1	form:class	strong	no forms were written
+gern	Adverb	2	delete		marginal
+interessant	Adjektiv	1	form:comparative	interessanter	no forms were written
+interessant	Adjektiv	1	form:superlative	interessantesten	no forms were written
+schwimmen	Verb	1	form:present	schwimmt	no forms were written
+schwimmen	Verb	1	form:preterite	schwamm	no forms were written
+schwimmen	Verb	1	form:participle	geschwommen	no forms were written
+schwimmen	Verb	1	form:auxiliary	sein | haben	no forms were written; both are standard
+schwimmen	Verb	1	form:separable	no	no forms were written
+gefallen	Verb	1@fallen	delete		S3.1 rule 3: gefallen is a verb of its own; fallen is a word of the list
+feiern	Verb	2	delete		marginal for this learner
+anrufen	Verb	1	pattern	(jdn) anrufen | anrufen bei+D	bei jdm anrufen is as common
+anrufen	Verb	1	form:present	ruft an	no forms were written
+anrufen	Verb	1	form:preterite	rief an	no forms were written
+anrufen	Verb	1	form:participle	angerufen	no forms were written
+anrufen	Verb	1	form:auxiliary	haben	no forms were written
+anrufen	Verb	1	form:separable	yes	no forms were written
+heiß	Adjektiv	3	delete		slang
+angenehm	Interjektion	1	delete		dated
+los	Adjektiv	3	delete		the usual word for a button that came off is ab
+los	Adverb	2	add	2.5 ;; los ;; colloquial ;; off, away (leaving: ich muss los) ;; weg, fort (mit „müssen“ oder „wollen“: aufbrechen) ;; Es ist schon spät, ich muss jetzt los.	met every day; "come on!" does not explain it
+los	Adverb	2	form:comparative	-	
+los	Adverb	2	form:superlative	-	
+herzlich	Adjektiv	2	delete		marginal
+erst	Numerale	1	add	1.5 ;; erst ;; neutral ;; first (in order) ;; in einer Reihenfolge an der Stelle eins ;; Heute ist mein erster Tag in der neuen Firma.	the ordinal was missing; zweit, dritt and the others have it
+gegen	Adverb	1	delete		not in common use as an adverb
+vorbei	Adverb	2	example	Wir sind schon am Bahnhof vorbei.	the example left out its verb
+frei	Adjektiv	3	delete		one sense with 1: English free covers it
+frei	Adjektiv	4	delete		one sense with 1: English free covers it
+frei	Adjektiv	5	delete		marginal
+frei	Adjektiv	1	english	free (not occupied; free of charge; at liberty)	takes in the senses dropped
+frei	Adjektiv	1	german	nicht besetzt, verfügbar; kostenlos; nicht gefangen oder eingeschränkt	takes in the senses dropped
+Teil	Substantiv	3	delete		marginal slang
+anziehen	Verb	3	delete		marginal for this learner
+einschlafen	Verb	3	delete		marginal
+einschlafen	Verb	4	delete		marginal euphemism
+endlich	Adjektiv	1	delete		technical
+früher	Adjektiv	1@früh	delete		S3.1 rule 3: früher has senses of its own; früh is a word of the list
+danach	Adverb	2	delete		marginal
+Zentimeter	Substantiv	1	form:gender	m	the everyday gender in Germany, as with Meter; das Zentimeter is technical
+sollen	Verb	1	form:participle	gesollt	the participle; the infinitive in its place is syntax
+Aussprache	Substantiv	2	delete		marginal for this learner
+dürfen	Verb	1	form:participle	gedurft	the participle; the infinitive in its place is syntax
+Polen	Substantiv	1	delete		S3.1 rule 3: Polen is the name of the country; Pole is not a word of the list
+Aufgabe	Substantiv	2	delete		marginal for this learner
+ziemlich	Adjektiv	1	delete		marginal
+lassen	Verb	1	form:participle	gelassen	the participle; the infinitive in its place is syntax
+lassen	Verb	2	form:participle	gelassen	the participle; the infinitive in its place is syntax
+lassen	Verb	5	form:participle	gelassen	the participle; the infinitive in its place is syntax
+lassen	Verb	3	pattern	jdn/etw(A) irgendwo lassen | jdn/etw(A) Präd lassen	leaving in a state (Lass die Tür offen) is as common as leaving in a place
+lassen	Verb	3	english	to leave (in a place, not take along; in a certain state)	
+lassen	Verb	3	german	an einem Ort zurücklassen, nicht mitnehmen; in einem bestimmten Zustand belassen	
+Grammatik	Substantiv	2	delete		understood from sense 1
+Satz	Substantiv	3	delete		marginal for this learner
+Satz	Substantiv	4	delete		marginal for this learner
+aufschreiben	Verb	3	delete		marginal

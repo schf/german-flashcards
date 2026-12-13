@@ -14,6 +14,7 @@ further kinds.
 import csv
 import json
 import os
+import re
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -136,7 +137,8 @@ def validate(kind):
     err = {"senses": lambda: parse_senses(text, need)[1],
            "decide": lambda: parse_decide(text, need)[2],
            "forms": lambda: parse_forms(text, need)[1],
-           "check": lambda: parse_check(text, need)[1]}[kind]()
+           "check": lambda: parse_check(text, need)[1],
+           "audit": lambda: parse_audit(text, need)[1]}[kind]()
     if err:
         sys.exit(err)
 
@@ -607,6 +609,107 @@ def collect_check():
     print(dict(c), "words with a finding:", len({r[1] for r in rows}))
 
 
+# --------------------------------------------------------------------- audit
+
+AUDIT = ("error", "drop", "missing", "doubt", "ok")
+
+
+def draft_forms():
+    """{(lemma, pos, sense): {property: (sonnet, opus, state)}}"""
+    d = defaultdict(dict)
+    for r in tsv(ALT / "forms.tsv"):
+        d[(r["lemma"], r["pos"], r["sense"])][r["property"]] = (
+            r["sonnet"], r["opus"], r["state"])
+    return d
+
+
+def same_genitive(a, b):
+    key = lambda t: {re.sub(r"e?s$", "", v.strip()) for v in t.split("|")}
+    return key(a) == key(b)
+
+
+def forms_line(props):
+    out = []
+    for prop, (a, b, state) in props.items():
+        a2, b2 = a.rstrip("?"), b.rstrip("?")
+        if prop == "genitive" and same_genitive(a2, b2):
+            a2 = b2             # -s beside -es is no difference (S2.5)
+        if a2 == b2 or not a2 or not b2:
+            out.append(f"{prop}={b2 or a2}" + (" (a writer was unsure)"
+                                                if "?" in a + b else ""))
+        else:
+            out.append(f"{prop}={b2} / {a2} (writers differ)")
+    return "; ".join(out)
+
+
+def messages_audit():
+    final = defaultdict(list)
+    for r in tsv(ALT / "senses-final.tsv"):
+        final[r["word"]].append(r)
+    forms = draft_forms()
+    items = []
+    for w, rs in final.items():
+        t = [f"## {w}"]
+        for r in sorted(rs, key=lambda r: int(r["rank"]) if r["rank"].isdigit()
+                        else 0):
+            if r["pos"] == "-":
+                t.append("(no sense)")
+                continue
+            t.append(f"{r['pos']} {r['sense']}"
+                     + (f" (lemma {r['lemma']})" if r["lemma"] != w else "")
+                     + f" | {r['rank']} | {r['pattern']} | {r['register']} | "
+                     f"{r['english']} | {r['german']} | {r['example']}")
+            f = forms.get((r["lemma"], r["pos"], r["sense"]))
+            if f:
+                t.append("  forms: " + forms_line(f))
+        items.append(("\n".join(t) + "\n", w))
+    PER["audit"] = 10
+    system = (P / "alt-audit.md").read_text().replace(
+        "__RULES__", (P / "patterns-rules.md").read_text().strip())
+    write("senses", "audit", items, system)
+
+
+def parse_audit(text, need):
+    got = defaultdict(list)
+    for l in text.splitlines():
+        if not l.strip():
+            continue
+        p = [x.strip() for x in l.split("\t")]
+        p[0] = p[0].removeprefix("## ")
+        if p[0] not in need or len(p) < 2 or p[1] not in AUDIT \
+                or (p[1] != "ok" and len(p) != 5):
+            return None, "line not understood: " + l[:80]
+        got[p[0]].append(p[1:])
+    miss = [w for w in need if w not in got]
+    if miss:
+        return None, "no line for " + miss[0]
+    return got, None
+
+
+def collect_audit():
+    order = {w: int(n) for n, w, _ in words()}
+    rows, c = [], Counter()
+    w = work("senses", "audit")
+    for f in sorted((w / "msgs").glob("*.txt")):
+        rf = w / "out" / f.name
+        if not rf.exists():
+            continue
+        got, err = parse_audit(rf.read_text(), json.loads(
+            f.with_suffix(".need").read_text()))
+        if err:
+            sys.exit(f"{rf}: {err}")
+        for word, fs in got.items():
+            for p in fs:
+                c[p[0]] += 1
+                if p[0] != "ok":
+                    rows.append([order[word], word] + p)
+    rows.sort(key=lambda r: r[0])
+    with open(ALT / "audit.tsv", "w") as f:
+        f.write("n\tword\tkind\twhere\twhat\tcorrection\n")
+        f.writelines("\t".join(map(str, r)) + "\n" for r in rows)
+    print(dict(c), "words with a finding:", len({r[1] for r in rows}))
+
+
 if __name__ == "__main__":
     a = sys.argv[1:] + ["", ""]
     fn = {("messages", "senses"): messages_senses,
@@ -623,7 +726,10 @@ if __name__ == "__main__":
           ("third", ""): third,
           ("messages", "check"): messages_check,
           ("validate", "check"): lambda: validate("check"),
-          ("collect", "check"): collect_check}.get((a[0], a[1]))
+          ("collect", "check"): collect_check,
+          ("messages", "audit"): messages_audit,
+          ("validate", "audit"): lambda: validate("audit"),
+          ("collect", "audit"): collect_audit}.get((a[0], a[1]))
     if not fn:
         sys.exit(__doc__)
     fn()

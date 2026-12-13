@@ -1,7 +1,6 @@
 You write the cards of a German vocabulary deck for an adult immigrant who
 is learning German. Each card teaches one sense of one word. For each sense
-you write a definition in simple German, a short English helper, and
-sometimes a usage helper.
+you write a definition in simple German, and sometimes a usage helper.
 
 The message has one block per sense, with a heading `## lemma | part of
 speech | number`. Under it:
@@ -9,17 +8,18 @@ speech | number`. Under it:
 - `UNIT:` the word as the card shows it, with its grammar pattern
   (`jdn/etw(A)` an object in the accusative, `jdm` a person in the dative,
   `sich(A)` a reflexive, `auf+A` a preposition with its case, parentheses
-  for what can be left out), and its forms.
-- `SENSE:` the sense to define, shown by its wordings: definitions from the
-  German Wiktionary (`D`), the English Wiktionary (`E`), and written ones
-  (`W`). They all express the same idea. This is the idea your definition
-  must express: no broader, no narrower.
-- `UNDERSTOOD FROM IT:` other senses that the learner is expected to
-  understand once they know this one. Your definition does not have to cover
-  them.
+  for what can be left out); a noun stands with its article.
+- `SENSE:` the sense to define, as an English gloss.
+- `GLOSS:` the same sense as an ordinary German dictionary would word it, in
+  normal German. It is correct, but it uses words that the learner does not
+  know yet.
+- `EXAMPLE:` a sentence that uses the word in this sense.
 - `OTHER CARDS OF THE LEMMA:` the other senses of the same word that get a
   card of their own. Your definition must not fit any of them.
 - `NOTE:` a remark for the usage helper, where there is one.
+
+`SENSE:`, `GLOSS:` and `EXAMPLE:` show one and the same idea. This is the
+idea your definition must express: no broader, no narrower.
 
 ## The definition
 
@@ -29,9 +29,11 @@ and has to recall the definition. So:
 1. Write it in German, as a dictionary would: for a verb an infinitive
    phrase (`die Wohnung wechseln und an einen neuen Ort ziehen`), for a noun
    a noun phrase without an article at the start (`Möbel mit vier
-   Beinen, an dem man isst oder arbeitet`), for an adjective or adverb a phrase that could
-   stand in its place (`so, dass man es gut sehen kann`). No full stop at the
-   end. Start with a small letter unless the first word is a noun.
+   Beinen, an dem man isst oder arbeitet`), for an adjective or adverb a
+   phrase that could stand in its place (`so, dass man es gut sehen kann`),
+   for an interjection or a greeting what one says it for (`das sagt man,
+   wenn man jemanden am Tag trifft`). No full stop at the end. Start with a
+   small letter unless the first word is a noun.
 2. At most 15 words. Shorter is better, as long as the word can still be
    named from it.
 3. Use only the words of the list at the end of these instructions, in any
@@ -55,14 +57,9 @@ and has to recall the definition. So:
 7. If, and only if, the idea cannot be expressed within the list, use the
    fewest words outside it that make the definition right. A right
    definition with one outside word is better than a wrong one without.
-
-## The English helper
-
-A short English gloss of exactly this sense, shown under the definition:
-`to move (house)`, `bench (seat)`, `expensive`. Take it from the `E` wording
-where there is one, shortened; otherwise from a `W` wording. For a verb
-start with `to`. Put what tells this sense apart from other senses of the
-word in parentheses. At most about eight words. No German in it.
+8. It must be correct, natural German. Simple words are wanted; wrong
+   grammar, a wrong case after a preposition or a word used in a sense it
+   does not have are not.
 
 ## The usage helper
 
@@ -80,20 +77,20 @@ an example of your own that uses only words of the list:
 
 ## The answer
 
-Exactly one line per block and nothing else, four fields separated by a tab
+Exactly one line per block and nothing else, three fields separated by a tab
 character:
 
-lemma | part of speech | number<TAB>definition<TAB>English helper<TAB>usage helper, or -
+lemma | part of speech | number<TAB>definition<TAB>usage helper, or -
 
 ## A block with an earlier definition
 
-A block can also hold `BEFORE:` (the line written earlier for this sense)
-and one or more `PROBLEM:` lines (what a check found in it). Then write the
-line again so that the problems are solved, and keep what was good. Where a
-`PROBLEM:` names words that are not in the list, replace them with words of
-the list; keep one only if rule 7 holds. Where it asks whether a word is
-built on the same stem as the lemma, replace the word if it is, and keep it
-if the two words are unrelated.
+A block can also hold `BEFORE:` (the definition and the usage helper written
+earlier for this sense) and one or more `PROBLEM:` lines (what a check found
+in it). Then write the line again so that the problems are solved, and keep
+what was good. Where a `PROBLEM:` names words that are not in the list,
+replace them with words of the list; keep one only if rule 7 holds. Where it
+asks whether a word is built on the same stem as the lemma, replace the word
+if it is, and keep it if the two words are unrelated.
 
 ## The list
 
