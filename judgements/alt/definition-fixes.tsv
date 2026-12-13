@@ -45,7 +45,6 @@ folgen | Verb | 3	in der Zeit oder in einer Reihe direkt nach etwas kommen	"Reih
 Notfall | Substantiv | 1	Situation, in der jemand sofort Hilfe braucht, zum Beispiel bei einem Feuer	"Unfall" holds a part of the word
 Oberfläche | Substantiv | 1	ganze Seite außen an einer Sache, die man sehen und berühren kann	"oben" has the stem of the first part
 eckig | Adjektiv | 1	nicht rund, sondern mit der Form von einem Buch oder einem Blatt Papier	"Ecken" has the stem of the lemma
-Fläche | Substantiv | 1	ebenes Gebiet oder glatte Seite von etwas; ihre Größe misst man in Quadratmetern	the text gave only the size, not the thing
 Einkommen | Substantiv | 1	Geld, das man regelmäßig verdient, zum Beispiel Lohn, Gehalt oder Rente	"bekommt" holds a part of the word
 Weiterbildung | Substantiv | 1	Kurse für Erwachsene, die schon einen Beruf haben und darin mehr lernen wollen	"Ausbildung" holds a part of the word
 Nordrhein-Westfalen | Eigenname | 1	Bundesland an der Grenze zu Belgien und den Niederlanden, mit den meisten Einwohnern	"Westen" holds a part of the name
@@ -108,7 +107,6 @@ noch | Adverb | 4	irgendwann später, aber bevor eine Zeit vorbei ist, zum Beisp
 verstehen | Verb | 2	mit jemandem gut auskommen, zum Beispiel „Ich … mich gut mit ihr“	quotation marks of the example
 ganz | Adverb | 1	völlig, zu hundert Prozent, zum Beispiel „etwas … vergessen“, „… allein sein“	quotation marks of the examples
 ganz | Adverb | 2	ziemlich, aber nicht sehr; oft in „… gut“, „… nett“, „… okay“	quotation marks of the examples
-später | Adjektiv | 1	erst danach kommend, zum Beispiel „zu einem … Zeitpunkt“ oder „in … Jahren“	"der oder die es erst nach dieser Zeit wurde" was hard to read and fitted persons only
 schreiben | Verb | 2	als Wort oder Name bestimmte Buchstaben haben, zum Beispiel „Wie … sich Ihr Name?“	"auf Papier mit bestimmten Buchstaben stehen" does not say it
 richtig | Adjektiv | 2	sehr, wirklich; man sagt es oft beim Sprechen, zum Beispiel „… gut“, „… kalt“	quotation marks of the examples
 Wort | Substantiv | 3	Sätze, die jemand sagt; meist im Plural: „ein paar … sagen“, „seine letzten …“	quotation marks of the examples
@@ -209,3 +207,100 @@ Arbeit | Substantiv | 2	schriftlicher Test in der Schule oder an der Uni; sonst 
 schön | Adverb | 1	ziemlich, sehr, oft nach ganz; sonst das Gegenteil von hässlich	hint on the main sense with "sonst", as on the other cards
 super | Adverb | 1	sehr, vor einem Adjektiv wie nett; sonst das Wort für toll	hint on the main sense with "sonst", as on the other cards
 Gelegenheit | Substantiv | 2	wichtiges Ereignis, zum Beispiel eine Hochzeit; sonst das Wort für eine gute Möglichkeit	a reader named Anlass, which is not in the deck; the main sense of the word tells them apart
+auch | Adverb | 1	genauso wie jemand oder etwas anderes, zum Beispiel „Ich komme … mit“	synonym reading: without "ebenfalls", which names this word
+helfen | Verb | 1	etwas für jemanden tun, damit es für ihn leichter geht, zum Beispiel beim Tragen	synonym reading: without "unterstützen", which names this word
+etwas | Adverb | 1	in kleinem Maß, nicht sehr, zum Beispiel „Ich bin … müde“	synonym reading: without "bisschen", which names this word
+Land | Substantiv | 1	Teil der Erde mit Grenzen und eigener Regierung, zum Beispiel Polen, Spanien oder die Türkei	synonym reading: without "Staat", which names this word
+freundlich | Adjektiv | 1	so, dass man lächelt, gern hilft und gut zu anderen Menschen ist	synonym reading: without "nett" and "höflich", which name this word
+WC | Substantiv | 1	kleiner Raum mit Toilette; kurzes Wort, das oft an der Tür steht	synonym reading: own hint beside Toilette
+Essen | Substantiv | 2	Zeit am Tisch mit Gerichten und Getränken, mittags, abends oder im Restaurant	synonym reading: without "Mahlzeit", which names this word
+herzlich | Adjektiv | 1	sehr freundlich und mit viel Gefühl, zum Beispiel ein Gruß oder eine Begrüßung	synonym reading: without "warm", which names this word
+gehören | Verb | 2	ein Teil von etwas oder Mitglied einer Gruppe sein, zum Beispiel „Er … zur Familie“	synonym reading: without "zählen", which names this word
+einige | Numerale | 1	eine kleine Zahl von Personen oder Dingen, mehr als zwei, aber nicht viele	synonym reading: without "mehrere", which names this word
+paar | Numerale | 1	einige, aber nicht viele; steht nach „ein“: „ein … Tage“	synonym reading: frame as hint
+also | Adverb | 1	zeigt, was aus dem Satz davor folgt, auch in Fragen: „Du kommst … nicht?“	synonym reading: own example beside deshalb
+bekannt | Adjektiv | 1	so, dass sehr viele Menschen davon wissen, zum Beispiel ein Sänger oder eine Firma	synonym reading: without "berühmt", which names this word
+denken | Verb | 1	mit dem Kopf arbeiten und eine Meinung haben, zum Beispiel „Ich …, dass das richtig ist“	synonym reading: without "glauben", which names this word
+treffen | Verb | 1	jemanden an einem Ort sehen und mit ihm sprechen, zufällig oder nach einer Verabredung	synonym reading: without "zusammenkommen", which names this word
+Eindruck | Substantiv | 1	das, was man von einer Person oder Sache denkt, wenn man sie erlebt: „der erste …“	synonym reading: without "Bild" and "Gefühl", which name this word
+Gegenstand | Substantiv | 1	etwas, das nicht lebt und das man berühren kann, zum Beispiel ein Stuhl oder Buch	synonym reading: without "Ding", which names this word
+Erde | Substantiv | 2	weiches braunes Material, in dem Pflanzen wachsen, zum Beispiel im Garten oder auf dem Feld	synonym reading: without "Boden", which names this word
+putzen | Verb | 1	machen, dass etwas nicht mehr schmutzig ist, zum Beispiel das Bad oder die Zähne	synonym reading: without "sauber machen"; saubermachen names this word
+Art | Substantiv | 1	Gruppe von Dingen, Tieren oder Pflanzen mit gleichen Eigenschaften, zum Beispiel „eine … von Musik“	synonym reading: without "Sorte" and "Typ", which name this word
+Art | Substantiv | 2	so, wie man etwas macht oder wie jemand ist, zum Beispiel „seine freundliche …“	synonym reading: without "Weise", which names this word
+Ort | Substantiv | 1	bestimmter Platz, wo jemand oder etwas ist oder wo etwas passiert	synonym reading: without "Stelle", which names this word
+weiter | Adjektiv | 1	noch mehr von etwas, das es schon gibt, zum Beispiel „Haben Sie … Fragen?“	synonym reading: own example instead of the synonym "zusätzlich"
+nah | Adjektiv | 2	fest verbunden in der Familie oder als Freund, zum Beispiel „ein … Verwandter“	synonym reading: without "eng", which named this word
+eng | Adjektiv | 2	mit viel Vertrauen und viel Kontakt, zum Beispiel eine Freundschaft oder die Arbeit im Team	synonym reading: without "nah", which named this word
+aufhören | Verb | 1	etwas nicht mehr tun; auch: nicht mehr weitergehen, zum Beispiel der Regen	synonym reading: without "Ende"; enden names this word
+Fest | Substantiv | 1	fröhliches Treffen mit vielen Gästen, Musik und Essen; auch ein religiöser Tag wie Weihnachten	synonym reading: without "Feier" and "Feiertag"; Feier names this word
+Verabschiedung | Substantiv | 1	freundliche Worte, wenn jemand weggeht, zum Beispiel tschüss oder auf Wiedersehen	synonym reading: parallel to Begrüßung, apart from Abschied
+vorkommen | Verb | 1	passieren, auch mehrmals, zum Beispiel „So ein Fehler … manchmal vor“	synonym reading: own example beside passieren and geschehen
+wofür | Adverb | 1	für welche Sache, zum Beispiel „… interessierst du dich?“ oder „… brauchst du das?“	synonym reading: own examples beside wozu
+dafür | Adverb | 1	für diese Sache, zum Beispiel „Vielen Dank …!“ oder „Ich habe kein Geld …“	synonym reading: own examples beside dazu
+dazu | Adverb | 2	für diesen Zweck, zum Beispiel „Ich habe keine Lust …“ oder „… braucht man Zeit“	synonym reading: own examples beside dafür
+Sinn | Substantiv | 1	Grund, warum etwas gut oder nützlich ist, zum Beispiel „Das hat keinen …“	synonym reading: without "Zweck", which names this word
+hinsetzen | Verb | 1	ins Sitzen kommen oder jemanden ins Sitzen bringen, zum Beispiel „Bitte … Sie sich hin!“	synonym reading: own example beside setzen
+nämlich | Adverb | 2	damit sagt man genauer, was man meint: „zwei Tiere, … einen Hund und eine Katze“	synonym reading: without "und zwar"; zwar names this word
+ergänzen | Verb | 1	das, was fehlt, in etwas einsetzen, zum Beispiel ein Wort in einem Satz	synonym reading: without "vollständig"; vervollständigen names this word
+nützlich | Adjektiv | 1	so, dass man es gut brauchen kann oder es einen Vorteil bringt	synonym reading: without "hilft"; hilfreich names this word
+fremd | Adjektiv | 2	aus einem anderen Land oder Volk, wie in „eine … Sprache lernen“	synonym reading: own example beside ausländisch
+Stimmung | Substantiv | 1	Gefühl, das ein Mensch oder eine Gruppe gerade hat: „Auf dem Fest war eine gute …“	synonym reading: without "Laune", which names this word
+Beziehung | Substantiv | 1	Kontakt und Gefühle zwischen Menschen, zum Beispiel zu Kollegen; auch Liebe zwischen zwei Partnern	synonym reading: without "Verhältnis", which names this word
+Angehörige | Substantiv | 1	Person aus der Familie von jemandem; das Wort benutzen oft Ämter und Krankenhäuser	synonym reading: own hint beside Verwandte
+nachdenken | Verb | 1	lange und genau im Kopf an einer Frage oder einem Problem arbeiten	synonym reading: without "überlegen", which names this word
+Tipp | Substantiv | 1	nützlicher Hinweis, wie man etwas besser machen kann	synonym reading: without "Rat", which names this word
+beraten | Verb | 1	jemandem Tipps geben, was er am besten tun soll, zum Beispiel in einer Bank	synonym reading: own example beside raten
+Recht | Substantiv | 1	das, was man nach dem Gesetz tun darf oder bekommen soll, zum Beispiel Urlaub	synonym reading: without "Anspruch", which names this word
+passend | Adjektiv | 1	richtig für eine Sache oder Situation, zum Beispiel Schuhe in der Farbe vom Kleid	synonym reading: without "geeignet", which names the stem of this word
+verlassen | Verb | 1	nicht länger an einem Ort oder bei einer Person bleiben, sondern gehen	synonym reading: without "weggehen", which names this word
+losgehen | Verb | 2	anfangen, zum Beispiel „Wann … der Film los?“; Wort aus dem Alltag	synonym reading: own example and register beside anfangen and beginnen
+bestimmen | Verb | 1	das Recht haben zu sagen, was gemacht wird, zum Beispiel als Chef	synonym reading: without "entscheiden", which names this word
+wolkig | Adjektiv | 1	so, dass am Himmel viel Weiß oder Grau ist und die Sonne nur manchmal scheint	synonym reading: own degree beside bewölkt
+Bereich | Substantiv | 1	Teil eines Raumes; auch ein Teil von Arbeit oder Wissen, zum Beispiel Medizin oder Politik	synonym reading: without "Gebiet", which names this word
+verlangen | Verb | 1	deutlich sagen, dass man etwas haben will; auch: einen bestimmten Preis haben wollen	synonym reading: without "fordern"
+wütend | Adjektiv | 1	mit sehr starken schlechten Gefühlen gegen jemanden oder etwas, so dass man schreien möchte	synonym reading: without "böse" and "ärgerlich", which name this word
+machen | Verb | 1	mit etwas aktiv sein, zum Beispiel „Sport …“, „Hausaufgaben …“ oder „Urlaub …“	synonym reading: without "tun", which names this word
+wehtun | Verb | 1	im Körper ein schlimmes Gefühl machen, zum Beispiel „Mein Kopf … weh“; auch: jemanden traurig machen	synonym reading: without "Schmerzen"; Schmerz and schmerzen name this word
+wieder | Adverb | 1	ein zweites Mal oder öfter; auch: so wie vorher, zum Beispiel „… gesund sein“	synonym reading: without "noch einmal"; nochmal names this word
+froh | Adjektiv | 1	mit einem guten Gefühl und ohne Sorge, weil etwas gut gegangen ist	mutual naming: without "glücklich", which names this word
+traurig | Adjektiv | 1	mit einem schlechten Gefühl im Herzen, so dass man weinen möchte	mutual naming: without "unglücklich", which names this word
+klug | Adjektiv | 1	so, dass man gut nachdenkt und richtig entscheidet	mutual naming: without "intelligent", which names this word
+gemeinsam | Adjektiv | 1	von mehreren Personen zusammen gemacht oder benutzt, zum Beispiel „eine … Wohnung“	mutual naming: without "miteinander", which names this word
+Rede | Substantiv | 1	das, was jemand vor vielen Menschen zu einem Thema sagt, zum Beispiel ein Politiker	mutual naming: without "Vortrag", which names this word
+Möglichkeit | Substantiv | 1	das, was man tun oder wählen kann; auch: etwas, das vielleicht passiert	mutual naming: without "Chance", which names this word
+Information | Substantiv | 1	etwas Neues, das man über eine Sache hört oder liest und danach weiß	mutual naming: without "Angabe", which names this word
+Teil | Substantiv | 2	etwas Einzelnes, aus dem ein Gerät oder eine Maschine gebaut ist, zum Beispiel ein Rad	mutual naming: without "Stück", which names this word
+Material | Substantiv | 1	das, aus dem man etwas macht, wie Holz oder Metall; auch Dinge für eine Arbeit	mutual naming: without "Stoff", which names this word
+zusätzlich | Adjektiv | 1	noch mehr als das, was schon da ist, zum Beispiel „… Kosten“	mutual naming: without "dazu", which names this word
+gleich | Adjektiv | 1	ohne Unterschied, so wie etwas anderes, zum Beispiel „Wir sind … alt“	mutual naming: without "genauso", whose definition names this word
+Glaube | Substantiv | 1	feste Meinung im Herzen, dass es Gott gibt oder dass etwas gut und wahr ist	mutual naming: without "Vertrauen", which names this word
+Vertrauen | Substantiv | 1	sicheres Gefühl, dass jemand ehrlich ist und einem nichts Schlechtes tut	mutual naming: without "verlassen", which names this word
+bedeuten | Verb | 2	für jemanden einen großen Wert haben, zum Beispiel „Meine Familie … mir sehr viel“	mutual naming: without "wichtig", which names this word
+Haus | Substantiv | 1	etwas mit Wänden, Dach, Türen und Fenstern, in dem Menschen wohnen oder arbeiten	mutual naming: without "Gebäude", which names this word
+Übung | Substantiv | 3	Test für einen Notfall, zum Beispiel Feuer: alle tun so, als wäre er echt	mutual naming: without "Probe", which names this word
+später | Adjektiv | 1	in der Zeit, die noch kommt, zum Beispiel „zu einem … Zeitpunkt“ oder „in … Jahren“	mutual naming: without "danach", which names this word
+gern | Adverb | 1	mit Freude, weil es einem gefällt	mutual naming: without "mag"; mögen names this word
+Fläche | Substantiv | 1	ebener Bereich oder glatte Seite von etwas; ihre Größe misst man in Quadratmetern	mutual naming: without "Gebiet", which names this word
+Bild | Substantiv | 1	etwas, das jemand gemalt, gezeichnet oder mit einer Kamera gemacht hat	mutual naming: without "Foto", which names this word
+Buchstabe | Substantiv | 1	kleinster Teil eines Wortes beim Schreiben, zum Beispiel A oder B	mutual naming: without "Zeichen", which names this word
+Ton | Substantiv | 1	alles, was man bei einem Film oder im Fernsehen hört, nicht das Bild	mutual naming: without "Musik" and "Stimmen", which name this word
+Unterricht | Substantiv | 1	Zeit in der Schule oder im Kurs, in der man mit einem Lehrer lernt	mutual naming: without "Stunden"; Stunde 2 names this word
+sagen | Verb | 1	Worte benutzen, damit jemand etwas weiß: „Kannst du mir …, wie spät es ist?“	mutual naming: without "mitteilen", which names this word
+Erde | Substantiv | 1	Planet, auf dem wir leben und der sich um die Sonne dreht	mutual naming: without "Welt", which names this word
+modisch | Adjektiv | 1	aktuell und so, wie viele Leute es gerade gern tragen, zum Beispiel Kleidung oder Schuhe	mutual naming: without "schick", which names this word
+elegant | Adjektiv | 1	schön und mit gutem Geschmack, zum Beispiel ein teures Kleid oder ein Anzug	mutual naming: without "schick", which names this word
+verantwortlich | Adjektiv | 1	so, dass man sich um etwas kümmern und bei Problemen die Folgen tragen muss	mutual naming: without "zuständig" and "schuld", which name this word
+Stimme | Substantiv | 2	Entscheidung für eine Partei oder einen Politiker bei einer Wahl	mutual naming: without "Wähler", which names this word
+Menge | Substantiv | 1	wie viel es von etwas gibt, zum Beispiel „eine kleine … Reis“ oder „eine große … Wasser“	mutual naming: without "Maß" and "Anzahl", which name this word
+Weg | Substantiv | 1	das, was man geht oder fährt, um zu einem Ort zu kommen: „der … zum Bahnhof“	mutual naming: without "Strecke" and "Straße", which name this word
+Wert | Substantiv | 1	Preis einer Sache; auch: wie gut oder nützlich sie für jemanden ist	mutual naming: without "Bedeutung" and "wichtig"; bedeuten 2 names this word
+Kontakt | Substantiv | 1	Treffen, Gespräche oder Nachrichten zwischen Menschen: „Ich habe keinen … mehr zu ihm“	mutual naming: without "Verbindung", which names this word
+Treffen | Substantiv | 1	Zusammenkommen von zwei oder mehr Personen, die miteinander sprechen wollen, zum Beispiel mit dem Chef	mutual naming: without "Termin", which names this word
+hoffen | Verb | 1	glauben, dass etwas Gutes passiert, und es sehr wollen: „Ich …, dass du bald gesund wirst“	mutual naming: without "wünschen", which names this word
+echt | Adjektiv | 1	genau das, was man sagt; nicht falsch oder künstlich, zum Beispiel Gold oder Leder	mutual naming: without "wirklich", which names this word
+dünn | Adjektiv | 1	nicht dick, zum Beispiel ein Blatt Papier oder ein Mensch mit sehr wenig Gewicht	mutual naming: without "schlank", which names this word
+Nähe | Substantiv | 1	Platz nicht weit weg von jemandem oder etwas: „Gibt es hier in der … eine Apotheke?“	mutual naming: without "Umgebung", which names this word
+aufpassen | Verb | 2	bei jemandem oder etwas bleiben, damit nichts Schlimmes geschieht, zum Beispiel abends bei den Kindern	mutual naming: without "kümmern", which names this word
+stark | Adjektiv | 2	in hohem Maß, zum Beispiel „Es regnet sehr …“ oder „… Schmerzen haben“	mutual naming: without "intensiv", which names this word
+Zeichen | Substantiv | 2	einzelner Buchstabe, einzelne Zahl oder etwas Ähnliches beim Schreiben, zum Beispiel ein Punkt oder Komma	mutual naming: without "Symbol", which names this word

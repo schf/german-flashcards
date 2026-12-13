@@ -1,0 +1,305 @@
+a	b	verdict	note
+hallo | Interjektion | 1	hi | Interjektion | 1	not a synonym	hallo is broader (phone, calling)
+heißen | Verb | 2	bezeichnen | Verb | 2	not a synonym	other frame
+sein | Verb | 2	befinden | Verb | 1	not a synonym	sein broader
+sein | Verb | 3	fühlen | Verb | 1	not a synonym	other grammar, not interchangeable
+haben | Verb | 2	müssen | Verb | 1	not a synonym	grammar hint
+haben | Verb | 3	ablehnen | Verb | 2	not a synonym	other frame
+gehen | Verb | 3	drehen | Verb | 2	not a synonym	other subject, gap example
+gehen | Verb | 3	handeln | Verb | 3	not a synonym	other subject
+finden | Verb | 2	denken | Verb | 1	not a synonym	contrary verdict
+finden | Verb | 2	halten | Verb | 4	not a synonym	other frame
+finden | Verb | 2	meinen | Verb | 1	not a synonym	not the same
+finden | Verb | 2	halten | Verb | 3	not a synonym	other frame
+finden | Verb | 2	sehen | Verb | 3	not a synonym	other frame, gap example
+vorstellen | Verb | 1	präsentieren | Verb | 1	not a synonym	vorstellen broader
+kommen | Verb | 3	geschehen | Verb | 1	not a synonym	impersonal frame with gap example
+kommen | Verb | 3	passieren | Verb | 1	not a synonym	same
+kommen | Verb | 3	vorkommen | Verb | 1	not a synonym	same
+kommen | Verb | 6	laufen | Verb | 4	not a synonym	laufen broader
+aus | Adverb | 2	vorbei | Adverb | 1	not a synonym	vorbei broader
+aus | Adverb | 2	um | Adverb | 2	not a synonym	other things (events / time spans)
+alt | Adjektiv | 3	ehemalig | Adjektiv | 1	not a synonym	hint on alt
+alt | Adjektiv | 3	früher | Adjektiv | 2	not a synonym	hint on alt
+sehr | Adverb | 1	richtig | Adjektiv | 2	not a synonym	hint
+sehr | Adverb | 1	super | Adverb | 1	not a synonym	hint
+sehr | Adverb | 1	voll | Adverb | 1	not a synonym	hint
+so | Adverb | 4	ebenso | Adverb | 1	not a synonym	grammar hint
+so | Adverb | 4	genauso | Adverb | 1	not a synonym	grammar hint
+so | Adverb | 3	etwa | Adverb | 1	not a synonym	hint
+so | Adverb | 3	um | Adverb | 1	not a synonym	hint
+so | Adverb | 3	ungefähr | Adjektiv | 1	not a synonym	hint
+so | Adverb | 3	herum | Adverb | 2	not a synonym	hint
+Nummer | Substantiv | 2	Größe | Substantiv | 1	not a synonym	Größe broader
+sagen | Verb | 3	nennen | Verb | 1	not a synonym	other frame, gap example
+ein | Adverb | 1	an | Adverb | 1	not a synonym	ein only on switches
+müssen | Verb | 1	brauchen | Verb | 2	not a synonym	grammar hint
+auch | Adverb | 1	ebenfalls | Adverb | 1	not a synonym	ebenfalls has its own use (reply to a wish)
+verstehen | Verb | 2	auskommen | Verb | 2	not a synonym	gap example
+verstehen | Verb | 3	auskennen | Verb | 1	not a synonym	auskennen broader
+machen | Verb | 1	tun | Verb | 1	not a synonym	collocations differ (Sport machen, wehtun), machen's examples do not fit tun
+machen | Verb | 5	betragen | Verb | 1	not a synonym	gap example, register
+helfen | Verb | 1	unterstützen | Verb | 1	not a synonym	not the same
+etwas | Adverb | 1	bisschen | Adverb | 1	not a synonym	frame hint (nach ein)
+tschüss | Interjektion | 1	ciao | Interjektion | 1	not a synonym	hint
+geben | Verb | 1	reichen | Verb | 2	not a synonym	contrary verdict
+zusammen | Adverb | 1	gemeinsam | Adjektiv | 1	not a synonym	gemeinsam also adjective (shared)
+nur | Adverb | 1	allein | Adverb | 1	not a synonym	not interchangeable
+hören | Verb | 2	erfahren | Verb | 1	not a synonym	contrary verdict
+hören | Verb | 3	folgen | Verb | 1	not a synonym	folgen broader
+Samstag | Substantiv | 1	Sonnabend | Substantiv | 1	not a synonym	the regional hint on Sonnabend would be lost
+jetzt | Adverb | 1	nun | Adverb | 1	not a synonym	nun has its own content
+nächst | Adjektiv | 1	folgend | Adjektiv | 1	not a synonym	not full synonyms
+dann | Adverb | 1	danach | Adverb | 1	not a synonym	dann broader
+um | Adverb | 1	rund | Adverb | 1	not a synonym	frame hint
+um | Adverb | 1	etwa | Adverb | 1	not a synonym	frame hint
+um | Adverb | 1	ungefähr | Adjektiv | 1	not a synonym	frame hint
+um | Adverb | 1	herum | Adverb | 2	not a synonym	frame hint
+um | Adverb | 2	vorbei | Adverb | 1	not a synonym	vorbei broader
+Zeit | Substantiv | 2	Uhrzeit | Substantiv | 1	not a synonym	contrary verdict
+lang | Adverb | 1	entlang | Adverb | 1	not a synonym	other meaning
+ganz | Adjektiv | 1	voll | Adjektiv | 2	not a synonym	voll narrower
+ganz | Adverb | 1	komplett | Adjektiv | 1	not a synonym	contrary verdict
+ganz | Adverb | 1	total | Adjektiv | 1	not a synonym	contrary verdict
+ganz | Adverb | 2	recht | Adverb | 1	not a synonym	other degree, hint
+ganz | Adverb | 2	ziemlich | Adverb | 1	not a synonym	other degree, hint
+wieder | Adverb | 1	erneut | Adjektiv | 1	not a synonym	wieder broader
+wieder | Adverb | 1	nochmal | Adverb | 1	not a synonym	wieder broader
+Land | Substantiv | 1	Staat | Substantiv | 1	not a synonym	Staat also the authorities
+Deutsch | Substantiv | 1	Deutsche | Substantiv | 2	not a synonym	grammar hint
+richtig | Adjektiv | 1	zutreffend | Adjektiv | 1	not a synonym	zutreffend other (applicable)
+richtig | Adjektiv | 2	echt | Adverb | 1	not a synonym	hint on echt
+richtig | Adjektiv | 2	super | Adverb | 1	not a synonym	hint
+richtig | Adjektiv | 2	voll | Adverb | 1	not a synonym	hint
+richtig | Adjektiv | 3	echt | Adjektiv | 1	not a synonym	other meaning
+Mann | Substantiv | 1	Typ | Substantiv | 2	not a synonym	hint (nicht formell)
+Frau | Substantiv | 1	Dame | Substantiv | 1	not a synonym	hint (höflich)
+freundlich | Adjektiv | 1	nett | Adjektiv | 1	not a synonym	not the same
+Vater | Substantiv | 1	Papa | Substantiv | 1	not a synonym	hint
+Mutter | Substantiv | 1	Mama | Substantiv | 1	not a synonym	hint
+Freund | Substantiv | 1	Kumpel | Substantiv | 1	not a synonym	contrary verdict
+nett | Adjektiv | 1	lieb | Adjektiv | 1	not a synonym	contrary verdict
+Großmutter | Substantiv | 1	Oma | Substantiv | 1	not a synonym	hint
+Großvater | Substantiv | 1	Opa | Substantiv | 1	not a synonym	hint
+Schwester | Substantiv | 2	Krankenschwester | Substantiv | 1	not a synonym	hint (kurzes Wort)
+Toilette | Substantiv | 1	Klo | Substantiv | 1	not a synonym	hint (im Alltag)
+Toilette | Substantiv | 1	WC | Substantiv | 1	not a synonym	WC gets a hint (on signs)
+Bad | Substantiv | 3	Schwimmbad | Substantiv | 1	not a synonym	hint (kurzes Wort)
+Möbel | Substantiv | 1	Möbelstück | Substantiv | 1	not a synonym	Möbel mostly plural, not the same use
+Käse | Substantiv | 2	Quatsch | Substantiv | 1	not a synonym	hint
+Essen | Substantiv | 2	Mahlzeit | Substantiv | 1	not a synonym	not interchangeable
+Brötchen | Substantiv | 1	Semmel | Substantiv | 1	not a synonym	regional hint
+Saft | Substantiv | 2	Strom | Substantiv | 1	not a synonym	hint
+bestellen | Verb | 3	grüßen | Verb | 2	not a synonym	hint
+rot | Adjektiv | 2	links | Adverb | 2	not a synonym	hint
+Kasse | Substantiv | 2	Krankenkasse | Substantiv | 1	not a synonym	hint
+kosten | Verb | 2	probieren | Verb | 1	not a synonym	hint
+grün | Adjektiv | 2	umweltfreundlich | Adjektiv | 1	not a synonym	grün broader
+Karte | Substantiv | 3	Speisekarte | Substantiv | 1	not a synonym	hint
+Stück | Substantiv | 2	Theaterstück | Substantiv | 1	not a synonym	Stück broader
+laufen | Verb | 3	verlaufen | Verb | 2	not a synonym	contrary verdict
+da | Adverb | 1	anwesend | Adjektiv | 1	not a synonym	da broader
+rechts | Adverb | 2	recht | Adjektiv | 3	not a synonym	other part of speech
+Notruf | Substantiv | 1	Notrufnummer | Substantiv | 1	not a synonym	Notruf broader
+wehtun | Verb | 1	schmerzen | Verb | 1	not a synonym	wehtun broader (feelings, jdm wehtun)
+Arbeit | Substantiv | 1	Job | Substantiv | 1	not a synonym	contrary verdict
+Job | Substantiv | 1	Beschäftigung | Substantiv | 1	not a synonym	not the same
+Job | Substantiv | 1	Stelle | Substantiv | 1	not a synonym	not the same
+toll | Adjektiv | 1	Spitze | Interjektion | 1	not a synonym	interjection with hint
+toll | Adjektiv | 1	großartig | Adjektiv | 1	not a synonym	other degree and register
+toll | Adjektiv | 1	cool | Adjektiv | 1	not a synonym	hint
+super | Adjektiv | 1	Spitze | Interjektion | 1	not a synonym	interjection with hint
+super | Adjektiv | 1	ausgezeichnet | Adjektiv | 1	not a synonym	contrary verdict
+super | Adjektiv | 1	cool | Adjektiv | 1	not a synonym	hint
+super | Adjektiv | 1	großartig | Adjektiv | 1	not a synonym	contrary verdict
+super | Adverb | 1	total | Adverb | 1	not a synonym	hint
+super | Adverb | 1	voll | Adverb | 1	not a synonym	hint
+warm | Adjektiv | 3	herzlich | Adjektiv | 1	not a synonym	hint on warm
+normalerweise | Adverb | 1	sonst | Adverb | 3	not a synonym	not the same
+beginnen | Verb | 1	losgehen | Verb | 2	not a synonym	losgehen narrower (an event starts)
+beginnen | Verb | 1	starten | Verb | 2	not a synonym	contrary verdict
+anfangen | Verb | 1	losgehen | Verb | 2	not a synonym	losgehen narrower
+anfangen | Verb | 1	starten | Verb | 2	not a synonym	contrary verdict
+Ende | Substantiv | 1	Schluss | Substantiv | 1	not a synonym	contrary verdict
+einmal | Adverb | 2	irgendwann | Adverb | 1	not a synonym	doubt
+ungefähr | Adjektiv | 1	herum | Adverb | 2	not a synonym	frame hint
+ungefähr | Adjektiv | 1	rund | Adverb | 1	not a synonym	hint (vor einer Zahl)
+fast | Adverb | 1	praktisch | Adverb | 1	not a synonym	not the same
+zählen | Verb | 2	verlassen | Verb | 2	not a synonym	other frame, gap example
+zählen | Verb | 4	gehören | Verb | 2	not a synonym	gehören broader
+gerade | Adverb | 1	eben | Adverb | 1	not a synonym	gerade broader
+einige | Numerale | 1	mehrere | Numerale | 1	not a synonym	contrary verdict
+einige | Numerale | 1	paar | Numerale | 1	not a synonym	paar gets the frame hint (nach ein)
+danach | Adverb | 1	darauf | Adverb | 3	not a synonym	hint
+Niederlande | Eigenname | 1	Holland | Eigenname | 1	not a synonym	Holland is "another name for", kept as a pointer
+Fehler | Substantiv | 2	Schwäche | Substantiv | 1	not a synonym	contrary verdict
+ziemlich | Adverb | 1	relativ | Adverb | 1	not a synonym	relativ has its own content
+gar | Adjektiv | 1	durch | Adverb | 2	not a synonym	doubt
+also | Adverb | 1	daher | Adverb | 1	not a synonym	also gets its own hint
+also | Adverb | 1	darum | Adverb | 1	not a synonym	same
+also | Adverb | 1	deshalb | Adverb | 1	not a synonym	same
+also | Adverb | 1	deswegen | Adverb | 1	not a synonym	same
+mal | Adverb | 1	irgendwann | Adverb | 1	not a synonym	doubt
+trotzdem | Adverb | 1	doch | Adverb | 2	not a synonym	doch has its own content
+lassen | Verb | 2	erlauben | Verb | 1	not a synonym	other grammar, lassen broader
+bedeuten | Verb | 1	bezeichnen | Verb | 2	not a synonym	other frame
+bedeuten | Verb | 2	kümmern | Verb | 2	not a synonym	hint
+deshalb | Adverb | 1	darum | Adverb | 1	not a synonym	darum has the hint (answer to Warum?)
+deswegen | Adverb | 1	darum | Adverb | 1	not a synonym	same
+doch | Adverb | 2	dennoch | Adverb | 1	not a synonym	doch has its own content
+zuhören | Verb | 1	anhören | Verb | 1	not a synonym	other objects and grammar
+ruhig | Adjektiv | 2	cool | Adjektiv | 2	not a synonym	cool has its own content
+lieb | Adjektiv | 3	recht | Adjektiv | 2	not a synonym	gap example
+bekannt | Adjektiv | 1	berühmt | Adjektiv | 1	not a synonym	other degree
+denken | Verb | 1	glauben | Verb | 1	not a synonym	doubt
+denken | Verb | 1	halten | Verb | 4	not a synonym	contrary verdict
+treffen | Verb | 1	zusammenkommen | Verb | 1	not a synonym	not the same
+natürlich | Adverb | 1	klar | Interjektion | 1	not a synonym	klar is an answer word
+echt | Adverb | 1	wirklich | Adverb | 1	not a synonym	hint on echt
+echt | Adverb | 1	total | Adverb | 1	not a synonym	hint on echt
+echt | Adverb | 1	voll | Adverb | 1	not a synonym	hints
+stimmen | Verb | 1	zutreffen | Verb | 1	not a synonym	zutreffen broader
+Verwandte | Substantiv | 1	Angehörige | Substantiv | 1	not a synonym	not identical
+einladen | Verb | 2	ausgeben | Verb | 2	not a synonym	other grammar
+einladen | Verb | 3	laden | Verb | 3	not a synonym	laden broader
+wirklich | Adverb | 1	tatsächlich | Adverb | 1	not a synonym	tatsächlich has its own content
+Gespräch | Substantiv | 1	Dialog | Substantiv | 1	not a synonym	Dialog narrower
+Gefühl | Substantiv | 2	Eindruck | Substantiv | 1	not a synonym	not the same
+Bescheinigung | Substantiv | 1	Schein | Substantiv | 2	not a synonym	contrary verdict
+Briefmarke | Substantiv | 1	Marke | Substantiv | 2	not a synonym	hint (kurzes Wort)
+absagen | Verb | 2	ablehnen | Verb | 1	not a synonym	other grammar
+anmachen | Verb | 1	anschalten | Verb | 1	not a synonym	anmachen broader (fire); revised on the second look
+anmachen | Verb | 1	einschalten | Verb | 1	not a synonym	same
+ausmachen | Verb | 1	abschalten | Verb | 1	not a synonym	ausmachen broader (fire)
+ausmachen | Verb | 1	ausschalten | Verb | 1	not a synonym	same
+Sache | Substantiv | 2	Ding | Substantiv | 1	not a synonym	hints
+Sache | Substantiv | 2	Gegenstand | Substantiv | 1	not a synonym	Sache has its own content
+Boden | Substantiv | 2	Erde | Substantiv | 2	not a synonym	doubt
+rund | Adverb | 1	etwa | Adverb | 1	not a synonym	hint (vor einer Zahl)
+rund | Adverb | 1	herum | Adverb | 2	not a synonym	frame hints
+bequem | Adjektiv | 3	faul | Adjektiv | 1	not a synonym	not the same
+Klo | Substantiv | 1	WC | Substantiv | 1	not a synonym	hints
+Bild | Substantiv | 2	Eindruck | Substantiv | 1	not a synonym	other collocations
+Bild | Substantiv | 2	Vorstellung | Substantiv | 1	not a synonym	doubt
+putzen | Verb | 1	saubermachen | Verb | 1	not a synonym	putzen broader
+legen | Verb | 1	hinlegen | Verb | 1	not a synonym	legen needs a direction
+hart | Adjektiv | 2	anstrengend | Adjektiv | 1	not a synonym	contrary verdict
+probieren | Verb | 2	ausprobieren | Verb | 1	not a synonym	contrary verdict
+empfehlen | Verb | 1	raten | Verb | 1	not a synonym	doubt, other grammar
+frisch | Adjektiv | 2	kühl | Adjektiv | 1	not a synonym	contrary verdict
+voll | Adverb | 1	total | Adverb | 1	not a synonym	hint on voll
+voll | Adjektiv | 2	komplett | Adjektiv | 1	not a synonym	voll narrower
+voll | Adjektiv | 2	vollständig | Adjektiv | 1	not a synonym	voll narrower
+genug | Adverb | 1	ausreichend | Adjektiv | 1	not a synonym	ausreichend has its own content (school grade)
+abheben | Verb | 2	starten | Verb | 2	not a synonym	starten broader
+Angebot | Substantiv | 3	Auswahl | Substantiv | 1	not a synonym	contrary verdict
+Sorte | Substantiv | 1	Art | Substantiv | 1	not a synonym	Art broader (species)
+sonst | Adverb | 2	ansonsten | Adverb | 1	not a synonym	frame hint on sonst
+Ort | Substantiv | 1	Stelle | Substantiv | 2	not a synonym	near-synonyms only
+weiter | Adjektiv | 1	zusätzlich | Adjektiv | 1	not a synonym	other use
+ankommen | Verb | 1	erreichen | Verb | 1	not a synonym	other grammar
+halten | Verb | 5	beachten | Verb | 1	not a synonym	beachten broader
+nah | Adjektiv | 2	eng | Adjektiv | 2	not a synonym	other collocations
+Flugzeug | Substantiv | 1	Maschine | Substantiv | 2	not a synonym	Maschine has its own content
+aufpassen | Verb | 2	achten | Verb | 1	not a synonym	achten broader
+Innenstadt | Substantiv | 1	Zentrum | Substantiv | 1	not a synonym	contrary verdict
+passieren | Verb | 1	vorkommen | Verb | 1	not a synonym	vorkommen not for a single event
+schlimm | Adjektiv | 1	böse | Adjektiv | 3	not a synonym	böse narrower
+Stelle | Substantiv | 1	Beschäftigung | Substantiv | 1	not a synonym	contrary verdict
+aufhören | Verb | 1	enden | Verb | 1	not a synonym	aufhören broader
+Arbeitsplatz | Substantiv | 1	Beschäftigung | Substantiv | 1	not a synonym	Beschäftigung broader
+Firma | Substantiv | 1	Betrieb | Substantiv | 1	not a synonym	near-synonym
+wunderbar | Adjektiv | 1	großartig | Adjektiv | 1	not a synonym	contrary verdict
+gucken | Verb | 2	schauen | Verb | 3	not a synonym	regional hints
+gucken | Verb | 3	schauen | Verb | 2	not a synonym	regional hints
+Fest | Substantiv | 1	Feier | Substantiv | 1	not a synonym	Fest broader
+laden | Verb | 1	aufladen | Verb | 1	not a synonym	aufladen broader
+laden | Verb | 3	aufladen | Verb | 2	not a synonym	gap example
+schicken | Verb | 1	verschicken | Verb | 1	not a synonym	contrary verdict
+Meer | Substantiv | 1	See | Substantiv | 2	not a synonym	hints
+scheinen | Verb | 2	vorkommen | Verb | 2	not a synonym	other frame
+Grad | Substantiv | 2	Maß | Substantiv | 2	not a synonym	not the same
+wählen | Verb | 1	aussuchen | Verb | 1	not a synonym	contrary verdict
+ausgezeichnet | Adjektiv | 1	klasse | Adjektiv | 1	not a synonym	contrary verdict
+Verabschiedung | Substantiv | 1	Abschied | Substantiv | 1	not a synonym	Abschied broader
+komplett | Adjektiv | 1	völlig | Adjektiv | 1	not a synonym	völlig is degree
+mindestens | Adverb | 1	wenigstens | Adverb | 1	not a synonym	contrary verdict
+ständig | Adjektiv | 2	fest | Adjektiv | 1	not a synonym	other collocations
+rechnen | Verb | 1	erwarten | Verb | 1	not a synonym	erwarten broader
+etwa | Adverb | 1	herum | Adverb | 2	not a synonym	frame hint
+jeweils | Adverb | 1	je | Adverb | 2	not a synonym	jeweils broader
+Prozent | Substantiv | 2	Rabatt | Substantiv | 1	not a synonym	marked names plain
+eben | Adjektiv | 1	flach | Adjektiv | 1	not a synonym	flach broader
+wofür | Adverb | 1	wozu | Adverb | 1	not a synonym	tied to the preposition
+relativ | Adverb | 1	recht | Adverb | 1	not a synonym	relativ has its own content
+daher | Adverb | 1	darum | Adverb | 1	not a synonym	darum has the hint
+dazu | Adverb | 2	dafür | Adverb | 1	not a synonym	tied to the preposition
+Sinn | Substantiv | 1	Zweck | Substantiv | 1	not a synonym	near-synonyms
+nennen | Verb | 2	angeben | Verb | 1	not a synonym	angeben includes writing
+vorkommen | Verb | 1	geschehen | Verb | 1	not a synonym	vorkommen not for a single event
+vorkommen | Verb | 2	wirken | Verb | 2	not a synonym	other frame
+Art | Substantiv | 1	Typ | Substantiv | 1	not a synonym	Art broader
+Art | Substantiv | 2	Weise | Substantiv | 1	not a synonym	Art broader (a person's manner)
+Art | Substantiv | 2	Form | Substantiv | 2	not a synonym	not the same
+einsetzen | Verb | 2	einfügen | Verb | 1	not a synonym	contrary verdict
+einsetzen | Verb | 3	engagieren | Verb | 1	not a synonym	contrary verdict
+Form | Substantiv | 2	Weise | Substantiv | 1	not a synonym	not the same
+hinsetzen | Verb | 1	setzen | Verb | 1	not a synonym	hinsetzen broader, gap example with particle
+nämlich | Adverb | 2	zwar | Adverb | 2	not a synonym	frame hint on zwar
+ergänzen | Verb | 1	vervollständigen | Verb | 1	not a synonym	ergänzen broader
+völlig | Adjektiv | 1	total | Adjektiv | 1	not a synonym	hint on total
+wohl | Adverb | 1	vermutlich | Adjektiv | 1	not a synonym	frame hint on wohl
+wohl | Adverb | 1	wahrscheinlich | Adjektiv | 1	not a synonym	frame hint on wohl
+hilfreich | Adjektiv | 1	nützlich | Adjektiv | 1	not a synonym	contrary verdict
+merken | Verb | 1	feststellen | Verb | 1	not a synonym	contrary verdict
+fremd | Adjektiv | 1	unbekannt | Adjektiv | 1	not a synonym	contrary verdict
+fremd | Adjektiv | 2	ausländisch | Adjektiv | 1	not a synonym	other collocations
+Stimmung | Substantiv | 1	Laune | Substantiv | 1	not a synonym	contrary verdict
+Beziehung | Substantiv | 1	Verhältnis | Substantiv | 1	not a synonym	Beziehung broader
+verrückt | Adjektiv | 1	wahnsinnig | Adjektiv | 1	not a synonym	wahnsinnig is first an intensifier
+Familienmitglied | Substantiv | 1	Angehörige | Substantiv | 1	not a synonym	not identical
+blöd | Adjektiv | 2	ärgerlich | Adjektiv | 1	not a synonym	ärgerlich stronger (see 415)
+doof | Adjektiv | 2	ärgerlich | Adjektiv | 1	not a synonym	contrary verdict
+dumm | Adjektiv | 2	ärgerlich | Adjektiv | 1	not a synonym	same
+sauer | Adjektiv | 2	ärgerlich | Adjektiv | 2	not a synonym	other frame
+cool | Adjektiv | 1	klasse | Adjektiv | 1	not a synonym	hint on cool
+cool | Adjektiv | 1	Spitze | Interjektion | 1	not a synonym	hints
+nachdenken | Verb | 1	überlegen | Verb | 1	not a synonym	überlegen aims at a decision, other frame
+Rat | Substantiv | 1	Tipp | Substantiv | 1	not a synonym	contrary verdict
+unterhalten | Verb | 1	quatschen | Verb | 1	not a synonym	contrary verdict
+Einspruch | Substantiv | 1	Widerspruch | Substantiv | 1	not a synonym	contrary verdict
+informieren | Verb | 1	mitteilen | Verb | 1	not a synonym	other grammar
+beraten | Verb | 1	raten | Verb | 1	not a synonym	other grammar
+Anspruch | Substantiv | 1	Recht | Substantiv | 1	not a synonym	Recht broader
+Ding | Substantiv | 1	Gegenstand | Substantiv | 1	not a synonym	contrary verdict
+drehen | Verb | 2	handeln | Verb | 3	not a synonym	gap example
+dienen | Verb | 2	nutzen | Verb | 2	not a synonym	dienen formal, other frame
+Gericht | Substantiv | 1	Speise | Substantiv | 1	not a synonym	Speise broader, formal
+passend | Adjektiv | 1	geeignet | Adjektiv | 1	not a synonym	contrary verdict
+aussuchen | Verb | 1	auswählen | Verb | 1	not a synonym	aussuchen has its own content
+verlassen | Verb | 1	weggehen | Verb | 1	not a synonym	other grammar, weggehen has its own content
+losgehen | Verb | 2	starten | Verb | 2	not a synonym	not identical
+entscheiden | Verb | 1	bestimmen | Verb | 1	not a synonym	near-synonyms
+Betrieb | Substantiv | 1	Unternehmen | Substantiv | 1	not a synonym	Betrieb apart
+Arbeitsstelle | Substantiv | 1	Beschäftigung | Substantiv | 1	not a synonym	Beschäftigung broader
+Auszubildende | Substantiv | 1	Azubi | Substantiv | 1	not a synonym	hint (kurzes Wort)
+Chance | Substantiv | 1	Aussicht | Substantiv | 2	not a synonym	Chance broader
+Uni | Substantiv | 1	Universität | Substantiv | 1	not a synonym	hint (kurzes Wort)
+großartig | Adjektiv | 1	klasse | Adjektiv | 1	not a synonym	contrary verdict
+Anhang | Substantiv | 1	Anlage | Substantiv | 1	not a synonym	not identical
+Webseite | Substantiv | 1	Website | Substantiv | 1	not a synonym	page against whole site
+teilen | Verb | 2	aufteilen | Verb | 1	not a synonym	teilen has its own content
+bewölkt | Adjektiv | 1	wolkig | Adjektiv | 1	not a synonym	contrary verdict
+extrem | Adjektiv | 1	wahnsinnig | Adjektiv | 1	not a synonym	contrary verdict
+wahrscheinlich | Adjektiv | 1	vermutlich | Adjektiv | 1	not a synonym	doubt
+Kanzler | Substantiv | 1	Bundeskanzler | Substantiv | 1	not a synonym	contrary verdict
+Objekt | Substantiv | 1	Gegenstand | Substantiv | 1	not a synonym	Objekt has its own content
+ausdrücken | Verb | 1	äußern | Verb | 1	not a synonym	ausdrücken broader
+ärgerlich | Adjektiv | 1	nervig | Adjektiv | 1	not a synonym	contrary verdict
+auftauchen | Verb | 1	erscheinen | Verb | 1	not a synonym	contrary verdict
+klasse | Adjektiv | 1	Spitze | Interjektion | 1	not a synonym	Spitze is an interjection with its own text
+Aussicht | Substantiv | 2	Perspektive | Substantiv | 2	not a synonym	contrary verdict
+biologisch | Adjektiv | 1	ökologisch | Adjektiv | 2	not a synonym	contrary verdict
+Bereich | Substantiv | 1	Gebiet | Substantiv | 2	not a synonym	Bereich broader
+verlangen | Verb | 1	fordern | Verb | 1	not a synonym	verlangen has its own content
+ökologisch | Adjektiv | 2	umweltfreundlich | Adjektiv | 1	not a synonym	ökologisch broader
