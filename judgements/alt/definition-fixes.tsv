@@ -1,0 +1,77 @@
+key	definition	note
+kommen | Verb | 1	sich hierher oder zu jemandem bewegen; einen Ort erreichen	the direction towards the speaker or the goal was missing: the text fitted gehen and fahren as well
+aus | Adverb | 1	nicht eingeschaltet, zum Beispiel das Licht, der Herd oder ein anderes Gerät	"nicht funktioniert" suggested a broken device
+müssen | Verb | 3	sehr wahrscheinlich so sein, zum Beispiel „Er … krank sein“	the verb does not "express" something; say what it means
+leben | Verb | 3	alles, was man im Alltag braucht, mit etwas bezahlen, zum Beispiel mit dem Gehalt	hard to parse
+Montag | Substantiv | 1	erster Tag der Woche, direkt nach dem Wochenende	"Zeit von Mitternacht bis Mitternacht" is not how anyone says "day"; the part "Tag" of the name of a weekday may stand in its definition
+Dienstag | Substantiv | 1	Tag zwischen Montag und Mittwoch	as for Montag
+Donnerstag | Substantiv | 1	Tag zwischen Mittwoch und Freitag	as for Montag
+Freitag | Substantiv | 1	Tag zwischen Donnerstag und Samstag; letzter Tag vor dem Wochenende	as for Montag
+Samstag | Substantiv | 1	erster Tag des Wochenendes, zwischen Freitag und Sonntag	as for Montag
+Sonntag | Substantiv | 1	zweiter Tag des Wochenendes; die meisten Geschäfte sind geschlossen	as for Montag
+Mann | Substantiv | 1	Erwachsener wie ein Vater, Bruder oder Onkel; das Gegenteil von einer Frau	"männlich" is built on the lemma
+Schlüssel | Substantiv | 1	kleines Ding aus Metall, mit dem man die Tür seiner Wohnung öffnet	"abschließt" is built on the stem of the lemma (schließen, Schloss, Schlüssel)
+nehmen | Verb | 6	machen, dass jemand etwas nicht mehr hat, zum Beispiel die Angst oder die Freude	"den Schlaf nehmen" is not what one says (rauben); examples that are usual
+Toilette | Substantiv | 1	Raum mit einem Sitz und Wasser, in den jeder mehrmals am Tag kurz allein geht	"wenn man mal muss" is an idiom a learner does not know
+fahren | Verb | 2	bei einem Auto, Motorrad oder Bus selbst bestimmen, wohin und wie schnell es sich bewegt	"ein Auto führen" is the wording of the law, not what one says
+gerade | Adjektiv | 1	so, dass es immer in dieselbe Richtung geht, wie eine Linie ohne Ecken	"nicht rund und ohne Ecke" does not say straight
+vorher | Adverb | 1	früher als das, wovon man gerade spricht; bevor es passiert	"zuerst" is another word (first of several), vorher is relative to a point in time
+Ehemann | Substantiv | 1	Partner, mit dem jemand verheiratet ist; nicht sie, sondern er	"männliche" is built on a part of the word
+Jobcenter | Substantiv | 1	Behörde, die Arbeitslosen bei der Suche nach Arbeit hilft und Grundsicherung zahlt	"bei der Suche" did not say of what
+ziehen | Verb | 3	als kalte Luft durch ein offenes Fenster oder eine Tür ins Zimmer kommen	a whole sentence where the other verbs have an infinitive
+Fernseher | Substantiv | 1	Gerät mit Bildschirm, auf dem man Filme und Sendungen anschaut	"sieht" is a form of a part of the word
+Metall | Substantiv | 1	hartes Material wie Eisen oder Gold, aus dem man zum Beispiel Messer macht	as written, knives seemed to be made of gold
+stehen | Verb | 3	sich nicht bewegen, zum Beispiel ein Zug im Bahnhof oder ein Auto im Stau	"ein Zug oder Auto, der nicht fährt": the relative pronoun did not agree
+Flugzeug | Substantiv | 1	großes Verkehrsmittel, mit dem man durch die Luft in andere Länder reist	"Fahrzeug" holds a part of the word
+Datei | Substantiv | 1	Text, Bild oder andere Informationen, die unter einem Namen auf dem Computer gespeichert sind	"Daten" is the word Datei is built on
+mögen | Verb | 3	vielleicht wahr sein, zum Beispiel „Das … sein, aber …“	"möglich" is built on the lemma
+Nachmittag | Substantiv | 1	Zeit zwischen zwölf Uhr und dem Abend	"Tag" is a part of the word
+Vormittag | Substantiv | 1	Zeit zwischen dem Morgen und zwölf Uhr	"Tag" is a part of the word
+mittags | Adverb | 1	ungefähr um zwölf Uhr, wenn es hell ist und viele Leute essen	"Tag" is a part of the word
+Polen | Eigenname | 1	Land in Europa zwischen Deutschland, Tschechien und der Ukraine	"Polnisch" is built on the lemma
+Frankreich | Eigenname | 1	großes Land westlich von Deutschland, zwischen Spanien und Belgien	"Französisch" names the answer
+Spanien | Eigenname | 1	Land im Süden von Europa, zwischen Portugal und Frankreich	"Spanisch" is built on the lemma
+Spanisch | Substantiv | 1	Sprache, die man in Mexiko und in dem Land neben Portugal spricht	"Spanien" has the stem of the lemma
+Ukrainisch | Substantiv | 1	Sprache des Landes zwischen Polen und Russland, am Schwarzen Meer	"Ukraine" has the stem of the lemma
+Europäer | Substantiv | 1	Mensch aus einem Land wie Deutschland, Frankreich, Italien oder Polen	"Europa" has the stem of the lemma
+Ausländer | Substantiv | 1	Person, die nicht die Staatsangehörigkeit des Staates hat, in dem sie lebt	"Land" is a part of the word
+unterwegs | Adverb | 1	nicht zu Hause, sondern gerade dabei, an einen Ort zu gehen oder zu fahren	"Weg" is a part of the word
+ansehen | Verb | 3	an jemandes Gesicht etwas erkennen, zum Beispiel, dass er müde ist	"Aussehen" has the stem of the lemma
+niemals | Adverb | 1	zu keiner Zeit, ganz sicher nicht	"Mal" is a part of the word
+eineinhalb | Numerale | 1	so viel wie drei geteilt durch zwei	"anderthalb" holds a part of the word
+einzig | Adjektiv | 1	so, dass es kein zweites davon gibt; nur dieses, kein anderes	"eins" has the stem of the lemma
+Pronomen | Substantiv | 1	kurzes Wort wie „er“, „sie“ oder „es“, das für eine Person oder Sache steht	"Nomen" is a part of the word
+Gericht | Substantiv | 2	Behörde, die bei Straftaten und Streit nach dem Gesetz entscheidet	"Richter" has the stem of the lemma
+Rucksack | Substantiv | 1	Tasche, die man hinten über beiden Schultern trägt, zum Beispiel beim Wandern	"Rücken" is the first part of the word
+folgen | Verb | 3	in der Zeit oder in einer Reihe direkt nach etwas kommen	"Reihenfolge" holds the stem of the lemma
+Notfall | Substantiv | 1	Situation, in der jemand sofort Hilfe braucht, zum Beispiel bei einem Feuer	"Unfall" holds a part of the word
+Oberfläche | Substantiv | 1	ganze Seite außen an einer Sache, die man sehen und berühren kann	"oben" has the stem of the first part
+eckig | Adjektiv | 1	nicht rund, sondern mit der Form von einem Buch oder einem Blatt Papier	"Ecken" has the stem of the lemma
+Fläche | Substantiv | 1	ebenes Gebiet oder glatte Seite von etwas; ihre Größe misst man in Quadratmetern	the text gave only the size, not the thing
+Einkommen | Substantiv | 1	Geld, das man regelmäßig verdient, zum Beispiel Lohn, Gehalt oder Rente	"bekommt" holds a part of the word
+Weiterbildung | Substantiv | 1	Kurse für Erwachsene, die schon einen Beruf haben und darin mehr lernen wollen	"Ausbildung" holds a part of the word
+Nordrhein-Westfalen | Eigenname | 1	Bundesland an der Grenze zu Belgien und den Niederlanden, mit den meisten Einwohnern	"Westen" holds a part of the name
+Einwohner | Substantiv | 1	Person, die in einer bestimmten Stadt oder einem Land lebt	"wohnt" has the stem of the lemma
+Vorstellungsgespräch | Substantiv | 1	Treffen, bei dem eine Firma einen Bewerber kennenlernt und ihn nach seiner Erfahrung fragt	"stellt" has the stem of the first part
+Bescheid | Substantiv | 2	offizieller Brief, in dem eine Behörde auf einen Antrag antwortet	"Entscheidung" has the root of the lemma
+herum | Adverb | 1	auf allen Seiten von etwas; im Kreis	"um" is a part of the word
+vorbereiten | Verb | 1	alles Nötige tun, bevor etwas beginnt, zum Beispiel für eine Prüfung lernen	"vorher" and "vor" hold the particle of the verb
+aufgeben | Verb | 2	ein Paket oder Gepäck zum Schalter bringen oder eine Bestellung oder Anzeige machen	"abgeben" has the base verb of the lemma
+Vorbereitung | Substantiv | 1	das Planen und Üben für etwas, was später kommt, zum Beispiel für eine Prüfung	"vorher" holds the first part of the word
+Umwelt | Substantiv | 1	Natur, in der wir leben: Luft, Wasser, Erde, Pflanzen und Tiere	"um" is the first part of the word
+Richter | Substantiv | 1	Person, die in einem Prozess nach dem Gesetz über Schuld und Strafe entscheidet	"Gericht" has the root of the lemma
+anderthalb | Numerale | 1	so viel wie drei geteilt durch zwei	"Hälfte" has the root of the second part
+Vokal | Substantiv | 1	Buchstabe wie „a“, „e“, „i“, „o“ oder „u“	the text and the one of "Konsonant" explained each other
+Konsonant | Substantiv | 1	Buchstabe wie „b“, „d“, „k“ oder „s“, nicht wie „a“ oder „e“	the text and the one of "Vokal" explained each other
+Chinese | Substantiv | 1	Mann aus dem sehr großen Land im Osten von Asien, neben Russland und Indien	"China" has the stem of the lemma
+Inder | Substantiv | 1	Mann aus dem sehr großen Land in Asien neben Pakistan und China	"Indien" has the stem of the lemma
+Mexikaner | Substantiv | 1	Mann aus dem Land in Amerika, das südlich der USA liegt	"Mexiko" has the stem of the lemma
+Grundlage | Substantiv | 1	das, was man zuerst braucht, damit etwas anderes möglich ist	the text and the one of "basieren" explained each other
+britisch | Adjektiv | 1	aus dem Land im Westen von Europa, zu dem England gehört	"Großbritannien" has the stem of the lemma
+Haarfarbe | Substantiv | 1	Eigenschaft eines Menschen: oben auf dem Kopf hell, braun, schwarz, rot oder grau	"Ton" misleads; it is the word for a sound elsewhere in the deck
+sonstig | Adjektiv | 1	alle anderen oder weiteren, außer den schon genannten	"ander" alone is no word form
+östlich | Adjektiv | 1	auf der Landkarte weiter rechts als ein anderer Ort	"Osten" has the stem of the lemma
+Ohnmacht | Substantiv | 1	kurzer Zustand, in dem man plötzlich nichts mehr hört, sieht und fühlt	the text and the one of "bewusstlos" explained each other
+Geschäftsmann | Substantiv | 1	Herr, der eine Firma leitet oder beruflich Waren kauft und verkauft	"männliche" has the stem of the second part
+Kraft | Substantiv | 1	das, was der Körper braucht, um Schweres zu heben oder lange zu arbeiten	the text and the one of "Stärke" explained each other
+Saarland | Eigenname | 1	kleiner Teil Deutschlands mit eigener Regierung, an der Grenze zu Frankreich und Luxemburg	"Bundesstaat" is not what a German state is called

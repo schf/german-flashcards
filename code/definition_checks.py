@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """D7: the checks of the definitions that a program cannot make (S5.1, S5.4).
 
-Usage: definition_checks.py messages KIND  -> build/work/def-KIND/msgs/
+Usage: definition_checks.py messages KIND  -> build/work/alt-def-KIND/msgs/
        definition_checks.py validate KIND  (for run_agents.py --check)
        definition_checks.py collect        -> judgements/definition-checks.tsv,
                                               build/definition-extra-problems.tsv
-       definition_checks.py pairs          -> build/work/def-decide/msgs/
+       definition_checks.py pairs          -> build/work/alt-def-decide/msgs/
+       definition_checks.py pairs2         -> build/work/alt-def-decide2/msgs/
        definition_checks.py synonyms       -> judgements/synonyms.tsv
 
 KIND is one of:
@@ -21,20 +22,25 @@ match   for each lemma with more than one card, a worker is given the
         which sense each definition defines (def-match.md).
 find    a worker is given each definition with its lemma and names the
         other lemmas of which it is just as true (def-synonym-find.md).
-        Run once into build/work/def-find and once, with another model,
-        into build/work/def-find2 (`messages find` writes both).
 
 `collect` reads the replies of german, guess and match that exist, for the
 definitions as they stand now (a reply about an older wording of a
 definition is ignored), and writes every finding to
 judgements/definition-checks.tsv and, as a problem for the next round of
-code/definitions.py, to build/definition-extra-problems.tsv.
+code/definitions.py, to build/definition-extra-problems.tsv. A finding on a
+usage helper is written to the first table only: the reader of the source
+wrote the usage helpers (judgements/alt/usage.tsv) and corrects them.
 
-`pairs` puts together the candidates for synonyms: a lemma named by `find`
-in either run, and two lemmas with cards of which a source lists one as a
-synonym of the other (build/mentions.tsv). Each candidate is a card A and
-the cards of the other lemma B; a worker decides (def-synonym-decide.md,
-`validate decide`). `synonyms` writes the candidates with their verdicts.
+`pairs` puts together the candidates for synonyms (S5.4): a lemma that a
+reader of `guess` named before the right one, or in its place; a lemma named
+by `find`; and two lemmas with cards that OpenThesaurus holds in one set of
+synonyms (build/reference/openthesaurus.tsv, code/reference.py). Each
+candidate is a card A and the cards of the other lemma B; a worker decides
+(def-synonym-decide.md, `validate decide`). `pairs2` adds, for the senses
+that the verdicts so far join in a chain (a with b, b with c), the pairs
+that no worker has decided yet (a with c); they are decided in the same way
+(`validate decide2`). `synonyms` writes the candidates of both with their
+verdicts.
 """
 import csv
 import hashlib
@@ -51,8 +57,9 @@ ROOT = D.ROOT
 BUILD = D.BUILD
 J = D.J
 P = ROOT / "code/prompts"
-KINDS = ("german", "guess", "match", "find", "decide")
-PER = {"german": 40, "guess": 60, "match": 25, "find": 60, "decide": 30}
+KINDS = ("german", "guess", "match", "find", "decide", "decide2")
+PER = {"german": 40, "guess": 60, "match": 25, "find": 60, "decide": 30,
+       "decide2": 30}
 
 
 def work(kind):
@@ -102,7 +109,7 @@ def messages(kind):
         blocks = []
         for c in cs:
             t = [f"## {c['key']}", "UNIT: " + c["unit"]["notation"],
-                 "EN: " + D.first_en(c["words"])[:200] + " / " + c["helper"],
+                 "EN: " + c["helper"][:300],
                  "DEF: " + c["def"]]
             if c["usage"] != "-":
                 t.append("USE: " + c["usage"])
@@ -120,8 +127,6 @@ def messages(kind):
         system = (P / "def-synonym-find.md").read_text() \
             + ", ".join(lemma_list(cs)) + "\n"
         write(kind, blocks, system, "\n")
-        w2 = BUILD / "work/alt-def-find2"
-        w2.mkdir(parents=True, exist_ok=True)
     elif kind == "match":
         by = defaultdict(list)
         for c in cs:
@@ -165,9 +170,9 @@ def check(kind, text, need):
                     p[1] not in ("german", "meaning", "stem", "usage"):
                 return "line not understood: " + l[:80]
         return None
-    if kind in ("guess", "find", "decide"):
+    if kind in ("guess", "find", "decide", "decide2"):
         want = {nd[0] for nd in need}
-        nf = {"guess": 4, "find": 2, "decide": 3}[kind]
+        nf = {"guess": 4, "find": 2, "decide": 3, "decide2": 3}[kind]
         got = {p[0] for p in rows(text, nf)}
         if got != want or len(lines) != len(want):
             miss = sorted(want - got, key=int)
@@ -244,6 +249,8 @@ def collect():
     with open(BUILD / "definition-extra-problems.tsv", "w") as f:
         f.write("key\tdefinition\tproblem\n")
         for k, ch, what, prop in found:
+            if ch == "usage":
+                continue
             text = what if ch in ("guess", "match") else \
                 f"a checker of the German says ({ch}): {what}" + (
                     f" It proposes: {prop}" if prop not in ("", "-") else "")
@@ -255,35 +262,27 @@ def collect():
           "cards with a finding:", len({k for k, *_ in found}))
 
 
-def pairs():
-    cs = cards()
-    now = {c["key"]: c for c in cs}
-    by = defaultdict(list)
-    for c in cs:
-        by[c["unit"]["lemma"]].append(c)
-    cand = defaultdict(set)         # (key of A, lemma of B) -> found by
-    for name in ("find", "find2"):
-        for need, text in replies("find", folder=BUILD / f"work/alt-def-{name}"):
-            cur = {i: k for i, k, d in need
-                   if k in now and now[k]["def"] == d}
-            for p in rows(text, 2):
-                k = cur.get(p[0])
-                if not k or p[1] == "-":
+def decided():
+    """{(key of A, lemma of B): key of the card of B, or ""} and the rows
+    of the table, from the replies of both decisions."""
+    verdict, out = {}, []
+    for kind in ("decide", "decide2"):
+        if not (work(kind) / "msgs").exists():
+            continue
+        for need, text in replies(kind):
+            got = {p[0]: p for p in rows(text, 3)}
+            for i, k, b, src, cards_b, _ in need:
+                p = got.get(i)
+                if not p:
                     continue
-                for w in (x.strip() for x in p[1].split(",")):
-                    if w in by and w != now[k]["unit"]["lemma"]:
-                        cand[(k, w)].add(name)
-    listed = set()
-    for r in D.tsv(BUILD / "mentions.tsv"):
-        if r["field"] in ("synonyms", "senses.synonyms") \
-                and r["word"] in by and r["title"] in by \
-                and r["word"] != r["title"]:
-            listed.add((r["word"], r["title"]))
-    for a, b in listed:
-        for c in by[a]:
-            if (c["key"], b) not in cand and not any(
-                    (o["key"], a) in cand for o in by[b]):
-                cand[(c["key"], b)].add("source")
+                hit = next((kk for l, kk in cards_b if l == p[1]), "")
+                verdict[(k, b)] = hit
+                out.append([k, hit or b, ", ".join(src),
+                            "synonym" if hit else "not a synonym", p[2]])
+    return verdict, out
+
+
+def decide_blocks(cand, now, by):
     blocks = []
     for i, ((k, b), src) in enumerate(sorted(cand.items()), 1):
         a = now[k]
@@ -296,25 +295,94 @@ def pairs():
             need.append([chr(97 + j), o["key"]])
         blocks.append(("\n".join(t), [str(i), k, b, sorted(src), need,
                                       a["def"]]))
-    write("decide", blocks, (P / "def-synonym-decide.md").read_text())
+    return blocks
+
+
+def pairs():
+    cs = cards()
+    now = {c["key"]: c for c in cs}
+    by = defaultdict(list)
+    for c in cs:
+        by[c["unit"]["lemma"]].append(c)
+    cand = defaultdict(set)         # (key of A, lemma of B) -> found by
+    for need, text in replies("guess"):
+        cur = {i: k for i, k, d in need if k in now}
+        for p in rows(text, 4):
+            k = cur.get(p[0])
+            if not k:
+                continue
+            lemma, named = now[k]["unit"]["lemma"], p[1:4]
+            if lemma in named:
+                named = named[:named.index(lemma)]
+            for w in named:
+                if w in by and w != lemma:
+                    cand[(k, w)].add("guess")
+    for need, text in replies("find"):
+        cur = {i: k for i, k, d in need
+               if k in now and now[k]["def"] == d}
+        for p in rows(text, 2):
+            k = cur.get(p[0])
+            if not k or p[1] == "-":
+                continue
+            for w in (x.strip() for x in p[1].split(",")):
+                if w in by and w != now[k]["unit"]["lemma"]:
+                    cand[(k, w)].add("find")
+    for r in D.tsv(BUILD / "reference/openthesaurus.tsv"):
+        a, b = r["a"], r["b"]
+        if a not in by or b not in by:
+            continue
+        for c in by[a]:
+            if (c["key"], b) not in cand and not any(
+                    (o["key"], a) in cand for o in by[b]):
+                cand[(c["key"], b)].add("source")
+    write("decide", decide_blocks(cand, now, by),
+          (P / "def-synonym-decide.md").read_text())
+
+
+def pairs2():
+    """The pairs inside a chain of synonyms that no worker has decided."""
+    cs = cards()
+    now = {c["key"]: c for c in cs}
+    by = defaultdict(list)
+    for c in cs:
+        by[c["unit"]["lemma"]].append(c)
+    verdict, _ = decided()
+    edge = defaultdict(set)
+    for (k, b), hit in verdict.items():
+        if hit and k in now and hit in now:
+            edge[k].add(hit)
+            edge[hit].add(k)
+    comp, seen = [], set()
+    for k in edge:
+        if k in seen:
+            continue
+        todo, part = [k], []
+        while todo:
+            x = todo.pop()
+            if x not in seen:
+                seen.add(x)
+                part.append(x)
+                todo += edge[x]
+        comp.append(sorted(part))
+    cand = defaultdict(set)
+    for part in comp:
+        for x in part:
+            for y in part:
+                lx, ly = now[x]["unit"]["lemma"], now[y]["unit"]["lemma"]
+                if x < y and lx != ly and y not in edge[x] \
+                        and (x, ly) not in verdict and (y, lx) not in verdict:
+                    cand[(x, ly)].add("chain")
+    write("decide2", decide_blocks(cand, now, by),
+          (P / "def-synonym-decide.md").read_text())
 
 
 def synonyms():
-    out = ["a\tb\tfound_by\tverdict\treason"]
-    n = 0
-    for need, text in replies("decide"):
-        got = {p[0]: p for p in rows(text, 3)}
-        for i, k, b, src, cards_b, _ in need:
-            p = got.get(i)
-            if not p:
-                continue
-            hit = next((kk for l, kk in cards_b if l == p[1]), "")
-            n += bool(hit)
-            out.append("\t".join([k, hit or b, ", ".join(src),
-                                  "synonym" if hit else "not a synonym",
-                                  p[2]]))
-    (J / "synonyms.tsv").write_text("\n".join(out) + "\n")
-    print(len(out) - 1, "candidates,", n, "synonyms")
+    _, out = decided()
+    (J / "synonyms.tsv").write_text("\n".join(
+        ["a\tb\tfound_by\tverdict\treason"]
+        + ["\t".join(r) for r in out]) + "\n")
+    print(len(out), "candidates,",
+          sum(r[3] == "synonym" for r in out), "synonyms")
 
 
 if __name__ == "__main__":
@@ -323,7 +391,8 @@ if __name__ == "__main__":
         messages(a[1])
     elif a[0] == "validate" and a[1] in KINDS:
         validate(a[1])
-    elif a[0] in ("collect", "pairs", "synonyms"):
-        {"collect": collect, "pairs": pairs, "synonyms": synonyms}[a[0]]()
+    elif a[0] in ("collect", "pairs", "pairs2", "synonyms"):
+        {"collect": collect, "pairs": pairs, "pairs2": pairs2,
+         "synonyms": synonyms}[a[0]]()
     else:
         sys.exit(__doc__)

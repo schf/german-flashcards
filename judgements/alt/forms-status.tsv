@@ -1333,10 +1333,10 @@ verheiratet	Adjektiv	1	comparative	-	-	-	confirmed	W:-
 verheiratet	Adjektiv	1	superlative	-	-	-	confirmed	W:-
 verheiratet	Adjektiv	1	declines	yes	yes	yes	confirmed	W:yes
 verheiratet	Adjektiv	1	use	both	both	both	confirmed	W:both
-gebären	Verb	1	present	gebärt | gebiert	gebärt | gebiert	gebärt | gebiert	unconfirmed	
-gebären	Verb	1	preterite	gebar	gebar	gebar	unconfirmed	
-gebären	Verb	1	participle	geboren	geboren	geboren	unconfirmed	
-gebären	Verb	1	auxiliary	haben	haben	haben	unconfirmed	
+gebären	Verb	1	present	gebärt | gebiert	gebärt | gebiert	gebärt | gebiert	conflict	
+gebären	Verb	1	preterite	gebar	gebar	gebar	confirmed	
+gebären	Verb	1	participle	geboren	geboren	geboren	confirmed	
+gebären	Verb	1	auxiliary	haben	haben	haben	confirmed	
 gebären	Verb	1	separable	no	no	no	unconfirmed	
 geboren	Adjektiv	1	comparative	-	-	-	confirmed	W:-
 geboren	Adjektiv	1	superlative	-	-	-	confirmed	W:-

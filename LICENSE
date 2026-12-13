@@ -10,7 +10,7 @@ messages of the commits, and for what the programs make from the files.
 
 Every file of this repository except those named in 2 is licensed under the
 Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
-License.
+License. So is the deck (the Anki package) that the programs build.
 
 Full licence text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 Summary:           https://creativecommons.org/licenses/by-nc-sa/4.0/
@@ -33,20 +33,24 @@ francosr98@gmail.com.
 These are licensed under the Creative Commons Attribution-ShareAlike 4.0
 International License:
 
-- every file under `judgements/`, except those under `judgements/alt/`; of
-  these, only `forms-status.tsv`, `forms-vs-wiktionary.tsv` and
+- every file directly under `judgements/`, except `definitions.tsv`,
+  `definition-checks.tsv`, `examples.tsv`, `example-checks.tsv`,
+  `example-translations.tsv`, `exceptions.tsv`, `synonym-groups.tsv` and
+  `synonym-shared-definitions.tsv`
+- under `judgements/alt/`: `forms-status.tsv`, `forms-vs-wiktionary.tsv` and
   `wiktionary-flags.tsv`
 - the tables beside the programs: the `.tsv` files under `code/`
 - under `data/`: the folders `sense-forms/` and `wiktionary/`
-- what the programs make from these files: the deck (the Anki package) and
-  every other file under `build/`
+- what the programs make from these files: the tables of the Wiktionary
+  reference under `build/`
 
 Full licence text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
 Summary:           https://creativecommons.org/licenses/by-sa/4.0/
 
-These files are adapted from Wiktionary (CC BY-SA 4.0), whose share-alike
-terms require this licence of an adaptation and do not allow it to carry a
-further condition such as "not for commercial use".
+These files are adapted from Wiktionary (CC BY-SA 4.0) or hold pairs of
+words taken from OpenThesaurus (used under CC BY-SA 4.0). The share-alike
+terms of both require this licence of an adaptation and do not allow it to
+carry a further condition such as "not for commercial use".
 
 
 3. What the first licence rests on
@@ -54,6 +58,9 @@ further condition such as "not for commercial use".
 - The word list (`data/word-list/word-list.tsv`) is an adaptation of the
   vocabulary of "Deutsch im Blick" (CC BY 4.0), which allows an adaptation
   to carry the first licence.
+- The deck is built from tables that language models wrote. They were
+  checked against Wiktionary and other works, and no text of those works was
+  taken over.
 - Where a prompt or a document quotes Wiktionary, the quoted text stays
   under CC BY-SA 4.0.
 

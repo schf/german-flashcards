@@ -72,6 +72,15 @@ Ngram data, which were used only through wordfreq. No frequency value, rank or
 word list of wordfreq is part of the word list, and no word was placed in it by
 its frequency.
 
+## OpenThesaurus
+
+OpenThesaurus (https://www.openthesaurus.de), by its contributors, is offered
+under the GNU Lesser General Public License 2.1 or under CC BY-SA 4.0; it is
+used here under CC BY-SA 4.0. Pairs of words of the deck that stand in one of
+its sets of synonyms are among the candidates for synonyms. Such a pair was only
+a candidate: whether two senses share a text on their cards was decided by a
+language model and then by a reader.
+
 ## References used for comparison only
 
 The forms were also compared with:
@@ -86,6 +95,6 @@ The forms were also compared with:
 Nothing of them is on a card or in a table.
 
 Neither Wiktionary, kaikki.org, the author and the publisher of "Deutsch im
-Blick", the author of wordfreq, the Goethe-Institut, the authors of Ding nor the
-Leibniz-Institut für Deutsche Sprache endorse this deck or have any connection
-to it.
+Blick", the author of wordfreq, OpenThesaurus, the Goethe-Institut, the authors
+of Ding nor the Leibniz-Institut für Deutsche Sprache endorse this deck or have
+any connection to it.

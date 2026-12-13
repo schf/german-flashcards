@@ -2,7 +2,8 @@
 """One definition for a group of synonyms where no member's own definition
 can be shared (S5.4).
 
-    python3 code/shared_definitions.py messages  -> build/work/def-shared/
+    python3 code/shared_definitions.py messages N
+                                        -> build/work/alt-def-shared/rN/
     python3 code/shared_definitions.py validate  (for the runner)
     python3 code/shared_definitions.py collect
         -> judgements/synonym-shared-definitions.tsv
@@ -24,7 +25,7 @@ from pathlib import Path
 import definitions as D
 
 ROOT = Path(__file__).resolve().parents[1]
-W = ROOT / "build/work/def-shared"
+W = ROOT / "build/work/alt-def-shared"
 J = ROOT / "judgements"
 TABLE = J / "synonym-shared-definitions.tsv"
 PER = 12

@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""Reference data from outside the project, used only to check the
-alternative source (judgements/alt): nothing of it goes into the deck.
+"""Reference data from outside the project, used to check the alternative
+source (judgements/alt) and to name candidates for synonyms: no text of it
+goes into the deck.
 
     python3 -I code/reference.py evalbu-fetch   -> build/reference/evalbu/*.html
     python3 -I code/reference.py evalbu         -> build/reference/evalbu.tsv
     python3 -I code/reference.py goethe         -> build/reference/goethe.tsv
     python3 -I code/reference.py ding           -> build/reference/ding.tsv
+    python3 -I code/reference.py openthesaurus
+                                        -> build/reference/openthesaurus.tsv
 
 The sources, each in its own folder under build/reference/ (see
 judgements/alt/REFERENCES.md for the addresses, dates and licences):
@@ -20,6 +23,10 @@ judgements/alt/REFERENCES.md for the addresses, dates and licences):
 - ding: the German-English dictionary of TU Chemnitz as packaged by Debian
   (`trans-de-en`): gender and plural of nouns, principal parts and auxiliary
   of verbs.
+- openthesaurus: the text dump of OpenThesaurus, one set of synonyms a
+  line. The table holds every pair of lemmas of the deck that stand in one
+  set; a worker then decides whether two senses of the pair are synonyms
+  (code/definition_checks.py).
 
 Sites that shut out automated clients of AI companies in their robots.txt
 (dwds.de, duden.de and others) are not used.
@@ -329,9 +336,28 @@ def ding():
     out(REF / "ding.tsv", ["lemma", "pos", "a", "b", "c", "d"], rows)
 
 
+def openthesaurus():
+    lemmas = {r["lemma"] for r in tsv(ALT / "senses-checked.tsv")
+              if r["pos"] != "-"}
+    pairs = defaultdict(int)
+    for line in open(REF / "openthesaurus/openthesaurus.txt",
+                     encoding="utf-8"):
+        if line.startswith("#"):
+            continue
+        ws = {re.sub(r"\s*\([^)]*\)", "", w).strip()
+              for w in line.strip().split(";")} & lemmas
+        for a in ws:
+            for b in ws:
+                if a < b:
+                    pairs[(a, b)] += 1
+    out(REF / "openthesaurus.tsv", ["a", "b", "sets"],
+        [[a, b, str(n)] for (a, b), n in sorted(pairs.items())])
+
+
 if __name__ == "__main__":
     fn = {"evalbu-fetch": evalbu_fetch, "evalbu": evalbu, "goethe": goethe,
-          "ding": ding}.get((sys.argv[1:] or [""])[0])
+          "ding": ding, "openthesaurus": openthesaurus}.get(
+              (sys.argv[1:] or [""])[0])
     if not fn:
         sys.exit(__doc__)
     fn()

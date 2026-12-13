@@ -18,23 +18,25 @@ Round 1 gives every sense (code/alt_units.py) to a worker, 20 to a message,
 in the order of the deck (S3.2). A program then checks every line
 (`problems`): the words of the definition against simple German (S1), the
 length, the lemma and words that look built on its stem, digits. A later
-round N
-gives the senses that have a problem back to a worker, each with its line
-and its problems; the line of the latest round counts. The words outside
-simple German that are left after the last round are the exceptions (S5.2).
+round N gives the senses that have a problem back to a worker, each with its
+line and its problems; the line of the latest round counts. Last, the
+definitions are read one by one, and a line of
+judgements/alt/definition-fixes.tsv (`key`, `definition`, `note`) replaces
+the worker's line; its round is `reader`. The words outside simple German
+that are left are the exceptions (S5.2).
 
 Simple German (`vocabulary`): the words of the word list, their lemmas,
 every form that the kaikki entries of a lemma list, in any part of speech
 (code/forms.py), the declined forms of the participles, of the comparison
 and of the ordinal numbers by rule, the contractions of S1, and the
-infinitive of a verb written with a capital (`das Essen`). A word with a capital is also accepted
-when it is in the list with a small first letter: the start of a text, and
-an adjective used as a noun (`etwas Neues`). Of the forms of the lemma, those
-of up to three letters (`an` of `rufe an`, `zu`) do not count as the word
-itself.
+infinitive of a verb written with a capital (`das Essen`). A word with a
+capital is also accepted when it is in the list with a small first letter:
+the start of a text, and an adjective used as a noun (`etwas Neues`). Of the
+forms of the lemma, those of up to three letters (`an` of `rufe an`, `zu`)
+do not count as the word itself.
 
 What counts as built on the same stem (S5.1): a program marks a word of the
-definition when the stem of the lemma (without the ending of the infinitive
+definition when the lemma or its stem (without the ending of the infinitive
 and without a verb prefix; at least four letters, umlauts aside) is part of
 the word, or the stem of the word is part of the lemma; the writer then
 replaces the word or says that the two are unrelated, and the check of the
@@ -42,7 +44,9 @@ German (code/definition_checks.py) reads every definition for this rule
 again.
 
 Synonyms (S5.4): `collect` reads judgements/synonyms.tsv
-(code/definition_checks.py). A group of synonyms is a set of senses of
+(code/definition_checks.py) and then judgements/alt/synonym-fixes.tsv (`a`,
+`b`, `verdict`, `note`), in which the reader of the definitions overrules a
+verdict. A group of synonyms is a set of senses of
 different lemmas in which every two are joined by a verdict `synonym`: in
 the order of the deck, a sense joins the first group of which it is a
 synonym of every member, or starts a group. A chain (a with b, b with c, but
@@ -145,8 +149,10 @@ def build_vocabulary():
 def vocabulary():
     """Simple German and the forms of each lemma. The ordinal numbers of the
     deck (`erst`, `zweit`, ...) are lemmas without an entry that lists their
-    declined forms; those are added here."""
+    declined forms; those are added here. A single letter is no word to
+    learn, so a definition may name one („a“, „b“)."""
     vocab = set((BUILD / "simple-german.txt").read_text().split())
+    vocab.update("abcdefghijklmnopqrstuvwxyzäöüß")
     for r in alt_units.tsv(alt_units.ALT / "senses-checked.tsv"):
         if r["pos"] == "Numerale" and r["lemma"].endswith("t") \
                 and r["lemma"] != "hundert":
@@ -193,7 +199,7 @@ def base(w):
 
 def same_stem(lemma, pos, text):
     out = []
-    ls = {stem(x) for x in lemma.split()}
+    ls = {stem(x) for x in lemma.split()} | {fold(x) for x in lemma.split()}
     if pos == "Verb":
         ls.add(base(lemma))
     ls = {x for x in ls if len(x) >= 4}
@@ -343,6 +349,12 @@ def latest():
             for k, v in got.items():
                 if k in english:
                     out[k] = (v, english[k], usage.get(k, "-"), d.name)
+    fp = J / "alt/definition-fixes.tsv"
+    for r in tsv(fp) if fp.exists() else []:
+        if r["key"] not in english:
+            sys.exit(f"{fp.name}: no sense {r['key']}")
+        out[r["key"]] = (r["definition"], english[r["key"]],
+                         usage.get(r["key"], "-"), "reader")
     return out
 
 
@@ -436,13 +448,19 @@ def synonym_groups(cs, defs, own):
     if not sp.exists():
         return {}, []
     by = {c["key"]: c for c in cs if c["key"] in defs}
+    verdict = {}
+    fp = J / "alt/synonym-fixes.tsv"
+    for r in tsv(sp) + (tsv(fp) if fp.exists() else []):
+        if r["verdict"] == "synonym" or r["b"] in by:
+            verdict[frozenset((r["a"], r["b"]))] = r["verdict"]
     edge = defaultdict(set)
-    for r in tsv(sp):
-        a, b = r["a"], r["b"]
-        if r["verdict"] == "synonym" and a in by and b in by \
-                and by[a]["unit"]["lemma"] != by[b]["unit"]["lemma"]:
-            edge[a].add(b)
-            edge[b].add(a)
+    for pair, v in verdict.items():
+        if v == "synonym" and len(pair) == 2:
+            a, b = sorted(pair)
+            if a in by and b in by \
+                    and by[a]["unit"]["lemma"] != by[b]["unit"]["lemma"]:
+                edge[a].add(b)
+                edge[b].add(a)
     wp = J / "synonym-shared-definitions.tsv"   # code/shared_definitions.py
     written = {r["members"]: r["definition"] for r in tsv(wp)} \
         if wp.exists() else {}
