@@ -59,9 +59,18 @@ def paradigm_text(pos, p):
     return "; ".join(parts)
 
 
+def bare(lemma, pos, p):
+    """A noun used without article (Sonstiges as a heading on forms, Jura as
+    a subject of study): its gender is `-`. It is shown without article and
+    has no inflection line."""
+    return pos == "Substantiv" and not p.get("gender")
+
+
 def notation(lemma, pos, pattern, p):
     """S2.9: the pattern; a noun, and a name used with the article, with its
     article or articles; a noun used only in the plural with `(Pl.)`."""
+    if bare(lemma, pos, p):
+        return pattern
     if pos == "Substantiv" or (pos == "Eigenname"
                                and p.get("article") == ["yes"]):
         g = sorted(p.get("gender", []), key=GORDER.index)
@@ -89,9 +98,13 @@ def ein_form(lemma, genders):
 
 def senses():
     par = defaultdict(dict)             # (word, pos, sense) -> {prop: [v]}
+    firm = set()                        # senses known to have no plural
     for r in tsv(ALT / "forms-checked.tsv"):
         par[(r["word"], r["pos"], r["sense"])][r["property"]] = \
             values(r["value"])
+        if r["property"] == "plural" and r["value"] == "-" \
+                and r["basis"] in ("confirmed", "reader"):
+            firm.add((r["word"], r["pos"], r["sense"]))
     rows = tsv(ALT / "senses-checked.tsv")
     by = defaultdict(list)
     for r in rows:
@@ -101,8 +114,9 @@ def senses():
         if pos == "Substantiv":
             for r in rs:
                 p = r["par"]
-                if p.get("plural") or p.get("gender") == ["pl"]:
-                    continue
+                if p.get("plural") or p.get("gender") == ["pl"] \
+                        or (r["word"], r["pos"], r["sense"]) in firm:
+                    continue            # der Rat "advice" beside Räte
                 same = {tuple(o["par"]["plural"]) for o in rs
                         if o["par"].get("plural")
                         and o["par"].get("gender") == p.get("gender")
@@ -123,6 +137,13 @@ def senses():
                     if not r["par"].get("comparative"):
                         r["par"]["comparative"] = list(c)
                         r["par"]["superlative"] = list(s)
+    for (lemma, pos), rs in by.items():
+        # a sense used only in the plural, of a noun that has a singular in
+        # another sense: its inflection is that of the other senses
+        if pos == "Substantiv":
+            for r in rs:
+                r["plural_use"] = r["par"].get("gender") == ["pl"] and any(
+                    o["par"].get("gender", ["pl"]) != ["pl"] for o in rs)
     out = []
     for r in rows:                      # the order of the deck
         lemma, pos, p = r["lemma"], r["pos"], r["par"]
@@ -143,6 +164,8 @@ def senses():
 def line(r):
     """The inflection line of a sense (S7.2), or ""."""
     p = r["par"]
+    if bare(r["lemma"], r["pos"], p):
+        return ""
     if p.get("class") == ["adjectival"]:
         g = sorted(p.get("gender", []), key=GORDER.index)
         head = "/".join(dict.fromkeys(ART[x] for x in g)) + " " + r["lemma"]
@@ -150,6 +173,11 @@ def line(r):
             return head + " (kein Plural)"
         return ", ".join([head, ein_form(r["lemma"], g),
                           "die " + "/".join(p["plural"])])
+    if r.get("plural_use"):
+        return ""
+    if p.get("gender") == ["pl"] and p.get("plural", [r["lemma"]])[0] \
+            != r["lemma"]:              # die Unterlagen, lemma Unterlage
+        return f"die {p['plural'][0]} (nur Plural)"
     return inflection.line(r["lemma"], r["pos"], p,
                            "/".join(p.get("genitive", [])))
 

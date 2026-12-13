@@ -228,3 +228,889 @@ Grammatik	Substantiv	2	delete		understood from sense 1
 Satz	Substantiv	3	delete		marginal for this learner
 Satz	Substantiv	4	delete		marginal for this learner
 aufschreiben	Verb	3	delete		marginal
+einer	Numerale	1	delete		S3.1: the numeral is the lemma ein, kept under the word ein
+schade	Adjektiv	2	pattern	zu schade (für+A/zu+D)	the sense exists only with zu before the adjective
+bestimmt	Verb	1	delete		S3.1: the verb is the lemma bestimmen, kept under the word bestimmen
+Idee	Substantiv	2	delete		marginal use (eine Idee mehr Salz)
+stimmen	Verb	3	register	neutral	jdn traurig stimmen is standard, not formal
+bitten	Verb	1	pattern	(jdn) bitten um+A | (jdn) zu+Inf bitten	the person is optional before the infinitive too (Wir bitten, die Verspätung zu entschuldigen)
+hübsch	Adjektiv	2	delete		marginal use (eine hübsche Summe)
+Meldebescheinigung	Substantiv	1	register	neutral	the only name of the document
+Alter	Interjektion	1	delete		youth slang
+Alter	Substantiv	1	form:plural	-	Goethe list: singular only
+Unterlagen	Substantiv	1	form:gender	pl	used only in the plural in this sense
+Unterlagen	Substantiv	2	delete		marginal beside the list word Unterlagen
+Angabe	Substantiv	2	delete		marginal use (Angeberei is the usual word)
+Familienstand	Substantiv	1	form:plural	-	the plural is not in use
+geschieden	Verb	1	delete		S3.1: the verb is the lemma scheiden, kept under the word scheiden
+Papier	Substantiv	2	form:gender	pl	used only in the plural in this sense
+Papier	Substantiv	2	english	papers (identity documents)	
+Ordnung	Substantiv	1	form:plural	Ordnungen	Goethe list and Wiktionary give the plural
+Ordnung	Substantiv	2	form:plural	Ordnungen	Goethe list and Wiktionary give the plural
+Jobcenter	Substantiv	1	english	job centre (office that supports jobseekers and pays basic income support)	the name of the benefit changes with the law
+Jobcenter	Substantiv	1	german	Behörde, die Arbeitsuchende betreut und die Grundsicherung zahlt	the name of the benefit changes with the law
+anmachen	Verb	5	delete		marginal slang
+ausmachen	Verb	2	register	colloquial	as sense 1; the neutral word is vereinbaren
+Spiegel	Eigenname	1	delete		the name of a magazine is not vocabulary
+sitzen	Verb	4	delete		marginal colloquial use
+Loch	Substantiv	2	delete		marginal slang
+Wäsche	Substantiv	1	form:plural	Wäschen	Goethe list, Ding and Wiktionary give the plural
+Wäsche	Substantiv	2	form:plural	Wäschen	Goethe list, Ding and Wiktionary give the plural
+Aufzug	Substantiv	2	delete		marginal use
+Toilettenpapier	Substantiv	1	form:plural	-	the plural is not in use
+Bild	Eigenname	1	delete		the name of a newspaper is not vocabulary
+legen	Verb	3	pattern	(etw(A)) legen	the object can be left out (Die Hühner legen nicht mehr)
+sauber	Adjektiv	3	delete		marginal figurative use
+schmutzig	Adjektiv	2	delete		figurative use, clear from sense 1
+schmutzig	Adjektiv	3	delete		figurative use, clear from sense 1
+lüften	Verb	2	delete		marginal use (ein Geheimnis lüften)
+WC	Substantiv	1	form:plural	WCs	the usual plural; Goethe list and Ding
+Pommes	Substantiv	1	form:gender	pl	used as a plural (die Pommes sind kalt)
+Orange	Adjektiv	1	delete		S3.1: the adjective is the lemma orange, kept under the word orange
+Schinken	Substantiv	2	delete		marginal slang
+scharf	Adjektiv	5	delete		figurative use, clear from the other senses
+scharf	Adjektiv	6	delete		slang
+Mehl	Substantiv	1	form:plural	-	the plural only means kinds of flour
+voll	Adjektiv	3	delete		slang
+Quittung	Substantiv	2	delete		marginal figurative use
+Bargeld	Substantiv	1	form:plural	-	the plural is not in use
+grau	Adjektiv	2	delete		figurative use, clear from sense 1
+orange	Adjektiv	1	example	Die Wagen der Müllabfuhr sind orange.	the inflected form orangen is colloquial
+offen	Adjektiv	4	pattern	offen (für+A)	also used without the complement
+IBAN	Substantiv	1	form:plural	IBANs	
+pro	Adverb	1	delete		marginal; the word is a preposition in the first place
+verkaufen	Verb	3	pattern	jdn/etw(A) (irgendwie) verkaufen	the adverbial is optional
+hässlich	Adjektiv	2	delete		figurative use, clear from sense 1
+Größe	Substantiv	2	delete		same sense as 1 with another object
+Größe	Substantiv	1	english	size (also of clothes and shoes); height (of a person)	
+Größe	Substantiv	1	german	Ausmaß, wie groß jemand oder etwas ist; auch das Maß von Kleidung und Schuhen	
+Schein	Substantiv	4	delete		marginal use
+Laden	Substantiv	2	delete		marginal colloquial use
+Kilogramm	Substantiv	1	form:plural	Kilogramm	the form used after numbers
+Liter	Substantiv	1	form:gender	m	the usual gender in Germany
+Gramm	Substantiv	1	form:plural	Gramm	the form used after numbers
+geschlossen	Verb	1	delete		S3.1: the verb is the lemma schließen, kept under the word schließen
+geschlossen	Verb	2	delete		S3.1: the verb is the lemma schließen, kept under the word schließen
+geschlossen	Verb	3	delete		S3.1: the verb is the lemma schließen, kept under the word schließen
+geschlossen	Adjektiv	2	delete		marginal use
+abfahren	Verb	2	delete		slang
+weiter	Adjektiv	2	delete		S3.1: the comparative belongs to the lemma weit, kept under the word weit
+halten	Verb	9	add	4.5 ;; jdn/etw(A) Präd halten ;; neutral ;; to keep (in a certain state) ;; dafür sorgen, dass jemand oder etwas in einem bestimmten Zustand bleibt ;; Bitte halten Sie die Tür geschlossen.	met every week in notices and house rules; "hold" does not explain it
+halten	Verb	9	form:present	hält	
+halten	Verb	9	form:preterite	hielt	
+halten	Verb	9	form:participle	gehalten	
+halten	Verb	9	form:auxiliary	haben	
+unter	Adverb	1	delete		marginal; the word is a preposition in the first place
+durch	Adverb	3	delete		marginal use (den ganzen Sommer durch)
+Mitte	Substantiv	1	form:plural	Mitten	Goethe list, Ding and Wiktionary give the plural
+weg	Adverb	2	delete		marginal colloquial use
+fliegen	Verb	3	delete		marginal colloquial use (the usual verb is durchfallen)
+fliegen	Verb	4	delete		slang
+Ampel	Substantiv	2	delete		name of a past coalition, not vocabulary
+Ecke	Substantiv	2	delete		marginal colloquial use
+Richtung	Substantiv	2	delete		figurative use, clear from sense 1
+Grippe	Substantiv	1	form:plural	-	Goethe list: singular only
+ungesund	Adjektiv	1	form:comparative	ungesünder	the usual form, as gesünder
+ungesund	Adjektiv	1	form:superlative	ungesündesten	the usual form, as gesündesten
+rauchen	Verb	2	delete		clear from sense 1
+erkältet	Verb	1	delete		S3.1: the verb is the lemma erkälten, kept under the word erkälten
+Blut	Substantiv	1	form:plural	-	Goethe list gives no plural
+Schnupfen	Substantiv	1	form:plural	-	Goethe list gives no plural
+hinlegen	Verb	2	delete		marginal colloquial use
+Praxis	Substantiv	3	delete		figurative use, clear from sense 2
+stark	Adjektiv	3	delete		dated slang
+beschäftigt	Verb	1	delete		S3.1 rule 3: beschäftigt has senses of its own as an adjective
+beschäftigt	Verb	2	delete		S3.1 rule 3: beschäftigt has senses of its own as an adjective
+beschäftigt	Verb	3	delete		S3.1 rule 3: beschäftigt has senses of its own as an adjective
+Teilzeit	Substantiv	1	form:plural	-	the plural is not in use
+Gehalt	Substantiv	2	delete		marginal second noun (der Gehalt)
+bewerben	Verb	2	delete		marginal use (ein Produkt bewerben)
+Geschichte	Substantiv	3	delete		figurative use, clear from sense 1
+Grundschule	Substantiv	1	german	Schule für die ersten Schuljahre (meist Klasse 1 bis 4)	six years in Berlin and Brandenburg
+studieren	Verb	2	delete		figurative use, clear from sense 1
+Klasse	Substantiv	3	delete		marginal colloquial use
+Ausbildung	Substantiv	1	english	vocational training, apprenticeship; training (for a profession)	also the training one has in general (Welche Ausbildung haben Sie?)
+Interesse	Substantiv	2	delete		clear from sense 1
+Lust	Substantiv	2	delete		marginal use
+laden	Verb	1	pattern	(etw(A)) laden	also without object (Mein Handy lädt gerade)
+laden	Verb	2	pattern	(etw(A)) laden	also without object (Die Seite lädt noch)
+klicken	Verb	2	delete		clear from sense 1
+Nachricht	Substantiv	2	form:gender	pl	used only in the plural in this sense
+Nachricht	Substantiv	2	english	the news (broadcast on radio or TV)	
+Himmel	Substantiv	1	form:plural	-	Goethe list: singular only
+Himmel	Substantiv	2	form:plural	-	Goethe list: singular only
+brennen	Verb	4	delete		dated use (eine CD brennen)
+fressen	Verb	2	delete		marginal figurative use
+kühl	Adjektiv	2	delete		figurative use, clear from sense 1
+Gras	Substantiv	2	delete		slang
+Luft	Substantiv	1	form:plural	-	the plural Lüfte is poetic
+Luft	Substantiv	2	delete		marginal colloquial use
+Natur	Substantiv	2	form:plural	-	Goethe list: singular only
+Erde	Substantiv	2	form:plural	-	the plural Erden is technical
+See	Substantiv	2	form:plural	-	Goethe list: die See is singular only
+Sturm	Substantiv	2	delete		marginal use
+Grad	Substantiv	1	form:plural	Grad	the form used after numbers (zwei Grad)
+ausgezeichnet	Verb	1	delete		S3.1 rule 3: ausgezeichnet has a sense of its own as an adjective
+ausgezeichnet	Verb	2	delete		S3.1 rule 3: ausgezeichnet has a sense of its own as an adjective
+Verabschiedung	Substantiv	2	delete		marginal use (of a law)
+Dauer	Substantiv	1	form:plural	-	the plural is not in use
+verschlafen	Verb	2	delete		marginal figurative use
+Alltag	Substantiv	1	form:plural	-	the plural is not in use
+wach	Adjektiv	2	delete		marginal figurative use
+Punkt	Substantiv	4	pos	Adverb	used without article and never inflected (Punkt acht Uhr)
+Punkt	Adverb	4	english	exactly, on the dot (before a time: Punkt acht Uhr)	
+Punkt	Substantiv	5	delete		clear from the other senses
+Zukunft	Substantiv	1	form:plural	-	the plural is not in use
+gewöhnlich	Adjektiv	2	delete		dated, pejorative use
+öfter	Adverb	1	delete		S3.1 rule 3: öfter has a sense of its own
+Länge	Substantiv	2	delete		marginal use
+messen	Verb	2	delete		marginal use
+Prozent	Substantiv	1	form:plural	Prozent	the form used after numbers (fünf Prozent)
+Prozent	Substantiv	2	form:gender	pl	used only in the plural in this sense
+vergangen	Verb	1	delete		S3.1 rule 3: vergangen has a sense of its own as an adjective
+vergangen	Verb	2	delete		S3.1 rule 3: vergangen has a sense of its own as an adjective
+Beginn	Substantiv	1	form:plural	-	the plural is not in use
+Beginn	Substantiv	1	example	Zu Beginn des Kurses war ich sehr nervös.	the first example was not idiomatic
+innerhalb	Adverb	1	pattern	innerhalb von+D	the adverb is used only with von
+innerhalb	Adverb	1	english	within (a period or area)	
+Vergangenheit	Substantiv	1	form:plural	-	the plural is not in use
+je	Adverb	3	pattern	je nach+D	fixed combination
+je	Adverb	3	english	depending on	
+Ungarn	Substantiv	1	delete		S3.1 rule 3: Ungarn has a sense of its own as a name
+verwenden	Verb	1	form:preterite	verwendete	Goethe list gives the weak forms only; verwandte is the rarer variant
+verwenden	Verb	1	form:participle	verwendet	Goethe list gives the weak forms only; verwandt is the rarer variant
+darauf	Adverb	2	english	on it, onto it (place or direction)	the example shows a direction
+darauf	Adverb	2	german	auf der genannten Sache oder auf die genannte Sache (Ort oder Richtung)	
+eben	Adverb	2	delete		marginal use, easily confused with sense 1
+Luxemburg	Eigenname	2	delete		the city of the same name needs no card
+Zertifikat	Substantiv	1	english	certificate (of an exam or a course)	not an official document in the first place
+Zertifikat	Substantiv	1	german	Bescheinigung, Zeugnis über eine bestandene Prüfung oder einen abgeschlossenen Kurs	
+Blatt	Substantiv	3	delete		marginal use
+eher	Adverb	1	german	mehr, lieber (als etwas anderes); auch: ziemlich	the first gloss did not fit the example
+Amerikaner	Substantiv	2	delete		marginal use
+Komma	Substantiv	2	form:plural	Kommas | Kommata	as in sense 1
+Komma	Substantiv	2	example	Der Preis ist um drei Komma fünf Prozent gestiegen.	the first example lacked um
+markieren	Verb	2	delete		marginal use, clear from sense 1
+markieren	Verb	3	delete		marginal colloquial use
+einsetzen	Verb	5	delete		marginal formal use
+darum	Adverb	3	delete		marginal use
+wozu	Adverb	2	delete		marginal use (relative)
+völlig	Adjektiv	1	example	Ich bin nach der Arbeit völlig erschöpft.	völlig müde is not idiomatic
+wohl	Adverb	3	delete		marginal use
+maskulin	Adjektiv	2	delete		same word in English, clear from sense 1
+feminin	Adjektiv	2	delete		same word in English, clear from sense 1
+perfekt	Adjektiv	2	delete		marginal use
+dadurch	Adverb	2	delete		marginal use
+unterstreichen	Verb	2	delete		figurative use, same word in English
+Teilnahme	Substantiv	1	form:plural	Teilnahmen	Goethe list gives the plural
+Passiv	Substantiv	1	form:plural	-	the plural is rare
+dankbar	Adjektiv	2	delete		marginal use
+Typ	Substantiv	2	form:genitive	Typs	the standard form; des Typen is the colloquial variant
+Typ	Substantiv	2	form:class	strong	the standard declension
+Beziehung	Substantiv	2	form:gender	pl	used only in the plural in this sense
+Ahnung	Substantiv	2	example	Ich hatte so eine Ahnung, dass etwas nicht stimmt.	the first example was not idiomatic
+faul	Adjektiv	3	delete		marginal colloquial use
+sportlich	Adjektiv	3	delete		marginal colloquial use
+verrückt	Verb	1	delete		S3.1 rule 3: verrückt has a sense of its own as an adjective
+begegnen	Verb	2	delete		marginal formal use
+Kindheit	Substantiv	1	form:plural	-	the plural is not in use
+Kindergeld	Substantiv	1	form:plural	-	the plural is not in use
+Elternzeit	Substantiv	1	form:plural	-	the plural is rare
+Kontakt	Substantiv	2	delete		same word in English, clear from sense 1
+Kontakt	Substantiv	3	delete		same word in English, clear from sense 1
+Generation	Substantiv	2	delete		same word in English, clear from sense 1
+brav	Adjektiv	2	delete		marginal use
+scheiden	Verb	1	english	to divorce (of a court: to dissolve a marriage); sich scheiden lassen (von+D) = to get divorced (from)	the spouse is not the subject of scheiden
+unbedingt	Adjektiv	1	delete		marginal use
+Witz	Substantiv	2	delete		marginal colloquial use
+Witz	Substantiv	3	delete		marginal use
+recht	Adjektiv	4	add	1.5 ;; recht ;; neutral ;; right (in recht haben: to be right) ;; mit dem, was man sagt oder meint, richtig liegend (nur in „recht haben“) ;; Da hast du recht, das habe ich vergessen.	Goethe A2 list: recht haben
+recht	Adjektiv	4	form:comparative	-	
+recht	Adjektiv	4	form:superlative	-	
+Pech	Substantiv	1	form:plural	-	the plural is not in use
+Uhr	Substantiv	1	form:plural	-	o'clock: the word does not change (um neun Uhr)
+Streit	Substantiv	1	form:plural	-	the plural Streite is rare (Streitigkeiten is used)
+unterhalten	Verb	3	delete		marginal formal use
+verliebt	Verb	1	delete		S3.1 rule 3: verliebt has a sense of its own as an adjective
+wahr	Adjektiv	2	delete		marginal use
+stolz	Adjektiv	2	delete		marginal use
+unfreundlich	Adjektiv	2	delete		marginal use
+ernst	Adjektiv	2	delete		same word in English, joined with sense 1
+ernst	Adjektiv	1	english	serious (not joking; also grave, worrying)	
+Bestätigung	Substantiv	2	delete		marginal use
+lauten	Verb	1	pattern	Präd/irgendwie lauten	the usual complement is a nominative (Die Antwort lautet Nein)
+lauten	Verb	2	delete		marginal formal use
+Wohngeld	Substantiv	1	form:plural	-	the plural is not in use
+bestätigen	Verb	2	delete		marginal use
+Beamte	Substantiv	1	german	Person, die beim Staat in einem besonderen Dienstverhältnis arbeitet (verbeamtet ist)	a Beamter is not an Angestellter
+Asyl	Substantiv	1	form:plural	-	the plural is not in use
+Erlaubnis	Substantiv	1	form:plural	-	Goethe list: singular only
+Arbeitserlaubnis	Substantiv	1	form:plural	-	as Erlaubnis
+einreichen	Verb	1	register	neutral	the ordinary word for handing in documents
+Aufenthaltstitel	Substantiv	1	register	neutral	an official term, not a matter of style
+Einbürgerung	Substantiv	1	register	neutral	the ordinary word
+Wohnungsgeberbestätigung	Substantiv	1	register	neutral	an official term, not a matter of style
+Ordner	Substantiv	2	delete		marginal use
+ausstellen	Verb	3	delete		regional colloquial use
+Daten	Substantiv	2	delete		S3.1 rule 3: Daten has a sense of its own
+Fall	Substantiv	4	delete		marginal use
+Arbeitslosengeld	Substantiv	1	form:plural	-	the plural is not in use
+Grundsicherung	Substantiv	1	form:plural	-	the plural is not in use
+Bescheid	Substantiv	1	form:plural	-	no plural in Bescheid sagen, geben, wissen
+Bescheid	Substantiv	2	register	neutral	the ordinary word for a decision of an authority
+unbequem	Adjektiv	2	delete		marginal use
+einschalten	Verb	3	delete		marginal use
+ausschalten	Verb	2	delete		marginal use
+Oberfläche	Substantiv	2	delete		marginal use
+spülen	Verb	3	delete		marginal use
+Bettwäsche	Substantiv	1	form:plural	-	the plural is not in use
+dienen	Verb	3	delete		marginal use
+eigen	Adjektiv	2	delete		marginal colloquial use
+Lage	Substantiv	3	delete		marginal use
+bauen	Verb	2	delete		marginal use
+setzen	Verb	4	delete		marginal use
+Bio	Substantiv	1	example	Wir kaufen Obst und Gemüse fast nur noch Bio.	in Bio kaufen is not natural
+Bio	Substantiv	2	delete		school slang
+Altpapier	Substantiv	1	form:plural	-	the plural is not in use
+entfernen	Verb	2	delete		marginal formal use
+stören	Verb	2	delete		marginal use
+stecken	Verb	3	delete		marginal use
+spitz	Adjektiv	2	delete		marginal use
+Semmel	Substantiv	1	english	bread roll (southern German and Austrian word for Brötchen)	regional word
+Frucht	Substantiv	2	delete		marginal formal use, same word in English
+Beilage	Substantiv	2	delete		marginal use
+riechen	Verb	3	delete		marginal colloquial use
+Geschmack	Substantiv	1	form:plural	-	Goethe list gives no plural; Geschmäcke and Geschmäcker are both disputed
+Geschmack	Substantiv	2	form:plural	-	Goethe list gives no plural; Geschmäcke and Geschmäcker are both disputed
+getrennt	Verb	1	delete		S3.1 rule 3: getrennt has a sense of its own as an adjective
+getrennt	Verb	2	delete		S3.1 rule 3: getrennt has a sense of its own as an adjective
+Kugel	Substantiv	2	delete		marginal use
+Abendbrot	Substantiv	1	form:plural	-	the plural is not in use
+belegt	Verb	1	delete		S3.1 rule 3: belegt has a sense of its own as an adjective
+belegt	Verb	2	delete		S3.1 rule 3: belegt has a sense of its own as an adjective
+belegt	Verb	3	delete		S3.1 rule 3: belegt has a sense of its own as an adjective
+Chips	Substantiv	1	form:gender	pl	used only in the plural in this sense
+Chips	Substantiv	2	delete		the list word is the snack
+Honig	Substantiv	1	form:plural	-	the plural is not in use
+Quark	Substantiv	2	delete		slang
+Alkohol	Substantiv	1	form:plural	-	the plural is technical
+mischen	Verb	2	delete		marginal use
+Mahnung	Substantiv	2	delete		marginal formal use
+Schulden	Substantiv	1	form:gender	pl	used only in the plural in this sense
+Schulden	Substantiv	1	english	debts (money owed)	
+Mehrwertsteuer	Substantiv	1	form:plural	-	the plural is not in use
+Wert	Substantiv	3	delete		same word in English, clear from sense 1
+Marke	Substantiv	3	delete		marginal use
+herstellen	Verb	2	example	Der Techniker hat die Verbindung zum Internet schnell hergestellt.	the first example showed the verb wiederherstellen
+Wolle	Substantiv	1	form:plural	-	the plural is technical
+Leder	Substantiv	1	form:plural	-	the plural is technical
+Knopf	Substantiv	2	delete		same word in English, joined with sense 1
+Knopf	Substantiv	1	english	button (on clothes; also one to press on a device)	
+schick	Verb	1	delete		S3.1 rule 3: schick has a sense of its own as an adjective
+steigen	Verb	3	delete		slang
+enthalten	Verb	2	delete		marginal formal use
+Schal	Substantiv	1	form:plural	Schals	Schale is rare and dated
+Unterwäsche	Substantiv	1	form:plural	-	the plural is not in use
+Klamotten	Substantiv	1	form:gender	pl	used only in the plural in this sense
+Klamotten	Substantiv	1	english	clothes	
+allerdings	Adverb	2	delete		marginal use
+Auswahl	Substantiv	1	form:plural	Auswahlen	Goethe list gives the plural
+Auswahl	Substantiv	2	delete		clear from sense 1
+inklusive	Adjektiv	1	delete		S3.1 rule 3: inklusive has a sense of its own
+verlieren	Verb	3	delete		same word in English, clear from sense 1
+anbieten	Verb	2	delete		marginal use
+Beschwerde	Substantiv	2	form:gender	pl	used only in the plural in this sense
+Beschwerde	Substantiv	2	english	complaints, pain (physical: Beschwerden im Rücken)	
+bieten	Verb	2	delete		marginal use
+bieten	Verb	3	delete		marginal use
+eröffnen	Verb	2	delete		marginal formal use
+Umgebung	Substantiv	2	delete		marginal use
+Lkw	Substantiv	1	form:plural	Lkws	Goethe list gives -s
+irgendwo	Adverb	2	delete		marginal colloquial use
+schmal	Adjektiv	1	form:comparative	schmaler	the form with umlaut is the rarer one
+schmal	Adjektiv	1	form:superlative	schmalsten	the form with umlaut is the rarer one
+hin	Adjektiv	1	delete		marginal colloquial use
+hin	Adverb	2	delete		marginal use
+verpassen	Verb	2	delete		marginal colloquial use
+packen	Verb	2	delete		marginal use
+packen	Verb	3	delete		marginal colloquial use
+losgehen	Verb	3	delete		marginal use
+losgehen	Verb	4	delete		marginal use
+kontrollieren	Verb	2	delete		clear from the English word
+Westen	Substantiv	2	delete		same word in English
+Zentrum	Substantiv	2	delete		same word in English
+direkt	Adjektiv	2	delete		same word in English
+herum	Adverb	3	delete		marginal use
+herum	Adverb	4	delete		marginal colloquial use
+folgen	Verb	2	delete		same word in English, joined with sense 1
+folgen	Verb	4	delete		same word in English, joined with sense 1
+folgen	Verb	5	delete		marginal formal use
+folgen	Verb	1	english	to follow (go after; also: instructions, advice, what sb says)	
+Benzin	Substantiv	1	form:plural	-	the plural is technical
+auskennen	Verb	1	pattern	sich(A) (irgendwo) auskennen (mit+D)	the place is an adverbial, not a fixed in+D
+Medizin	Substantiv	1	form:plural	-	no plural in this sense
+Medizin	Substantiv	2	form:plural	-	the plural is rare; Medikamente is used
+empfindlich	Adjektiv	2	delete		joined with sense 1
+empfindlich	Adjektiv	3	delete		marginal use
+empfindlich	Adjektiv	1	english	sensitive, delicate (skin, a device; also of a person: easily hurt)	
+berühren	Verb	2	delete		same word in English
+positiv	Adjektiv	2	delete		same word in English
+negativ	Adjektiv	2	delete		same word in English
+bewegen	Verb	2	delete		same word in English
+bewegen	Verb	3	delete		marginal formal use
+Schlaf	Substantiv	1	form:plural	-	no plural; Schläfe is another word
+schwach	Adjektiv	2	delete		same word in English
+wiegen	Verb	2	delete		same word in English, joined with sense 1
+wiegen	Verb	3	delete		marginal use
+wiegen	Verb	1	pattern	jdn/etw(A) wiegen	joined with the sense "measure the weight of"
+wiegen	Verb	1	english	to weigh (have a certain weight; also: find out the weight of)	
+einnehmen	Verb	2	delete		marginal use
+einnehmen	Verb	3	delete		marginal use
+ernähren	Verb	2	delete		marginal use
+behindert	Verb	1	delete		S3.1 rule 3: behindert has a sense of its own as an adjective
+brechen	Verb	3	delete		same word in English
+brechen	Verb	4	delete		marginal use
+Spritze	Substantiv	2	delete		marginal use
+Gewicht	Substantiv	2	delete		same word in English
+Gewicht	Substantiv	3	delete		same word in English
+Körperteil	Substantiv	1	form:gender	m	the neuter is rare
+pflegen	Verb	2	delete		marginal use
+pflegen	Verb	3	delete		marginal formal use
+Verletzung	Substantiv	2	delete		marginal use
+Bewegung	Substantiv	3	delete		same word in English
+abnehmen	Verb	5	delete		marginal colloquial use
+aufrufen	Verb	3	delete		marginal use
+atmen	Verb	1	example	Bitte atmen Sie ruhig und tief.	the first example showed einatmen and ausatmen
+Tod	Substantiv	1	form:plural	-	Goethe list gives no plural; the plural is rare
+Wirtschaft	Substantiv	1	form:plural	-	Goethe list gives no plural; the plural is rare
+überzeugen	Verb	2	delete		marginal use
+Anforderung	Substantiv	2	delete		marginal formal use
+eventuell	Adjektiv	1	english	possibly, maybe; possible (not: eventually)	false friend
+Besprechung	Substantiv	2	delete		marginal use
+Sitzung	Substantiv	2	delete		same word in English, joined with sense 1
+Sitzung	Substantiv	3	delete		same word in English
+Sitzung	Substantiv	1	english	meeting, session (of a council or committee; also one session of a therapy)	
+übernehmen	Verb	3	delete		marginal use
+führen	Verb	5	delete		same word in English, joined with sense 1
+führen	Verb	6	delete		marginal use
+führen	Verb	7	delete		marginal use
+führen	Verb	1	english	to lead, to guide (a person somewhere; also of a road: to lead somewhere)	
+bearbeiten	Verb	3	delete		marginal colloquial use
+Betrieb	Substantiv	3	delete		marginal colloquial use
+Kenntnis	Substantiv	1	form:gender	pl	used only in the plural in this sense
+Kenntnis	Substantiv	1	english	knowledge, skills (of a subject)	
+Kenntnis	Substantiv	2	delete		marginal formal use
+Lösung	Substantiv	2	delete		same word in English
+Unternehmen	Substantiv	2	delete		marginal use
+lösen	Verb	2	delete		marginal use
+lösen	Verb	3	register	formal	official language of transport companies
+leiten	Verb	2	delete		marginal use
+leiten	Verb	3	delete		marginal use
+Schicht	Substantiv	2	delete		marginal use
+Schicht	Substantiv	3	delete		marginal use
+Berufserfahrung	Substantiv	1	form:plural	Berufserfahrungen	both references give the plural and it is in use
+schaffen	Verb	1	pattern	etw(A) schaffen | es zu+Inf schaffen	the infinitive needs the correlate es
+schaffen	Verb	3	delete		marginal use
+schaffen	Verb	4	delete		marginal colloquial use
+Verantwortung	Substantiv	1	form:plural	-	the plural is rare
+Anerkennung	Substantiv	2	delete		same word in English, joined with sense 1
+Anerkennung	Substantiv	1	english	recognition (official, of a qualification; also praise for good work)	
+Plan	Substantiv	2	delete		same word in English
+Maschine	Substantiv	3	delete		marginal colloquial use
+Chemie	Substantiv	1	form:plural	-	no plural
+Chemie	Substantiv	2	delete		marginal colloquial use
+Studium	Substantiv	2	delete		marginal formal use
+Nachhilfe	Substantiv	1	form:plural	Nachhilfen	Goethe list gives the plural
+streng	Adjektiv	2	delete		marginal use
+streng	Adjektiv	3	delete		marginal use
+Note	Substantiv	3	delete		marginal use
+unterrichten	Verb	1	pattern	(jdn/etw(A)) unterrichten | jdn unterrichten in+D	person and subject are not both accusative objects
+unterrichten	Verb	2	delete		marginal formal use
+Schulsache	Substantiv	1	form:gender	pl	used only in the plural in this sense
+Schulsache	Substantiv	1	english	school things (bag, books, supplies)	
+Bildung	Substantiv	2	delete		marginal use
+Schulpflicht	Substantiv	1	form:plural	-	the plural is not in use
+Abitur	Substantiv	1	form:plural	-	Goethe list gives no plural; the plural is rare
+allgemein	Adjektiv	2	delete		same word in English
+Kunst	Substantiv	2	delete		same word in English
+Literatur	Substantiv	1	form:plural	-	Goethe list gives no plural; the plural is rare
+Kultur	Substantiv	2	delete		same word in English
+Roman	Eigenname	1	delete		first names are not taught
+Märchen	Substantiv	2	delete		marginal colloquial use
+anhören	Verb	3	delete		marginal use
+Instrument	Substantiv	2	delete		same word in English
+Ball	Substantiv	2	delete		marginal use, same word in English
+treiben	Verb	2	delete		marginal use
+treiben	Verb	3	delete		marginal use
+zeichnen	Verb	2	delete		business jargon
+Mannschaft	Substantiv	2	delete		marginal use
+springen	Verb	2	delete		marginal use
+sammeln	Verb	2	delete		marginal use
+sammeln	Verb	3	delete		marginal use
+Tipp	Substantiv	2	delete		marginal use
+Krimi	Substantiv	2	delete		marginal colloquial use
+Ausstellung	Substantiv	2	delete		marginal formal use
+Neujahr	Substantiv	1	form:plural	-	the plural is not in use
+gewinnen	Verb	3	delete		marginal use
+gewinnen	Verb	4	delete		marginal use
+gewinnen	Verb	5	delete		marginal use
+mitmachen	Verb	2	delete		marginal use
+mitmachen	Verb	3	delete		marginal colloquial use
+weggehen	Verb	3	delete		same words in English, joined with sense 1
+weggehen	Verb	1	english	to leave, to go away (from a place; also of pain or a stain: to disappear)	
+organisieren	Verb	2	delete		marginal colloquial use
+erfahren	Verb	2	delete		marginal formal use
+Maus	Substantiv	2	delete		same word in English
+Maus	Substantiv	3	delete		marginal colloquial use
+anschließen	Verb	2	pattern	sich(A) (jdm/etw(D)) anschließen	the dative is optional
+anschließen	Verb	3	pattern	etw(A) anschließen (an+A/an+D)	both cases are in use
+anschließen	Verb	4	delete		marginal use
+anhängen	Verb	2	delete		marginal colloquial use
+Anhang	Substantiv	2	delete		marginal colloquial use
+Programm	Substantiv	2	delete		same word in English, joined with sense 1
+Programm	Substantiv	3	delete		same word in English
+Programm	Substantiv	1	english	programme (schedule of events, of TV or radio; also a computer program or the setting of a machine)	
+Werbung	Substantiv	1	form:plural	Werbungen	Goethe list gives the plural
+herausfinden	Verb	2	delete		marginal use
+Ton	Substantiv	2	delete		marginal use
+Ton	Substantiv	3	delete		marginal use
+klingen	Verb	2	delete		marginal use
+tief	Adjektiv	3	delete		same word in English
+trocken	Adjektiv	2	delete		same word in English
+trocken	Adjektiv	3	delete		same word in English
+Klima	Substantiv	1	form:plural	-	Goethe list gives no plural; the plurals are technical
+Klima	Substantiv	2	delete		same word in English
+Schwein	Substantiv	2	delete		insult
+Landschaft	Substantiv	2	delete		marginal use
+flach	Adjektiv	3	delete		marginal use
+Stern	Eigenname	1	delete		names of magazines are not taught
+Blitz	Substantiv	2	delete		marginal use
+Sand	Substantiv	1	form:plural	-	Goethe list gives no plural; the plurals are technical
+Kälte	Substantiv	2	delete		marginal use
+Wärme	Substantiv	2	delete		same word in English
+Feld	Substantiv	2	delete		same word in English, joined with sense 1
+Feld	Substantiv	3	delete		same word in English, joined with sense 1
+Feld	Substantiv	4	delete		same word in English
+Feld	Substantiv	1	english	field (farmland; also a field on a form or screen, a sports field)	
+wild	Adjektiv	2	delete		same word in English
+wild	Adjektiv	3	delete		marginal use
+wild	Adjektiv	4	delete		marginal colloquial use
+stechen	Verb	3	delete		marginal use
+stechen	Verb	4	delete		marginal use
+Energie	Substantiv	2	delete		same word in English
+Umwelt	Substantiv	1	form:plural	-	Goethe list gives no plural
+Bevölkerung	Substantiv	1	form:plural	-	Goethe list gives no plural; the plural is rare
+Migrationshintergrund	Substantiv	1	form:plural	-	the plural is rare
+Integration	Substantiv	1	form:plural	Integrationen	Goethe list gives the plural
+Gott	Substantiv	2	delete		same word in English, joined with sense 1
+Gott	Substantiv	1	form:plural	Götter	the plural of the joined sense
+Gott	Substantiv	1	english	God; a god	
+historisch	Adjektiv	2	delete		same word in English
+sozial	Adjektiv	2	delete		marginal use
+Wahlrecht	Substantiv	1	form:plural	-	the plural is not in use
+Wahlrecht	Substantiv	2	delete		marginal use
+Einheit	Substantiv	3	delete		marginal use
+Bayern	Substantiv	1	delete		S3.1 rule 3: Bayern has a sense of its own as a name
+Bayern	Eigenname	2	delete		names of clubs are not taught
+bestimmen	Verb	2	delete		marginal use
+bestimmen	Verb	3	delete		marginal use
+bestimmen	Verb	4	delete		marginal use
+jüdisch	Adjektiv	1	example	Das Jüdische Museum in Berlin ist sehr bekannt.	the name of the museum is written with a capital letter
+erlauben	Verb	2	delete		marginal use
+Gesetz	Substantiv	2	delete		same word in English
+Verbrechen	Verb	1	delete		S3.1 rule 3: Verbrechen has a sense of its own as a noun
+Flucht	Substantiv	1	form:plural	-	Goethe list gives no plural
+Gerechtigkeit	Substantiv	1	form:plural	-	the plural is not in use
+Glaube	Substantiv	1	form:plural	-	the plural is not in use
+Glaube	Substantiv	2	delete		joined with sense 1
+Glaube	Substantiv	1	english	faith, belief (religious; also trust in someone or something)	
+Sicherheit	Substantiv	1	form:plural	Sicherheiten	Goethe list gives the plural
+Sicherheit	Substantiv	2	form:plural	Sicherheiten	Goethe list gives the plural
+Sicherheit	Substantiv	3	delete		marginal use
+Toleranz	Substantiv	1	form:plural	-	the plural is technical
+Partei	Substantiv	2	delete		same word in English
+Partei	Substantiv	3	delete		marginal use
+Respekt	Interjektion	1	delete		marginal colloquial use
+Demonstration	Substantiv	2	delete		same word in English
+Gleichberechtigung	Substantiv	1	form:plural	-	the plural is not in use
+Meinungsfreiheit	Substantiv	1	form:plural	-	the plural is not in use
+Würde	Substantiv	1	form:plural	-	the plural is not in use in this sense
+Religion	Substantiv	2	delete		same word in English
+Religionsfreiheit	Substantiv	1	form:plural	-	the plural is not in use
+Christentum	Substantiv	1	form:plural	-	the plural is not in use
+Islam	Substantiv	1	form:plural	-	the plural is not in use
+Judentum	Substantiv	1	form:plural	-	the plural is not in use
+Politik	Substantiv	1	form:plural	-	Goethe list gives no plural
+Politik	Substantiv	2	form:plural	-	Goethe list gives no plural
+öffentlich	Adjektiv	2	delete		same word in English
+Mauer	Substantiv	2	delete		clear from sense 1
+Wiedervereinigung	Substantiv	1	form:plural	-	the plural is not in use
+Gewalt	Substantiv	1	form:plural	Gewalten	Goethe list gives the plural
+Gewalt	Substantiv	2	delete		marginal use
+Gesellschaft	Substantiv	2	delete		marginal use
+Gesellschaft	Substantiv	3	delete		marginal use
+Gesellschaft	Substantiv	4	delete		marginal use
+Verfassung	Substantiv	2	delete		marginal use
+Grundgesetz	Substantiv	1	form:plural	-	the plural is not in use
+arm	Adjektiv	2	delete		same word in English
+arm	Adjektiv	3	delete		marginal use
+reich	Adjektiv	2	delete		same word in English
+Sachsen	Substantiv	1	delete		S3.1 rule 3: Sachsen has a sense of its own as a name
+Bundestag	Substantiv	1	form:plural	-	the plural is not in use
+Bundesrat	Substantiv	1	form:plural	-	the plural is not in use
+Gegenwart	Substantiv	2	delete		marginal formal use
+Kleinschreibung	Substantiv	1	form:plural	-	the plural is not in use
+bloß	Adjektiv	1	delete		marginal use
+bloß	Adjektiv	2	delete		marginal use
+Aufbau	Substantiv	1	form:plural	-	the plural Aufbauten belongs to a technical sense
+Aufbau	Substantiv	2	form:plural	-	the plural Aufbauten belongs to a technical sense
+belegen	Verb	3	delete		marginal use
+belegen	Verb	4	delete		marginal use; the adjective belegt has it
+Kreis	Substantiv	2	delete		same word in English
+bilden	Verb	2	delete		marginal use
+bilden	Verb	3	delete		marginal use, same word in English
+bilden	Verb	4	delete		marginal use
+Chinese	Substantiv	2	delete		colloquial; the same use is taught with Italiener
+Grieche	Substantiv	2	delete		colloquial; the same use is taught with Italiener
+Inder	Substantiv	2	delete		colloquial; the same use is taught with Italiener
+Japaner	Substantiv	2	delete		colloquial; the same use is taught with Italiener
+Mexikaner	Substantiv	2	delete		colloquial; the same use is taught with Italiener
+Objekt	Substantiv	2	delete		same word in English
+Objekt	Substantiv	3	delete		marginal use
+Subjekt	Substantiv	2	delete		pejorative, marginal
+entsprechend	Adjektiv	2	delete		joined with sense 1
+entsprechend	Adjektiv	1	english	appropriate, corresponding (to); relevant (the one in question: das entsprechende Formular)	
+ergeben	Verb	3	delete		marginal use
+weiterhin	Adverb	2	delete		marginal formal use
+zusammenfassen	Verb	2	delete		marginal use
+Stichwort	Substantiv	2	delete		marginal use
+ansonsten	Adverb	2	delete		same word in English, joined with sense 1
+ansonsten	Adverb	1	english	otherwise (apart from that; also: or else)	
+Genus	Substantiv	1	example	Das Genus von „Mädchen“ ist Neutrum.	the gender is named Neutrum, not neutral
+zusammensetzen	Verb	3	delete		marginal use
+entsprechen	Verb	2	delete		marginal formal use
+verständlich	Adjektiv	2	delete		same word in English
+Schrift	Substantiv	3	delete		marginal use
+Vergleich	Substantiv	2	delete		marginal use
+grundsätzlich	Adjektiv	2	delete		joined with sense 1
+grundsätzlich	Adjektiv	3	delete		joined with sense 1
+grundsätzlich	Adjektiv	1	english	in principle, as a rule (with possible exceptions); also: fundamental	
+ausdrücken	Verb	2	delete		marginal use
+ausdrücken	Verb	3	delete		marginal use
+begründen	Verb	2	delete		marginal formal use
+Fantasie	Substantiv	2	delete		same word in English, joined with sense 1
+Fantasie	Substantiv	1	form:plural	Fantasien	the plural of the joined sense
+Fantasie	Substantiv	1	english	imagination; fantasy (something imagined)	
+oberflächlich	Adjektiv	2	delete		same word in English
+genial	Adjektiv	2	delete		joined with sense 1
+genial	Adjektiv	1	english	brilliant, ingenious (colloquially also: great, awesome)	
+Wirklichkeit	Substantiv	1	form:plural	-	the plural is not in use
+zusammenkommen	Verb	2	delete		marginal use
+zusammenkommen	Verb	3	delete		marginal colloquial use
+Wille	Substantiv	1	form:plural	-	the plural is not in use
+trauen	Verb	3	delete		marginal use
+Verlobte	Substantiv	1	form:gender	m | f	adjectival noun: der Verlobte, die Verlobte
+Objekt	Substantiv	1	english	object (a thing; in grammar: the object of a verb)	
+fürchten	Verb	2	delete		joined with sense 1
+fürchten	Verb	1	pattern	sich(A) fürchten (vor+D) | jdn/etw(A)/dass… fürchten	
+fürchten	Verb	1	english	to be afraid (of), to fear (also: Ich fürchte, dass… = I am afraid that…)	
+Zwilling	Substantiv	2	delete		marginal use
+äußern	Verb	3	delete		marginal use
+auftauchen	Verb	2	delete		marginal use
+verwirrt	Verb	1	delete		S3.1 rule 3: verwirrt has a sense of its own
+Panik	Substantiv	1	form:plural	-	the plural is not in use
+eingebildet	Verb	1	delete		S3.1 rule 3: eingebildet has a sense of its own
+eingebildet	Adjektiv	2	delete		marginal use
+versprechen	Verb	3	delete		marginal use
+quatschen	Verb	2	delete		joined with sense 1
+quatschen	Verb	1	english	to chat (also: to talk nonsense)	
+Einstellung	Substantiv	4	delete		marginal formal use
+Verständnis	Substantiv	2	delete		joined with sense 1
+Verständnis	Substantiv	1	form:plural	-	the plural is not in use
+Verständnis	Substantiv	1	english	understanding, sympathy (for someone's situation); also comprehension (of a text)	
+Verhältnis	Substantiv	3	delete		marginal use
+Verhältnis	Substantiv	4	delete		marginal use
+Ehrlichkeit	Substantiv	1	form:plural	-	the plural is not in use
+Höflichkeit	Substantiv	1	form:plural	-	the plural is rare
+unverschämt	Adjektiv	2	delete		joined with sense 1
+unverschämt	Adjektiv	1	english	impudent, rude (behaviour, person); also outrageous (a price)	
+Verhalten	Substantiv	1	form:plural	-	the plural is not in use
+umgehen	Verb	3	delete		marginal use
+schlagen	Verb	2	delete		joined with sense 1
+schlagen	Verb	3	delete		same word in English
+schlagen	Verb	4	delete		marginal use
+schlagen	Verb	1	english	to hit, to strike, to beat (also: to beat an opponent in a game)	
+Angehörige	Substantiv	2	delete		marginal formal use
+Aufmerksamkeit	Substantiv	2	delete		marginal use
+wahnsinnig	Adjektiv	2	delete		joined with sense 1
+wahnsinnig	Adjektiv	1	english	extremely, insanely (intensifying: wahnsinnig teuer); crazy, insane	
+Einrichtung	Substantiv	3	delete		marginal use
+Niederlassungserlaubnis	Substantiv	1	german	unbefristeter Aufenthaltstitel für Ausländer	the Niederlassungserlaubnis is not a kind of Aufenthaltserlaubnis
+ausschreiben	Verb	3	delete		marginal use
+Aussage	Substantiv	2	delete		marginal use
+zutreffend	Adjektiv	2	delete		joined with sense 1
+zutreffend	Adjektiv	1	english	accurate, correct; applicable (on forms: Zutreffendes bitte ankreuzen)	
+zutreffen	Verb	2	delete		joined with sense 1
+zutreffen	Verb	1	pattern	zutreffen (auf+A)	
+zutreffen	Verb	1	english	to be true, to be correct; to apply (to someone or something)	
+Anlage	Substantiv	1	register	neutral	the usual term in letters
+Anlage	Substantiv	3	delete		marginal use
+Beratung	Substantiv	2	delete		marginal formal use
+formell	Adjektiv	2	delete		same word in English
+formell	Adjektiv	1	english	formal (official, following the prescribed rules; also of manner: polite and distant)	
+Versicherte	Substantiv	1	form:gender	m | f	adjectival noun: der Versicherte, die Versicherte
+Sozialhilfe	Substantiv	1	form:plural	-	the plural is not in use
+Vorgang	Substantiv	2	delete		marginal formal use
+Couch	Substantiv	1	form:plural	Couchs	Goethe B1 list
+Kiste	Substantiv	2	delete		marginal colloquial use
+Hammer	Substantiv	2	delete		idiom
+decken	Verb	3	delete		marginal use
+decken	Verb	4	delete		marginal use
+auspacken	Verb	2	delete		marginal colloquial use
+loswerden	Verb	2	delete		marginal colloquial use
+Fleck	Substantiv	2	delete		joined with sense 1
+Fleck	Substantiv	1	english	stain, spot (of dirt; also a patch of another colour: ein blauer Fleck = a bruise)	
+Gegenstand	Substantiv	2	delete		marginal formal use
+Schimmel	Substantiv	2	delete		marginal use
+ordentlich	Adjektiv	3	delete		marginal colloquial use
+ordentlich	Adjektiv	4	delete		marginal formal use
+Imbiss	Substantiv	2	delete		joined with sense 1
+Imbiss	Substantiv	1	english	snack bar, food stand; also a snack (light meal)	
+Apfelsine	Substantiv	1	english	orange (fruit; northern German word for Orange)	
+Zimt	Substantiv	1	form:plural	-	the plural is not in use
+Haferflocke	Substantiv	1	form:gender	pl	used in the plural
+Haferflocke	Substantiv	1	english	rolled oats, oat flakes	
+Speck	Substantiv	1	form:plural	-	the plural is not in use
+Speck	Substantiv	2	delete		marginal colloquial use
+Toast	Substantiv	2	delete		same word in English
+Pilz	Substantiv	2	delete		marginal use; the usual word is Fußpilz
+Brokkoli	Substantiv	1	form:plural	-	used as a mass noun; the plural is rare
+Mais	Substantiv	1	form:plural	-	the plural is not in use
+Traube	Substantiv	2	delete		marginal use
+Blumenkohl	Substantiv	1	form:plural	-	used as a mass noun; the plural is rare
+Rotkohl	Substantiv	1	form:plural	-	used as a mass noun; the plural is rare
+Pflaume	Substantiv	2	delete		insult, marginal
+Sekt	Substantiv	1	form:plural	-	the plural names sorts only
+Senf	Substantiv	1	form:plural	-	the plural names sorts only
+reif	Adjektiv	3	delete		marginal colloquial use
+Prost	Interjektion	1	register	neutral	used in all settings
+Prost	Interjektion	1	lemma	prost	the interjection is written with a small letter
+Prost	Interjektion	1	pattern	prost	
+Servus	Interjektion	1	lemma	servus	the interjection is written with a small letter
+Servus	Interjektion	1	pattern	servus	
+Würstchen	Substantiv	2	delete		insult, marginal
+Qualität	Substantiv	2	delete		same word in English
+beige	Adjektiv	1	example	Ihr Mantel ist beige.	the declined form is colloquial
+Garantie	Substantiv	2	delete		same word in English, joined with sense 1
+Garantie	Substantiv	1	pattern	Garantie (auf+A/für+A/dass…)	
+Garantie	Substantiv	1	english	guarantee, warranty (on a product; also an assurance that something will happen)	
+Schreibware	Substantiv	1	form:gender	pl	used in the plural
+Schreibware	Substantiv	1	english	stationery	
+herausgeben	Verb	3	delete		marginal use
+Shorts	Substantiv	1	form:gender	pl	plural only
+Shorts	Substantiv	1	form:genitive	-	plural only
+BH	Substantiv	1	form:plural	BHs	the plural in ordinary use
+Muster	Substantiv	3	delete		marginal use
+Muster	Substantiv	4	delete		same word in English
+Inflation	Substantiv	1	form:plural	-	the plural is rare
+verlaufen	Verb	3	delete		marginal use
+umsehen	Verb	2	delete		joined with sense 1
+umsehen	Verb	1	pattern	sich(A) umsehen (nach+D)	
+umsehen	Verb	1	english	to look around (with nach: to look for)	
+Stadtmitte	Substantiv	1	form:plural	-	the plural is rare
+Reiseführer	Substantiv	2	delete		joined with sense 1
+Reiseführer	Substantiv	1	english	guidebook, travel guide (the book; also the person: tour guide)	
+erwischen	Verb	2	delete		same word in English, joined with sense 1
+erwischen	Verb	3	delete		marginal use
+erwischen	Verb	1	pattern	jdn/etw(A) erwischen (bei+D)	
+erwischen	Verb	1	english	to catch (just reach: the bus; also catch someone doing something wrong)	
+östlich	Adjektiv	2	delete		same word in English
+westlich	Adjektiv	2	delete		same word in English
+übersehen	Verb	2	delete		marginal formal use
+weitergehen	Verb	2	delete		joined with sense 1
+weitergehen	Verb	1	pattern	weitergehen | es weitergehen (mit+D)	
+weitergehen	Verb	1	english	to go on, to continue (also: to walk on)	
+weitergehen	Verb	1	example	Nach der Pause geht es mit dem Kurs weiter.	
+befinden	Verb	1	register	neutral	ordinary standard German
+Verbindung	Substantiv	2	delete		same word in English
+Verbindung	Substantiv	3	delete		same word in English
+Verbindung	Substantiv	1	pattern	Verbindung (zu+D)	
+Verbindung	Substantiv	1	english	connection (bus, train; phone, internet; also contact or link between people or things)	
+orientieren	Verb	2	delete		marginal use
+Einsatz	Substantiv	2	delete		marginal formal use
+Einsatz	Substantiv	3	form:plural	-	no plural in this sense
+Behandlung	Substantiv	2	delete		same word in English
+Behandlung	Substantiv	3	delete		same word in English
+Behandlung	Substantiv	1	english	treatment (medical; also the way a person is treated)	
+Creme	Substantiv	2	delete		same word in English
+stürzen	Verb	2	delete		marginal use
+stürzen	Verb	3	delete		marginal use
+stürzen	Verb	4	delete		marginal use
+feststellen	Verb	2	delete		marginal use
+umknicken	Verb	2	delete		marginal use
+Knöchel	Substantiv	2	delete		marginal use
+Verletzte	Substantiv	1	form:gender	m | f	adjectival noun: der Verletzte, die Verletzte
+aushalten	Verb	2	delete		pejorative, marginal
+Organ	Substantiv	2	delete		marginal formal use
+Kraft	Substantiv	2	delete		marginal use
+Kraft	Substantiv	3	delete		marginal formal use
+Ohnmacht	Substantiv	2	delete		marginal use
+Kur	Substantiv	2	delete		marginal use
+Mittel	Substantiv	3	delete		marginal formal use
+Folge	Substantiv	3	delete		marginal use
+Unglück	Substantiv	2	form:plural	-	no plural in this sense
+Interview	Substantiv	1	english	interview (by the press, radio or TV; a job interview is a Vorstellungsgespräch)	
+Betriebsrat	Substantiv	2	delete		marginal use
+handeln	Verb	5	delete		marginal use
+Geschäftsmann	Substantiv	1	form:plural	Geschäftsleute	the usual plural
+Sonstiges	Substantiv	1	form:gender	-	used without article; das Sonstiges does not exist
+Schwäche	Substantiv	2	delete		same word in English
+Schwäche	Substantiv	3	delete		same word in English
+Schwäche	Substantiv	1	english	weakness (weak point, fault; also lack of strength)	
+Beförderung	Substantiv	2	delete		marginal formal use
+Qualifikation	Substantiv	2	delete		same word in English
+verlangen	Verb	2	delete		marginal use
+verlangen	Verb	3	delete		marginal use
+Stärke	Substantiv	2	delete		same word in English, joined with sense 1
+Stärke	Substantiv	3	delete		marginal use
+Stärke	Substantiv	1	form:plural	Stärken	the plural of the joined sense
+Stärke	Substantiv	1	english	strength (strong point: Stärken und Schwächen; also force, power)	
+Stärke	Substantiv	1	example	Was sind Ihre Stärken und Schwächen?	Stärke in den Armen is not idiomatic
+Leistung	Substantiv	3	delete		marginal use
+Maler	Substantiv	2	delete		same word in English, joined with sense 1
+Maler	Substantiv	1	english	painter (craftsman who paints walls; also an artist)	
+einschreiben	Verb	1	pattern	jdn einschreiben (für+A)	the reflexive is not inherent
+Architektur	Substantiv	1	form:plural	-	the plural is rare
+Geographie	Substantiv	1	form:plural	-	the plural is not in use
+Jura	Substantiv	1	form:gender	-	used without article: Jura studieren
+Jura	Substantiv	1	form:genitive	-	used without article
+Psychologie	Substantiv	1	form:plural	-	the plural is not in use
+Aufsatz	Substantiv	2	delete		marginal use
+ausreichend	Adjektiv	2	delete		joined with sense 1
+ausreichend	Adjektiv	1	english	sufficient, enough (also: school grade 4)	
+mangelhaft	Adjektiv	2	delete		joined with sense 1
+mangelhaft	Adjektiv	1	english	deficient, faulty (also: school grade 5)	
+ungenügend	Adjektiv	2	delete		joined with sense 1
+ungenügend	Adjektiv	1	english	insufficient, inadequate (also: school grade 6)	
+theoretisch	Adjektiv	2	delete		same word in English, joined with sense 1
+theoretisch	Adjektiv	1	english	theoretical (relating to theory); as an adverb: in theory	
+weiterführend	Adjektiv	2	delete		marginal use
+amüsieren	Verb	2	delete		joined with sense 1
+amüsieren	Verb	3	delete		same word in English
+amüsieren	Verb	1	pattern	sich(A) amüsieren (über+A)	
+amüsieren	Verb	1	english	to have fun, to enjoy oneself (with über: to be amused by, to laugh at)	
+angeln	Verb	2	delete		marginal colloquial use
+klassisch	Adjektiv	2	delete		same word in English, joined with sense 1
+klassisch	Adjektiv	1	english	classical (music, art); also classic (typical: ein klassischer Fehler)	
+Star	Substantiv	2	delete		marginal use
+Führung	Substantiv	3	delete		marginal use
+Führung	Substantiv	1	form:plural	-	no plural in this sense
+surfen	Verb	2	delete		same word in English, joined with sense 1
+surfen	Verb	1	form:auxiliary	haben | sein	Goethe B1 list: ist/hat gesurft
+surfen	Verb	1	english	to surf (the internet; also on waves)	
+verkleiden	Verb	2	delete		marginal use
+Kostüm	Substantiv	1	example	Zu Fasching tragen die Kinder bunte Kostüme.	ein Kostüm als Feuerwehrmann is not idiomatic
+Kostüm	Substantiv	2	delete		marginal use
+Maske	Substantiv	2	delete		same word in English
+Allerheiligen	Substantiv	1	form:plural	-	the plural is not in use
+Advent	Substantiv	2	delete		joined with sense 1
+Advent	Substantiv	1	form:plural	-	the plural is rare
+Advent	Substantiv	1	english	Advent (the weeks before Christmas; der erste Advent = the first Sunday in Advent)	
+Christkind	Substantiv	2	delete		marginal use
+Christkind	Substantiv	1	form:plural	-	the plural is not in use
+Titel	Substantiv	2	delete		same word in English
+Titel	Substantiv	3	delete		same word in English
+Titel	Substantiv	1	english	title (of a book, film, song; also an academic title such as Dr., or a title in sport)	
+Wettbewerb	Substantiv	2	delete		same word in English
+Wettbewerb	Substantiv	1	english	competition, contest (an event; also competition between businesses)	
+fantastisch	Adjektiv	2	delete		marginal use
+Vorstellung	Substantiv	3	delete		marginal use
+Band	Substantiv	4	delete		marginal use
+abschalten	Verb	2	delete		same word in English, joined with sense 1
+abschalten	Verb	1	pattern	(etw(A)) abschalten	
+abschalten	Verb	1	english	to switch off (a device; colloquially also: to switch off mentally, to unwind)	
+Höhepunkt	Substantiv	2	delete		marginal use
+Rolle	Substantiv	3	delete		marginal use
+checken	Verb	2	delete		marginal slang
+Symbol	Substantiv	2	delete		same word in English
+Symbol	Substantiv	1	english	symbol (that stands for an idea; also an icon on a screen)	
+Netzwerk	Substantiv	2	delete		same word in English
+Plattform	Substantiv	2	delete		same word in English
+Version	Substantiv	2	delete		same word in English
+starten	Verb	3	delete		joined with sense 2
+starten	Verb	2	english	to start, to begin (an event, a course); also to take off (a plane), to set off	
+erscheinen	Verb	2	delete		same word in English, joined with sense 1
+erscheinen	Verb	3	delete		marginal formal use
+erscheinen	Verb	1	english	to appear, to show up (at a place, on a screen; also of a book or newspaper: to come out)	
+einfügen	Verb	2	delete		marginal use
+Hintergrund	Substantiv	2	delete		same word in English
+Hintergrund	Substantiv	3	delete		same word in English
+Hintergrund	Substantiv	1	english	background (of a picture or scene; also the circumstances behind something, or a person's origin and training)	
+Inhalt	Substantiv	2	delete		same word in English
+Inhalt	Substantiv	1	english	contents (of a container; also the content of a text, film or conversation)	
+verbinden	Verb	2	delete		same word in English, joined with sense 1
+verbinden	Verb	3	delete		marginal use
+verbinden	Verb	1	english	to connect, to link (also on the phone: to put someone through)	
+Spitze	Substantiv	2	delete		same word in English
+Spitze	Substantiv	3	delete		marginal use
+Donner	Substantiv	1	form:plural	Donner	Goethe B1 list
+Samen	Substantiv	2	delete		marginal use
+bedecken	Verb	1	pattern	jdn/etw(A) bedecken (mit+D)	
+alternativ	Adjektiv	2	delete		same word in English
+vermutlich	Adjektiv	1	english	presumably, probably; before a noun: presumed, probable	
+Celsius	Substantiv	1	form:gender	-	used without article: 25 Grad Celsius
+Celsius	Substantiv	1	form:plural	-	no plural
+glatt	Adjektiv	3	delete		same word in English
+glatt	Adjektiv	4	delete		marginal colloquial use
+glatt	Adjektiv	1	form:comparative	glatter	the usual form
+glatt	Adjektiv	1	form:superlative	glattesten	the usual form
+glatt	Adjektiv	2	form:comparative	glatter	the usual form
+glatt	Adjektiv	2	form:superlative	glattesten	the usual form
+gießen	Verb	3	delete		same word in English
+neutral	Adjektiv	2	delete		same word in English
+ursprünglich	Adjektiv	2	delete		marginal use
+Rede	Substantiv	2	delete		idiom
+fordern	Verb	2	delete		marginal use
+fordern	Verb	3	delete		marginal use
+Unabhängigkeit	Substantiv	1	form:plural	-	the plural is not in use
+Nachkriegszeit	Substantiv	1	form:plural	-	the plural is not in use
+Organisation	Substantiv	2	delete		same word in English
+Organisation	Substantiv	1	english	organization (a group; also the arranging of something)	
+fördern	Verb	2	delete		marginal use
+liberal	Adjektiv	2	delete		same word in English
+engagieren	Verb	2	delete		marginal use
+Bundesstaat	Substantiv	1	example	Kalifornien ist ein Bundesstaat der USA.	Alaska is the largest state by area
+Bundesstaat	Substantiv	2	delete		joined with sense 1
+Bundesstaat	Substantiv	1	english	state (member of a federation, e.g. a US state; also a federal state as a whole)	
+einführen	Verb	2	delete		same word in English
+kritisch	Adjektiv	2	delete		same word in English
+Volk	Substantiv	2	delete		same word in English
+Bund	Substantiv	3	delete		marginal use
+Bund	Substantiv	4	delete		marginal colloquial use
+Wehrdienst	Substantiv	1	form:plural	-	the plural is not in use
+Entwicklung	Substantiv	2	delete		same word in English
+Zuwanderung	Substantiv	1	form:plural	-	the plural is rare
+abhängig	Adjektiv	2	delete		same word in English, joined with sense 1
+abhängig	Adjektiv	1	english	dependent (on someone or something; also on a drug: addicted)	
+verfolgen	Verb	2	delete		same word in English, joined with sense 1
+verfolgen	Verb	4	delete		marginal use
+verfolgen	Verb	1	english	to follow, to chase (someone moving; also to follow the news or an event closely)	
+Bundesverfassungsgericht	Substantiv	1	form:plural	-	there is only one
+Spitze	Substantiv	1	english	point, tip (pointed end); peak, top (also the leading position: an der Spitze stehen)	
+Macht	Substantiv	1	english	power (control, influence over others; also a powerful state: die großen Mächte)	
+Weimarer	Substantiv	1	delete		marginal use
+Union	Substantiv	2	form:plural	-	a name for two parties
+so	Adverb	4	form:comparative	-	no comparison
+so	Adverb	4	form:superlative	-	no comparison
+Punkt	Adverb	4	form:comparative	-	no comparison
+Punkt	Adverb	4	form:superlative	-	no comparison
+Hilfe	Substantiv	1	form:plural	-	Goethe: Sg.
+Mittag	Substantiv	2	form:plural	Mittage	as sense 1
+Wasser	Substantiv	1	form:plural	-	Goethe: Sg.
+frisch	Adjektiv	1	form:superlative	frischesten	
+frisch	Adjektiv	2	form:superlative	frischesten	
+grau	Adjektiv	1	form:superlative	grauesten | grausten	as blau, genau
+Ausdruck	Substantiv	3	delete		same word in English
+Ausdruck	Substantiv	1	english	expression (a word or phrase; also the expression of a feeling, e.g. on a face)	
+Präsens	Substantiv	1	form:plural	-	the plural is technical
+Raum	Substantiv	3	form:plural	Räume	
