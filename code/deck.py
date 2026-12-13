@@ -38,7 +38,7 @@ FORM_MODEL = 1765000000003
 NOTE_BASE = 1765000100000
 CARD_BASE = 1765000200000
 CREATED = 1765000000              # fixed, so that a build is reproducible
-RELEASED = 1797120000             # 13 December 2026
+RELEASED = 1797206400             # 14 December 2026
 SOURCE = "german-2"
 CSS = """.card { font-family: sans-serif; font-size: 22px; text-align: center;
   color: black; background-color: white; }

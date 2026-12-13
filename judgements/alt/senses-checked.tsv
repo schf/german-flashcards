@@ -743,6 +743,7 @@ n	word	how	lemma	pos	sense	rank	pattern	register	english	german	example	changed
 532	herzlich	decided	herzlich	Adjektiv	1	1	herzlich	neutral	warm, cordial (friendly)	warm und freundlich, von Herzen kommend	Wir wurden sehr herzlich empfangen.	
 534	hi	agreed	hi	Interjektion	1	1	hi	colloquial	hi (greeting)	ungezwungener Gruß, hallo	Hi, wie geht's dir?	
 535	reden	decided	reden	Verb	1	1	(etw(A)) reden (mit+D) (über+A/von+D)	neutral	to talk, to speak	sprechen, sich mit jemandem unterhalten	Ich muss mit dir über morgen reden.	
+536	nee	reader	nee	Adverb	1	1	nee	colloquial	no, nope	umgangssprachlich für „nein“	Nee, das mache ich nicht.	added
 537	entschuldigen	decided	entschuldigen	Verb	1	1	sich(A) entschuldigen (bei+D) (für+A)	neutral	to apologize	um Verzeihung bitten	Ich möchte mich bei Ihnen für die Verspätung entschuldigen.	
 537	entschuldigen	decided	entschuldigen	Verb	2	2	jdn/etw(A) entschuldigen	neutral	to excuse, to forgive (a person or a fault)	verzeihen, nachsehen	Entschuldigen Sie bitte die Störung.	
 537	entschuldigen	decided	entschuldigen	Verb	3	3	jdn entschuldigen	neutral	to excuse (someone's absence, e.g. from school or a meeting)	jemandes Fehlen begründen und mitteilen	Ich möchte meine Tochter für heute entschuldigen, sie ist krank.	
