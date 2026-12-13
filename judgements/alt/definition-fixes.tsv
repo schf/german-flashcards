@@ -2,7 +2,6 @@ key	definition	note
 kommen | Verb | 1	sich hierher oder zu jemandem bewegen; einen Ort erreichen	the direction towards the speaker or the goal was missing: the text fitted gehen and fahren as well
 aus | Adverb | 1	nicht eingeschaltet, zum Beispiel das Licht, der Herd oder ein anderes Gerät	"nicht funktioniert" suggested a broken device
 müssen | Verb | 3	sehr wahrscheinlich so sein, zum Beispiel „Er … krank sein“	the verb does not "express" something; say what it means
-leben | Verb | 3	alles, was man im Alltag braucht, mit etwas bezahlen, zum Beispiel mit dem Gehalt	hard to parse
 Montag | Substantiv | 1	erster Tag der Woche, direkt nach dem Wochenende	"Zeit von Mitternacht bis Mitternacht" is not how anyone says "day"; the part "Tag" of the name of a weekday may stand in its definition
 Dienstag | Substantiv | 1	Tag zwischen Montag und Mittwoch	as for Montag
 Donnerstag | Substantiv | 1	Tag zwischen Mittwoch und Freitag	as for Montag
@@ -89,3 +88,97 @@ darstellen | Verb | 2	etwas sein oder bedeuten, zum Beispiel ein Problem oder ei
 Zusatz | Substantiv | 1	etwas Weiteres, das man in ein Lebensmittel mischt oder an einen Text hängt	the sense is wider than an additive in food
 Nationalität | Substantiv | 1	Eigenschaft, Bürger eines bestimmten Staates zu sein, zum Beispiel deutsch oder österreichisch	a nationality is not a state
 Grad | Substantiv | 1	Einheit, in der man die Temperatur misst, zum Beispiel von Wasser oder Luft	without "Winkel", a word outside simple German
+gut | Adjektiv | 2	nur ein bisschen mehr als, vor einer Zahl, zum Beispiel „… eine Stunde“	quotation marks of the example
+sein | Verb | 3	sich auf eine Art fühlen, mit Dativ, zum Beispiel „Mir … kalt“	quotation marks of the example
+sein | Verb | 4	getan werden müssen oder können, mit zu und Infinitiv: „Das … bis morgen zu machen“	quotation marks of the example
+haben | Verb | 2	mit zu und Infinitiv: etwas tun müssen, zum Beispiel „Ich … viel zu tun“	quotation marks of the example
+haben | Verb | 3	jemanden oder etwas nicht mögen, zum Beispiel „Was … du gegen ihn?“	quotation marks of the example
+kommen | Verb | 3	passieren, zum Beispiel „Es … zu einem Unfall“	the example shows "es" and "zu"; quotation marks
+kommen | Verb | 4	eine Idee oder einen Namen finden, zum Beispiel „Ich … nicht auf seinen Namen“	quotation marks of the example
+alt | Adjektiv | 3	früher gehabt, jetzt nicht mehr, zum Beispiel „meine … Wohnung“, Gegenteil: „meine neue Wohnung“	quotation marks of the example
+sehr | Adverb | 1	in hohem Maß, zum Beispiel „Das ist … gut“ oder „Danke …!“	quotation marks of the example
+so | Adverb | 3	ungefähr, in der gesprochenen Sprache, zum Beispiel „Ich komme … gegen acht“	quotation marks of the example
+wissen | Verb | 2	mit zu und Infinitiv: etwas tun können, zum Beispiel „Sie … sich zu helfen“	quotation marks of the example
+Nummer | Substantiv | 2	Größe von Schuhen oder Kleidung als Zahl, zum Beispiel „eine … kleiner“	quotation marks of the example
+Nummer | Substantiv | 3	einzelner Teil im Programm einer Vorstellung, zum Beispiel ein Lied: „die letzte … des Abends“	quotation marks of the example
+sagen | Verb | 2	jemandem bekannt sein, zum Beispiel „Der Name … mir nichts“	quotation marks of the example
+sagen | Verb | 3	für jemanden einen bestimmten Namen benutzen, zum Beispiel „Die Kinder … Oma zu ihr“	"jemanden mit einem Namen nennen" is not German
+in | Adjektiv | 1	gerade modern und beliebt, zum Beispiel „Kurze Haare sind wieder …“	quotation marks of the example
+mit | Adverb | 1	auch, neben anderen, zum Beispiel „Meine Schwester war … dabei“	quotation marks of the example
+noch | Adverb | 2	zusätzlich, zum Beispiel „Möchten Sie … einen Kaffee?“	quotation marks of the example
+noch | Adverb | 4	irgendwann später, aber bevor eine Zeit vorbei ist, zum Beispiel „Ich muss heute … einkaufen“	quotation marks of the example
+verstehen | Verb | 2	mit jemandem gut auskommen, zum Beispiel „Ich … mich gut mit ihr“	quotation marks of the example
+ganz | Adverb | 1	völlig, zu hundert Prozent, zum Beispiel „etwas … vergessen“, „… allein sein“	quotation marks of the examples
+ganz | Adverb | 2	ziemlich, aber nicht sehr; oft in „… gut“, „… nett“, „… okay“	quotation marks of the examples
+später | Adjektiv | 1	erst danach kommend, zum Beispiel „zu einem … Zeitpunkt“ oder „in … Jahren“	"der oder die es erst nach dieser Zeit wurde" was hard to read and fitted persons only
+schreiben | Verb | 2	als Wort oder Name bestimmte Buchstaben haben, zum Beispiel „Wie … sich Ihr Name?“	"auf Papier mit bestimmten Buchstaben stehen" does not say it
+richtig | Adjektiv | 2	sehr, wirklich; man sagt es oft beim Sprechen, zum Beispiel „… gut“, „… kalt“	quotation marks of the examples
+Wort | Substantiv | 3	Sätze, die jemand sagt; meist im Plural: „ein paar … sagen“, „seine letzten …“	quotation marks of the examples
+Deutsche | Substantiv | 2	Sprache von Österreich und dem Land mit der Hauptstadt Berlin; mit Artikel: „ins … übersetzen“	quotation marks of the example
+Deutsch | Substantiv | 1	Sprache, die man im Land mit der Hauptstadt Berlin und in Österreich spricht	"in Berlin" read as if the language were spoken in one city only; now as in the cards of deutsch and Deutsche
+Mann | Interjektion | 1	das ruft man, wenn man sich ärgert oder überrascht ist, wie in „…, ist das kalt!“	quotation marks of the example
+Haus | Substantiv | 2	Firma, Hotel oder Amt, oft in „seit Jahren in unserem … arbeiten“	quotation marks of the example
+Bad | Substantiv | 3	öffentlicher Ort zum Schwimmen; das kurze Wort, wie in „Das … ist heute geschlossen“	quotation marks of the example
+kaputt | Adjektiv | 2	sehr müde und ohne Kraft, wie in „Nach der Arbeit bin ich total …“	quotation marks of the example
+trinken | Verb | 3	das Glas heben und so jemanden oder etwas feiern, zum Beispiel „Wir … auf dich!“	quotation marks of the example
+an | Adverb | 3	ungefähr, fast; mit „die“ vor einer Zahl, zum Beispiel „… die hundert Leute“	quotation marks of the example
+um | Adverb | 1	ungefähr; mit „die“ vor einer Zahl, zum Beispiel „Es kostet … die fünfzig Euro“	"vor die und einer Zahl" could not be read without quotation marks
+da | Adverb | 2	in diesem Moment, zum Beispiel „Ich wollte gehen, … klingelte das Telefon“	quotation marks of the example
+los | Adjektiv | 1	so, dass etwas passiert oder ein Problem da ist, wie in „Was ist …?“	quotation marks of the example
+erst | Adverb | 2	am Anfang, bevor etwas anderes passiert, zum Beispiel „… essen wir, dann gehen wir“	"wie in: …, dann …" showed nothing
+gleich | Adjektiv | 2	so, dass es jemandem nicht wichtig ist, wie in „Das ist mir …“	quotation marks of the example
+gleich | Adverb | 2	direkt, ganz nah, wie in „Die Bank ist … um die Ecke“	quotation marks of the example
+zählen | Verb | 2	sicher sein, dass jemand hilft, wie in „Du kannst auf mich …“	quotation marks of the example
+zählen | Verb | 4	zu einer Gruppe gehören oder gerechnet werden, zum Beispiel zu den Besten	capital of the adjective used as a noun
+sollen | Verb | 2	angeblich etwas sein oder tun, so sagen es andere, wie in „Er … krank sein“	quotation marks of the example
+schwer | Adjektiv | 3	sehr schlimm und ernst, wie in „… krank“ oder „… verletzt“	quotation marks of the examples
+Fehler | Substantiv | 2	schlechte Eigenschaft eines Menschen oder einer Sache, wie in „Jeder hat seine …“	quotation marks of the example
+Antrag | Substantiv | 2	das, was man dem Partner macht, wenn man fragt: „Willst du mich heiraten?“	quotation marks of the question
+Natur | Substantiv | 2	Art, wie ein Mensch seit der Geburt ist, zum Beispiel ruhig; oft in „von … aus“	quotation marks of the example
+See | Substantiv | 2	Meer, besonders in „Urlaub an der …“; Wort mit Artikel „die“, nicht „der“	quotation marks
+rechnen | Verb | 1	etwas für wahrscheinlich halten und sich darauf vorbereiten, zum Beispiel „mit Regen …“	quotation marks of the example
+darauf | Adverb | 3	in der Zeit danach; oft in „kurz …“, „am Tag …“	quotation marks of the examples
+dazu | Adverb | 3	zu diesem Thema, wenn man eine Meinung sagt, zum Beispiel „Was meinst du …?“	quotation marks of the example
+wohl | Adverb | 1	wahrscheinlich, so wie man vermutet; oft mit „werden“, zum Beispiel „Sie wird … müde sein“	three full stops for the gap; quotation marks
+Raum | Substantiv | 3	Gebiet um eine Stadt herum, mit ihrem Namen danach, zum Beispiel „im … Hamburg“	quotation marks of the example
+lang | Adverb | 1	in diese Richtung; steht nach „hier“, „da“ oder „wo“, wenn man den Weg zeigt	quotation marks of the words named
+darum | Adverb | 1	aus diesem Grund; so antwortet man auch kurz auf die Frage „Warum?“	brackets around half of the text
+herum | Adverb | 2	ungefähr; steht nach „um“ und einer Zahl, zum Beispiel „um acht Uhr …“	the example did not show where the word stands
+machen | Verb | 5	insgesamt kosten oder als Ergebnis haben, zum Beispiel „Das … zusammen zwölf Euro“	"zusammen so viel sein" was not clear
+wollen | Verb | 2	etwas von sich sagen, was vielleicht nicht stimmt, zum Beispiel „Er … nichts gesehen haben“	an example, so that the word can be named
+tun | Verb | 4	jemanden verletzen oder ihm etwas Böses machen, zum Beispiel „Der Hund … dir nichts“	"wehtun" holds the lemma; "oft mit nichts" was not clear
+zusammen | Adverb | 2	wenn man alles zählt, zum Beispiel an der Kasse: „Das macht … zwölf Euro“	an example, so that the word can be named
+sehen | Verb | 3	eine bestimmte Meinung über etwas haben, zum Beispiel „Ich … das anders als du“	"jemanden für etwas halten, zum Beispiel als Freund" did not fit together
+sehen | Verb | 4	kurz prüfen, ob bei jemandem alles in Ordnung ist, zum Beispiel „Ich … nach den Kindern“	it was defined with schauen, and schauen with sehen; the two are synonyms
+schauen | Verb | 4	kurz prüfen, ob bei jemandem alles in Ordnung ist, zum Beispiel „Ich … nach den Kindern“	it was defined with sehen, and sehen with schauen; the two are synonyms
+Unterschrift | Substantiv | 1	eigener Name, den man mit der Hand ans Ende eines Briefs oder Formulars setzt	"am Ende ... setzt": the direction takes the accusative
+samstags | Adverb | 1	jede Woche an dem Tag zwischen Freitag und Sonntag	without the regional Sonnabend; "an dem Tag" keeps it apart from the whole weekend
+mal | Adverb | 3	zu einer Zeit so, zu einer anderen anders, zum Beispiel „… regnet es, … scheint die Sonne“	an example in place of the description of where the word stands
+lieb | Adjektiv | 3	so, wie es jemand gern hätte, zum Beispiel „Es wäre mir …, wenn du kommst“	an example, so that the word can be named
+aussehen | Verb | 3	von einer Situation: so oder so sein, zum Beispiel „Wie … es mit dem Termin aus?“	"sich so oder so zeigen" was not clear
+eigentlich | Adjektiv | 1	wirklich und wahr, oft anders als das, was man zuerst sieht, zum Beispiel „der … Grund“	an example, so that the word can be named
+stimmen | Verb | 3	machen, dass jemand froh, traurig oder anders wird; in geschriebener Sprache: „Das … mich traurig“	"in eine Laune bringen, zum Beispiel traurig" did not fit together; the register keeps it apart from machen
+holen | Verb | 2	eine Krankheit bekommen, zum Beispiel „Ich habe mir eine Erkältung …“	"bekommen und mitnehmen" was odd
+legen | Verb | 2	langsam weniger werden und aufhören, zum Beispiel „Der Wind … sich bald“	"ruhig werden und dann weg sein" did not fit pain
+stehen | Verb | 6	eine Art von Dingen oder Menschen besonders mögen, zum Beispiel „Ich … auf schnelle Autos“	an example, so that the word can be named
+Arbeitsplatz | Substantiv | 1	Stelle, die jemand in einer Firma hat, zum Beispiel als Koch	the text of round 1 again: the economic crisis of round 4 added nothing
+gucken | Verb | 3	kurz prüfen, ob etwas stimmt oder wie es ist; im Alltag, besonders im Norden	"ob etwas da ist" was too narrow
+schauen | Verb | 2	kurz prüfen, ob etwas stimmt oder wie es ist; im Alltag, besonders im Süden	"ob etwas da ist" was too narrow
+meist | Adverb | 1	fast immer, in fast allen Fällen	counting the letters of the word teaches nothing; meist and meistens are synonyms
+nun | Adverb | 1	jetzt, an diesem Punkt, nach dem, was vorher war	counting the letters of the word teaches nothing
+Tabelle | Substantiv | 1	Liste, in der Zahlen oder Wörter in Zeilen und Spalten stehen	"Übersicht" is outside simple German; "Spalten" is the right word and is kept
+blöd | Adjektiv | 2	so, dass man sich ein bisschen ärgert, zum Beispiel wenn man den Bus verpasst	"wie ein verpasster Bus" compared a situation with a bus
+furchtbar | Adjektiv | 2	sehr, extrem; eigentlich für schlimme Dinge, aber auch vor nett oder lieb	"sonst heißt das Wort schrecklich" defined it with its synonym; now as schrecklich
+Schaden | Substantiv | 1	das, was nach einem Unfall kaputt ist; auch ein Nachteil, den jemand durch etwas hat	damage is not a "Nachteil, wenn etwas kaputt ist"
+drehen | Verb | 2	etwas als Thema haben, zum Beispiel „Das Gespräch … sich nur um Geld“	"wie im Kreis um eine Mitte herum" said nothing
+schieben | Verb | 2	sagen, dass ein anderer schuld ist, zum Beispiel „Er … alles auf seinen Bruder“	"die Schuld von sich weg auf einen anderen bringen" is not German
+mischen | Verb | 1	verschiedene Sachen so verbinden, dass sie nicht mehr getrennt sind; auch Karten vor dem Spiel	"bis von jeder überall etwas ist" was hard to read
+steigen | Verb | 1	sich nach oben oder unten bewegen, zum Beispiel in den Bus oder auf einen Berg	"nach oben, unten, in oder aus etwas gehen, wie in Busse" was hard to read
+zeichnen | Verb | 1	mit Bleistift, Buntstift oder Ähnlichem ein Bild aus Linien machen	a definition does not start with "zum Beispiel"
+berühmt | Adjektiv | 1	sehr vielen Menschen bekannt, oft im ganzen Land oder in der ganzen Welt	without the second half the text was the definition of bekannt
+Sekt | Substantiv | 1	Wein mit Gas wie im Mineralwasser, den man zum Feiern trinkt, zum Beispiel an Silvester	16 words
+Lieblingsfarbe | Substantiv | 1	zum Beispiel Rot, Blau oder Grün, je nachdem, was man am meisten mag	"Ton" is a sound to a learner; "zum Beispiel" opens the list
+Fahrradweg | Substantiv | 1	Strecke an der Straße für Verkehrsmittel mit zwei Reifen, die man mit den Füßen bewegt	"Pedalen" is outside simple German; now as the card of Fahrrad
+Verletzte | Substantiv | 1	Person, der bei einem Unfall oder Angriff etwas am Körper passiert ist	"Schaden genommen" is an idiom the learner does not know
+leben | Verb | 3	alles, was man im Alltag braucht, mit etwas bezahlen, zum Beispiel „Er … von seiner Rente“	an example with "von", so that the word can be named
+Karte | Substantiv | 2	Papier, mit dem man Bahn fahren oder ins Konzert gehen darf	the text of round 1 again: Ticket is defined with Karte, so Karte cannot be defined with Ticket; the two are synonyms

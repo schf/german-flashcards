@@ -26,8 +26,9 @@ the worker's line; its round is `reader`. A line of
 judgements/alt/definition-accepted.tsv (`key`, `definition`, `note`) says
 that the reader keeps this very text although the program marks a word as
 built on the stem of the lemma (a false alarm, or a word that cannot be
-avoided) or as outside simple German; such a text is not given back to a
-worker. The words outside simple German that are left are the exceptions
+avoided) or as outside simple German, or although a check of
+code/definition_checks.py has a finding on it (a false alarm, or a synonym
+that S5.4 settles); such a text is not given back to a worker. The words outside simple German that are left are the exceptions
 (S5.2).
 
 Simple German (`vocabulary`): the words of the word list, their lemmas,
@@ -423,7 +424,8 @@ def find_problems(cs=None, defs=None):
     ep = BUILD / "definition-extra-problems.tsv"
     if ep.exists():                 # findings of code/definition_checks.py
         for r in tsv(ep):
-            if r["key"] in defs and defs[r["key"]][0] == r["definition"]:
+            if r["key"] in defs and defs[r["key"]][0] == r["definition"] \
+                    and (r["key"], r["definition"]) not in accepted:
                 probs[r["key"]].append(r["problem"])
     return probs, out
 
