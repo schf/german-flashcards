@@ -23,9 +23,14 @@ match   for each lemma with more than one card, a worker is given the
 find    a worker is given each definition with its lemma and names the
         other lemmas of which it is just as true (def-synonym-find.md).
 
-`collect` reads the replies of german, guess and match that exist, for the
-definitions as they stand now (a reply about an older wording of a
-definition is ignored), and writes every finding to
+A digit after german, guess or match (`german2`, `guess3`, ...) is a later
+pass of that check: its messages hold only the cards whose definition, as it
+stands now, no earlier pass has read (for match: the lemmas with such a
+card), and its folder is build/work/alt-def-KIND/ as well.
+
+`collect` reads the replies of german, guess and match that exist, of every
+pass, for the definitions as they stand now (a reply about an older wording
+of a definition is ignored), and writes every finding to
 judgements/definition-checks.tsv and, as a problem for the next round of
 code/definitions.py, to build/definition-extra-problems.tsv. A finding on a
 usage helper is written to the first table only: the reader of the source
@@ -62,6 +67,42 @@ PER = {"german": 40, "guess": 60, "match": 25, "find": 60, "decide": 30,
        "decide2": 30}
 
 
+def base(kind):
+    return kind.rstrip("0123456789")
+
+
+def passes(kind):
+    """The passes of a check that have messages, the first one first."""
+    out = [kind] if (work(kind) / "msgs").exists() else []
+    n = 2
+    while (work(f"{kind}{n}") / "msgs").exists():
+        out.append(f"{kind}{n}")
+        n += 1
+    return out
+
+
+def all_replies(kind):
+    for k in passes(kind):
+        yield from replies(k)
+
+
+def read_before(kind):
+    """{(key, definition)} that a pass of the check before `kind` has
+    read."""
+    b, out = base(kind), set()
+    for k in passes(b):
+        if k == kind:
+            break
+        for need, _ in replies(k):
+            if b == "german":
+                out |= {(x[0], x[1]) for x in need}
+            elif b == "guess":
+                out |= {(x[1], x[2]) for x in need}
+            else:
+                out |= {(x[1], x[2]) for _, nds in need for x in nds}
+    return out
+
+
 def work(kind):
     return BUILD / f"work/alt-def-{kind}"
 
@@ -93,7 +134,7 @@ def write(kind, blocks, system, sep="\n\n"):
     for old in out.glob("*"):
         old.unlink()
     (w / "system.md").write_text(system)
-    n = PER[kind]
+    n = PER[base(kind)]
     for k in range(0, len(blocks), n):
         part = blocks[k:k + n]
         name = f"{k // n + 1:04d}"
@@ -105,6 +146,16 @@ def write(kind, blocks, system, sep="\n\n"):
 
 def messages(kind):
     cs = cards()
+    every = cs
+    if kind != base(kind):
+        done = read_before(kind)
+        new = {c["key"] for c in cs if (c["key"], c["def"]) not in done}
+        if base(kind) == "match":
+            lem = {c["unit"]["lemma"] for c in cs if c["key"] in new}
+            cs = [c for c in cs if c["unit"]["lemma"] in lem]
+        else:
+            cs = [c for c in cs if c["key"] in new]
+    name, kind = kind, base(kind)
     if kind == "german":
         blocks = []
         for c in cs:
@@ -114,12 +165,12 @@ def messages(kind):
             if c["usage"] != "-":
                 t.append("USE: " + c["usage"])
             blocks.append(("\n".join(t), [c["key"], c["def"]]))
-        write(kind, blocks, (P / "def-german.md").read_text())
+        write(name, blocks, (P / "def-german.md").read_text())
     elif kind == "guess":
         blocks = [(f"{i}\t{c['def']}", [str(i), c["key"], c["def"]])
                   for i, c in enumerate(mixed(cs), 1)]
-        write(kind, blocks, (P / "def-guess.md").read_text()
-              + ", ".join(lemma_list(cs)) + "\n", "\n")
+        write(name, blocks, (P / "def-guess.md").read_text()
+              + ", ".join(lemma_list(every)) + "\n", "\n")
     elif kind == "find":
         blocks = [(f"{i}\t{c['unit']['lemma']}\t{c['def']}",
                    [str(i), c["key"], c["def"]])
@@ -146,7 +197,7 @@ def messages(kind):
                 need.append([str(i), c["key"], c["def"],
                              chr(97 + group.index(c))])
             blocks.append(("\n".join(t), [lemma, need]))
-        write(kind, blocks, (P / "def-match.md").read_text())
+        write(name, blocks, (P / "def-match.md").read_text())
     else:
         sys.exit(__doc__)
 
@@ -159,6 +210,7 @@ def rows(text, n):
 
 def check(kind, text, need):
     """An error text, or None."""
+    kind = base(kind) if base(kind) in ("german", "guess", "match") else kind
     lines = [l for l in text.splitlines() if l.strip()]
     if kind == "german":
         keys = {k for k, _ in need}
@@ -208,14 +260,14 @@ def collect():
     now = {c["key"]: c for c in cards()}
     found = []                      # (key, check, what, proposal)
     seen = defaultdict(int)
-    for need, text in replies("german"):
+    for need, text in all_replies("german"):
         cur = {k for k, d in need if k in now and now[k]["def"] == d}
         seen["german"] += len(cur)
         for p in rows(text, 4):
             k = p[0].removeprefix("## ")
             if k in cur:
                 found.append((k, p[1], p[2], p[3]))
-    for need, text in replies("guess"):
+    for need, text in all_replies("guess"):
         cur = {i: k for i, k, d in need if k in now and now[k]["def"] == d}
         seen["guess"] += len(cur)
         for p in rows(text, 4):
@@ -224,7 +276,7 @@ def collect():
                     and now[k]["title"] not in p[1:4]:
                 found.append((k, "guess", "a reader who was given only the "
                               "definition named: " + ", ".join(p[1:4]), ""))
-    for need, text in replies("match"):
+    for need, text in all_replies("match"):
         cur = {}
         for lemma, nds in need:
             if all(k in now and now[k]["def"] == d for _, k, d, _ in nds):
@@ -305,8 +357,8 @@ def pairs():
     for c in cs:
         by[c["unit"]["lemma"]].append(c)
     cand = defaultdict(set)         # (key of A, lemma of B) -> found by
-    for need, text in replies("guess"):
-        cur = {i: k for i, k, d in need if k in now}
+    for need, text in all_replies("guess"):
+        cur = {i: k for i, k, d in need if k in now and now[k]["def"] == d}
         for p in rows(text, 4):
             k = cur.get(p[0])
             if not k:
@@ -387,9 +439,9 @@ def synonyms():
 
 if __name__ == "__main__":
     a = sys.argv[1:] + ["", ""]
-    if a[0] == "messages" and a[1] in KINDS:
+    if a[0] == "messages" and (a[1] in KINDS or base(a[1]) in KINDS[:3]):
         messages(a[1])
-    elif a[0] == "validate" and a[1] in KINDS:
+    elif a[0] == "validate" and (a[1] in KINDS or base(a[1]) in KINDS[:3]):
         validate(a[1])
     elif a[0] in ("collect", "pairs", "pairs2", "synonyms"):
         {"collect": collect, "pairs": pairs, "pairs2": pairs2,

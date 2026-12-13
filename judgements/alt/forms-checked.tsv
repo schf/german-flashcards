@@ -8999,7 +8999,7 @@ Erlaubnis	Erlaubnis	Substantiv	1	plural	-	reader
 Erlaubnis	Erlaubnis	Substantiv	1	class	strong	confirmed
 Arbeitserlaubnis	Arbeitserlaubnis	Substantiv	1	gender	f	confirmed
 Arbeitserlaubnis	Arbeitserlaubnis	Substantiv	1	genitive	Arbeitserlaubnis	confirmed
-Arbeitserlaubnis	Arbeitserlaubnis	Substantiv	1	plural	-	reader
+Arbeitserlaubnis	Arbeitserlaubnis	Substantiv	1	plural	Arbeitserlaubnisse	reader
 Arbeitserlaubnis	Arbeitserlaubnis	Substantiv	1	class	strong	confirmed
 verlängern	verlängern	Verb	1	present	verlängert	confirmed
 verlängern	verlängern	Verb	1	preterite	verlängerte	confirmed
@@ -9712,7 +9712,7 @@ Restmüll	Restmüll	Substantiv	1	gender	m	confirmed
 Restmüll	Restmüll	Substantiv	1	genitive	Restmülls	confirmed
 Restmüll	Restmüll	Substantiv	1	plural	-	confirmed
 Restmüll	Restmüll	Substantiv	1	class	strong	confirmed
-Bio	Bio	Substantiv	1	gender	n	confirmed
+Bio	Bio	Substantiv	1	gender	-	reader
 Bio	Bio	Substantiv	1	genitive	Bio	confirmed
 Bio	Bio	Substantiv	1	plural	-	confirmed
 Bio	Bio	Substantiv	1	class	strong	confirmed

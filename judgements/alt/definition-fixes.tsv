@@ -10,7 +10,7 @@ Freitag | Substantiv | 1	Tag zwischen Donnerstag und Samstag; letzter Tag vor de
 Samstag | Substantiv | 1	erster Tag des Wochenendes, zwischen Freitag und Sonntag	as for Montag
 Sonntag | Substantiv | 1	zweiter Tag des Wochenendes; die meisten Geschäfte sind geschlossen	as for Montag
 Mann | Substantiv | 1	Erwachsener wie ein Vater, Bruder oder Onkel; das Gegenteil von einer Frau	"männlich" is built on the lemma
-Schlüssel | Substantiv | 1	kleines Ding aus Metall, mit dem man die Tür seiner Wohnung öffnet	"abschließt" is built on the stem of the lemma (schließen, Schloss, Schlüssel)
+Schlüssel | Substantiv | 1	kleines Ding aus Metall, mit dem man Türen öffnet, zum Beispiel am Haus oder Auto	"abschließt" is built on the stem of the lemma (schließen, Schloss, Schlüssel); not only the door of a flat
 nehmen | Verb | 6	machen, dass jemand etwas nicht mehr hat, zum Beispiel die Angst oder die Freude	"den Schlaf nehmen" is not what one says (rauben); examples that are usual
 Toilette | Substantiv | 1	Raum mit einem Sitz und Wasser, in den jeder mehrmals am Tag kurz allein geht	"wenn man mal muss" is an idiom a learner does not know
 fahren | Verb | 2	bei einem Auto, Motorrad oder Bus selbst bestimmen, wohin und wie schnell es sich bewegt	"ein Auto führen" is the wording of the law, not what one says
@@ -22,7 +22,7 @@ ziehen | Verb | 3	als kalte Luft durch ein offenes Fenster oder eine Tür ins Zi
 Fernseher | Substantiv | 1	Gerät mit Bildschirm, auf dem man Filme und Sendungen anschaut	"sieht" is a form of a part of the word
 Metall | Substantiv | 1	hartes Material wie Eisen oder Gold, aus dem man zum Beispiel Messer macht	as written, knives seemed to be made of gold
 stehen | Verb | 3	sich nicht bewegen, zum Beispiel ein Zug im Bahnhof oder ein Auto im Stau	"ein Zug oder Auto, der nicht fährt": the relative pronoun did not agree
-Flugzeug | Substantiv | 1	großes Verkehrsmittel, mit dem man durch die Luft in andere Länder reist	"Fahrzeug" holds a part of the word
+Flugzeug | Substantiv | 1	Verkehrsmittel, mit dem man durch die Luft reist, zum Beispiel in andere Länder	"Fahrzeug" holds a part of the word; small ones and flights inside a country count too
 Datei | Substantiv | 1	Text, Bild oder andere Informationen, die unter einem Namen auf dem Computer gespeichert sind	"Daten" is the word Datei is built on
 mögen | Verb | 3	vielleicht wahr sein, zum Beispiel „Das … sein, aber …“	"möglich" is built on the lemma
 Nachmittag | Substantiv | 1	Zeit zwischen zwölf Uhr und dem Abend	"Tag" is a part of the word
@@ -40,7 +40,6 @@ ansehen | Verb | 3	an jemandes Gesicht etwas erkennen, zum Beispiel, dass er mü
 niemals | Adverb | 1	zu keiner Zeit, ganz sicher nicht	"Mal" is a part of the word
 eineinhalb | Numerale | 1	so viel wie drei geteilt durch zwei	"anderthalb" holds a part of the word
 einzig | Adjektiv | 1	so, dass es kein zweites davon gibt; nur dieses, kein anderes	"eins" has the stem of the lemma
-Pronomen | Substantiv | 1	kurzes Wort wie „er“, „sie“ oder „es“, das für eine Person oder Sache steht	"Nomen" is a part of the word
 Gericht | Substantiv | 2	Behörde, die bei Straftaten und Streit nach dem Gesetz entscheidet	"Richter" has the stem of the lemma
 Rucksack | Substantiv | 1	Tasche, die man hinten über beiden Schultern trägt, zum Beispiel beim Wandern	"Rücken" is the first part of the word
 folgen | Verb | 3	in der Zeit oder in einer Reihe direkt nach etwas kommen	"Reihenfolge" holds the stem of the lemma
@@ -72,6 +71,21 @@ Haarfarbe | Substantiv | 1	Eigenschaft eines Menschen: oben auf dem Kopf hell, b
 sonstig | Adjektiv | 1	alle anderen oder weiteren, außer den schon genannten	"ander" alone is no word form
 östlich | Adjektiv | 1	auf der Landkarte weiter rechts als ein anderer Ort	"Osten" has the stem of the lemma
 Ohnmacht | Substantiv | 1	kurzer Zustand, in dem man plötzlich nichts mehr hört, sieht und fühlt	the text and the one of "bewusstlos" explained each other
-Geschäftsmann | Substantiv | 1	Herr, der eine Firma leitet oder beruflich Waren kauft und verkauft	"männliche" has the stem of the second part
-Kraft | Substantiv | 1	das, was der Körper braucht, um Schweres zu heben oder lange zu arbeiten	the text and the one of "Stärke" explained each other
+Geschäftsmann | Substantiv | 1	jemand, der eine Firma leitet oder beruflich Waren kauft und verkauft; nicht sie, sondern er	"männliche" has the stem of the second part; "Herr" is a polite word, not a neutral one (as Ehemann)
+Kraft | Substantiv | 1	das, was man braucht, um etwas Schweres zu heben oder etwas Schwieriges zu schaffen	the text and the one of "Stärke" explained each other; of body and of mind
 Saarland | Eigenname | 1	kleiner Teil Deutschlands mit eigener Regierung, an der Grenze zu Frankreich und Luxemburg	"Bundesstaat" is not what a German state is called
+Aussage | Substantiv | 1	das, was jemand über etwas erklärt oder berichtet, zum Beispiel bei der Polizei	"sagt" has the stem of the lemma
+Beratung | Substantiv | 1	Gespräch, in dem man Tipps und Informationen bekommt, zum Beispiel beim Jobcenter	"Rat" is the root of the lemma
+Versammlung | Substantiv | 1	Treffen von mehreren Menschen, um gemeinsam etwas zu besprechen oder zu entscheiden	"zusammen" has the root of the lemma
+Bundesverfassungsgericht | Substantiv | 1	höchste Stelle in Deutschland, die in Prozessen prüft, ob Gesetze zum Grundgesetz passen	"Richtern" has the root of the last part
+westlich | Adjektiv | 1	auf der Landkarte weiter links als ein anderer Ort	made like nördlich, südlich and östlich
+Pronomen | Substantiv | 1	Wort wie „er“, „dieser“, „mein“ oder „wer“, das statt eines Nomens steht	the lemma is not named; the examples are not only personal pronouns, to keep the card apart from Personalpronomen
+Bushaltestelle | Substantiv | 1	Ort an der Straße, wo man wartet und in öffentliche Verkehrsmittel ohne Gleis einsteigt	clearer than "Fahrzeuge einer Linie ohne Gleis"
+Ägypten | Eigenname | 1	Land in Afrika am Mittelmeer und am Roten Meer, mit sehr alter Kultur	"ganz im Osten am Mittelmeer" was unclear
+anschließen | Verb | 3	sein Fahrrad fest mit einem Gegenstand verbinden, damit niemand es stehlen kann	a bicycle is not secured "mit einem Kabel"
+verändern | Verb | 2	mit der Zeit nicht mehr so sein, wie man vorher war	"nicht mehr so werden" said something else
+Jahrzehnt | Substantiv | 1	Zeitraum von hundertzwanzig Monaten	one number is clearer than "zweimal sechzig"
+darstellen | Verb | 2	etwas sein oder bedeuten, zum Beispiel ein Problem oder eine Gefahr	the sense is "to be"; "für jemanden" was not part of it
+Zusatz | Substantiv | 1	etwas Weiteres, das man in ein Lebensmittel mischt oder an einen Text hängt	the sense is wider than an additive in food
+Nationalität | Substantiv | 1	Eigenschaft, Bürger eines bestimmten Staates zu sein, zum Beispiel deutsch oder österreichisch	a nationality is not a state
+Grad | Substantiv | 1	Einheit, in der man die Temperatur misst, zum Beispiel von Wasser oder Luft	without "Winkel", a word outside simple German

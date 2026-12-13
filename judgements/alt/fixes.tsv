@@ -445,7 +445,7 @@ bestätigen	Verb	2	delete		marginal use
 Beamte	Substantiv	1	german	Person, die beim Staat in einem besonderen Dienstverhältnis arbeitet (verbeamtet ist)	a Beamter is not an Angestellter
 Asyl	Substantiv	1	form:plural	-	the plural is not in use
 Erlaubnis	Substantiv	1	form:plural	-	Goethe list: singular only
-Arbeitserlaubnis	Substantiv	1	form:plural	-	as Erlaubnis
+Arbeitserlaubnis	Substantiv	1	form:plural	Arbeitserlaubnisse	a document that is counted, as Aufenthaltserlaubnis and Niederlassungserlaubnis; Ding and Wiktionary give the plural
 einreichen	Verb	1	register	neutral	the ordinary word for handing in documents
 Aufenthaltstitel	Substantiv	1	register	neutral	an official term, not a matter of style
 Einbürgerung	Substantiv	1	register	neutral	the ordinary word
@@ -470,6 +470,7 @@ Lage	Substantiv	3	delete		marginal use
 bauen	Verb	2	delete		marginal use
 setzen	Verb	4	delete		marginal use
 Bio	Substantiv	1	example	Wir kaufen Obst und Gemüse fast nur noch Bio.	in Bio kaufen is not natural
+Bio	Substantiv	1	form:gender	-	used without article (Bio kaufen, Bio essen); the neuter of Wiktionary belongs to the school word for Biologie
 Bio	Substantiv	2	delete		school slang
 Altpapier	Substantiv	1	form:plural	-	the plural is not in use
 entfernen	Verb	2	delete		marginal formal use

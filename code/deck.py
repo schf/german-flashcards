@@ -12,6 +12,15 @@ The GUID of a note is derived from its permanent id (S6.4) and from nothing
 else, so a second import updates a note and keeps its scheduling. The new
 cards are due in the order of the deck (S3.2); the two cards of a sense note
 follow each other.
+
+`SOURCE` is part of every GUID. The first package was built from Wiktionary
+and gave the ids S00001, S00002, ... to other senses than this one does, so
+the two must never be taken for each other: the notes of the alternative
+source (D13) carry `german-2`.
+
+`RELEASED` is the modification time of every note, card and note type. Anki
+updates a note on import only when the imported one is newer; raise it with
+every release of the deck.
 """
 import csv
 import hashlib
@@ -29,6 +38,8 @@ FORM_MODEL = 1765000000003
 NOTE_BASE = 1765000100000
 CARD_BASE = 1765000200000
 CREATED = 1765000000              # fixed, so that a build is reproducible
+RELEASED = 1797120000             # 13 December 2026
+SOURCE = "german-2"
 CSS = """.card { font-family: sans-serif; font-size: 22px; text-align: center;
   color: black; background-color: white; }
 .einheit { font-weight: bold; }
@@ -89,7 +100,7 @@ def tsv(path):
 
 def model(mid, name, fields, cards):
     return {
-        "id": mid, "name": name, "type": 0, "mod": CREATED, "usn": -1,
+        "id": mid, "name": name, "type": 0, "mod": RELEASED, "usn": -1,
         "sortf": 0, "did": DECK_ID, "css": CSS, "tags": [], "vers": [],
         "latexPre": "", "latexPost": "", "latexsvg": False,
         "req": [[i, "any", [0]] for i in range(len(cards))],
@@ -102,7 +113,7 @@ def model(mid, name, fields, cards):
 
 
 def deck(did, name):
-    return {"id": did, "name": name, "mod": CREATED, "usn": -1, "desc": "",
+    return {"id": did, "name": name, "mod": RELEASED, "usn": -1, "desc": "",
             "dyn": 0, "conf": 1, "collapsed": False, "extendNew": 0,
             "extendRev": 0, "newToday": [0, 0], "revToday": [0, 0],
             "lrnToday": [0, 0], "timeToday": [0, 0]}
@@ -125,7 +136,7 @@ CONF = {"activeDecks": [1], "curDeck": 1, "newSpread": 0,
 
 
 def guid(permanent_id):
-    return hashlib.sha1(("german:" + permanent_id).encode()).hexdigest()[:16]
+    return hashlib.sha1(f"{SOURCE}:{permanent_id}".encode()).hexdigest()[:16]
 
 
 def main():
@@ -142,7 +153,7 @@ def main():
                                      FORM_CARDS)}
     decks = {"1": deck(1, "Standard"), str(DECK_ID): deck(DECK_ID, "Deutsch")}
     db.execute("INSERT INTO col VALUES (1,?,?,?,11,0,0,0,?,?,?,?,'{}')",
-               (CREATED, CREATED * 1000, CREATED * 1000, json.dumps(CONF),
+               (CREATED, RELEASED * 1000, CREATED * 1000, json.dumps(CONF),
                 json.dumps(models), json.dumps(decks), json.dumps(DCONF)))
     nid, cid, due = NOTE_BASE, CARD_BASE, 0
     for r in tsv(BUILD / "deck-order.tsv"):
@@ -160,14 +171,14 @@ def main():
         fields = [html.escape(x, quote=False) for x in fields]
         csum = int(hashlib.sha1(fields[0].encode()).hexdigest()[:8], 16)
         db.execute("INSERT INTO notes VALUES (?,?,?,?,-1,'',?,?,?,0,'')",
-                   (nid, guid(r["id"]), mid, CREATED, "\x1f".join(fields),
+                   (nid, guid(r["id"]), mid, RELEASED, "\x1f".join(fields),
                     fields[0], csum))
         for o in range(ncards):
             cid += 1
             due += 1
             db.execute("INSERT INTO cards VALUES "
                        "(?,?,?,?,?,-1,0,0,?,0,0,0,0,0,0,0,0,'')",
-                       (cid, nid, DECK_ID, o, CREATED, due))
+                       (cid, nid, DECK_ID, o, RELEASED, due))
     db.commit()
     db.close()
     out = BUILD / "german-v1.apkg"

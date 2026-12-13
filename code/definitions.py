@@ -22,8 +22,13 @@ round N gives the senses that have a problem back to a worker, each with its
 line and its problems; the line of the latest round counts. Last, the
 definitions are read one by one, and a line of
 judgements/alt/definition-fixes.tsv (`key`, `definition`, `note`) replaces
-the worker's line; its round is `reader`. The words outside simple German
-that are left are the exceptions (S5.2).
+the worker's line; its round is `reader`. A line of
+judgements/alt/definition-accepted.tsv (`key`, `definition`, `note`) says
+that the reader keeps this very text although the program marks a word as
+built on the stem of the lemma (a false alarm, or a word that cannot be
+avoided) or as outside simple German; such a text is not given back to a
+worker. The words outside simple German that are left are the exceptions
+(S5.2).
 
 Simple German (`vocabulary`): the words of the word list, their lemmas,
 every form that the kaikki entries of a lemma list, in any part of speech
@@ -147,17 +152,36 @@ def build_vocabulary():
 
 
 def vocabulary():
-    """Simple German and the forms of each lemma. The ordinal numbers of the
-    deck (`erst`, `zweit`, ...) are lemmas without an entry that lists their
-    declined forms; those are added here. A single letter is no word to
-    learn, so a definition may name one („a“, „b“)."""
+    """Simple German and the forms of each lemma. The lemmas of the deck and
+    the forms that the alternative source gives them are added here, and the
+    declined forms of the ordinal numbers (`erst`, `zweit`, ...), which no
+    entry lists. A single letter is no word to learn, so a definition may
+    name one („a“, „b“). The tables of some verbs hold the forms of an
+    auxiliary and the reflexive pronouns; those are not forms of the verb."""
     vocab = set((BUILD / "simple-german.txt").read_text().split())
     vocab.update("abcdefghijklmnopqrstuvwxyzäöüß")
+    own = {k: set(v) for k, v in
+           json.loads((BUILD / "lemma-forms.json").read_text()).items()}
+    aux = (own.get("sein", set()) | own.get("werden", set())
+           | own.get("haben", set())
+           | set("sich mich dich uns euch mir dir Sie Höflichkeitsform".split()))
+    for k in own:
+        if not k.endswith(("sein", "werden", "haben")):
+            own[k] -= aux
     for r in alt_units.tsv(alt_units.ALT / "senses-checked.tsv"):
         if r["pos"] == "Numerale" and r["lemma"].endswith("t") \
                 and r["lemma"] != "hundert":
             vocab.update(r["lemma"] + e for e in ("e", "er", "es", "en", "em"))
-    return vocab, json.loads((BUILD / "lemma-forms.json").read_text())
+    for r in alt_units.tsv(alt_units.ALT / "forms-checked.tsv"):
+        ws = set(WORD.findall(r["lemma"]))
+        if r["property"] in ("plural", "genitive", "present", "preterite",
+                             "participle", "comparative", "superlative"):
+            ws |= {w for w in WORD.findall(r["value"]) if len(w) > 3}
+        if r["property"] == "class" and r["value"] == "adjectival":
+            ws |= {r["lemma"] + e for e in ("r", "n", "m", "s")}
+        vocab.update(ws)
+        own.setdefault(r["lemma"], set()).update(ws)
+    return vocab, {k: sorted(v) for k, v in own.items()}
 
 
 def outside(text, vocab):
@@ -364,10 +388,14 @@ def find_problems(cs=None, defs=None):
     cs = cs or chosen()
     defs = defs or latest()
     probs, out = defaultdict(list), {}
+    ap = J / "alt/definition-accepted.tsv"
+    accepted = {(r["key"], r["definition"])
+                for r in (tsv(ap) if ap.exists() else [])}
     for c in cs:
         if c["key"] not in defs:
             continue
         d, h, us, _ = defs[c["key"]]
+        kept = (c["key"], d) in accepted
         lemma, pos = c["unit"]["lemma"], c["unit"]["pos"]
         n = len(WORD.findall(d))
         if n > 15:
@@ -383,12 +411,12 @@ def find_problems(cs=None, defs=None):
             probs[c["key"]].append("the definition uses the word itself: "
                                    + ", ".join(dict.fromkeys(used)))
         st = [w for w in same_stem(lemma, pos, d) if w not in used]
-        if st:
+        if st and not kept:
             probs[c["key"]].append(
                 "is this built on the same stem as the lemma, or does it "
                 "contain it? " + ", ".join(st))
         bad = outside(d, vocab)
-        if bad:
+        if bad and not kept:
             probs[c["key"]].append("words that are not in the list: "
                                    + ", ".join(bad))
         out[c["key"]] = (bad, st)
@@ -498,7 +526,8 @@ def collect():
     cs = chosen()
     defs = latest()
     probs, det = find_problems(cs, defs)
-    syn, syn_rows = synonym_groups(cs, defs, vocabulary()[1])
+    vocab, own = vocabulary()
+    syn, syn_rows = synonym_groups(cs, defs, own)
     out = ["key\tlemma\tpos\tsense\trank\tnotation\tdefinition"
            "\tsynonym_number\thelper\tusage\tround\topen_problems"]
     exc = ["lemma\tsense\tword\tdefinition"]
@@ -513,7 +542,7 @@ def collect():
             u["notation"], d, number, h, "" if us == "-" else us, rnd,
             " ;; ".join(p for p in probs.get(c["key"], [])
                         if not p.startswith("words that are not"))]))
-        for w in det[c["key"]][0]:
+        for w in outside(d, vocab):     # of the text that the card shows
             exc.append("\t".join([u["lemma"], c["sense"], w, d]))
     (J / "definitions.tsv").write_text("\n".join(out) + "\n")
     (J / "exceptions.tsv").write_text("\n".join(exc) + "\n")
