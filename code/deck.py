@@ -40,31 +40,68 @@ FORM_MODEL = 1765000000003
 NOTE_BASE = 1765000100000
 CARD_BASE = 1765000200000
 CREATED = 1765000000              # fixed, so that a build is reproducible
-RELEASED = 1797249600             # 14 December 2026, 12:00 UTC
+RELEASED = 1797256800             # 14 December 2026, 14:00 UTC
 SOURCE = "german-2"
 CSS = """.card { font-family: sans-serif; font-size: 22px; text-align: center;
   color: black; background-color: white; }
+hr { border: 0; border-top: 1px solid #ddd; margin: 14px 0; }
 .einheit { font-weight: bold; }
-.hilfe { color: #555; font-size: 18px; }
-.hinweis { font-size: 18px; font-style: italic; }
-.beispiel { font-size: 20px; margin-top: 8px; }
+.beispiel { font-size: 20px; font-style: italic; color: #333;
+  margin-top: 18px; }
+.hinweis { font-size: 18px; margin-top: 8px; }
+.hilfe { color: #555; font-size: 18px; margin-top: 18px; }
+.knopf { margin-top: 18px; font-size: 16px; color: #555;
+  background-color: white; border: 1px solid #ccc; border-radius: 4px;
+  padding: 4px 14px; }
 """
 SENSE_FIELDS = ["Lemma", "Lexikalische Einheit", "Definition",
                 "Synonymnummer", "Englische Hilfe", "Gebrauchshinweis",
                 "Beispiel"]
+# The English helper is hidden until the button or the key `h` is pressed.
+# The key is bound once for the life of the page; a card without a helper on
+# its side has no element `hilfe`, and the key does nothing there.
+HELP = """<div id="hilfe" class="hilfe" hidden>{{Englische Hilfe}}</div>
+<button id="knopf" class="knopf" onclick="dkHilfe()">Englisch</button>
+<script>
+window.dkHilfe = function () {
+  var h = document.getElementById("hilfe");
+  var k = document.getElementById("knopf");
+  if (h) { h.hidden = false; }
+  if (k) { k.style.display = "none"; }
+};
+if (!window.dkTaste) {
+  window.dkTaste = true;
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "h" && !e.ctrlKey && !e.altKey && !e.metaKey) {
+      window.dkHilfe();
+    }
+  });
+}
+</script>"""
+# On the card that asks for the definition, a lexical unit that is written
+# like the front (`hallo - 1`) is not shown a second time.
+SAME = """<script>
+(function () {
+  var v = document.getElementById("vorn");
+  var e = document.getElementById("einheit");
+  if (v && e && v.textContent.trim() === e.textContent.trim()) {
+    e.style.display = "none";
+  }
+})();
+</script>"""
+LINE = '{{FrontSide}}<hr id="answer">'
 BACK_REST = ('<div class="beispiel">{{Beispiel}}</div>'
-             '<div class="hilfe">{{Englische Hilfe}}</div>'
              '{{#Gebrauchshinweis}}<div class="hinweis">{{Gebrauchshinweis}}'
-             '</div>{{/Gebrauchshinweis}}')
+             '</div>{{/Gebrauchshinweis}}' + HELP)
 SENSE_CARDS = [
-    ("Lemma zu Definition", "{{Lemma}}",
-     '<div class="einheit">{{Lexikalische Einheit}}</div>'
-     "<div>{{Definition}}</div>" + BACK_REST),
+    ("Lemma zu Definition", '<div id="vorn">{{Lemma}}</div>',
+     LINE + '<div id="einheit" class="einheit">{{Lexikalische Einheit}}</div>'
+     "<div>{{Definition}}</div>" + BACK_REST + SAME),
     ("Definition zu Lemma",
      "{{Definition}}{{#Synonymnummer}} - {{Synonymnummer}}{{/Synonymnummer}}",
-     '<div class="einheit">{{Lexikalische Einheit}}</div>' + BACK_REST)]
+     LINE + '<div class="einheit">{{Lexikalische Einheit}}</div>' + BACK_REST)]
 FORM_FIELDS = ["Lemma", "Formen"]
-FORM_CARDS = [("Formen", "{{Lemma}}<br>Formen", "{{Formen}}")]
+FORM_CARDS = [("Formen", "{{Lemma}}<br>Formen", LINE + "{{Formen}}")]
 
 SCHEMA = """
 CREATE TABLE col (id integer primary key, crt integer not null,

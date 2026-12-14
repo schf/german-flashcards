@@ -792,23 +792,19 @@ taken; their outcome is in the spec or in the deliverables above.
 
 ## O22 the place of the example and the layout of the cards (S6.2)
 
-- **Decide:** on which side of which card the example stands, and what else
-  changes in the layout of the cards and in the helpers.
-- **Stands:** the example is a field of its own, so its place is a matter of
-  the card types alone. It stands on the back of both cards of a sense note,
-  under the definition (on the card that asks for the lemma: under the
-  lexical unit) and above the English helper. That place was taken by the
-  assistant so that the field is in the deck; the user has not chosen it.
-  The user wants to change the layout of the cards and "some of the format
-  and helpers" and has not said what. With the example the back has four or
-  five lines; the user finds three or four too many (O21).
-- **See first:** the cards with the examples in Anki, in the user's study.
-- **Blocks:** nothing. Before the place is changed, the import of a package
-  that differs from the collection only in its card types is to be tested.
-  Anki's text for "Update note types" says that changes to the text of a
-  card type and to the styling "can always be imported", and that a change
-  of the number or the order of the fields or card types needs "Merge note
-  types"; by its manual such a change cannot be merged in a sync (D12).
+- **Decide:** on which side of which card the example stands, and whether
+  the example gets an English translation.
+- **Stands:** the layout of S6.2 is the user's: the front repeated on the
+  back above a faint line, the example in italics, the English helper
+  behind a button and the key `h`. The place of the example is not: it
+  stands on the back of both cards, where the assistant put it, and the
+  user has changed its look and not its place. The key and the button were
+  tried in a browser, not in Anki and not in AnkiDroid.
+- **See first:** the cards in Anki and in AnkiDroid, in the user's study.
+- **Blocks:** nothing. A package that differs from the collection only in
+  its card types and styling imports with Anki's default settings and does
+  not change the schema time, so no one-way sync follows (tested with the
+  library, D12).
 
 # Measured so far
 
@@ -1049,12 +1045,21 @@ patterns)
 **Notes and package** (`build/german-v1.apkg`)
 
 - 4,056 sense notes with two cards each and 2,407 inflection notes with one:
-  6,463 notes, 10,519 cards, 909,102 bytes. The sense notes show 3,877
+  6,463 notes, 10,519 cards, 909,826 bytes. The sense notes show 3,877
   distinct definitions.
 - Two builds from the same tables give the same file. The package with the
-  examples has the SHA-256
-  `11af9ea0870e04e9b2e057854f01355876aa81de85b788e4f7e91ae3d7dc5a38`; a copy
-  is `build/release/german-v1-2026-12-14-examples.apkg`.
+  examples and the layout of S6.2 has the SHA-256
+  `fcf9ebd0121b34386b1b58b0755dcc3c0006e6187b2dc14d72798a4b4d1e9f39`; a copy
+  is `build/release/german-v1-2026-12-14-layout.apkg`. The package before
+  it, with the examples in the first layout
+  (`build/release/german-v1-2026-12-14-examples.apkg`), has
+  `11af9ea0870e04e9b2e057854f01355876aa81de85b788e4f7e91ae3d7dc5a38`.
+- Over a collection that holds the package of the examples, the package of
+  the layout imports with Anki's default settings: 6,463 notes updated, no
+  conflict, the new card types and styling in place, the review state of an
+  answered card kept, the schema time unchanged. Over the released package
+  it needs "Merge note types"; "Update notes" may then stay at "If newer",
+  because its notes are newer than those of the release.
 - Inflection notes: 1,803 of nouns, 575 of verbs, 24 of adjectives, 5 of
   adverbs. 3,039 senses have one; 446 notes cover more than one sense. 46
   pairs of lemma and part of speech have more than one inflection note

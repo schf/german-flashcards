@@ -936,14 +936,20 @@ back; `See - 2` in front and `die See - 2` on the back.
 A sense note has two cards:
 
 - front -> back: the numbered lemma in front; the numbered lexical unit, the
-  definition, the example, the English helper and the usage helper on the
-  back
+  definition, the example, the usage helper and the English helper on the
+  back. A lexical unit that is written like the front (`hallo - 1`) is not
+  shown a second time
 - back -> front: the definition in front, followed by ` - {synonym number}`
   when the definition is shared; the numbered lexical unit, the example, the
-  English helper and the usage helper on the back
+  usage helper and the English helper on the back
 
-Where the example stands on the cards is open (O22); until that is decided,
-it stands on the back of both.
+The back of a card repeats its front, unchanged and in the same place, so
+that nothing moves when the back is revealed; a faint line follows, and the
+back stands under it. The example is in italics, a little apart from the
+line above it and in a very dark grey, so that it is told from the
+definition at a glance. The English helper is hidden: it appears when the
+button `Englisch` is pressed or the key `h`, so that the German definition
+is read first. It is the last line, so that nothing moves when it appears.
 
 A lexical unit that differs from another one of its lemma only in its
 paradigm (`die Mutter`, *Mütter* against *Muttern*; `die Bank`, *Banken*
@@ -1126,6 +1132,8 @@ share a paradigm:
 The second one leads to the card
 > F: quellen - 3 LINEBREAK Formen
 > B: quellen, quellte, hat gequellt
+
+Like a sense card (S6.2), the back repeats the front above a faint line.
 
 In the deck the order is: sense note 1, inflection note `1, 2`, sense note 2,
 sense note 3, inflection note `3` (S3.2).
