@@ -763,7 +763,7 @@ build/release/german-v1-2026-12-14.apkg`). The released package is imported
 into an empty collection and a card is answered; then the new package is
 imported with "merge note types" on and "update notes: always". No note or
 card is added, all 6,463 notes equal those of the new package, the note
-type `Bedeutung` has its seven fields, and the review state of the answered
+type `Bedeutung` has its eight fields, and the review state of the answered
 card is unchanged. The test also prints what the other settings do, and
 "Measured so far" has the figures
 
