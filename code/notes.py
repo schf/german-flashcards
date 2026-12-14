@@ -5,7 +5,9 @@ Usage: notes.py       -> build/numbering.tsv, build/sense-notes.tsv,
        notes.py lock  -> .work/incoming/numbering/numbering.tsv
 
 Reads judgements/definitions.tsv (one row per sense, in the order of the
-deck, S3.2) and the senses with their paradigms (code/alt_units.py).
+deck, S3.2), judgements/examples.tsv (code/examples.py; a note shows the
+sentence without its marks) and the senses with their paradigms
+(code/alt_units.py).
 
 Ids and numbers (S6.4). A sense is known by its key (`lemma | part of speech
 | number of the sense in the source tables`). The locked numbering table
@@ -91,10 +93,10 @@ class Ids:
         return i
 
 
-def number(defs, rs, locked):
+def number(defs, rs, locked, examples):
     """The four tables of a build. defs: the rows of the definitions, in the
     order of the deck; rs: {key: sense} (alt_units.senses); locked: the rows
-    of the locked numbering table."""
+    of the locked numbering table; examples: {key: sentence}."""
     lock = {r["key"]: r for r in locked}
     sid = Ids("S", [r["id"] for r in locked])
     uid = Ids("U", [r["unit_id"] for r in locked])
@@ -145,7 +147,7 @@ def number(defs, rs, locked):
                           r["notation"], n])
         senses.append([s, f"{r['lemma']} - {n}", f"{r['notation']} - {n}",
                        d["definition"], d["synonym_number"], d["helper"],
-                       d["usage"]])
+                       d["usage"], examples[d["key"]]])
         order.append(("sense", s))
         if first:
             order.append(("inflection", note["id"]))
@@ -160,11 +162,16 @@ def main():
     rs = {r["key"]: r for r in alt_units.senses()}
     defs = tsv(J / "definitions.tsv")
     locked = locked_rows()
-    numbering, senses, notes, order = number(defs, rs, locked)
+    examples = {r["key"]: r["example"].replace("*", "")
+                for r in tsv(J / "examples.tsv")}
+    missing = [d["key"] for d in defs if not examples.get(d["key"])]
+    if missing:
+        sys.exit(f"{len(missing)} senses without an example: {missing[:5]}")
+    numbering, senses, notes, order = number(defs, rs, locked, examples)
     out(BUILD / "numbering.tsv", HEAD, numbering)
     out(BUILD / "sense-notes.tsv",
         ["id", "numbered_lemma", "numbered_unit", "definition",
-         "synonym_number", "helper", "usage"], senses)
+         "synonym_number", "helper", "usage", "example"], senses)
     out(BUILD / "inflection-notes.tsv",
         ["inflection_id", "lemma", "pos", "paradigm", "lemma_with_numbers",
          "inflection_line"], notes)

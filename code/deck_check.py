@@ -14,7 +14,8 @@ lemma without a gap, synonym numbers 1 to n on at least two notes with one
 definition, no definition on two notes without a synonym number, no empty
 definition or helper, no stray spaces, tabs, markup, ASCII quotation marks,
 three dots, digits or final punctuation in a definition, balanced German
-quotation marks, a gap (…) only inside them, at most 15 words, one
+quotation marks, a gap (…) only inside them, at most 15 words, an example
+that is a sentence of at most 12 words without a digit or a mark, one
 inflection note at most for a sense, two cards for a sense note and one for
 an inflection note, the new cards due in the order of the deck, a GUID that
 is the one of the permanent id. It prints every kind of fault with examples
@@ -25,10 +26,15 @@ virtual environment; PYTHON is the interpreter of that environment).
 `import` imports the package into an empty collection, prints the decks, the
 note types and the first cards as Anki renders them, answers the first card,
 imports the package a second time and requires that the counts and the
-review state of that card are unchanged (S8). With OLD.apkg it also imports
-the new package into a collection that holds the old one and prints what
-Anki did. `render` prints the cards of the notes whose field `Lemma` is
-given.
+review state of that card are unchanged (S8). With OLD.apkg, an earlier
+release of the deck, it also imports the old package into an empty
+collection, answers a card and imports the new package over it, once for
+each setting of Anki's import dialogue (`OPTIONS`). With "merge note types"
+on and "update notes: always" it requires that no note or card is added,
+that every note holds the fields of the new package and that the review
+state of the answered card is unchanged; for the other settings it prints
+what Anki did, so that what the reader must set is found, not assumed.
+`render` prints the cards of the notes whose field `Lemma` is given.
 """
 import csv
 import hashlib
@@ -108,11 +114,12 @@ def check():
             n_sense += 1
             s = sense[o["id"]]
             want = [s["numbered_lemma"], s["numbered_unit"], s["definition"],
-                    s["synonym_number"], s["helper"], s["usage"]]
+                    s["synonym_number"], s["helper"], s["usage"],
+                    s["example"]]
             if mid != K.SENSE_MODEL or f != want:
                 bad["sense note differs from the table"].append(o["id"])
                 continue
-            lem, unit, de, syn, en, use = f
+            lem, unit, de, syn, en, use, ex = f
             a, b = NUMBERED.fullmatch(lem), NUMBERED.fullmatch(unit)
             if not a or not b:
                 bad["numbered field"].append((lem, unit))
@@ -122,11 +129,12 @@ def check():
             numbers[a.group(1)].append(int(a.group(2)))
             for name, t in (("Lemma", lem), ("Lexikalische Einheit", unit),
                             ("Definition", de), ("Englische Hilfe", en),
-                            ("Gebrauchshinweis", use)):
+                            ("Gebrauchshinweis", use), ("Beispiel", ex)):
                 for x in text_faults(name, t):
                     bad[x].append(lem)
             for name, t in (("Lemma", lem), ("Lexikalische Einheit", unit),
-                            ("Definition", de), ("Gebrauchshinweis", use)):
+                            ("Definition", de), ("Gebrauchshinweis", use),
+                            ("Beispiel", ex)):
                 if '"' in t or "'" in t:
                     bad[f"ASCII quotation mark in {name}"].append(lem)
             if not de or not en:
@@ -140,6 +148,12 @@ def check():
                 bad["gap outside quotation marks"].append(lem)
             if len(WORD.findall(de)) > 15:
                 bad["definition over 15 words"].append(lem)
+            if not re.search(r"[.!?]“?$", ex):
+                bad["example without the end of a sentence"].append(lem)
+            if len(WORD.findall(ex)) > 12:
+                bad["example over 12 words"].append(lem)
+            if re.search(r"[\d*]", ex):
+                bad["digit or mark in an example"].append(lem)
             if syn:
                 if not re.fullmatch(r"[1-9]", syn):
                     bad["synonym number"].append(lem)
@@ -212,11 +226,37 @@ def anki():
     except ImportError:
         sys.exit("the library of Anki is needed: pip install anki")
 
-    def imp(col, path):
-        opt = ie.ImportAnkiPackageOptions(with_scheduling=True)
+    def imp(col, path, merge=False, always=False):
+        """Import with the options of Anki's dialogue: "merge note types"
+        and "update notes" (if newer, the default, or always)."""
+        opt = ie.ImportAnkiPackageOptions(
+            with_scheduling=True, merge_notetypes=merge,
+            update_notes=(ie.IMPORT_ANKI_PACKAGE_UPDATE_CONDITION_ALWAYS
+                          if always else
+                          ie.IMPORT_ANKI_PACKAGE_UPDATE_CONDITION_IF_NEWER))
         return col.import_anki_package(
             ImportAnkiPackageRequest(package_path=str(path), options=opt))
     return Collection, imp
+
+
+# The settings of Anki's import dialogue that matter when a release changes
+# a note type: (merge note types, update notes always, name). The first is
+# the one the reader must use; the import test requires that it works.
+OPTIONS = [(True, True, "merge note types, update notes: always"),
+           (True, False, "merge note types, update notes: if newer"),
+           (False, False, "Anki's defaults (no merge, if newer)")]
+
+
+def package_notes():
+    """{guid: fields} of the package."""
+    tmp = Path(tempfile.mkdtemp(prefix="deckcheck"))
+    with zipfile.ZipFile(PACKAGE) as z:
+        z.extract("collection.anki2", tmp)
+    db = sqlite3.connect(tmp / "collection.anki2")
+    out = dict(db.execute("select guid, flds from notes"))
+    db.close()
+    shutil.rmtree(tmp)
+    return out
 
 
 def counts(col):
@@ -266,15 +306,32 @@ def import_test(old):
         sys.exit("FAULT: the second import changed the collection")
     print("the second import left the counts and the review state unchanged")
     col.close()
-    if old:
-        col = Collection(str(tmp / "d.anki2"))
+    want = package_notes() if old else {}
+    for n, (merge, always, name) in enumerate(OPTIONS if old else ()):
+        col = Collection(str(tmp / f"old-{n}.anki2"))
         imp(col, old)
-        print("old package:", counts(col))
-        log = imp(col, PACKAGE).log
-        print("old and new:", counts(col), "new", len(log.new), "updated",
+        col.decks.select(col.decks.id_for_name("Deutsch"))
+        card = col.sched.getCard()
+        col.sched.answerCard(card, 3)
+        before, st = counts(col), col.db.first(state, card.id)
+        log = imp(col, PACKAGE, merge, always).log
+        types = dict(col.db.all(
+            "select n.name, count() from notetypes n join fields f "
+            "on f.ntid = n.id where n.name like 'Bedeutung%' "
+            "or n.name like 'Formen%' group by n.id"))
+        have = dict(col.db.all("select guid, flds from notes"))
+        equal = sum(have.get(g) == f for g, f in want.items())
+        same = counts(col) == before and col.db.first(state, card.id) == st
+        print(f"new over old, {name}:\n   new", len(log.new), "updated",
               len(log.updated), "duplicate", len(log.duplicate),
-              "conflicting", len(log.conflicting))
-        print("decks:", [d.name for d in col.decks.all_names_and_ids()])
+              "conflicting", len(log.conflicting),
+              f"\n   note types and their fields: {types}"
+              f"\n   notes equal to those of the new package: {equal} of "
+              f"{len(want)}\n   counts and review state unchanged: {same}")
+        if n == 0 and not (same and equal == len(want) == len(have)
+                           and types == {"Bedeutung": len(K.SENSE_FIELDS),
+                                         "Formen": len(K.FORM_FIELDS)}):
+            sys.exit("FAULT: the import over the old package")
         col.close()
     shutil.rmtree(tmp)
 

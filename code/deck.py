@@ -20,13 +20,15 @@ alternative source (D6) carry `german-2`.
 
 `RELEASED` is the modification time of every note, card and note type. Anki
 updates a note on import only when the imported one is newer; raise it with
-every release of the deck.
+every release of the deck. It is also the time of the files inside the
+package, so that the same tables give the same package, byte for byte.
 """
 import csv
 import hashlib
 import html
 import json
 import sqlite3
+import time
 import zipfile
 from pathlib import Path
 
@@ -38,17 +40,20 @@ FORM_MODEL = 1765000000003
 NOTE_BASE = 1765000100000
 CARD_BASE = 1765000200000
 CREATED = 1765000000              # fixed, so that a build is reproducible
-RELEASED = 1797206400             # 14 December 2026
+RELEASED = 1797249600             # 14 December 2026, 12:00 UTC
 SOURCE = "german-2"
 CSS = """.card { font-family: sans-serif; font-size: 22px; text-align: center;
   color: black; background-color: white; }
 .einheit { font-weight: bold; }
 .hilfe { color: #555; font-size: 18px; }
 .hinweis { font-size: 18px; font-style: italic; }
+.beispiel { font-size: 20px; margin-top: 8px; }
 """
 SENSE_FIELDS = ["Lemma", "Lexikalische Einheit", "Definition",
-                "Synonymnummer", "Englische Hilfe", "Gebrauchshinweis"]
-BACK_REST = ('<div class="hilfe">{{Englische Hilfe}}</div>'
+                "Synonymnummer", "Englische Hilfe", "Gebrauchshinweis",
+                "Beispiel"]
+BACK_REST = ('<div class="beispiel">{{Beispiel}}</div>'
+             '<div class="hilfe">{{Englische Hilfe}}</div>'
              '{{#Gebrauchshinweis}}<div class="hinweis">{{Gebrauchshinweis}}'
              '</div>{{/Gebrauchshinweis}}')
 SENSE_CARDS = [
@@ -163,7 +168,7 @@ def main():
             mid, ncards = SENSE_MODEL, 2
             fields = [s["numbered_lemma"], s["numbered_unit"],
                       s["definition"], s["synonym_number"], s["helper"],
-                      s["usage"]]
+                      s["usage"], s["example"]]
         else:
             f = infl[r["id"]]
             mid, ncards = FORM_MODEL, 1
@@ -183,9 +188,13 @@ def main():
     db.commit()
     db.close()
     out = BUILD / "german-v1.apkg"
-    with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
-        z.write(path, "collection.anki2")
-        z.writestr("media", "{}")
+    with zipfile.ZipFile(out, "w") as z:
+        for name, data in (("collection.anki2", path.read_bytes()),
+                           ("media", b"{}")):
+            info = zipfile.ZipInfo(name, time.gmtime(RELEASED)[:6])
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.external_attr = 0o644 << 16
+            z.writestr(info, data)
     path.unlink()
     print(nid - NOTE_BASE, "notes,", cid - CARD_BASE, "cards in", out.name)
 

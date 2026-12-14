@@ -3,12 +3,13 @@
 ## What the deck is made of
 
 The senses of the words, their grammar patterns, their forms, the definitions in
-simple German and the English glosses were written by language models (Claude
-Sonnet 5.5, Claude Opus 5.5 and Claude Fable 5.2) from their own knowledge of
-German. They were then checked against the works below, by further runs of the
-models, and in a last reading by a model. No person who speaks German as a first
-language has read the deck. `docs/PLAN.md` (D6 and D7) describes every step. No
-text of a dictionary or of another reference stands on a card.
+simple German, the English glosses and the example sentences were written by
+language models (Claude Sonnet 5.5, Claude Opus 5.5 and Claude Fable 5.2) from
+their own knowledge of German. They were then checked against the works below
+(the example sentences only in the words that they may use), by further runs of
+the models, and in a last reading by a model. No person who speaks German as a
+first language has read the deck. `docs/PLAN.md` (D6, D7 and D13) describes
+every step. No text of a dictionary or of another reference stands on a card.
 
 The deck and the tables under `judgements/` build on the following works.
 
@@ -86,8 +87,8 @@ What was made of it:
   and `wiktionary-flags.tsv` in `judgements/alt/`.
 - For the deck, the forms of every sense were compared with the paradigms of
   Wiktionary and the senses with its entries, and the forms that its entries
-  list are a part of the list of words that a definition may use. No definition,
-  gloss or example of Wiktionary is on a card.
+  list are a part of the list of words that a definition or an example may use.
+  No definition, gloss or example of Wiktionary is on a card.
 
 ## OpenThesaurus
 

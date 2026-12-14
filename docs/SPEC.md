@@ -758,7 +758,7 @@ them: 1 for the most needed, then 2, and so on, across all its parts of
 speech, without ties and without gaps. S3.2 uses this rank for the order of
 the deck, and S6.4 for the numbers.
 
-## S5 simple-German definitions and English helpers
+## S5 definitions, English helpers and examples
 
 ### S5.1 definition
 
@@ -874,6 +874,42 @@ words of different kinds (`Lehrer`: *Unterricht*). A marked word may name the
 plain one together with what marks it (`Opa`: *Großvater, so nennt man ihn in
 der Familie*); the plain word does not name the marked one.
 
+### S5.5 example
+
+Every sense has an example: one German sentence in which the lemma is used
+in this sense. For every example:
+
+1. It is correct, natural standard German: a sentence that the learner of
+   S4.4 could hear or read in everyday life. It is understood without any
+   context.
+2. It uses only simple German (S1), and no digit.
+3. The lemma stands in it as a word of its own, in a form that the sense has
+   (S2.5): not inside a compound (*Tomatensoße* for `Soße`) and not as a
+   derived word (*Kandidatin* for `Kandidat`).
+4. The lemma is used with the pattern of the sense (S2.4): every obligatory
+   complement is there. An optional complement is shown where that makes the
+   grammar visible (*Ich warte auf den Bus.* for `warten (auf+A)`), and a
+   case preferably on a noun whose article shows it (*den Bus*, *dem Chef*).
+5. It shows this sense: a reader who knows the other senses of the lemma can
+   tell from the sentence which one is meant.
+6. It is one sentence of at most 12 words. A word that is said on its own (a
+   greeting, an answer, a call) may have a short exchange or two short
+   sentences: *„Kommst du nicht mit?“ – „Doch!“*
+7. Its grammar is simple: the present tense, or the perfect for something
+   past; the preterite only of *sein*, *haben*, *werden* and the modal
+   verbs; at most one subordinate clause.
+8. It does not repeat the sentence of the usage helper (S6.3).
+9. It is the sentence of this card alone: no other card has the same
+   sentence, and none has it with only the lemma changed (*Mein Bruder wohnt
+   in Hamburg.* for `Bruder` and *Meine Cousine wohnt in Hamburg.* for
+   `Cousine`). Two set phrases that share their words may both stay (*Vielen
+   Dank für Ihr Verständnis.*, *Vielen Dank für Ihre Aufmerksamkeit.*).
+
+The table of the examples holds each sentence with the forms of its lemma
+marked (`PLAN.md`, D13); a note shows the sentence without the marks. A
+sentence that the reader keeps against one of these rules is recorded with
+its reason.
+
 ## S6 sense notes
 
 ### S6.1 fields
@@ -889,6 +925,7 @@ A sense note is a note in Anki with the following fields:
 - synonym number (S5.4); empty unless the definition is shared
 - English helper (S5.3)
 - usage helper (S6.3); empty on most notes
+- example (S5.5)
 
 The number is the same in both numbered fields. It tells apart the fronts of
 cards that have the same lemma: `See - 1` in front and `der See - 1` on the
@@ -899,10 +936,14 @@ back; `See - 2` in front and `die See - 2` on the back.
 A sense note has two cards:
 
 - front -> back: the numbered lemma in front; the numbered lexical unit, the
-  definition, the English helper and the usage helper on the back
+  definition, the example, the English helper and the usage helper on the
+  back
 - back -> front: the definition in front, followed by ` - {synonym number}`
-  when the definition is shared; the numbered lexical unit, the English helper
-  and the usage helper on the back
+  when the definition is shared; the numbered lexical unit, the example, the
+  English helper and the usage helper on the back
+
+Where the example stands on the cards is open (O22); until that is decided,
+it stands on the back of both.
 
 A lexical unit that differs from another one of its lemma only in its
 paradigm (`die Mutter`, *Mütter* against *Muttern*; `die Bank`, *Banken*
@@ -1103,6 +1144,15 @@ sense note 3, inflection note `3` (S3.2).
 - every note, card and note type carries the time of the release as its time
   of modification. Anki updates a note on import only when the imported one
   is newer, so this time is raised with every release
+- a release that adds a field to a note type imports over an earlier release
+  when two settings of Anki's import dialogue are changed from their
+  defaults: "merge note types" is on, and "update notes" is "always". With
+  the defaults Anki sees a conflict of note types and leaves the sense notes
+  as they were; with the merge alone it adds the empty field and then takes
+  the notes it has just changed for the newer ones. With both settings no
+  note or card is added, every note holds the fields of the new release, and
+  the scheduling is untouched. A note is replaced whole: what the user
+  changed in a field or in the tags of a note of the deck is not kept
 - everything in the deck is in German: the text on the cards and the names of
   the deck, the note types, the card types and the fields, down to the
   internals of the package. The one exception is the content of the English
@@ -1111,9 +1161,9 @@ sense note 3, inflection note `3` (S3.2).
 - the names are: deck `Deutsch`; note types `Bedeutung` (sense note) and
   `Formen` (inflection note); fields of a sense note `Lemma`, `Lexikalische
   Einheit`, `Definition`, `Synonymnummer`, `Englische Hilfe`,
-  `Gebrauchshinweis`; fields of an inflection note `Lemma`, `Formen`; card
-  types `Lemma zu Definition` (front -> back), `Definition zu Lemma` (back ->
-  front), `Formen`
+  `Gebrauchshinweis`, `Beispiel`; fields of an inflection note `Lemma`,
+  `Formen`; card types `Lemma zu Definition` (front -> back), `Definition zu
+  Lemma` (back -> front), `Formen`
 
 ## S9 the Wiktionary reference
 

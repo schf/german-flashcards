@@ -76,7 +76,8 @@ def main():
     names = {"Typ": "the note type (not a field)", "Lemma": "Lemma",
              "Einh.": "Lexikalische Einheit", "Def.": "Definition",
              "Syn.": "Synonymnummer", "Engl.": "Englische Hilfe",
-             "Gebr.": "Gebrauchshinweis", "Formen": "Formen"}
+             "Gebr.": "Gebrauchshinweis", "Beisp.": "Beispiel",
+             "Formen": "Formen"}
     body = ["# All notes in the order of the deck", ""] + wrap(
         "One field per line: a short name of the field, then its content "
         "from column 8. An empty field has only its name. An empty line "
@@ -90,7 +91,7 @@ def main():
             fs = [("Typ", "Bedeutung"), ("Lemma", n["numbered_lemma"]),
                   ("Einh.", n["numbered_unit"]), ("Def.", n["definition"]),
                   ("Syn.", n["synonym_number"]), ("Engl.", n["helper"]),
-                  ("Gebr.", n["usage"])]
+                  ("Gebr.", n["usage"]), ("Beisp.", n["example"])]
         else:
             f = infl[r["id"]]
             fs = [("Typ", "Formen"), ("Lemma", f["lemma_with_numbers"]),

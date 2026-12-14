@@ -55,10 +55,15 @@ what is still to decide.
 
 # v1
 
-v1 is released: `build/german-v1.apkg` (D12). It is built on the alternative
-source (D6). D2 to D5 build the Wiktionary reference (S9): the alternative
-source is checked against it, and its forms say which words a definition may
-use; no text of it is on a card.
+v1 is released, and the user studies from it: the package of 14 December
+2026, kept as `build/release/german-v1-2026-12-14.apkg`. Since then every
+sense has got an example (D13). The package with the examples is
+`build/german-v1.apkg` (D12); it imports over the released one. Which
+version it is called is the user's decision.
+
+The deck is built on the alternative source (D6). D2 to D5 build the
+Wiktionary reference (S9): the alternative source is checked against it, and
+its forms say which words a definition may use; no text of it is on a card.
 
 ## D1 word list
 
@@ -572,6 +577,63 @@ by the reader, tested by the program, read by the reader, and read by the
 three checks in its last wording. The checks and the reader are models; no
 person who speaks German as a first language has read the definitions.
 
+## D13 examples
+
+needs: D6, D7
+
+- `judgements/examples.tsv`: one row per sense, with `key`, `lemma`, `pos`,
+  `sense`, `notation`, `example` (the forms of the lemma between asterisks),
+  `round`, `open_problems`
+- `judgements/example-checks.tsv`: the findings of the checks that are left
+- in `judgements/alt/`, the tables of the reader: `example-fixes.tsv`,
+  `example-accepted.tsv`, and the log of the reading, `examples-read.tsv`
+
+- [x] one example for every sense (S5.5), written by an Opus 5.5 worker at
+medium effort, 20 senses to a message (`code/examples.py`,
+`code/examples_chain.sh`, prompt `code/prompts/examples-head.md`). The
+worker is given the lexical unit, the inflection line, the English helper,
+the definition and the usage helper of the card, the other cards of the
+lemma, and the example that the alternative source holds for the sense, as
+a draft to keep where it meets the rules. It marks the forms of the lemma
+in its sentence. A sense whose sentence has a mark of the program goes back
+to a worker in a later round; there were three rounds
+- [x] a program marks every sentence that breaks a rule it can test
+(`python3 code/examples.py problems`): a word outside simple German, more
+than 12 words, a digit, a marked word that is not a form of the lemma or no
+marked word, an end that does not end a sentence, and a sentence that an
+earlier card has already, also with only the lemma changed (S5.5, rule 9:
+the words beside the marked ones are compared in any order, without
+articles and without the endings of `mein`, `kein`, `dieser` and their
+like; a sentence with fewer than three such words is not compared). No
+sentence is left with a mark. A sentence that the reader kept against a
+mark is in `example-accepted.tsv` with the reason
+- [x] two checks by workers (`code/example_checks.py`). German: every card
+is read for the German of its sentence, for the sense, the pattern, the
+forms and the marks (Opus 5.5, high effort; prompt `ex-german.md`). Match:
+for every lemma with more than one card, a worker given the senses and the
+sentences in a mixed order says which sense each sentence shows (Opus 5.5,
+medium effort; `ex-match.md`; S5.5, rule 5). A sentence that changes is read
+again by a later pass. After three passes every sentence has been read in
+its last wording by each check that applies to it, and no finding is left
+- [x] the German check was tried on mistakes that were put into three copies
+of one message of 40 cards, four into each (`code/example_control.py`: a
+case, an ending, the order of the words, a spelling, a preposition, a
+pattern, a sense, an auxiliary, a plural, the marks): it named all twelve,
+and nothing on the other 108 cards
+- [x] the reader has read every sentence, one by one
+(`code/example_read.py`; the log is `examples-read.tsv`), and has rewritten
+what was wrong, unnatural or against S5.5 (`example-fixes.tsv`, each row
+with its reason)
+- [x] `python3 code/examples.py collect` writes `examples.tsv`
+
+What these checks establish: every sentence was written by a worker or by
+the reader, tested by the program, read by the reader, and read by the
+checks in its last wording. The checks and the reader are models; no person
+who speaks German as a first language has read the examples. The German
+check finds mistakes; a collocation that is correct but that few people
+would use it let pass (*die Leitung für das Wasser*, *ein Eis mit Vanille*),
+and those rested on the reader alone.
+
 ## D8 numbering table
 
 needs: D6
@@ -594,15 +656,16 @@ lock rests on a file that is not under version control
 
 ## D9 sense notes
 
-needs: D7, D8
+needs: D7, D8, D13
 
 `build/sense-notes.tsv`: `id`, `numbered_lemma`, `numbered_unit`, `definition`,
-`synonym_number`, `helper`, `usage`.
+`synonym_number`, `helper`, `usage`, `example`.
 
 - [x] the sense note table exists, with the fields of S6.1, the notation of
 S2.9 and the numbers of the numbering table. `definition` is the text that
-the card shows: the shared one for a sense in a group of synonyms
-(`python3 code/notes.py`)
+the card shows: the shared one for a sense in a group of synonyms; `example`
+is the sentence without its marks (`python3 code/notes.py`). No table is
+written when a sense has no example
 
 ## D10 inflection notes
 
@@ -653,8 +716,43 @@ finds no fault
 collection and its cards are rendered; after a card is given a review state,
 a second import leaves the counts and that state unchanged (`deck_check.py
 import`, `deck_check.py render`)
+- [x] the package imports over the released one (S8; `deck_check.py import
+build/release/german-v1-2026-12-14.apkg`). The released package is imported
+into an empty collection and a card is answered; then the new package is
+imported with "merge note types" on and "update notes: always". No note or
+card is added, all 6,463 notes equal those of the new package, the note
+type `Bedeutung` has its seven fields, and the review state of the answered
+card is unchanged. The test also prints what the other settings do, and
+"Measured so far" has the figures
 
-An import does not bring the notes of an earlier build of the deck up to
+The time of the release (S8) is `RELEASED` in `code/deck.py`. It is raised
+for every package that is given out, to a time later than the import of the
+package before it: a merge of note types gives the note types of the
+collection the time of that import, and Anki replaces a note type only by a
+newer one. It is also the time of the two files inside the package, so that
+a build from the same tables, with the same Python and zlib, gives the same
+file, byte for byte; the package of the first release was built before
+that, and a build of its commit gives its tables, not its bytes.
+
+The import was tested with the library of Anki, version 26.11, and not in
+the windows of the program: that the two settings carry the names "Merge
+note types" and "Update notes" there is taken from the names of the options
+in the library. The import that adds the field changes the schema time of
+the collection (measured). The manual of Anki ("Syncing", under
+"Conflicts", read on 14 December 2026) says that a new field is a change
+that a sync cannot merge: at the next sync the user chooses whether the
+collection of the device or that of AnkiWeb is kept, and the other devices
+then download it. The sync itself was not tried. A collection that is
+studied on more than one device is therefore synced on all of them before
+the import, and uploaded after it from the device of the import.
+
+"Update notes: always" replaces a note whole: a change that the user made
+to a field of a note of the deck, and a tag that the user put on one, are
+gone after the import (measured). What belongs to a card stays: its review
+state, its history, a suspension, a flag; and so does the preset of the
+deck.
+
+An import does not bring the notes of a build made before the release up to
 date: a package built on the reference alone has other GUIDs (S8), and until
 the release the ids of the senses moved from build to build. Such notes are
 deleted from a collection before v1 is imported. `deck_check.py` requires
@@ -682,7 +780,28 @@ taken; their outcome is in the spec or in the deliverables above.
   about it.
 - **See first:** in v1, 46 pairs of lemma and part of speech have more than
   one inflection note.
-- **Blocks:** nothing. v1 is built with the cards of S6.2 as they are.
+- **Blocks:** nothing. By the user's decision it is not part of v1: finding
+  a better tie between the forms and the sense, where the form dictates the
+  sense (`hängen`), is a larger piece of work than the examples and the
+  layout of the cards. v1 keeps the cards of S6.2.
+
+## O22 the place of the example and the layout of the cards (S6.2)
+
+- **Decide:** on which side of which card the example stands, and what else
+  changes in the layout of the cards and in the helpers.
+- **Stands:** the example is a field of its own, so its place is a matter of
+  the card types alone. It stands on the back of both cards of a sense note,
+  under the definition (on the card that asks for the lemma: under the
+  lexical unit) and above the English helper. That place was taken by the
+  assistant so that the field is in the deck; the user has not chosen it.
+  The user wants to change the layout of the cards and "some of the format
+  and helpers" and has not said what. With the example the back has four or
+  five lines; the user finds three or four too many (O21).
+- **See first:** the cards with the examples in Anki, in the user's study.
+- **Blocks:** nothing. Before the place is changed, the import of a package
+  that differs from the collection only in its card types is to be tested.
+  By the manual of Anki a card type that is removed, like a field that is
+  added, cannot be merged in a sync (D12).
 
 # Measured so far
 
@@ -873,6 +992,41 @@ patterns)
   related words).
 - 40 sense notes have a usage helper.
 
+**Examples** (`judgements/examples.tsv`)
+
+- The 4,056 examples by their last writer: 3,837 the first round of the
+  worker, 94 the second, 17 the third, 108 the reader. 2,976 are the draft
+  of the alternative source, word for word. They have 7.2 words on average;
+  18 have 12, none more.
+- The second round had 98 senses with a mark of the program: 96 for a
+  sentence that another card had already, one for a word outside simple
+  German and one for a thirteenth word. The third had 19, all for a sentence
+  of another card; the two that it left were rewritten by the reader. One
+  sentence is accepted against a mark: that of `Aufmerksamkeit - 1` beside
+  that of `Verständnis - 1` (*Vielen Dank für Ihre Aufmerksamkeit.*, *Vielen
+  Dank für Ihr Verständnis.*), both set phrases.
+- The program compares the other words of two sentences as a whole. Two
+  sentences that differ in the lemma and in one more word (another day,
+  another number, another preposition) are not a pair for it: 146 pairs of
+  sentences with five or more other words differ in one of them, most of
+  them rightly. The reader rewrote the ones that were one sentence told
+  twice.
+- The reader's log has 4,224 rows: every sentence that was read, also the
+  ones replaced later.
+- Checks, over three passes: the German check read 4,056 cards, the match
+  check 1,606 sentences of the 669 lemmas with more than one card. Six
+  findings, each on a sentence that was then rewritten: in the first pass
+  `Deutschkurs - 1` (an article), `deswegen - 1` (the order of the words),
+  `anders - 2` (read as either sense), `Bio - 1` (used as an adjective) and
+  `Klima - 1` (a missing article); in the second, on the 74 sentences that
+  had changed, `Urkunde - 1`, where a sentence of the reader did not fit the
+  definition. The third pass read that one sentence and found nothing.
+- The 108 sentences of the reader by their reason: 79 replace a sentence
+  that another card had as well, word for word or with the lemma, a day or
+  a number changed; 24 replace German that is wrong or that nobody says (a
+  collocation, a missing article, a sentence that does not show the sense
+  or says nothing); 5 answer a finding of a check.
+
 **Synonyms**
 
 - `judgements/synonyms.tsv` has 6,996 rows over 6,698 pairs of senses: 4,739
@@ -888,8 +1042,12 @@ patterns)
 **Notes and package** (`build/german-v1.apkg`)
 
 - 4,056 sense notes with two cards each and 2,407 inflection notes with one:
-  6,463 notes, 10,519 cards, 829,662 bytes. The sense notes show 3,877
+  6,463 notes, 10,519 cards, 909,102 bytes. The sense notes show 3,877
   distinct definitions.
+- Two builds from the same tables give the same file. The package with the
+  examples has the SHA-256
+  `11af9ea0870e04e9b2e057854f01355876aa81de85b788e4f7e91ae3d7dc5a38`; a copy
+  is `build/release/german-v1-2026-12-14-examples.apkg`.
 - Inflection notes: 1,803 of nouns, 575 of verbs, 24 of adjectives, 5 of
   adverbs. 3,039 senses have one; 446 notes cover more than one sense. 46
   pairs of lemma and part of speech have more than one inflection note
@@ -902,6 +1060,31 @@ patterns)
 - Imported with the library of Anki into an empty collection: 6,463 notes
   and 10,519 cards, none empty. After a card was given a review state, a
   second import added nothing and left the counts and that state unchanged.
+- Imported over the released package, which has no examples, after a card
+  was answered there. In every case no note or card is added and the review
+  state of the answered card stays.
+    - "Merge note types" on, "update notes: always": 6,463 notes updated;
+      all of them equal those of the new package.
+    - "Merge note types" on, notes updated "if newer", which is the default:
+      2,407 updated, 4,056 counted as duplicates. `Bedeutung` gets its
+      seventh field, and it stays empty on all 4,056 sense notes: the merge
+      gives them the time of the import, and Anki then holds them for the
+      newer ones.
+    - The defaults (no merge): 2,407 updated, 4,056 in conflict. The sense
+      notes keep the note type with six fields, and a second note type,
+      `Bedeutung+`, with seven fields and no note, is added.
+    - After either of the last two, an import with the first settings
+      brings all 6,463 notes up to date; `Bedeutung+` is gone after it.
+    - With the first settings, the switches for the learning progress and
+      for the presets of the deck make no difference, on or off: three
+      answered cards, a suspended one and a flagged one keep their state,
+      the review log keeps its rows, and a preset changed to 33 new cards a
+      day keeps the 33.
+    - With the first settings, a field that was edited in the collection
+      and a tag that was added there are replaced by those of the package;
+      with "if newer" both stay, and the example does not arrive.
+    - The first settings change the schema time of the collection; the
+      defaults, and a second import of the same package, do not.
 
 # later
 
