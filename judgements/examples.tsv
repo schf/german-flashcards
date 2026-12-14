@@ -3,15 +3,15 @@ hallo | Interjektion | 1	hallo	Interjektion	1	hallo	*Hallo*, wie geht es dir?	r1
 gut | Adjektiv | 1	gut	Adjektiv	1	gut	Das Essen in diesem Restaurant ist sehr *gut*.	r1	
 gut | Adjektiv | 2	gut	Adjektiv	2	gut	Die Fahrt zur Arbeit dauert *gut* eine Stunde.	r1	
 Morgen | Substantiv | 1	Morgen	Substantiv	1	der Morgen	Am *Morgen* trinke ich immer einen Kaffee.	r1	
-Morgen | Interjektion | 1	Morgen	Interjektion	1	Morgen	*Morgen*, Mama! Ist der Kaffee schon fertig?	r1	
+Morgen | Interjektion | 1	Morgen	Interjektion	1	Guten Morgen	Guten *Morgen*! Haben Sie gut geschlafen?	reader	
 Tag | Substantiv | 1	Tag	Substantiv	1	der Tag	Ich arbeite acht Stunden am *Tag*.	r1	
-Tag | Interjektion | 1	Tag	Interjektion	1	Tag	„*Tag*!“ – „*Tag*! Wie geht es Ihnen?“	r1	
+Tag | Interjektion | 1	Tag	Interjektion	1	Guten Tag	Guten *Tag*, ich habe um zehn Uhr einen Termin.	reader	
 auf | Adverb | 1	auf	Adverb	1	auf	Ist die Apotheke jetzt noch *auf*?	r1	
 auf | Adverb | 2	auf	Adverb	2	auf	Ich bin seit sechs Uhr *auf*.	r1	
-Wiedersehen | Interjektion | 1	Wiedersehen	Interjektion	1	Wiedersehen	*Wiedersehen*, bis morgen!	r1	
+Wiedersehen | Interjektion | 1	Wiedersehen	Interjektion	1	Auf Wiedersehen	Auf *Wiedersehen* und vielen Dank für Ihren Besuch!	reader	
 Wiedersehen | Substantiv | 1	Wiedersehen	Substantiv	1	das Wiedersehen (mit+D)	Ich freue mich auf das *Wiedersehen* mit meiner Familie.	r1	
 wie | Adverb | 1	wie	Adverb	1	wie	*Wie* komme ich zum Bahnhof?	r1	
-wie | Adverb | 2	wie	Adverb	2	wie	*Wie*? Ich habe dich nicht verstanden.	r1	
+wie | Adverb | 2	wie	Adverb	2	Wie bitte	*Wie* bitte? Ich habe dich nicht verstanden.	reader	
 heißen | Verb | 1	heißen	Verb	1	Präd heißen	Wie *heißt* deine Tochter?	r1	
 heißen | Verb | 2	heißen	Verb	2	etw(A)/dass… heißen	Was *heißt* dieses Wort auf Englisch?	r1	
 heißen | Verb | 3	heißen	Verb	3	es dass… heißen	Im Brief vom Amt *heißt* es, dass ich einen Termin brauche.	r1	
@@ -43,7 +43,7 @@ zu | Adverb | 2	zu	Adverb	2	zu	Der Supermarkt ist am Sonntag *zu*.	r1
 danke | Interjektion | 1	danke	Interjektion	1	danke	*Danke* für Ihre Hilfe!	r1	
 bitte | Interjektion | 1	bitte	Interjektion	1	bitte	Können Sie mir *bitte* helfen?	r1	
 bitte | Interjektion | 2	bitte	Interjektion	2	bitte	„Vielen Dank für die Hilfe!“ – „*Bitte*!“	r1	
-bitte | Interjektion | 3	bitte	Interjektion	3	bitte	Wie *bitte*? Ich habe Sie nicht verstanden.	r1	
+bitte | Interjektion | 3	bitte	Interjektion	3	bitte	*Bitte*? Können Sie das noch einmal sagen?	reader	
 bitte | Interjektion | 4	bitte	Interjektion	4	bitte	*Bitte*, hier ist Ihr Kaffee.	r1	
 Entschuldigung | Interjektion | 1	Entschuldigung	Interjektion	1	Entschuldigung	*Entschuldigung*, wo ist der Bahnhof?	r1	
 Entschuldigung | Substantiv | 1	Entschuldigung	Substantiv	1	die Entschuldigung (für+A)	Ich warte immer noch auf eine *Entschuldigung* für sein Verhalten.	r1	

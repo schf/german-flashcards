@@ -1134,3 +1134,23 @@ Agentur für Arbeit	Substantiv	1	english	employment agency (local office of the 
 Agentur für Arbeit	Substantiv	1	form:genitive	Agentur für Arbeit	
 Agentur für Arbeit	Substantiv	1	form:plural	Agenturen für Arbeit	
 Agentur für Arbeit	Substantiv	1	form:class	strong	
+Morgen	Interjektion	1	pattern	Guten Morgen	the sense was the clipped form of the saying; the card teaches the whole saying
+Morgen	Interjektion	1	register	neutral	the whole saying is neutral
+Morgen	Interjektion	1	english	good morning (greeting)	the sense was the clipped form of the saying; the card teaches the whole saying
+Morgen	Interjektion	1	german	Gruß am frühen Tag	the sense was the clipped form of the saying; the card teaches the whole saying
+Morgen	Interjektion	1	example	Guten Morgen, Herr Schulz!	the sense was the clipped form of the saying; the card teaches the whole saying
+Tag	Interjektion	1	pattern	Guten Tag	the sense was the clipped form of the saying; the card teaches the whole saying
+Tag	Interjektion	1	register	neutral	the whole saying is neutral
+Tag	Interjektion	1	english	hello, good day (greeting during the day)	the sense was the clipped form of the saying; the card teaches the whole saying
+Tag	Interjektion	1	german	Gruß tagsüber	the sense was the clipped form of the saying; the card teaches the whole saying
+Tag	Interjektion	1	example	Guten Tag, Frau Müller!	the sense was the clipped form of the saying; the card teaches the whole saying
+Wiedersehen	Interjektion	1	pattern	Auf Wiedersehen	the sense was the clipped form of the saying; the card teaches the whole saying
+Wiedersehen	Interjektion	1	register	neutral	the whole saying is neutral
+Wiedersehen	Interjektion	1	english	goodbye	the sense was the clipped form of the saying; the card teaches the whole saying
+Wiedersehen	Interjektion	1	german	höflicher Gruß zum Abschied	the sense was the clipped form of the saying; the card teaches the whole saying
+Wiedersehen	Interjektion	1	example	Auf Wiedersehen, bis morgen!	the sense was the clipped form of the saying; the card teaches the whole saying
+wie	Adverb	2	pattern	Wie bitte	the sense was the clipped form of the saying; the card teaches the whole saying; bitte 3 keeps the word alone, which is standard by itself
+wie	Adverb	2	register	neutral	the whole saying is neutral
+wie	Adverb	2	english	pardon?, sorry? (asking someone to repeat)	the sense was the clipped form of the saying; the card teaches the whole saying
+wie	Adverb	2	example	Wie bitte? Ich habe dich nicht verstanden.	the sense was the clipped form of the saying; the card teaches the whole saying
+bitte	Interjektion	3	example	Bitte? Ich habe Sie nicht verstanden.	the old sentence showed the saying of wie 2

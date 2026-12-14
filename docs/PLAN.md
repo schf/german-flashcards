@@ -634,6 +634,26 @@ check finds mistakes; a collocation that is correct but that few people
 would use it let pass (*die Leitung für das Wasser*, *ein Eis mit Vanille*),
 and those rested on the reader alone.
 
+### D13.1 short forms of sayings
+
+- **Needs:** D7, D13.
+- **Makes:** `build/short-forms.tsv` (`code/short_forms.py`, prompt
+  `code/prompts/short-forms.md`): the cards on which a worker finds the
+  lemma to be the short form of a longer saying (S2.9).
+
+The word list holds `gut`, `Morgen`, `Tag`, `auf` and `Wiedersehen` next to
+each other and not the sayings they form, so the first deck had cards for
+*Morgen* and *Tag* as short greetings. A worker (Opus 5.5, medium effort)
+read all 4,056 cards, 100 a message, and named five: `Morgen - 2`, `Tag -
+2`, `Wiedersehen - 1`, `wie - 2` and `bitte - 3`. The reader rewrote four
+in place, through the tables of the fixes (D6, D7, D13): pattern, register,
+English helper, definition and example. `bitte - 3` keeps the word alone,
+which is standard by itself; its example, which showed *Wie bitte?*, was
+replaced. Keys, ids and numbers are unchanged (D8); `wie - 2` has a lexical
+unit of its own now. The checks of D7 and D13 read the changed texts and
+found nothing. `Abend` and `Nacht` have no sense as a greeting, so *Guten
+Abend* and *Gute Nacht* are not in the deck.
+
 ## D8 numbering table
 
 needs: D6
@@ -967,7 +987,7 @@ patterns)
   93 settled, 338 set by the reader, 205 conflict, 64 unconfirmed. Of the 338
   that the reader set, a reference holds 190, 143 stand against one and 5
   are in no reference.
-- 3,643 lexical units: 3,296 with one sense, 290 two, 48 three, 9 four. 28
+- 3,644 lexical units: 3,298 with one sense, 289 two, 48 three, 9 four. 28
   notations hold `(Pl.)`.
 
 ## The deck

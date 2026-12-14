@@ -3,15 +3,15 @@ n	word	how	lemma	pos	sense	rank	pattern	register	english	german	example	changed
 2	gut	decided	gut	Adjektiv	1	1	gut	neutral	good; well (of high quality, as it should be)	von hoher Qualität, so, wie es sein soll	Das Essen in der Kantine ist heute sehr gut.	
 2	gut	decided	gut	Adjektiv	2	2	gut	neutral	a good (slightly more than, with amounts)	etwas mehr als (bei Mengen- und Zeitangaben)	Die Fahrt zur Arbeit dauert gut eine Stunde.	
 3	Morgen	agreed	Morgen	Substantiv	1	1	Morgen	neutral	morning	früher Teil des Tages, etwa vom Sonnenaufgang bis zum Vormittag	Am Morgen trinke ich immer einen Kaffee.	german
-3	Morgen	agreed	Morgen	Interjektion	1	2	Morgen	colloquial	morning! (greeting)	umgangssprachlicher Gruß am frühen Tag	Morgen, Herr Schulz!	
+3	Morgen	agreed	Morgen	Interjektion	1	2	Guten Morgen	neutral	good morning (greeting)	Gruß am frühen Tag	Guten Morgen, Herr Schulz!	pattern register english german example
 4	Tag	agreed	Tag	Substantiv	1	1	Tag	neutral	day	Zeitraum von 24 Stunden oder die helle Zeit zwischen Morgen und Abend	Ich arbeite acht Stunden am Tag.	
-4	Tag	agreed	Tag	Interjektion	1	2	Tag	colloquial	hello (greeting during the day)	umgangssprachlicher Gruß tagsüber	Tag, Frau Müller!	
+4	Tag	agreed	Tag	Interjektion	1	2	Guten Tag	neutral	hello, good day (greeting during the day)	Gruß tagsüber	Guten Tag, Frau Müller!	pattern register english german example
 5	auf	decided	auf	Adverb	1	1	auf	colloquial	open (of a door, shop, etc.)	geöffnet, offen	Ist die Apotheke jetzt noch auf?	
 5	auf	decided	auf	Adverb	2	2	auf	colloquial	up (out of bed, awake)	aufgestanden, wach	Ich bin seit sechs Uhr auf.	
-6	Wiedersehen	decided	Wiedersehen	Interjektion	1	1	Wiedersehen	colloquial	bye, goodbye (short for "auf Wiedersehen")	kurzer Gruß zum Abschied	Wiedersehen, bis morgen!	
+6	Wiedersehen	decided	Wiedersehen	Interjektion	1	1	Auf Wiedersehen	neutral	goodbye	höflicher Gruß zum Abschied	Auf Wiedersehen, bis morgen!	pattern register english german example
 6	Wiedersehen	decided	Wiedersehen	Substantiv	1	2	Wiedersehen (mit+D)	neutral	reunion (meeting again)	erneutes Zusammentreffen nach einer Trennung	Ich freue mich auf das Wiedersehen mit meiner Familie.	
 8	wie	decided	wie	Adverb	1	1	wie	neutral	how (in what way; to what degree)	auf welche Art und Weise, in welchem Maß	Wie komme ich zum Bahnhof?	
-8	wie	decided	wie	Adverb	2	2	wie	colloquial	what? (asking someone to repeat)	Nachfrage, wenn man etwas nicht verstanden hat	Wie? Ich habe dich nicht verstanden.	
+8	wie	decided	wie	Adverb	2	2	Wie bitte	neutral	pardon?, sorry? (asking someone to repeat)	Nachfrage, wenn man etwas nicht verstanden hat	Wie bitte? Ich habe dich nicht verstanden.	pattern register english example
 9	heißen	decided	heißen	Verb	1	1	Präd heißen	neutral	to be called (have as a name)	den Namen haben	Ich heiße Anna und komme aus Polen.	
 9	heißen	decided	heißen	Verb	2	2	etw(A)/dass… heißen	neutral	to mean	bedeuten	Was heißt dieses Wort auf Englisch?	
 9	heißen	decided	heißen	Verb	3	3	es dass… heißen	neutral	to say, to be said (a text says; people say)	gesagt werden, irgendwo geschrieben stehen	Im Brief vom Amt heißt es, dass ich einen Termin brauche.	
@@ -43,7 +43,7 @@ n	word	how	lemma	pos	sense	rank	pattern	register	english	german	example	changed
 30	danke	decided	danke	Interjektion	1	1	danke	neutral	thank you, thanks	Wort, mit dem man Dank ausdrückt	Danke für Ihre Hilfe!	
 31	bitte	decided	bitte	Interjektion	1	1	bitte	neutral	please (polite request)	Wort, mit dem man eine Aufforderung, einen Wunsch oder eine Frage höflich macht	Können Sie mir bitte helfen?	
 31	bitte	decided	bitte	Interjektion	2	2	bitte	neutral	you're welcome (answer to thanks)	höfliche Antwort auf einen Dank	„Vielen Dank für die Hilfe!“ – „Bitte!“	
-31	bitte	decided	bitte	Interjektion	3	3	bitte	neutral	pardon? (asking someone to repeat)	Frage, wenn man etwas nicht verstanden hat	Wie bitte? Ich habe Sie nicht verstanden.	
+31	bitte	decided	bitte	Interjektion	3	3	bitte	neutral	pardon? (asking someone to repeat)	Frage, wenn man etwas nicht verstanden hat	Bitte? Ich habe Sie nicht verstanden.	example
 31	bitte	decided	bitte	Interjektion	4	4	bitte	neutral	here you are; go ahead (offering or allowing something)	Wort, mit dem man jemandem etwas anbietet, überreicht oder erlaubt	Bitte, hier ist Ihr Kaffee.	
 32	Entschuldigung	decided	Entschuldigung	Interjektion	1	1	Entschuldigung	neutral	sorry; excuse me	Wort, mit dem man um Verzeihung bittet oder jemanden höflich anspricht	Entschuldigung, wo ist der Bahnhof?	
 32	Entschuldigung	decided	Entschuldigung	Substantiv	1	2	Entschuldigung (für+A)	neutral	apology	Worte, mit denen man um Verzeihung bittet	Ich warte immer noch auf eine Entschuldigung für sein Verhalten.	

@@ -477,6 +477,15 @@ tell them apart.
   *es regnen*.
 - An ellipsis (…) separates the parts of a lemma that are written apart:
   *um+G … willen*, *entweder … oder*.
+- A sense in which the lemma, said alone, is the short form of a longer
+  saying is written as the whole saying, without a mark at its end: *Guten
+  Morgen*, *Guten Tag*, *Auf Wiedersehen*, *Wie bitte*. The card teaches
+  the saying; the lemma, the key and the number of the sense stay those of
+  the word in the word list (`Morgen - 2` in front, `Guten Morgen - 2` on
+  the back). A word that is a whole saying by itself (*Mahlzeit*,
+  *Gesundheit*, *bitte* as a question) and a word with an ordinary sense
+  that often stands in a set phrase (*Dank* in *Vielen Dank*) are written
+  as the word.
 - A prepositional complement can also be realized as a pronominal adverb
   plus a clause (*Ich warte darauf, dass er kommt.*). This is not written
   separately: *auf+A* covers *darauf, dass…* and *darauf, zu+Inf*.
