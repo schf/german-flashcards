@@ -915,9 +915,15 @@ in this sense. For every example:
    Dank für Ihr Verständnis.*, *Vielen Dank für Ihre Aufmerksamkeit.*).
 
 The table of the examples holds each sentence with the forms of its lemma
-marked (`PLAN.md`, D13); a note shows the sentence without the marks. A
-sentence that the reader keeps against one of these rules is recorded with
-its reason.
+marked (`PLAN.md`, D13); a note shows the marked words in bold. A sentence
+that the reader keeps against one of these rules is recorded with its
+reason.
+
+Every example has an English translation: correct, natural English that
+stays close to the German sentence, so that the two can be compared. The
+English words that render the lemma are marked and shown in bold; where
+English has no word for it, nothing is marked. The translation is a help,
+like the English helper (S5.3), and is shown with it.
 
 ## S6 sense notes
 
@@ -935,6 +941,7 @@ A sense note is a note in Anki with the following fields:
 - English helper (S5.3)
 - usage helper (S6.3); empty on most notes
 - example (S5.5)
+- English translation of the example (S5.5)
 
 The number is the same in both numbered fields. It tells apart the fronts of
 cards that have the same lemma: `See - 1` in front and `der See - 1` on the
@@ -958,7 +965,8 @@ back stands under it. The example is in italics, a little apart from the
 line above it and in a very dark grey, so that it is told from the
 definition at a glance. The English helper is hidden: it appears when the
 button `Englisch` is pressed or the key `h`, so that the German definition
-is read first. It is the last line, so that nothing moves when it appears.
+is read first. The translation of the example appears with it, under it.
+They are the last lines, so that nothing moves when they appear.
 
 A lexical unit that differs from another one of its lemma only in its
 paradigm (`die Mutter`, *Mütter* against *Muttern*; `die Bank`, *Banken*
@@ -1172,13 +1180,15 @@ sense note 3, inflection note `3` (S3.2).
   changed in a field or in the tags of a note of the deck is not kept
 - everything in the deck is in German: the text on the cards and the names of
   the deck, the note types, the card types and the fields, down to the
-  internals of the package. The one exception is the content of the English
-  helper; the name of its field is still German. Where a name has to be ASCII,
+  internals of the package. The exceptions are the content of the English
+  helper and of the translation of the example; the names of their fields
+  are still German. Where a name has to be ASCII,
   `ä ö ü` become `ae oe ue` and `ß` becomes `ss`
 - the names are: deck `Deutsch`; note types `Bedeutung` (sense note) and
   `Formen` (inflection note); fields of a sense note `Lemma`, `Lexikalische
   Einheit`, `Definition`, `Synonymnummer`, `Englische Hilfe`,
-  `Gebrauchshinweis`, `Beispiel`; fields of an inflection note `Lemma`,
+  `Gebrauchshinweis`, `Beispiel`, `Beispiel Englisch`; fields of an
+  inflection note `Lemma`,
   `Formen`; card types `Lemma zu Definition` (front -> back), `Definition zu
   Lemma` (back -> front), `Formen`
 

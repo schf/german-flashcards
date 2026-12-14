@@ -27,6 +27,7 @@ import csv
 import hashlib
 import html
 import json
+import re
 import sqlite3
 import time
 import zipfile
@@ -40,7 +41,7 @@ FORM_MODEL = 1765000000003
 NOTE_BASE = 1765000100000
 CARD_BASE = 1765000200000
 CREATED = 1765000000              # fixed, so that a build is reproducible
-RELEASED = 1797256800             # 14 December 2026, 14:00 UTC
+RELEASED = 1797260400             # 14 December 2026, 15:00 UTC
 SOURCE = "german-2"
 CSS = """.card { font-family: sans-serif; font-size: 22px; text-align: center;
   color: black; background-color: white; }
@@ -50,17 +51,20 @@ hr { border: 0; border-top: 1px solid #ddd; margin: 14px 0; }
   margin-top: 18px; }
 .hinweis { font-size: 18px; margin-top: 8px; }
 .hilfe { color: #555; font-size: 18px; margin-top: 18px; }
+.satz { font-style: italic; margin-top: 8px; }
 .knopf { margin-top: 18px; font-size: 16px; color: #555;
   background-color: white; border: 1px solid #ccc; border-radius: 4px;
   padding: 4px 14px; }
 """
 SENSE_FIELDS = ["Lemma", "Lexikalische Einheit", "Definition",
                 "Synonymnummer", "Englische Hilfe", "Gebrauchshinweis",
-                "Beispiel"]
-# The English helper is hidden until the button or the key `h` is pressed.
+                "Beispiel", "Beispiel Englisch"]
+# The English helper and the translation of the example are hidden until the
+# button or the key `h` is pressed.
 # The key is bound once for the life of the page; a card without a helper on
 # its side has no element `hilfe`, and the key does nothing there.
-HELP = """<div id="hilfe" class="hilfe" hidden>{{Englische Hilfe}}</div>
+HELP = """<div id="hilfe" hidden><div class="hilfe">{{Englische Hilfe}}</div>
+<div class="hilfe satz">{{Beispiel Englisch}}</div></div>
 <button id="knopf" class="knopf" onclick="dkHilfe()">Englisch</button>
 <script>
 window.dkHilfe = function () {
@@ -178,6 +182,11 @@ CONF = {"activeDecks": [1], "curDeck": 1, "newSpread": 0,
         "addToCur": True}
 
 
+def bold(text):
+    """The marked words of an example (`*word*`) in bold."""
+    return re.sub(r"\*([^*]+)\*", r"<b>\1</b>", text)
+
+
 def guid(permanent_id):
     return hashlib.sha1(f"{SOURCE}:{permanent_id}".encode()).hexdigest()[:16]
 
@@ -205,13 +214,13 @@ def main():
             mid, ncards = SENSE_MODEL, 2
             fields = [s["numbered_lemma"], s["numbered_unit"],
                       s["definition"], s["synonym_number"], s["helper"],
-                      s["usage"], s["example"]]
+                      s["usage"], s["example"], s["example_english"]]
         else:
             f = infl[r["id"]]
             mid, ncards = FORM_MODEL, 1
             fields = [f["lemma_with_numbers"], f["inflection_line"]]
         nid += 1
-        fields = [html.escape(x, quote=False) for x in fields]
+        fields = [bold(html.escape(x, quote=False)) for x in fields]
         csum = int(hashlib.sha1(fields[0].encode()).hexdigest()[:8], 16)
         db.execute("INSERT INTO notes VALUES (?,?,?,?,-1,'',?,?,?,0,'')",
                    (nid, guid(r["id"]), mid, RELEASED, "\x1f".join(fields),

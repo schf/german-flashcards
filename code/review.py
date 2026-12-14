@@ -77,6 +77,7 @@ def main():
              "Einh.": "Lexikalische Einheit", "Def.": "Definition",
              "Syn.": "Synonymnummer", "Engl.": "Englische Hilfe",
              "Gebr.": "Gebrauchshinweis", "Beisp.": "Beispiel",
+             "B. en.": "Beispiel Englisch",
              "Formen": "Formen"}
     body = ["# All notes in the order of the deck", ""] + wrap(
         "One field per line: a short name of the field, then its content "
@@ -91,7 +92,8 @@ def main():
             fs = [("Typ", "Bedeutung"), ("Lemma", n["numbered_lemma"]),
                   ("Einh.", n["numbered_unit"]), ("Def.", n["definition"]),
                   ("Syn.", n["synonym_number"]), ("Engl.", n["helper"]),
-                  ("Gebr.", n["usage"]), ("Beisp.", n["example"])]
+                  ("Gebr.", n["usage"]), ("Beisp.", n["example"]),
+                  ("B. en.", n["example_english"])]
         else:
             f = infl[r["id"]]
             fs = [("Typ", "Formen"), ("Lemma", f["lemma_with_numbers"]),

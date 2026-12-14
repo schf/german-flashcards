@@ -3,13 +3,14 @@
 ## What the deck is made of
 
 The senses of the words, their grammar patterns, their forms, the definitions in
-simple German, the English glosses and the example sentences were written by
-language models (Claude Sonnet 5.5, Claude Opus 5.5 and Claude Fable 5.2) from
-their own knowledge of German. They were then checked against the works below
-(the example sentences only in the words that they may use), by further runs of
-the models, and in a last reading by a model. No person who speaks German as a
-first language has read the deck. `docs/PLAN.md` (D6, D7 and D13) describes
-every step. No text of a dictionary or of another reference stands on a card.
+simple German, the English glosses, the example sentences and their English
+translations were written by language models (Claude Sonnet 5.5, Claude Opus 5.5
+and Claude Fable 5.2) from their own knowledge of German. They were then checked
+against the works below (the example sentences only in the words that they may
+use), by further runs of the models, and in a last reading by a model. No person
+who speaks German as a first language has read the deck. `docs/PLAN.md` (D6, D7
+and D13) describes every step. No text of a dictionary or of another reference
+stands on a card.
 
 The deck and the tables under `judgements/` build on the following works.
 

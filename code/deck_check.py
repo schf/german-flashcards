@@ -15,7 +15,8 @@ definition, no definition on two notes without a synonym number, no empty
 definition or helper, no stray spaces, tabs, markup, ASCII quotation marks,
 three dots, digits or final punctuation in a definition, balanced German
 quotation marks, a gap (…) only inside them, at most 15 words, an example
-that is a sentence of at most 12 words without a digit or a mark, one
+that is a sentence of at most 12 words without a digit, with a word in bold
+and with a translation, one
 inflection note at most for a sense, two cards for a sense note and one for
 an inflection note, the new cards due in the order of the deck, a GUID that
 is the one of the permanent id. It prints every kind of fault with examples
@@ -115,11 +116,17 @@ def check():
             s = sense[o["id"]]
             want = [s["numbered_lemma"], s["numbered_unit"], s["definition"],
                     s["synonym_number"], s["helper"], s["usage"],
-                    s["example"]]
+                    K.bold(s["example"]), K.bold(s["example_english"])]
             if mid != K.SENSE_MODEL or f != want:
                 bad["sense note differs from the table"].append(o["id"])
                 continue
-            lem, unit, de, syn, en, use, ex = f
+            lem, unit, de, syn, en, use, ex, exen = f
+            if "<b>" not in ex:
+                bad["example without a word in bold"].append(lem)
+            ex, exen = (re.sub(r"</?b>", "", x) for x in (ex, exen))
+            if (not exen or exen != exen.strip() or re.search(r'[<>*"„\t]',
+                                                              exen)):
+                bad["translation of the example"].append(lem)
             a, b = NUMBERED.fullmatch(lem), NUMBERED.fullmatch(unit)
             if not a or not b:
                 bad["numbered field"].append((lem, unit))

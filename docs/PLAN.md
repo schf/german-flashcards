@@ -679,7 +679,8 @@ lock rests on a file that is not under version control
 needs: D7, D8, D13
 
 `build/sense-notes.tsv`: `id`, `numbered_lemma`, `numbered_unit`, `definition`,
-`synonym_number`, `helper`, `usage`, `example`.
+`synonym_number`, `helper`, `usage`, `example`, `example_english` (both
+sentences with their marks).
 
 - [x] the sense note table exists, with the fields of S6.1, the notation of
 S2.9 and the numbers of the numbering table. `definition` is the text that
