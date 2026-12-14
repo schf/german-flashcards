@@ -1,4 +1,5 @@
-"""The parts of speech of the spec (S2.3) for the entries of the two sources.
+"""The parts of speech of the spec (S2.3) for the entries of the two sources
+(S9.4).
 
 `code/pos-map.tsv` holds one row per tag: `source` (`de` or `en`), `tag` (the
 German Wiktionary's own name of the class, or the `pos` of the English

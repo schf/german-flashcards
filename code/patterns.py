@@ -27,8 +27,8 @@ comes out written in several ways (an object optional here and obligatory
 there). `join-messages` gives every lemma that has more than one pattern to
 a worker, which joins the patterns that are one construction
 (patterns-join-head.md); judgements/pattern-frames.tsv then holds, for every
-sense, its own pattern and the joined one. The lexical units are built on
-the joined pattern.
+sense, its own pattern and the joined one. The lexical units of the
+reference are built on the joined pattern (S9.2).
 """
 import csv
 import json

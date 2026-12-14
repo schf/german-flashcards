@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""D4: the values of the compared properties (S2.5) for every sense.
+"""D4: the values of the compared properties (S2.5, S9.2) for every sense.
 
 Usage: sense_paradigms.py table  -> build/sense-paradigms.tsv,
                                     build/paradigm-candidates.tsv
 
 A sense (judgements/wordings.tsv) collects the forms that its source senses
-allow (S2.6). A source sense has the forms that data/sense-forms/ assigns to
+allow (S9.2). A source sense has the forms that data/sense-forms/ assigns to
 it (where one source sense of a sense has such forms, they are the forms of
 the sense) and, for every other property, the forms of its entry
 (build/paradigm-facts.tsv) without the values that the extract marks as

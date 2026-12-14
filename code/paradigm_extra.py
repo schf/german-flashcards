@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""D3.6: what the sources do not give of a paradigm (S2.5).
+"""D3.6: what the sources do not give of a paradigm (S2.5, S9.2).
 
 Usage: paradigm_extra.py messages        -> build/work/paradigm-extra/msgs/
        paradigm_extra.py validate        (for run_agents.py --check)

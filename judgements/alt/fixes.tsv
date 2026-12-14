@@ -2,8 +2,8 @@ word	pos	sense	field	value	note
 Morgen	Substantiv	1	german	früher Teil des Tages, etwa vom Sonnenaufgang bis zum Vormittag	the gloss tied the morning to getting up
 sein	Verb	4	register	neutral	in everyday use too (Das ist nicht zu glauben)
 gehen	Verb	4	example	Am Montag geht es leider nicht, aber am Dienstag habe ich Zeit.	the example had no subject
-danke	Verb	1	delete		S3.1 rule 3: danke has a sense of its own; danken is a word of the list
-bitte	Verb	1	delete		S3.1 rule 3: bitte has senses of its own; bitten is a word of the list
+danke	Verb	1	delete		S3.1 rules 1 and 3: danke has a sense of its own; danken is a word of the list
+bitte	Verb	1	delete		S3.1 rules 1 and 3: bitte has senses of its own; bitten is a word of the list
 so	Adverb	4	add	2.5 ;; so ;; neutral ;; as (in comparisons: so … wie, "as … as") ;; in gleichem Maße (in Vergleichen mit „wie“) ;; Mein Bruder ist so groß wie ich.	basic use that the other senses do not explain
 müssen	Verb	1	form:participle	gemusst	the participle; the infinitive in its place (hat gehen müssen) is syntax
 müssen	Verb	3	form:participle	gemusst	the participle; the infinitive in its place is syntax
@@ -20,7 +20,7 @@ schlecht	Adjektiv	1	form:comparative	schlechter	no forms were written
 schlecht	Adjektiv	1	form:superlative	schlechtesten	no forms were written
 schlecht	Adjektiv	2	form:comparative	-	no forms were written; mir ist schlecht is not compared
 schlecht	Adjektiv	2	form:superlative	-	no forms were written
-möchten	Verb	1	delete		S3.1 rule 4: möchten is replaced by mögen, whose sense 2 is this one
+möchten	Verb	1	delete		S3.1 rule 2: möchten leads to mögen, whose sense 2 is this one
 mögen	Verb	1	word	möchten	S3.1: the lemma takes the first position that leads to it
 mögen	Verb	2	word	möchten	S3.1: the lemma takes the first position that leads to it
 mögen	Verb	3	word	möchten	S3.1: the lemma takes the first position that leads to it
@@ -74,7 +74,7 @@ Brief	Substantiv	1	form:gender	m	no forms were written
 Brief	Substantiv	1	form:genitive	Briefes | Briefs	no forms were written
 Brief	Substantiv	1	form:plural	Briefe	no forms were written
 Brief	Substantiv	1	form:class	strong	no forms were written
-geboren	Verb	1	delete		S3.1 rule 3: geboren has senses of its own as an adjective; gebären is not a word of the list
+geboren	Verb	1	delete		S3.1 rules 1 and 3: geboren has senses of its own as an adjective; gebären is not a word of the list
 geboren	Adjektiv	2	add	0.5 ;; geboren ;; neutral ;; born ;; zur Welt gekommen (mit „sein“ oder „werden“) ;; Ich bin 1990 in Hamburg geboren.	the main use of the word
 geboren	Adjektiv	2	form:comparative	-	
 geboren	Adjektiv	2	form:superlative	-	
@@ -122,7 +122,7 @@ nehmen	Verb	3	delete		one sense with 1 for a learner: the object changes, not th
 nehmen	Verb	4	delete		one sense with 1 for a learner: the object changes, not the meaning
 nehmen	Verb	1	english	to take (in the hand; choose in a shop or restaurant; a bus or route; medicine)	takes in the senses dropped
 nehmen	Verb	1	german	etwas ergreifen; sich für etwas entscheiden; ein Verkehrsmittel oder einen Weg benutzen; ein Medikament einnehmen	takes in the senses dropped
-weiß	Verb	1	delete		S3.1 rule 3: weiß has a sense of its own; wissen is a word of the list
+weiß	Verb	1	delete		S3.1 rules 1 and 3: weiß has a sense of its own; wissen is a word of the list
 Karte	Substantiv	5	delete		one sense with 1: English card covers it
 Karte	Substantiv	6	delete		one sense with 1: English card covers it
 Karte	Substantiv	1	english	card (bank or ID card; postcard, greeting card; playing card)	takes in the senses dropped
@@ -181,7 +181,7 @@ schwimmen	Verb	1	form:preterite	schwamm	no forms were written
 schwimmen	Verb	1	form:participle	geschwommen	no forms were written
 schwimmen	Verb	1	form:auxiliary	sein | haben	no forms were written; both are standard
 schwimmen	Verb	1	form:separable	no	no forms were written
-gefallen	Verb	1@fallen	delete		S3.1 rule 3: gefallen is a verb of its own; fallen is a word of the list
+gefallen	Verb	1@fallen	delete		S3.1 rules 1 and 3: gefallen is a verb of its own; fallen is a word of the list
 feiern	Verb	2	delete		marginal for this learner
 anrufen	Verb	1	pattern	(jdn) anrufen | anrufen bei+D	bei jdm anrufen is as common
 anrufen	Verb	1	form:present	ruft an	no forms were written
@@ -209,13 +209,13 @@ anziehen	Verb	3	delete		marginal for this learner
 einschlafen	Verb	3	delete		marginal
 einschlafen	Verb	4	delete		marginal euphemism
 endlich	Adjektiv	1	delete		technical
-früher	Adjektiv	1@früh	delete		S3.1 rule 3: früher has senses of its own; früh is a word of the list
+früher	Adjektiv	1@früh	delete		S3.1 rules 1 and 3: früher has senses of its own; früh is a word of the list
 danach	Adverb	2	delete		marginal
 Zentimeter	Substantiv	1	form:gender	m	the everyday gender in Germany, as with Meter; das Zentimeter is technical
 sollen	Verb	1	form:participle	gesollt	the participle; the infinitive in its place is syntax
 Aussprache	Substantiv	2	delete		marginal for this learner
 dürfen	Verb	1	form:participle	gedurft	the participle; the infinitive in its place is syntax
-Polen	Substantiv	1	delete		S3.1 rule 3: Polen is the name of the country; Pole is not a word of the list
+Polen	Substantiv	1	delete		S3.1 rules 1 and 3: Polen is the name of the country; Pole is not a word of the list
 Aufgabe	Substantiv	2	delete		marginal for this learner
 ziemlich	Adjektiv	1	delete		marginal
 lassen	Verb	1	form:participle	gelassen	the participle; the infinitive in its place is syntax
@@ -319,9 +319,9 @@ Schnupfen	Substantiv	1	form:plural	-	Goethe list gives no plural
 hinlegen	Verb	2	delete		marginal colloquial use
 Praxis	Substantiv	3	delete		figurative use, clear from sense 2
 stark	Adjektiv	3	delete		dated slang
-beschäftigt	Verb	1	delete		S3.1 rule 3: beschäftigt has senses of its own as an adjective
-beschäftigt	Verb	2	delete		S3.1 rule 3: beschäftigt has senses of its own as an adjective
-beschäftigt	Verb	3	delete		S3.1 rule 3: beschäftigt has senses of its own as an adjective
+beschäftigt	Verb	1	delete		S3.1 rules 1 and 3: beschäftigt has senses of its own as an adjective
+beschäftigt	Verb	2	delete		S3.1 rules 1 and 3: beschäftigt has senses of its own as an adjective
+beschäftigt	Verb	3	delete		S3.1 rules 1 and 3: beschäftigt has senses of its own as an adjective
 Teilzeit	Substantiv	1	form:plural	-	the plural is not in use
 Gehalt	Substantiv	2	delete		marginal second noun (der Gehalt)
 bewerben	Verb	2	delete		marginal use (ein Produkt bewerben)
@@ -350,8 +350,8 @@ Erde	Substantiv	2	form:plural	-	the plural Erden is technical
 See	Substantiv	2	form:plural	-	Goethe list: die See is singular only
 Sturm	Substantiv	2	delete		marginal use
 Grad	Substantiv	1	form:plural	Grad	the form used after numbers (zwei Grad)
-ausgezeichnet	Verb	1	delete		S3.1 rule 3: ausgezeichnet has a sense of its own as an adjective
-ausgezeichnet	Verb	2	delete		S3.1 rule 3: ausgezeichnet has a sense of its own as an adjective
+ausgezeichnet	Verb	1	delete		S3.1 rules 1 and 3: ausgezeichnet has a sense of its own as an adjective
+ausgezeichnet	Verb	2	delete		S3.1 rules 1 and 3: ausgezeichnet has a sense of its own as an adjective
 Verabschiedung	Substantiv	2	delete		marginal use (of a law)
 Dauer	Substantiv	1	form:plural	-	the plural is not in use
 verschlafen	Verb	2	delete		marginal figurative use
@@ -362,13 +362,13 @@ Punkt	Adverb	4	english	exactly, on the dot (before a time: Punkt acht Uhr)
 Punkt	Substantiv	5	delete		clear from the other senses
 Zukunft	Substantiv	1	form:plural	-	the plural is not in use
 gewöhnlich	Adjektiv	2	delete		dated, pejorative use
-öfter	Adverb	1	delete		S3.1 rule 3: öfter has a sense of its own
+öfter	Adverb	1	delete		S3.1 rules 1 and 3: öfter has a sense of its own
 Länge	Substantiv	2	delete		marginal use
 messen	Verb	2	delete		marginal use
 Prozent	Substantiv	1	form:plural	Prozent	the form used after numbers (fünf Prozent)
 Prozent	Substantiv	2	form:gender	pl	used only in the plural in this sense
-vergangen	Verb	1	delete		S3.1 rule 3: vergangen has a sense of its own as an adjective
-vergangen	Verb	2	delete		S3.1 rule 3: vergangen has a sense of its own as an adjective
+vergangen	Verb	1	delete		S3.1 rules 1 and 3: vergangen has a sense of its own as an adjective
+vergangen	Verb	2	delete		S3.1 rules 1 and 3: vergangen has a sense of its own as an adjective
 Beginn	Substantiv	1	form:plural	-	the plural is not in use
 Beginn	Substantiv	1	example	Zu Beginn des Kurses war ich sehr nervös.	the first example was not idiomatic
 innerhalb	Adverb	1	pattern	innerhalb von+D	the adverb is used only with von
@@ -376,7 +376,7 @@ innerhalb	Adverb	1	english	within (a period or area)
 Vergangenheit	Substantiv	1	form:plural	-	the plural is not in use
 je	Adverb	3	pattern	je nach+D	fixed combination
 je	Adverb	3	english	depending on	
-Ungarn	Substantiv	1	delete		S3.1 rule 3: Ungarn has a sense of its own as a name
+Ungarn	Substantiv	1	delete		S3.1 rules 1 and 3: Ungarn has a sense of its own as a name
 verwenden	Verb	1	form:preterite	verwendete	Goethe list gives the weak forms only; verwandte is the rarer variant
 verwenden	Verb	1	form:participle	verwendet	Goethe list gives the weak forms only; verwandt is the rarer variant
 darauf	Adverb	2	english	on it, onto it (place or direction)	the example shows a direction
@@ -411,7 +411,7 @@ Beziehung	Substantiv	2	form:gender	pl	used only in the plural in this sense
 Ahnung	Substantiv	2	example	Ich hatte so eine Ahnung, dass etwas nicht stimmt.	the first example was not idiomatic
 faul	Adjektiv	3	delete		marginal colloquial use
 sportlich	Adjektiv	3	delete		marginal colloquial use
-verrückt	Verb	1	delete		S3.1 rule 3: verrückt has a sense of its own as an adjective
+verrückt	Verb	1	delete		S3.1 rules 1 and 3: verrückt has a sense of its own as an adjective
 begegnen	Verb	2	delete		marginal formal use
 Kindheit	Substantiv	1	form:plural	-	the plural is not in use
 Kindergeld	Substantiv	1	form:plural	-	the plural is not in use
@@ -431,7 +431,7 @@ Pech	Substantiv	1	form:plural	-	the plural is not in use
 Uhr	Substantiv	1	form:plural	-	o'clock: the word does not change (um neun Uhr)
 Streit	Substantiv	1	form:plural	-	the plural Streite is rare (Streitigkeiten is used)
 unterhalten	Verb	3	delete		marginal formal use
-verliebt	Verb	1	delete		S3.1 rule 3: verliebt has a sense of its own as an adjective
+verliebt	Verb	1	delete		S3.1 rules 1 and 3: verliebt has a sense of its own as an adjective
 wahr	Adjektiv	2	delete		marginal use
 stolz	Adjektiv	2	delete		marginal use
 unfreundlich	Adjektiv	2	delete		marginal use
@@ -452,7 +452,7 @@ Einbürgerung	Substantiv	1	register	neutral	the ordinary word
 Wohnungsgeberbestätigung	Substantiv	1	register	neutral	an official term, not a matter of style
 Ordner	Substantiv	2	delete		marginal use
 ausstellen	Verb	3	delete		regional colloquial use
-Daten	Substantiv	2	delete		S3.1 rule 3: Daten has a sense of its own
+Daten	Substantiv	2	delete		S3.1 rules 1 and 3: Daten has a sense of its own
 Fall	Substantiv	4	delete		marginal use
 Arbeitslosengeld	Substantiv	1	form:plural	-	the plural is not in use
 Grundsicherung	Substantiv	1	form:plural	-	the plural is not in use
@@ -483,13 +483,13 @@ Beilage	Substantiv	2	delete		marginal use
 riechen	Verb	3	delete		marginal colloquial use
 Geschmack	Substantiv	1	form:plural	-	Goethe list gives no plural; Geschmäcke and Geschmäcker are both disputed
 Geschmack	Substantiv	2	form:plural	-	Goethe list gives no plural; Geschmäcke and Geschmäcker are both disputed
-getrennt	Verb	1	delete		S3.1 rule 3: getrennt has a sense of its own as an adjective
-getrennt	Verb	2	delete		S3.1 rule 3: getrennt has a sense of its own as an adjective
+getrennt	Verb	1	delete		S3.1 rules 1 and 3: getrennt has a sense of its own as an adjective
+getrennt	Verb	2	delete		S3.1 rules 1 and 3: getrennt has a sense of its own as an adjective
 Kugel	Substantiv	2	delete		marginal use
 Abendbrot	Substantiv	1	form:plural	-	the plural is not in use
-belegt	Verb	1	delete		S3.1 rule 3: belegt has a sense of its own as an adjective
-belegt	Verb	2	delete		S3.1 rule 3: belegt has a sense of its own as an adjective
-belegt	Verb	3	delete		S3.1 rule 3: belegt has a sense of its own as an adjective
+belegt	Verb	1	delete		S3.1 rules 1 and 3: belegt has a sense of its own as an adjective
+belegt	Verb	2	delete		S3.1 rules 1 and 3: belegt has a sense of its own as an adjective
+belegt	Verb	3	delete		S3.1 rules 1 and 3: belegt has a sense of its own as an adjective
 Chips	Substantiv	1	form:gender	pl	used only in the plural in this sense
 Chips	Substantiv	2	delete		the list word is the snack
 Honig	Substantiv	1	form:plural	-	the plural is not in use
@@ -507,7 +507,7 @@ Wolle	Substantiv	1	form:plural	-	the plural is technical
 Leder	Substantiv	1	form:plural	-	the plural is technical
 Knopf	Substantiv	2	delete		same word in English, joined with sense 1
 Knopf	Substantiv	1	english	button (on clothes; also one to press on a device)	
-schick	Verb	1	delete		S3.1 rule 3: schick has a sense of its own as an adjective
+schick	Verb	1	delete		S3.1 rules 1 and 3: schick has a sense of its own as an adjective
 steigen	Verb	3	delete		slang
 enthalten	Verb	2	delete		marginal formal use
 Schal	Substantiv	1	form:plural	Schals	Schale is rare and dated
@@ -517,7 +517,7 @@ Klamotten	Substantiv	1	english	clothes
 allerdings	Adverb	2	delete		marginal use
 Auswahl	Substantiv	1	form:plural	Auswahlen	Goethe list gives the plural
 Auswahl	Substantiv	2	delete		clear from sense 1
-inklusive	Adjektiv	1	delete		S3.1 rule 3: inklusive has a sense of its own
+inklusive	Adjektiv	1	delete		S3.1 rules 1 and 3: inklusive has a sense of its own
 verlieren	Verb	3	delete		same word in English, clear from sense 1
 anbieten	Verb	2	delete		marginal use
 Beschwerde	Substantiv	2	form:gender	pl	used only in the plural in this sense
@@ -568,7 +568,7 @@ wiegen	Verb	1	english	to weigh (have a certain weight; also: find out the weight
 einnehmen	Verb	2	delete		marginal use
 einnehmen	Verb	3	delete		marginal use
 ernähren	Verb	2	delete		marginal use
-behindert	Verb	1	delete		S3.1 rule 3: behindert has a sense of its own as an adjective
+behindert	Verb	1	delete		S3.1 rules 1 and 3: behindert has a sense of its own as an adjective
 brechen	Verb	3	delete		same word in English
 brechen	Verb	4	delete		marginal use
 Spritze	Substantiv	2	delete		marginal use
@@ -711,7 +711,7 @@ sozial	Adjektiv	2	delete		marginal use
 Wahlrecht	Substantiv	1	form:plural	-	the plural is not in use
 Wahlrecht	Substantiv	2	delete		marginal use
 Einheit	Substantiv	3	delete		marginal use
-Bayern	Substantiv	1	delete		S3.1 rule 3: Bayern has a sense of its own as a name
+Bayern	Substantiv	1	delete		S3.1 rules 1 and 3: Bayern has a sense of its own as a name
 Bayern	Eigenname	2	delete		names of clubs are not taught
 bestimmen	Verb	2	delete		marginal use
 bestimmen	Verb	3	delete		marginal use
@@ -719,7 +719,7 @@ bestimmen	Verb	4	delete		marginal use
 jüdisch	Adjektiv	1	example	Das Jüdische Museum in Berlin ist sehr bekannt.	the name of the museum is written with a capital letter
 erlauben	Verb	2	delete		marginal use
 Gesetz	Substantiv	2	delete		same word in English
-Verbrechen	Verb	1	delete		S3.1 rule 3: Verbrechen has a sense of its own as a noun
+Verbrechen	Verb	1	delete		S3.1 rules 1 and 3: Verbrechen has a sense of its own as a noun
 Flucht	Substantiv	1	form:plural	-	Goethe list gives no plural
 Gerechtigkeit	Substantiv	1	form:plural	-	the plural is not in use
 Glaube	Substantiv	1	form:plural	-	the plural is not in use
@@ -756,7 +756,7 @@ Grundgesetz	Substantiv	1	form:plural	-	the plural is not in use
 arm	Adjektiv	2	delete		same word in English
 arm	Adjektiv	3	delete		marginal use
 reich	Adjektiv	2	delete		same word in English
-Sachsen	Substantiv	1	delete		S3.1 rule 3: Sachsen has a sense of its own as a name
+Sachsen	Substantiv	1	delete		S3.1 rules 1 and 3: Sachsen has a sense of its own as a name
 Bundestag	Substantiv	1	form:plural	-	the plural is not in use
 Bundesrat	Substantiv	1	form:plural	-	the plural is not in use
 Gegenwart	Substantiv	2	delete		marginal formal use
@@ -818,9 +818,9 @@ fürchten	Verb	1	english	to be afraid (of), to fear (also: Ich fürchte, dass…
 Zwilling	Substantiv	2	delete		marginal use
 äußern	Verb	3	delete		marginal use
 auftauchen	Verb	2	delete		marginal use
-verwirrt	Verb	1	delete		S3.1 rule 3: verwirrt has a sense of its own
+verwirrt	Verb	1	delete		S3.1 rules 1 and 3: verwirrt has a sense of its own
 Panik	Substantiv	1	form:plural	-	the plural is not in use
-eingebildet	Verb	1	delete		S3.1 rule 3: eingebildet has a sense of its own
+eingebildet	Verb	1	delete		S3.1 rules 1 and 3: eingebildet has a sense of its own
 eingebildet	Adjektiv	2	delete		marginal use
 versprechen	Verb	3	delete		marginal use
 quatschen	Verb	2	delete		joined with sense 1

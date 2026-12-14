@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""D4: the lexical units (S2.6, step 2) and their notation (S2.9).
+"""D4: the lexical units of the reference (S9.2, step 2) and their notation
+(S2.9).
 
 Usage: lexical_units.py  -> build/lexical-units.tsv, build/unit-senses.tsv
 

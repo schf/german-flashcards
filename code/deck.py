@@ -13,10 +13,10 @@ else, so a second import updates a note and keeps its scheduling. The new
 cards are due in the order of the deck (S3.2); the two cards of a sense note
 follow each other.
 
-`SOURCE` is part of every GUID. The first package was built from Wiktionary
-and gave the ids S00001, S00002, ... to other senses than this one does, so
-the two must never be taken for each other: the notes of the alternative
-source (D13) carry `german-2`.
+`SOURCE` is part of every GUID (S8). An earlier package, built from
+Wiktionary, gave the ids S00001, S00002, ... to other senses than this one
+does, so the two must never be taken for each other: the notes of the
+alternative source (D6) carry `german-2`.
 
 `RELEASED` is the modification time of every note, card and note type. Anki
 updates a note on import only when the imported one is newer; raise it with

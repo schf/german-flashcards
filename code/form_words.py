@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""D3.4: the words that are a form of another entry (rules 2 and 4 of S3.1).
+"""D3.4: the words that are a form of another entry (rules 2 and 4 of S9.3).
 
 Usage: form_words.py messages        -> build/work/form-words/msgs/NNN.txt
        form_words.py check-messages  -> build/work/form-words/check-msgs/NNN.txt

@@ -2,12 +2,12 @@
 """D3.6, paradigm half, and D3.5, the data half of the closed list.
 
 For every kaikki entry titled with a lemma (build/word-lemmas.tsv) and
-holding a sense of its own, the properties that S2.5 compares, as the entry
-gives them (the sources give forms per entry): gender, genitive singular,
-plural and declension class of a noun; third person singular present,
-preterite, past participle, auxiliary and separability of a verb;
-comparative and superlative. An entry whose tag gives no part of speech
-(a family name, a given name, a form; code/pos-map.tsv) is left out. Writes
+holding a sense of its own, the properties that S2.5 and S9.2 compare, as
+the entry gives them (the sources give forms per entry): gender, genitive
+singular, plural and declension class of a noun; third person singular
+present, preterite, past participle, auxiliary and separability of a verb;
+comparative and superlative. An entry whose tag gives no part of speech (a
+family name, a given name, a form; code/pos-map.tsv) is left out. Writes
 build/paradigm-facts.tsv (one row per entry) and build/closed-list.tsv (the
 entries where one of these holds more than one value; two genitives of one
 class do not count).

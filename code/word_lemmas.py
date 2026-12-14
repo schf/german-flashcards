@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """D3.4, mechanical part: mark every word (own source sense, form of which
-lemmas, no entry) and apply rules 1 to 3 of S3.1.
+lemmas, no entry) and apply rules 1 to 3 of S9.3.
 
 Reads build/items.jsonl (kaikki items only: they carry `form_of` and the form
 tables) and judgements/form-words.tsv (made by code/form_words.py from the

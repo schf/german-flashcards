@@ -24,13 +24,15 @@ what is still to decide.
   into the spec or into a deliverable; its number is not used again, so the
   numbers have gaps.
 - **Where things are.**
-    - `data/`: inputs. No build changes them. Two files are made by the
-      project and then become inputs: `data/sense-forms/sense-forms.tsv` (D3)
-      and, when v1 is done, the numbering table (D8).
+    - `data/`: inputs. No build changes them. Two files are made by the project
+      and then become inputs: `data/sense-forms/sense-forms.tsv` (D3) and the
+      numbering table (D8). Such a file is first written under
+      `.work/incoming/` and then moved to `data/` by hand.
     - `build/`: what a build produces by a recorded command. Not under version
       control: every file in it can be made again.
-    - `judgements/`: the tables that a model made. Under version control,
-      because making them again would not give the same tables.
+    - `judgements/`: the tables that a model made; those of the alternative
+      source (D6) are in `judgements/alt/`. Under version control, because
+      making them again would not give the same tables.
 - **Reproducible.** A table is "reproducible" when it is produced by a command
   recorded under its deliverable, and running that command again gives the
   same table. A table made by a model is not reproducible in this sense; it is
@@ -39,20 +41,24 @@ what is still to decide.
   the names of files, tables and columns) is in English; what is inside the
   deck is in German (S8), and so are the names of the parts of speech (S2.3).
 - **Judgement of German.** No requirement rests on the user's judgement of
-  German: German is judged by a model and checked by a second worker. The user
-  judges the cards (amount of information, look) and may look at any table.
+  German. German is written by workers, checked by other workers and against
+  references, and then read in full by the reader, who has the last word (S1).
+  The reader of v1 is the assistant of the chat, Claude Fable 5.2. By the
+  user's decision v1 is finished without a review by the user: the reader
+  checked everything and took the decisions that were open.
 - **Workers.** A "worker" is a model run through the `/headless` skill. A
   "strong model" is Opus 5.5 at medium effort or higher. A "second worker" is
-  another run that checks the first; whether it is the same model or a
-  different one is said case by case, and is open where it is not said (O20).
-  Before any run over all rows, a trial of a few workers gives the cost.
+  another run that checks the first; each deliverable names its models. Fable
+  5.2 costs twice as much as Opus 5.5 for each token and is kept to the
+  places named. Before any run over all rows, a trial of a few workers gives
+  the cost.
 
 # v1
 
-D1 to D3.3 and the mechanical parts of D3.4 to D3.6 are built. They were
-first made as a trial run before these documents were settled; the code was
-then brought into the repository and run again, and the check of D3.3 was
-not repeated.
+v1 is released: `build/german-v1.apkg` (D12). It is built on the alternative
+source (D6). D2 to D5 build the Wiktionary reference (S9): the alternative
+source is checked against it, and its forms say which words a definition may
+use; no text of it is on a card.
 
 ## D1 word list
 
@@ -61,12 +67,13 @@ columns `n` and `word`
 
 ## D2 word information sources
 
-The sources are the English and the German Wiktionary, each as a kaikki
-extract and as a raw dump. All four files are parsed. The extract is the
-primary file: it is the only one that holds the tables of forms, which the
-raw pages produce through templates. The raw page is read for the facts that
-the extract does not hold (D3.2), and it is the text to go back to when a
-line of the extract looks distorted by the extraction.
+The sources of the reference (S9.1) are the English and the German
+Wiktionary, each as a kaikki extract and as a raw dump. All four files are
+parsed. The extract is the primary file: it is the only one that holds the
+tables of forms, which the raw pages produce through templates. The raw page
+is read for the facts that the extract does not hold (D3.2), and it is the
+text to go back to when a line of the extract looks distorted by the
+extraction.
 
 - [x] kaikki extracts exist in the project
     - [x] `data/kaikki/dewiktionary-Deutsch.jsonl.gz`
@@ -87,9 +94,8 @@ English one on 2026-10-30 from the dump of 2026-10-01
 needs: D1, D2
 
 Everything that the sources hold about every word of the word list, for this
-version and the later ones. It covers all 3,213 words; the selection for v1
-happens later (D6). The history of a word (etymology, descendants in other
-languages) is not wanted for any version.
+version and the later ones. It covers all 3,213 words. The history of a word
+(etymology, descendants in other languages) is not wanted for any version.
 
 An "item" is one unit of a file: a line of a kaikki extract, or the German
 part of a page of a raw dump. A page `Flexion:{title}` of the German
@@ -115,6 +121,10 @@ Files:
 - `judgements/patterns.tsv`: one row per sense of a verb, a noun or an
   adjective, with `lemma`, `pos`, `sense`, `pattern`, and what the first
   worker, the judge and the third worker wrote
+- `judgements/pattern-frames.tsv`: `lemma`, `pos`, `sense`, `pattern`,
+  `frame` (the joined pattern, S9.2)
+- `judgements/paradigm-extra.tsv`: one row per sense of an adjective or a
+  name, with what two workers answered and the final values
 - `data/sense-forms/sense-forms.tsv`: `word`, `pos`, `source`, `entry`,
   `sense`, `slot`, `forms`, `evidence`. `sense` is the position of the
   source sense in its entry, counted from 1
@@ -147,7 +157,7 @@ substring search is not used, because a few words of the list are part of the
 scaffolding of the sources (`Deutsch`, `Sprache`, `Aussprache`, `Form`); see
 "Measured so far"
 - [x] a word with no item under its own spelling is searched a second time
-with the capital of its first letter changed (S1)
+with the capital of its first letter changed (S9.1)
 - [x] an item found more than once is stored once
 - [x] the selection is reproducible: `python3 code/select_items.py kaikki`,
 then `raw de`, `raw en` and `merge` (about ten minutes)
@@ -167,10 +177,10 @@ not hold. Known so far: forms stated for single senses (the group headers
 "Plural »Bänder«:" on the German page of `Band`; `{{+plural}}` inside a
 definition on the English one), and notes above the first part-of-speech
 heading of a German page (`weder`)
-- [ ] the facts that only the page holds are found by comparing line and page
-field by field, and the list above is completed
+- the list of the facts that only the page holds is the one above. Line and
+page were not compared field by field to complete it
 - [x] every part-of-speech tag of the two Wiktionaries is mapped to one of the
-thirteen parts of speech, or to nothing, by the rules of S2.3, in a table kept
+thirteen parts of speech, or to nothing, by the rules of S9.4, in a table kept
 with the code (`code/pos-map.tsv`). Three tags are decided for each entry
 and not for the tag (D4): an abbreviation, a conjunction of the English
 Wiktionary, a name of the English Wiktionary
@@ -197,24 +207,25 @@ wrong thing; a sample read by Sonnet 5.5 at medium effort found eight of
 those in 386 English pages and none in 160 German pages ("Measured so far").
 The parse of the pages is therefore not proven free of such faults. This is
 accepted, because the line is the primary file (D3.2) and each fact taken
-from a page is checked again where it is used (D3.5).
+from a page is checked again where it is used (D3.5). The check was made on
+a trial run of the selection and the parse; the code was then brought into
+the repository and run again, and the check was not repeated.
 
 ### D3.4 from words to lemmas
 
 - [x] `build/word-marks.tsv` marks every word with each of these that holds:
 has a source sense of its own, is a form of one or more entries (with pointers
 to all of them), has no entry. A derivation that a source files as a form
-counts as a source sense of its own (S3.1) (`python3 code/word_lemmas.py`)
+counts as a source sense of its own (S9.3) (`python3 code/word_lemmas.py`)
 - [x] every word that is a form of another entry is decided by a strong
 model, one row of `judgements/form-words.tsv` per word and pointer: whether
-the word is replaced by that lemma (rules 2 and 4 of S3.1) or not (rule 3, or
+the word is replaced by that lemma (rules 2 and 4 of S9.3) or not (rule 3, or
 a wrong pointer), with the reason. A second worker, also Opus 5.5, checks
 every row. Where the two differ, or where their answer cannot be carried
 out, the assistant decides and gives the reason
 (`judgements/form-words-resolution.tsv`, three words); the column `final` is
 what the build uses (`code/form_words.py`; prompts
-`code/prompts/form-words.md` and `form-words-check.md`)
-- [ ] the user has read `judgements/form-words.tsv`. 273 words; 27 are
+`code/prompts/form-words.md` and `form-words-check.md`). 273 words; 27 are
 replaced by a lemma (their rows: `awk -F'\t' '$8!="-"'
 judgements/form-words.tsv`), one goes to the words without entry (`letzt`)
 - [x] every word that has no entry has the same fields as the others, in
@@ -224,12 +235,12 @@ check is made by another model. 16 words; the findings of the check and what
 was done about each are in `judgements/no-entry-words-check.tsv` (prompts
 `code/prompts/no-entry.md` and `no-entry-check.md`)
 - [x] `build/word-lemmas.tsv` gives the lemmas of every word by the rules of
-S3.1, with the rule that was applied; it is reproducible from the marks and
+S9.3, with the rule that was applied; it is reproducible from the marks and
 the two judgement tables (`python3 code/word_lemmas.py`)
 
 ### D3.5 forms for each source sense
 
-The sources give forms per entry and not per source sense (S2.5).
+The sources give forms per entry and not per source sense (S9.5).
 
 - [x] the closed list is made. On it are: every entry, of any part of speech,
 whose forms vary (two genders, two plurals, two noun classes, two forms of
@@ -237,11 +248,12 @@ the third person present, the preterite or the participle, both auxiliaries,
 two comparatives), whether it has one source sense or more; and every word
 that a strong model names from its own knowledge as belonging on the list
 although no entry shows it, because the data of Wiktionary is incomplete.
-Entries that are not used (family names, given names; S2.3) are not on it.
-Whether the list goes further is open (O2) (`python3 code/paradigm_facts.py`
-writes `build/closed-list.tsv`, `python3 code/closed_list_knowledge.py`
-writes `build/closed-list-knowledge.tsv`; 286 lemmas by the data, 16 more by
-knowledge)
+Entries that are not used (family names, given names; S9.4) are not on it
+(`python3 code/paradigm_facts.py` writes `build/closed-list.tsv`, `python3
+code/closed_list_knowledge.py` writes `build/closed-list-knowledge.tsv`; 286
+lemmas by the data, 16 more by knowledge). The list goes no further: it is
+needed only where one entry holds two values, and the deck takes the forms
+of each sense from the alternative source (D6)
 - [x] a strong model assigns the forms to each source sense, one entry at a
 time, leaves out the forms that are out of scope (S4.3), puts the more usual
 form first, and records its evidence. Where a source states forms for single
@@ -258,19 +270,22 @@ first answer; five cite Duden). Every answer with its check is in
 input like the rest of `data/`: no build changes it, it is published with the
 repository, and it is taken as correct. A new version is written to
 `.work/incoming/sense-forms/` and moved to `data/` by hand
-- [ ] every row of that file is accounted for: the build uses each row, and
-each entry of the closed list has its rows
+- not checked: that the build uses every row of that file, and that each
+entry of the closed list has its rows
 
 ### D3.6 what each source sense needs
 
-- [ ] every source sense has what S2.5 compares for its part of speech
-(non-exhaustive: gender and plural; principal parts and auxiliary).
-`build/paradigm-facts.tsv` has, for every entry of a lemma: gender, genitive,
-plural and class of a noun; third person present, preterite, participle,
-auxiliary and separability of a verb; comparative and superlative
-(`python3 code/paradigm_facts.py`). Not in it yet: whether an adjective
-declines, or is restricted to predicative or attributive use; whether a name
-is used with the article
+- [x] every source sense has what S2.5 and S9.2 compare for its part of
+speech. `build/paradigm-facts.tsv` has, for every entry of a lemma: gender,
+genitive, plural and class of a noun; third person present, preterite,
+participle, auxiliary and separability of a verb; comparative and
+superlative (`python3 code/paradigm_facts.py`). What the sources do not give
+is answered by an Opus 5.5 worker at medium effort and checked by a second
+one, for every sense of D4: whether an adjective declines, and whether it is
+restricted to predicative or to attributive use; whether a name is used with
+the article (`code/paradigm_extra.py`; `judgements/paradigm-extra.tsv`,
+1,872 senses; where the two workers differ, the decision is in
+`judgements/paradigm-extra-resolution.tsv`)
 - [x] the nouns of the adjectival class are marked. The sources tag almost
 none of them, so a strong model names them and a second worker, also Opus
 5.5, checks the list (`code/adjectival_nouns.py`; 20 nouns in
@@ -290,21 +305,21 @@ The second, at medium effort, judges every pattern without being told where
 it comes from, and writes its own where it calls one wrong. The third, at
 high effort, decides each pattern that was called wrong
 (`judgements/patterns.tsv`). A fourth pass then joins the patterns of a lemma
-that are one construction (S2.4, joined patterns): every lemma with more than
+that are one construction (S9.2, joined patterns): every lemma with more than
 one pattern goes to a worker, and `judgements/pattern-frames.tsv` holds, for
-every sense, its own pattern and the joined one. Result: the
-distinct patterns of the verbs went from 2,063 to 1,071, of the nouns from
-2,180 to 1,822, of the adjectives from 633 to 509.
+every sense, its own pattern and the joined one. Result: the distinct
+patterns of the verbs went from 2,063 to 1,071, of the nouns from 2,180 to
+1,822, of the adjectives from 633 to 509.
 
-## D4 lexical unit table
+## D4 lexical units of the reference
 
 needs: D3
 
 - `judgements/wordings.tsv`: `lemma`, `pos`, `sense`, `origin`, `entry`,
   `source_sense`, `text`. One row per wording. `origin` is a source (`de`,
   `en`), `written` for a definition of a word without entry (D3.4), or
-  `written-new` for a wording that a worker of the merge wrote; the rows with the same
-  `sense` are the wordings of one sense (S2.6, step 1)
+  `written-new` for a wording that a worker of the merge wrote; the rows
+  with the same `sense` are the wordings of one sense (S9.2, step 1)
 - `build/source-senses.jsonl`: one object per definition of every entry of
   a lemma, with `id`, `lemma`, `pos`, `source`, `entry`, `sense`, `index`,
   `text`, `labels`, `examples`, `kind` (`sense`, `heading`, `note`), and
@@ -312,7 +327,10 @@ needs: D3
   table`)
 - `judgements/upper-lines.tsv`: `id`, `lemma`, `pos`, `text`, `decision`,
   `reason`. One row per definition that has definitions nested under it;
-  `decision` is `heading`, `sense` or `only` (S1)
+  `decision` is `heading`, `sense` or `only` (S9.1)
+- `judgements/sense-paradigms.tsv`: one row per value of a paradigm that the
+  sources leave unsettled for a sense, with what two workers answered and
+  the final value
 - `build/lexical-units.tsv`: `unit`, `n`, `word`, `lemma`, `pos`, `pattern`,
   `paradigm`, `notation`. `unit` is a key that is valid within one build; the
   other tables use it to name a lexical unit
@@ -320,11 +338,11 @@ needs: D3
 
 - [x] every definition that has definitions nested under it is decided by an
 Opus 5.5 worker at low effort, one row of `judgements/upper-lines.tsv` each
-(S1): 227 upper lines in the entries of the lemmas; 34 are headings, 185 are
+(S9.1): 227 upper lines in the entries of the lemmas; 34 are headings, 185 are
 source senses, and under 8 the lower lines are only notes
 (`code/source_senses.py`, prompt `code/prompts/upper-lines.md`)
 - [x] every source sense of every lemma is a wording of exactly one sense,
-and every sense has at least two wordings in English (S1, S2.6). Three
+and every sense has at least two wordings in English (S9.1, S9.2). Three
 passes of Opus 5.5 workers (`code/merge.py`). The first, at medium effort, is
 given all the source senses of one lemma and part of speech, from both
 sources, divides them into senses at once, so that the result does not depend
@@ -337,21 +355,26 @@ third, at high effort, is given each lemma with an objection, the division
 and the objections, and writes the division that holds (`merge-decide.md`).
 The objections and what became of them are in `judgements/merge-check.tsv`.
 Only the parts of speech in scope for v1 (S4.2) are merged; the others have
-no senses, and so no lexical units, until a later version needs them. Result: 16,532 source senses of 3,466 pairs of lemma and part of
-speech make 11,707 senses (5,904 of nouns, 2,891 of verbs, 1,514 of
-adjectives, 866 of adverbs, 358 of names, 92 of interjections, 82 of
-numerals), with 16,094 wordings written new. The second pass objected in 267
-pairs (144 objections to a written wording, 75 to a source sense in the
-wrong sense, 33 to two senses that are one); the third changed the division
-of 103 of them
-- [x] every sense is in exactly one lexical unit (S2.6)
-- [x] the table contains all of the lexical units (S2) of all of the words in
-the word list, with words replaced by lemmas as in S3.1
+no senses, and so no lexical units, until a later version needs them.
+Result: 16,532 source senses of 3,466 pairs of lemma and part of speech make
+11,707 senses (5,904 of nouns, 2,891 of verbs, 1,514 of adjectives, 866 of
+adverbs, 358 of names, 92 of interjections, 82 of numerals), with 16,094
+wordings written new. The second pass objected in 267 pairs (144 objections
+to a written wording, 75 to a source sense in the wrong sense, 33 to two
+senses that are one); the third changed the division of 103 of them
+- [x] the values of a paradigm that the sources leave unsettled for a sense
+are decided by an Opus 5.5 worker at medium effort and checked by a second
+one (`code/sense_paradigm_judge.py`; `judgements/sense-paradigms.tsv`, 1,800
+answers; where the two differ, the decision is in
+`judgements/sense-paradigms-resolution.tsv`)
+- [x] every sense is in exactly one lexical unit (S9.2)
+- [x] the table contains all of the lexical units (S2, S9.2) of all of the
+words in the word list, with words replaced by lemmas as in S9.3
 - [x] every pattern is written in the notation of S2.9, and `notation` holds
 the lexical unit as S2.9 writes it
-- [x] `paradigm` holds the values of the properties that S2.5 compares for
-the part of speech, in a fixed order, and two paradigms are the same when
-these texts are equal
+- [x] `paradigm` holds the values of the properties that S2.5 and S9.2
+compare for the part of speech, in a fixed order, and two paradigms are the
+same when these texts are equal
 - [x] `lexical-units.tsv` and `unit-senses.tsv` are reproducible, given
 `sense-forms.tsv` and the judgement tables
 
@@ -359,7 +382,9 @@ these texts are equal
 
 needs: D4
 
-`build/forms.tsv`: `lemma`, `pos`, `paradigm`, `form`, `tags`, `on_note`.
+`build/forms.tsv`: `lemma`, `pos`, `paradigm`, `form`, `tags`, `on_note`
+(`python3 code/forms.py`). The check of the forms of the alternative source
+reads it (D6), and so does the vocabulary of simple German (D7).
 
 - [x] the table contains every inflected form of every lexical unit in D4,
 without the forms that are out of scope (S4.3)
@@ -367,80 +392,205 @@ without the forms that are out of scope (S4.3)
 `on_note`
 - [x] the table is reproducible
 
-## D6 lexical unit and sense filtering
+## D6 alternative source
 
-needs: D4
+needs: D1; checked against D4 and D5
 
-`judgements/sense-choice.tsv`: one row per sense of every lexical unit, with
-`unit`, `lemma`, `pattern`, `sense`, `decision`, `group`, `rank`, `unit_rank`,
-`reason`. `decision` is one of: unit out of scope (S4.2), sense out of scope
-(S4.3), chosen, grouped, discarded (S4.4). `group` names the chosen sense
-that a grouped sense belongs to.
+The data of the deck (S1): senses, patterns and forms written by workers
+from their own knowledge of German, without a dictionary, then checked
+against references and read by the reader. `code/alt.py` and
+`code/alt_chain.sh` make the drafts, the final senses, the forms, the
+comparison with Wiktionary and the audit (prompts `code/prompts/alt-*.md`);
+`code/reference.py` makes the tables of the references; `code/alt_check.py`
+gives the forms their states, shows the reader a batch of words and writes
+the checked tables; `code/alt_units.py` forms the lexical units.
 
-Each decision is made by a worker, which writes the row with its reason. The
-review of these decisions is tentative (O16): a second, stronger model reviews
-a random sample of 100 rows for each box below, and the box is checked when it
-disagrees with at most 5 of them. The user does not review the German; the
-user reviews the cards (D12).
+In `judgements/alt/`:
 
-- [x] the lexical units of the parts of speech that are out of scope are
-marked (S4.2)
-- [x] of the remaining, the senses that are out of scope are marked (S4.3)
-- [x] of the remaining, for each lexical unit, up to three senses are chosen
-and their groups formed by the procedure in S4.4
-- [x] every fourth or later chosen sense of a lexical unit has its reason,
-and the user has seen the list of them
-- [x] the lexical units of every lemma are ranked (S4.5)
+- `senses.tsv`: the three drafts, told apart by the column `set`
+- `senses-final.tsv`: `n`, `word`, `how`, `lemma`, `pos`, `sense`, `rank`,
+  `pattern`, `register`, `english`, `german`, `example`; `doubts.tsv`;
+  `third-draft-differs.tsv`
+- `forms.tsv`, `forms-status.tsv`, `forms-vs-wiktionary.tsv`: one row per
+  sense and property
+- `wiktionary-flags.tsv`, `audit.tsv`: findings to look at
+- `fixes.tsv`: the decisions of the reader, with `word`, `pos`, `sense`,
+  `field`, `value`, `note`; `usage.tsv`: the usage helpers (S6.3)
+- `senses-checked.tsv`, `forms-checked.tsv`: what the deck is built on
+- `REFERENCES.md`: the references, with their addresses, dates and licences
+
+`build/senses.tsv`: `key`, `n`, `word`, `lemma`, `pos`, `sense`, `rank`,
+`notation`, `paradigm`, `inflection_line`, `english`.
+
+- [x] senses with lemma, part of speech, rank, pattern, register, an English
+and a German gloss and an example, for every word of the word list, by the
+rules of S4: three independent drafts, by Sonnet 5.5 (medium effort), Opus
+5.5 (high effort) and Fable 5.2 (medium effort) (`senses.tsv`)
+- [x] final senses (`senses-final.tsv`): where the drafts of Sonnet and Opus
+hold the same parts of speech and patterns, the draft of Opus; otherwise an
+Opus 5.5 worker at high effort, given the drafts, writes the senses and puts
+its doubts about the German as questions (`doubts.tsv`). The words on which
+the third draft differs from the final senses are listed
+(`third-draft-differs.tsv`)
+- [x] forms for every final sense (gender, genitive, plural, class; present,
+preterite, participle, auxiliary, separable; comparative, superlative,
+declines, use; article), written by Sonnet 5.5 and by Opus 5.5 at medium
+effort independently (`forms.tsv`, with the state of each value: same,
+differ, unsure). 24 words had no final senses yet when the messages of this
+step were written, and their 26 senses with forms were not sent: the reader
+wrote those forms (`fixes.tsv`, with the note "no forms were written"). Of
+their 88 values that a card can show, the references hold 84; the other four
+say that a sense is not compared
+- [x] the references are fetched and turned into tables (`python3 -I
+code/reference.py`): the word lists of the Goethe-Institut for A1, A2 and
+B1, the Ding dictionary, the valency dictionary E-VALBU, OpenThesaurus. A
+site whose `robots.txt` shuts out the automated clients of AI companies is
+not used (dwds.de, duden.de and others)
+- [x] every value of the forms has a state (`python3 code/alt_check.py
+forms`, `forms-status.tsv`): `confirmed`, the drafts agree and a reference
+holds the value; `unconfirmed`, they agree and no reference says anything;
+`conflict`, they agree and the references hold something else; `settled`,
+they differ and the references hold exactly one of the two; `open`, they
+differ and the references do not settle it. The references for this are the
+paradigms of D4 and D5, the Goethe lists, Ding and E-VALBU
+- [x] the final senses of every word are compared with the entries of
+Wiktionary by an Opus 5.5 worker at medium effort, only to name what should
+be looked at (`wiktionary-flags.tsv`), and the forms with the paradigms of
+D4 by lemma, part of speech and property (`forms-vs-wiktionary.tsv`). The
+same 24 words were compared after the reader's pass, in two messages added
+to the run; the reader read their eleven findings, and none changed a sense
+(the one sense that was missing, `früh` "in the morning", had been added)
+- [x] audit: an Opus 5.5 worker at high effort reads every word with its
+senses and their forms and reports, from its own knowledge, what is wrong,
+doubtful or missing (`audit.tsv`)
+- [x] the reader has read every word of the word list with everything known
+about it (`python3 code/alt_check.py batch N`: the senses, the forms with
+their states, the flags, the doubts, what the third draft holds besides, the
+findings of the audit, the readings of E-VALBU), has written a decision for
+every point (`fixes.tsv`, each row with its ground), and has written the
+usage helpers (`usage.tsv`)
+- [x] the checked tables are made from the final senses, the forms and the
+fixes (`python3 code/alt_check.py apply`). `forms-checked.tsv` holds the
+basis of every value: its state, or `reader` where a fix set it. No value
+that a card shows is left open
+- [x] every word leads to one lemma (S3.1). 94 words get no notes: 93 have
+no sense in a part of speech in scope, and the notes of `mögen` stand at
+`möchten`
+- [x] lexical units, paradigms, notations and inflection lines (S2.5, S2.6,
+S2.9, S7.2), in the order of the deck (S3.2): `python3 code/alt_units.py`
+writes `build/senses.tsv`
+
+What these checks establish: the senses and patterns of the deck were
+written three times by different models, written a fourth time where the
+first two differed, compared with Wiktionary, audited and read by the
+reader; the forms were written twice and compared with the references. What
+the reader wrote alone (11 senses, and the forms of the 26 senses above) had
+no second writer. Of the 13,934 form values that a card can show, 13,327 are
+held by a reference and 338 were set by the reader; 205 stand against a
+reference, which speaks about the lemma and not about the sense (195 of them
+say that the sense lacks the form: it has no plural, or it is not compared),
+and 64 are in no reference. The reader read these and kept them. Of the 338
+values that the reader set, a reference holds 190, 143 stand against one
+(121 of them say that the sense lacks the form) and 5 are in none. Senses
+and patterns have no reference of that kind: E-VALBU has 385 of the 560
+verbs of the deck, and the Goethe lists give examples. No person who speaks
+German as a first language has read the data, so a mistake that every model
+makes alike can still be in it.
 
 ## D7 simple-German definitions and English helpers
 
 needs: D5, D6
 
-- `judgements/definitions.tsv`: one row per chosen sense, with `unit`,
-  `lemma`, `pattern`, `rank`, `definition`, `synonym_number`, `helper`,
-  `usage`
-- `judgements/exceptions.tsv`: `lemma`, `rank`, `word`
-- `judgements/synonyms.tsv`: one row per candidate pair, with the two chosen
-  senses, `found_by`, `verdict`, `reason`
+- `judgements/definitions.tsv`: one row per sense, with `key`, `lemma`,
+  `pos`, `sense`, `rank`, `notation`, `definition` (the sense's own),
+  `synonym_number`, `helper`, `usage`, `round`, `open_problems`
+- `judgements/exceptions.tsv`: `lemma`, `sense`, `word`, `definition`
+- `judgements/synonyms.tsv`: one row per candidate, with `a` (a sense), `b`
+  (the sense of the other lemma that was judged, or that lemma),
+  `found_by`, `verdict`, `reason`
+- `judgements/synonym-groups.tsv`: `group`, `key`, `synonym_number`,
+  `definition`, `shared_definition`
+- `judgements/synonym-shared-definitions.tsv`: `members`, `definition`
+- `judgements/definition-checks.tsv`: the findings of the checks that are
+  left
+- in `judgements/alt/`, the tables of the reader: `definition-fixes.tsv`,
+  `definition-accepted.tsv`, `synonym-fixes.tsv`, and the log of the
+  reading, `definitions-read.tsv`
+- `build/simple-german.txt`: the vocabulary of simple German
 
-- [x] one definition and one English helper per chosen sense (S5.1, S5.3)
-- [x] a usage helper where S6.3 intends one, its example in simple German
-- [x] every definition uses only simple German, checked against the form
-table, or its other words are in the exceptions table (S5.1, S5.2) (blocked
-by O14)
-- [ ] the exceptions table has been reviewed by the user
-- [ ] no definition contains its own lexeme or a word built on the same stem
-(S5.1) (blocked by O14)
-- [ ] a worker given only the definition names the lemma within three guesses
-(S5.1)
-- [ ] a worker given the definition and the chosen senses of the same lemma
-matches the definition to its chosen sense (S5.1)
-- [ ] no definition is longer than 15 words (S5.1)
-- [ ] synonyms (S5.4): Haiku 5.5 workers at low effort, given each definition
-and the word list, name a lemma; every definition for which a worker names
-another lemma, and every pair of chosen senses whose lemmas a source lists as
-synonyms (`build/mentions.tsv`), is a candidate. Sonnet 5.5 workers decide
-each candidate. In a further pass, Sonnet 5.5 workers, given each definition
-and the word list, name every other lemma that the definition is also true
-of; these are candidates too and are decided in the same way. Synonyms get
-one shared definition, which passes every check above for each of its
-lemmas, and their synonym numbers
-- [ ] the German of the definitions and of the usage helpers has been checked
-by Sonnet 5.5 workers at medium effort
+- [x] the vocabulary of simple German (S1) is a table: the words of the word
+list, their lemmas, every form that the entries of a lemma list (D3, D5),
+the lemmas and forms of the alternative source, and the forms that S1
+allows by rule (`python3 code/definitions.py vocabulary`)
+- [x] one definition for every sense, written by an Opus 5.5 worker at high
+effort that is given the sense with its notation, its glosses and its
+example, 20 senses to a message (`code/definitions.py`,
+`code/alt_def_chain.sh`, prompt `code/prompts/definitions-head.md`). A sense
+whose line has a mark of the program or a finding of a check goes back to a
+worker in a later round; there were five rounds
+- [x] the English helper is the checked English gloss with its register
+(S5.3); the usage helper is the reader's (S6.3, D6)
+- [x] a program marks every definition that breaks a rule it can test
+(`python3 code/definitions.py problems`): a word outside simple German, more
+than 15 words, a form of the lemma, a word that looks built on its stem, a
+digit. No definition is left with a mark. The words outside simple German
+that the reader kept are the exceptions (S5.2, `judgements/exceptions.tsv`);
+a text that the reader kept against a mark of the vocabulary or of the stem,
+or against a finding of a check, is in `definition-accepted.tsv` with the
+reason
+- [x] three checks by workers, on the text that the card shows
+(`code/definition_checks.py`). German: every card is read for its German,
+its meaning, the rule of the stem and its usage helper (Opus 5.5, high
+effort; prompt `def-german.md`). Guess: a worker given only the definitions
+and the lemmas of the deck names three lemmas for each, and the lemma has to
+be among them (Sonnet 5.5, medium effort; `def-guess.md`; S5.1, rule 3).
+Match: for every lemma with more than one card, a worker matches the
+definitions to the senses (Opus 5.5, medium effort; `def-match.md`; S5.1,
+rule 4). A text that changes is read again by a later pass. After eight
+passes every text of the deck has been read in its last wording by each
+check that applies to it, and two findings are left, which the reader
+accepted
+- [x] the reader has read every card text, one by one
+(`code/definition_read.py`; the log is `definitions-read.tsv`), and has
+rewritten what was wrong, unclear or against S5 (`definition-fixes.tsv`;
+`code/definition_fix.py` shows the cards of a lemma and tests a wording)
+- [x] synonyms (S5.4). The candidates are put together
+(`definition_checks.py pairs`) from the guess check, from Sonnet 5.5 workers
+at medium effort that name the other lemmas of which a definition is just as
+true (`def-synonym-find.md`), and from OpenThesaurus. An Opus 5.5 worker at
+medium effort decides each (`def-synonym-decide.md`), and then the pairs
+that the verdicts join in a chain. The reader has read every pair with the
+verdict "synonym" and has overruled it where S5.4 keeps the two apart
+(`synonym-fixes.tsv`), and has written the shared definition of every group
+in which no member's own definition fits all
+(`synonym-shared-definitions.tsv`)
+- [x] `python3 code/definitions.py collect` writes `definitions.tsv`,
+`exceptions.tsv` and `synonym-groups.tsv`
+
+What these checks establish: every text on a card was written by a worker or
+by the reader, tested by the program, read by the reader, and read by the
+three checks in its last wording. The checks and the reader are models; no
+person who speaks German as a first language has read the definitions.
 
 ## D8 numbering table
 
 needs: D6
 
-`build/numbering.tsv`: `id`, `unit_id`, `inflection_id`, `lemma`,
-`lexical_unit`, `number`. `lexical_unit` is the notation of D4.
+`build/numbering.tsv`: `id`, `unit_id`, `inflection_id`, `key`, `lemma`,
+`lexical_unit`, `number`. `lexical_unit` is the notation of S2.9.
 
-- [x] the chosen senses are in the order of S3.2
-- [x] every chosen sense has an id, a unit id, an inflection id where it has an
-inflection note, and a number, assigned as in S6.4
-- [ ] when v1 is done the table is locked: it is moved to
-`data/numbering/numbering.tsv`, and later builds read it and do not write to
-rows that exist. Until then it is rebuilt freely
+- [x] the senses are in the order of S3.2
+- [x] every sense has an id, a unit id, an inflection id where it has an
+inflection note, and a number, assigned as in S6.4 (`python3 code/notes.py`)
+- [x] the lock of S6.4 is built: a build reads the locked table,
+`data/numbering/numbering.tsv`, and keeps the ids and the numbers of its
+rows. `python3 code/notes.py lock`, run when a deck is released, writes the
+next version of the table to `.work/incoming/numbering/numbering.tsv`; a
+file that waits there counts as the locked table
+- [x] the table of the release of v1 is written, and waits in
+`.work/incoming/numbering/`
+- [ ] the user has moved it to `data/numbering/numbering.tsv`. Until then the
+lock rests on a file that is not under version control
 
 ## D9 sense notes
 
@@ -450,36 +600,45 @@ needs: D7, D8
 `synonym_number`, `helper`, `usage`.
 
 - [x] the sense note table exists, with the fields of S6.1, the notation of
-S2.9 and the numbers of the numbering table
+S2.9 and the numbers of the numbering table. `definition` is the text that
+the card shows: the shared one for a sense in a group of synonyms
+(`python3 code/notes.py`)
 
 ## D10 inflection notes
 
-needs: D5, D8
+needs: D6, D8
 
 `build/inflection-notes.tsv`: `inflection_id`, `lemma`, `pos`, `paradigm`,
-`lemma_with_numbers`, `inflection_line`.
+`lemma_with_numbers`, `inflection_line`. `build/deck-order.tsv`: `kind`,
+`id`.
 
 - [x] the inflection note table exists, with the fields of S7.1, the
-inflection lines of S7.2 and the number groups of S7.3
+inflection lines of S7.2 (`code/inflection.py`) and the number groups of S7.3
+- [x] the reader has read every inflection line
+- [x] `deck-order.tsv` lists the notes of both kinds in the order of S3.2
 
 ## D11 licence
 
-needs: D1, D2
+needs: D1, D2, D6
 
 - [x] a project `LICENSE` and `ATTRIBUTION.md` exist
-- [x] they credit the word list (an adaptation of "Deutsch im Blick")
-and Wiktionary, through the dumps and the kaikki extracts
-- [x] the licence of the deck is compatible with the share-alike terms of
-Wiktionary
-- [x] the programs, the prompts and the documents are under CC BY-NC-SA 4.0;
-the deck and the tables under `judgements/` cannot be, because CC BY-SA 4.0
-allows no added condition on an adaptation
+- [x] they credit the word list (an adaptation of "Deutsch im
+Blick"); Wiktionary, through the dumps and the kaikki extracts, for the
+tables of the reference; OpenThesaurus for the pairs of words among the
+candidates for synonyms; and they name the references that the forms were
+compared with
+- [x] the deck, the tables under `judgements/` and the two tables that the
+project puts under `data/` are under CC BY-SA 4.0, the licence that the
+share-alike terms of Wiktionary require of the tables that are adapted from
+it. The deck holds no text of Wiktionary; it is kept under the same licence,
+and whether it could carry another one has not been examined
+- [x] the programs, the prompts and the documents are under CC BY-NC-SA 4.0
 
 ## D12 deck
 
 needs: D9, D10, D11
 
-`build/german-v1.apkg`
+`build/german-v1.apkg` (`python3 code/deck.py`)
 
 - [x] the cards exist in an `.apkg` package that imports correctly into Anki
 in the order of S3.2 (S8)
@@ -487,43 +646,20 @@ in the order of S3.2 (S8)
 - [x] a second import leaves existing scheduling untouched (S8)
 - [x] every name and text in the package is German, except the content of the
 English helper (S8)
-- [ ] a sample of cards has been reviewed by the user, for the amount of
-information and the look
+- [x] a program compares every note of the package with the tables and tests
+every field for what a program can see (`python3 code/deck_check.py`); it
+finds no fault
+- [x] the package is imported with the library of Anki into an empty
+collection and its cards are rendered; after a card is given a review state,
+a second import leaves the counts and that state unchanged (`deck_check.py
+import`, `deck_check.py render`)
 
-## D13 alternative source
-
-needs: D1
-
-The data that the deck takes from Wiktionary, written a second time by
-workers from their own knowledge of German, without Wiktionary
-(`code/alt.py`, `code/alt_chain.sh`, prompts `code/prompts/alt-*.md`, results
-in `judgements/alt/`). It is not yet used by the deck: D4 to D12 still run on
-Wiktionary.
-
-- [x] senses with part of speech, rank, pattern, register, an English and a
-German gloss and an example, for every word of the word list: three
-independent drafts, by Sonnet 5.5 (medium effort), Opus 5.5 (high effort) and
-Fable 5.2 (medium effort) (`senses.tsv`)
-- [x] final senses (`senses-final.tsv`): where the drafts of Sonnet and Opus
-hold the same parts of speech and patterns, the draft of Opus; otherwise an
-Opus 5.5 worker at high effort, given the drafts, writes the senses and puts
-its doubts about the German as questions for a teacher (`doubts.tsv`)
-- [x] the words on which the third draft differs from the final senses are
-listed (`third-draft-differs.tsv`)
-- [x] forms for every final sense (gender, genitive, plural, class; present,
-preterite, participle, auxiliary, separable; comparative, superlative,
-declines, use; article), written by Sonnet 5.5 and by Opus 5.5 at medium
-effort independently (`forms.tsv`, with the state of each value: same,
-differ, unsure)
-- [x] the forms are compared with the paradigms taken from Wiktionary, by
-lemma, part of speech and property (`forms-vs-wiktionary.tsv`)
-- [x] the final senses are compared with the entries of Wiktionary by an
-Opus 5.5 worker at medium effort, only to name what a person should check
-(`wiktionary-flags.tsv`)
-- [ ] the differing and unsure forms are decided
-- [ ] the findings and the doubts are decided, by a teacher or a third worker
-- [ ] synonyms and the map from word to lemma are taken from this source
-- [ ] the deck is built on this source (units, definitions, notes)
+An import does not bring the notes of an earlier build of the deck up to
+date: a package built on the reference alone has other GUIDs (S8), and until
+the release the ids of the senses moved from build to build. Such notes are
+deleted from a collection before v1 is imported. `deck_check.py` requires
+that the numbers of a lemma run without a gap, which holds until a sense is
+retired (S6.4).
 
 # Open decisions
 
@@ -531,66 +667,11 @@ Each entry: what is to decide; where it stands; what to see in the data first;
 what it blocks. The numbers that are missing belong to decisions that are
 taken; their outcome is in the spec or in the deliverables above.
 
-## O2 how far the closed list of D3.5 goes
-
-- **Decide:** whether the closed list covers more than the entries with
-  varying forms: the user is tempted to put on it every word whose lemma has
-  more than one lexical unit.
-- **Stands:** decided so far is D3.5 as written; the list has 290 words. The
-  extension is not decided. Against it: where a lemma has several lexical
-  units because the sources divide it into entries, each entry already has
-  its own forms, and the list adds nothing; it is needed only where one entry
-  holds two values.
-- **See first:** the number of lemmas with more than one lexical unit (known
-  after D4; the proxy in "Measured so far" is 280 to 749 words); the cost of
-  one entry on the list, measured on the first entries.
-- **Blocks:** nothing; D3.5 can start with the list as decided.
-
-## O14 the checks of a definition (S1, S5.1)
-
-- **Decide:** how "built on the same stem" is tested; how names, numbers in
-  digits and capitals at the start of a sentence count in simple German.
-- **Stands:** put off until there are definitions to look at. The fields
-  `derived` and `related` of the two extracts could feed the stem test.
-- **See first:** the first batch of definitions from D7, with the failures of
-  the mechanical check by cause.
-- **Blocks:** D7.
-
-## O16 the review of D6
-
-- **Decide:** the review itself, and its two numbers (100 rows, at most 5
-  disagreements).
-- **Stands:** put off until there are decisions to review. A second model for
-  the German and the user for the cards is approved tentatively. The two
-  numbers were never discussed.
-- **See first:** the disagreement rate of the second model on a first sample.
-- **Blocks:** D6.
-
-## O20 which model does which judgement
-
-- **Decide:** the model and the effort for each judgement that the
-  deliverables leave unnamed, and for each "second worker" whether it is the
-  same model as the first or a different one.
-- **Stands:** fixed are: the check of D3.3 (Haiku 5.5, low effort); "a strong
-  model" (Opus 5.5, medium effort or higher); the merge and the patterns of D4
-  (Opus 5.5 throughout); the synonyms of D7 (Haiku 5.5 at low effort finds
-  candidates, Sonnet 5.5 decides and adds candidates); every second worker
-  named in D3.4, D3.5, D3.6 and D7. Fable 5.2 costs twice as much as Opus 5.5
-  for each token and is kept to the places named. Not said: the workers and the
-  reviewer of D6 (Fable 5.2 reviews the samples only if the workers are Opus
-  5.5); the writer of the definitions in D7. The assistant chooses these when
-  the deliverable starts. Measured: at low effort Haiku 5.5 finds dropped facts
-  and misses altered ones, and Sonnet 5.5 barely reads the text; Sonnet 5.5 at
-  medium effort found what both missed.
-- **See first:** the count of rows each judgement has, and a trial of a few
-  workers, for the cost.
-- **Blocks:** nothing; each is chosen when its deliverable starts.
-
 ## O21 the forms on the back of a sense card (S6.2)
 
 - **Decide:** whether, and when, the back of a sense card shows forms.
 - **Stands:** a lexical unit that differs from another one of its lemma only
-  in its paradigm (`hängen`, `die Mutter`) is tied to its forms only by the
+  in its paradigm (`die Mutter`, `die Bank`) is tied to its forms only by the
   number that its sense card and its inflection card share, which is a weak
   tie. The user counts this as a fault of the design. The back of a sense
   card already has three or four lines, which the user finds too many.
@@ -599,12 +680,13 @@ taken; their outcome is in the spec or in the deliverables above.
   card, and in the user's experience what works is less on a card (a split
   card, or the same information in a shorter form). The user is thinking
   about it.
-- **See first:** the number of lemmas with more than one paradigm in one part
-  of speech after D4 (in the extracts, 112 German and 79 English titles have
-  entries that differ in a compared property).
+- **See first:** in v1, 46 pairs of lemma and part of speech have more than
+  one inflection note.
 - **Blocks:** nothing. v1 is built with the cards of S6.2 as they are.
 
 # Measured so far
+
+## The reference
 
 From the trial run, over the 3,213 words, on the files of D2. The words are
 compared exactly as written.
@@ -622,7 +704,7 @@ compared exactly as written.
   substring search selects 99.6% of the lines of the German extract; with at
   least 10 letters, still 43%. Whole-word mentions in all text come to about
   50 million pairs of word and item. (Measured on dumps of 2026-12-01.)
-- Words by what the sources show (S3.1): 2,924 have a source sense of their
+- Words by what the sources show (S9.3): 2,924 have a source sense of their
   own and no pointer; 263 have one and are also listed as a form of another
   entry (219 of them through a pointer that their own entry states); 10 are
   only a form (`Ihnen`, `letzt`, `Unterlagen`, `erkältet`, `mancher`,
@@ -656,7 +738,7 @@ compared exactly as written.
 - The eight further findings at medium effort are all facts attached to the
   wrong thing, all in English pages; they are corrected, and no worker has
   checked the corrections. The same facts are intact in the kaikki lines.
-- Nothing that D4 to D10 read from the sources is missing: of 1,840 noun
+- Nothing that D4 and D5 read from the sources is missing: of 1,840 noun
   lemmas, 670 verbs and 499 adjectives, the few without a gender, a plural,
   principal parts or a comparison are nouns with only a plural, nouns without
   one, `möchten`, and words that do not compare.
@@ -710,21 +792,116 @@ compared exactly as written.
 - Synonyms: the sources name 2,916 pairs of list words as synonyms, touching
   1,919 words; the fields are loose (`Abend` and `Westen`).
 
-**Alternative source** (`judgements/alt/`)
+**Lexical units of the reference** (`code/lexical_units.py`, on the joined
+patterns)
 
-- 3,213 words; 89 have no sense in a part of speech of the deck. The other
-  3,124 have 4,628 final senses: 2,108 words one, 680 two, 229 three, 107
-  four or more (at most eight).
+- 4,464 lexical units for 11,707 senses: 2,026 nouns, 1,145 verbs, 643
+  adjectives, 360 adverbs, 188 names, 59 interjections, 43 numerals. 2,851
+  pairs of lemma and part of speech have one unit, 616 have more; the most
+  are `kommen` 13, `machen` 10, `gehen` 9.
+
+## The alternative source
+
+**Drafts and final senses** (`judgements/alt/`)
+
+- Each draft covers the 3,213 words. Sonnet 5.5 wrote 3,992 senses and left
+  106 words without a sense in scope, Opus 5.5 4,741 and 87, Fable 5.2 4,626
+  and 92.
 - The drafts of Sonnet and Opus held the same parts of speech and patterns
-  for 2,161 words; 1,052 were decided, with 203 doubts on 198 words. The
-  third draft differs from the final senses for 733 words.
+  for 2,161 words; 1,052 were decided, with 203 doubts on 198 words. Final:
+  4,628 senses of 3,124 words (2,108 words with one, 680 two, 229 three, 107
+  four or more, at most eight); 89 words without a sense in scope. The third
+  draft differs from the final senses for 733 words.
 - Forms: 18,283 values for 4,490 senses; the two drafts differ on 219 and one
-  marks 349 as unsure. Of 10,484 properties that Wiktionary also gives, 917
-  hold other values over all senses of the word (330 plural, 244 comparison,
-  103 use, 90 gender).
-- Check against Wiktionary: 2,567 words without finding; 622 with one: 467
-  findings of a common sense missing, 187 unsupported, 49 wrong, 44
+  marks 349 as unsure. States: 16,338 confirmed, 1,266 unconfirmed, 452
+  conflict, 166 settled, 61 open.
+- Of 10,484 properties that the paradigms of D4 also give, 917 hold other
+  values over all senses of the word (330 plural, 244 comparison, 103 use, 90
+  gender).
+- Comparison with Wiktionary: 2,581 words without a finding; 632 with one:
+  475 findings of a common sense missing, 189 unsupported, 49 wrong, 45
   contradiction.
+- Audit: 493 findings on 390 words: 334 errors, 111 doubts, 44 senses
+  missing, 4 senses to drop.
+
+**The reader's pass and the checked tables**
+
+- 1,135 fixes on 743 words: 583 senses deleted and 11 added; 341 values of
+  forms set; 96 English glosses, 33 patterns, 25 registers, 22 examples and
+  17 German glosses rewritten; 2 parts of speech and 2 lemmas changed; the 3
+  senses of `mögen` moved to `möchten` (S3.1). 40 usage helpers.
+- Checked: 4,056 senses of 3,119 words, which are 3,119 lemmas; 94 words get
+  no notes: 93 have no sense in a part of speech in scope, and `mögen` has
+  its notes at `möchten`. 178 senses were changed or added by the reader in
+  something other than their forms.
+- By part of speech: 2,049 nouns, 947 verbs, 588 adjectives, 313 adverbs, 74
+  names, 57 numerals, 28 interjections. By register: 3,902 neutral, 139
+  colloquial, 15 formal.
+- Lemmas by number of senses: 2,450 one, 486 two, 120 three, 49 four, 9 five,
+  4 six (`kommen`, `lassen`, `ziehen`, `stehen`), 1 nine (`halten`).
+- Checked forms: 16,057 values, 13,934 of them of properties that a card can
+  show (gender, genitive, plural, class; present, preterite, participle,
+  auxiliary; comparative, superlative; article). Of those: 13,234 confirmed,
+  93 settled, 338 set by the reader, 205 conflict, 64 unconfirmed. Of the 338
+  that the reader set, a reference holds 190, 143 stand against one and 5
+  are in no reference.
+- 3,643 lexical units: 3,296 with one sense, 290 two, 48 three, 9 four. 28
+  notations hold `(Pl.)`.
+
+## The deck
+
+**Definitions** (`judgements/definitions.tsv`)
+
+- The vocabulary of simple German (`build/simple-german.txt`) has 28,697
+  words.
+- The 4,056 definitions by their last writer: 3,521 the first round of the
+  worker, 71 the second, 16 the third, 130 the fourth, 10 the fifth, 308 the
+  reader. They have 10.3 words on average; 106 have 15, none more.
+- 7 exceptions, on six lemmas: `Schraube` (`Mutter`), `Winkel` (`Grad`),
+  `Spalten` (`Tabelle`), `Bakterien` (`Antibiotikum`), `hundertzwanzig`
+  (`Jahrzehnt`), `Netz` (`Volleyball`, twice). 13 accepted texts: these
+  seven; four that the program marks for a stem that is not one (`Schule` in
+  the texts of `Entschuldigung` and `entschuldigen`, `anderen` in those of
+  `Ausländerbehörde` and `auswandern`); and the two findings below.
+- The reader's log has 4,753 rows: every wording that was read, also the
+  ones replaced later.
+- Checks, over eight passes: the German check read 4,056 cards, the guess
+  check 3,877 distinct texts, the match check 1,606 definitions of the 669
+  lemmas with more than one card. Left: `klingeln - 1`, where the check
+  objects to `es klingeln` in the lexical unit, which is the notation of
+  S2.9; and `Pronomen - 1`, whose text holds `Nomens` (S5.1, the kept
+  related words).
+- 40 sense notes have a usage helper.
+
+**Synonyms**
+
+- `judgements/synonyms.tsv` has 6,996 rows over 6,698 pairs of senses: 4,739
+  from OpenThesaurus, 1,243 named by the find workers, 541 by the guess
+  check, 430 by both, 43 joined by a chain. 793 rows, which are 495 pairs,
+  were called synonyms.
+- The reader kept 304 of the 495 pairs apart (S5.4), and one more candidate
+  (`nein` and `nee`). The 191 pairs left make 167 groups, 155 of two senses
+  and 12 of three: 346 senses have a shared definition and a synonym number.
+  50 groups have a shared definition written by the reader; 117 use the
+  definition of a member.
+
+**Notes and package** (`build/german-v1.apkg`)
+
+- 4,056 sense notes with two cards each and 2,407 inflection notes with one:
+  6,463 notes, 10,519 cards, 829,662 bytes. The sense notes show 3,877
+  distinct definitions.
+- Inflection notes: 1,803 of nouns, 575 of verbs, 24 of adjectives, 5 of
+  adverbs. 3,039 senses have one; 446 notes cover more than one sense. 46
+  pairs of lemma and part of speech have more than one inflection note
+  (`Band`, `Wort` and `Zoll` have three). 23 nouns have two articles
+  (`der/das Joghurt`, `der/die Deutsche`).
+- Without an inflection note: 541 senses of adjectives and 308 of adverbs
+  (regular comparison or none), 74 names, 57 numerals, 28 interjections, and
+  9 senses of nouns (5 used only in the plural beside a singular, 4 without
+  article).
+- Imported with the library of Anki into an empty collection: 6,463 notes
+  and 10,519 cards, none empty. After a card was given a review state, a
+  second import added nothing and left the counts and that state unchanged.
 
 # later
 
@@ -736,74 +913,7 @@ sense notes
 - the pattern codes `irgendwo`, `irgendwohin`, `irgendwoher` and `irgendwie`
 (S2.9) are themselves German words: either the learner knows them by the time
 they appear on a card, or they are encoded in another way
-- the tie between a sense card and its forms (O21), if v1 leaves it as it is
-
-**Lexical units** (`code/lexical_units.py`, on the joined patterns)
-
-- 4,464 lexical units for 11,707 senses: 2,026 nouns, 1,145 verbs, 643
-  adjectives, 360 adverbs, 188 names, 59 interjections, 43 numerals. 2,851
-  pairs of lemma and part of speech have one unit, 616 have more; the most
-  are `kommen` 13, `machen` 10, `gehen` 9.
-- At most three senses for each unit gives an upper bound of 8,506 notes,
-  before the filter of S4.3 and the grouping of S4.4.
-- The vocabulary of simple German (`build/simple-german.txt`) has 28,693
-  words.
-
-**Choice of senses** (`judgements/sense-choice.tsv`)
-
-- Of 11,707 senses: 5,407 chosen, 3,696 grouped under a chosen sense, 2,515
-  out of scope (S4.3), 89 discarded. A chosen sense is a sense note.
-- By part of speech: 2,482 nouns, 1,407 verbs, 788 adjectives, 506 adverbs,
-  118 names, 62 interjections, 44 numerals.
-- 3,127 lemmas have a note: 1,837 have one, 731 two, 343 three, 216 more;
-  the most are `kommen` 15, `gehen` 13, `machen` 12, `halten` 12.
-- 4,106 lexical units have a note: 3,112 one, 698 two, 285 three, 11 four.
-
-**Definitions** (`judgements/definitions.tsv`, after four rounds)
-
-- Mechanical check: 19 of 5,407 definitions keep a mark (9 with a word
-  outside simple German, which are the exceptions; 8 with a word that the
-  program takes for the same stem, mostly wrongly; 1 with 16 words; 1 with
-  the word itself).
-- Readers, on the wording after the third round: the lemma was not among
-  three guesses for 317 definitions; 37 of 3,570 definitions of lemmas with
-  more than one card were taken for another sense or were unclear; the check
-  of the German had 90 findings (47 German, 26 meaning, 17 stem). The 110
-  cards with a finding other than a guess were written again in the fourth
-  round; that round has not been read again.
-- Synonyms: of 7,409 decided candidates 1,894 were called synonyms; they
-  give 741 groups (660 pairs, 73 of three, 8 larger), and 1,364 senses have
-  a shared definition and a synonym number. For the 94 groups that have no
-  member whose definition is free of the lemmas and stems of all, a worker
-  wrote three proposals and the first that passed the mechanical check was
-  taken (`code/shared_definitions.py`,
-  `judgements/synonym-shared-definitions.tsv`); with them 1,575 senses have
-  a shared definition. No reader has checked these 94.
-- A strong reader (Sonnet 5.5, medium effort; `code/guess_strong.py`,
-  `judgements/guess-strong.tsv`), given each of the 4,689 distinct card
-  texts and the list of lemmas: the lemma was the first guess for 3,556, the
-  second for 283, the third for 138, and not among three for 712. By the
-  number of the sense within its lemma: of the texts of a first sense 2% were
-  missed (57 of 2,879), of a second 31%, of a third 42%, of a fourth or
-  later 46%.
-
-**Choice of senses, trial with merged units** (`code/sense_choice_test.py`;
-nothing in `judgements/` changed)
-
-- 330 lemmas have units that differ only in the paradigm. With these taken
-  as one unit, their notes go from 960 to 769.
-
-**Patterns on the cards**
-
-- The card shows the pattern written for its own sense, not the joined
-  pattern of its unit: for 1,235 of the 4,677 notes with a pattern the
-  joined one held parts that the sense does not take.
-- Of the 1,407 verb notes, 704 have a pattern that holds nothing beyond an
-  accusative object, a clause, a dative beside an accusative, or a place,
-  direction or manner.
-
-**Deck** (`build/german-v1.apkg`)
-
-- 5,407 sense notes and 2,543 inflection notes; 13,357 cards. Imported with
-  the library of Anki into an empty collection; after a card was given a
-  review state, a second import left the counts and that state unchanged.
+- the tie between a sense card and its forms (O21)
+- a reading of the deck by a person who speaks German as a first language
+- `deck_check.py` requires the numbers of a lemma to run without a gap; a
+build that retires a sense (S6.4) has to change that check

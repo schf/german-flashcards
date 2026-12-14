@@ -1,34 +1,16 @@
 # Attribution
 
-The deck and the tables under `judgements/` are adaptations of the following
-works.
+## What the deck is made of
 
-## Wiktionary
+The senses of the words, their grammar patterns, their forms, the definitions in
+simple German and the English glosses were written by language models (Claude
+Sonnet 5.5, Claude Opus 5.5 and Claude Fable 5.2) from their own knowledge of
+German. They were then checked against the works below, by further runs of the
+models, and in a last reading by a model. No person who speaks German as a first
+language has read the deck. `docs/PLAN.md` (D6 and D7) describes every step. No
+text of a dictionary or of another reference stands on a card.
 
-The senses, the forms and the grammar of the words come from the German
-Wiktionary (https://de.wiktionary.org) and the English Wiktionary
-(https://en.wiktionary.org), by their contributors, licensed under the Creative
-Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0),
-https://creativecommons.org/licenses/by-sa/4.0/. The history of each entry, with
-its authors, is on its page in the Wiktionary it comes from.
-
-Two forms of each were used: the page dumps of the Wikimedia Foundation
-(https://dumps.wikimedia.org), and the machine-readable extracts of kaikki.org,
-made with Wiktextract:
-
-Tatu Ylonen: Wiktextract: Wiktionary as Machine-Readable Structured Data.
-Proceedings of the 13th Conference on Language Resources and Evaluation (LREC),
-pp. 1317-1325, Marseille, 20-25 June 2022. https://kaikki.org
-
-The exact files, with their dates and checksums, are listed in
-`data/SOURCES.md`.
-
-Changes made: entries were selected for the words of the word list; their
-definitions were merged into senses and a part of the senses was chosen; grammar
-patterns were written for the senses; new definitions in simple German and short
-English glosses were written for the chosen senses; the forms were reduced to
-one line for each paradigm. Language models did most of these steps; how, and
-how the results were checked, is described in `docs/PLAN.md`.
+The deck and the tables under `judgements/` build on the following works.
 
 ## Word list
 
@@ -72,14 +54,50 @@ Ngram data, which were used only through wordfreq. No frequency value, rank or
 word list of wordfreq is part of the word list, and no word was placed in it by
 its frequency.
 
+## Wiktionary
+
+The German Wiktionary (https://de.wiktionary.org) and the English Wiktionary
+(https://en.wiktionary.org), by their contributors, are licensed under the
+Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA
+4.0), https://creativecommons.org/licenses/by-sa/4.0/. The history of each
+entry, with its authors, is on its page in the Wiktionary it comes from.
+
+Two forms of each were used: the page dumps of the Wikimedia Foundation
+(https://dumps.wikimedia.org), and the machine-readable extracts of kaikki.org,
+made with Wiktextract:
+
+Tatu Ylonen: Wiktextract: Wiktionary as Machine-Readable Structured Data.
+Proceedings of the 13th Conference on Language Resources and Evaluation (LREC),
+pp. 1317-1325, Marseille, 20-25 June 2022. https://kaikki.org
+
+The exact files, with their dates and checksums, are listed in
+`data/SOURCES.md`.
+
+What was made of it:
+
+- The tables of the reference (`docs/PLAN.md`, D3 and D4; `docs/SPEC.md`, S9)
+  are adaptations of Wiktionary. Changes made: entries were selected for the
+  words of the word list; their definitions were merged into senses, and English
+  wordings were written where one was missing; grammar patterns were written for
+  the senses; forms were assigned to senses. Language models did most of these
+  steps.
+- Three tables of the check of the deck hold values of its paradigms or
+  statements about its entries: `forms-status.tsv`, `forms-vs-wiktionary.tsv`
+  and `wiktionary-flags.tsv` in `judgements/alt/`.
+- For the deck, the forms of every sense were compared with the paradigms of
+  Wiktionary and the senses with its entries, and the forms that its entries
+  list are a part of the list of words that a definition may use. No definition,
+  gloss or example of Wiktionary is on a card.
+
 ## OpenThesaurus
 
 OpenThesaurus (https://www.openthesaurus.de), by its contributors, is offered
 under the GNU Lesser General Public License 2.1 or under CC BY-SA 4.0; it is
-used here under CC BY-SA 4.0. Pairs of words of the deck that stand in one of
-its sets of synonyms are among the candidates for synonyms. Such a pair was only
-a candidate: whether two senses share a text on their cards was decided by a
-language model and then by a reader.
+used here under CC BY-SA 4.0. The rows of `judgements/synonyms.tsv` whose column
+`found_by` is `source` are pairs of words of the deck that stand in one of its
+sets of synonyms. Such a pair was only a candidate: whether two senses share a
+text on their cards was decided by a language model and then in the last
+reading.
 
 ## References used for comparison only
 
@@ -92,7 +110,8 @@ The forms were also compared with:
 - E-VALBU, the valency dictionary of the Leibniz-Institut für Deutsche Sprache
   (https://grammis.ids-mannheim.de/verbvalenz).
 
-Nothing of them is on a card or in a table.
+Nothing of them is on a card or in a table. Their addresses, the dates of
+download and their licences are in `judgements/alt/REFERENCES.md`.
 
 Neither Wiktionary, kaikki.org, the author and the publisher of "Deutsch im
 Blick", the author of wordfreq, OpenThesaurus, the Goethe-Institut, the authors

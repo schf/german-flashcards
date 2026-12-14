@@ -13,13 +13,14 @@ sense's own definition with its round and, where the card shows a shared
 definition, that one with the synonym number.
 
 `check` prints for each text `OK` or `OUT` with the words outside simple
-German (S1), and the number of words (the limit of S5.1 is 15).
+German (S1), `DIGIT` where the text holds a digit, and the number of words
+(the limit of S5.1 is 15).
 
 `own` reads lines `key<TAB>definition<TAB>note` and puts them into
 judgements/alt/definition-fixes.tsv, one row a key; a new row replaces the
-old one of its key. A text over 15 words is refused, and so is one with a
-word outside simple German, unless its key is named after the file (such a
-word becomes an exception, S5.2).
+old one of its key. A text over 15 words or with a digit is refused, and so
+is one with a word outside simple German, unless its key is named after the
+file (such a word becomes an exception, S5.2).
 
 `shared` reads lines `key of one member<TAB>shared definition`, finds the
 group of the key in judgements/synonym-groups.tsv and tests the text for
@@ -98,8 +99,9 @@ def check(texts):
     vocab, _ = D.vocabulary()
     for t in texts:
         bad = D.outside(t, vocab)
-        print(("OUT " + ", ".join(bad) if bad else "OK") + f" [{words(t)}] "
-              + t)
+        print(("OUT " + ", ".join(bad) if bad else "OK")
+              + (" DIGIT" if re.search(r"\d", t) else "")
+              + f" [{words(t)}] " + t)
 
 
 def read_rows(path, n):

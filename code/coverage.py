@@ -130,7 +130,7 @@ for line in open(B / "word-info.jsonl"):
     if not seen:
         noentry.append(d["word"])
 
-out = ["# Coverage of the facts that D4 to D10 use", "",
+out = ["# Coverage of the facts that D4 and D5 use", "",
        "Per lemma and part of speech, kaikki entries with a sense of their "
        "own, names left out. A fact counts as present when either extract "
        "has it.", ""]

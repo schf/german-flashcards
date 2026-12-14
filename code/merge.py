@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""D4: merge the source senses of a lemma into senses (S2.6, step 1).
+"""D4: merge the source senses of a lemma into senses (S9.2, step 1).
 
 Usage: merge.py messages [POS ...]  -> build/work/merge/msgs/
        merge.py validate            (for run_agents.py --check)
