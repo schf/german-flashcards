@@ -1,0 +1,75 @@
+[project]
+name = "german-flashcards"
+version = "1.1.0"
+description = "A German Anki deck: 3,213 words with definitions in simple German"
+requires-python = ">=3.11"
+authors = [{ name = "Franco Schmidt" }]
+# Two licences; the file LICENSE says which file is under which.
+license = "CC-BY-NC-SA-4.0 AND CC-BY-SA-4.0"
+license-files = ["LICENSE"]
+# The deck is built and checked with the standard library alone.
+dependencies = []
+
+[dependency-groups]
+# for work on the code: `make venv`, then `make lint`
+dev = [
+    "black>=25.1",
+    "mdformat>=1.0",
+    "mdformat-gfm>=1.0",
+    "mdformat-pyproject>=0.1",
+    "mypy>=1.14",
+    "ruff>=0.9",
+]
+# for the import test in Anki's own library: `make venv-anki`
+anki = ["anki>=25.9"]
+
+[tool.black]
+line-length = 88
+target-version = ["py311"]
+
+[tool.mdformat]
+# GitHub-flavoured Markdown; the Makefile names the files
+wrap = 80
+number = true
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+cache-dir = ".venv/cache/ruff"
+src = ["code"]
+
+[tool.ruff.lint]
+select = [
+    "E", "W", # pycodestyle
+    "F",      # pyflakes
+    "I",      # the order of imports
+    "B",      # likely bugs
+    "C4",     # comprehensions
+    "SIM",    # simpler code
+    "UP",     # outdated syntax
+    "RUF",
+]
+ignore = [
+    # German quotation marks, the ellipsis and the dash are meant
+    "RUF001", "RUF002", "RUF003",
+]
+
+[tool.mypy]
+files = ["code"]
+mypy_path = "code"
+python_version = "3.11"
+cache_dir = ".venv/cache/mypy"
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+check_untyped_defs = true
+no_implicit_optional = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+warn_unreachable = true
+
+[[tool.mypy.overrides]]
+# The library of Anki is not needed to build the deck: it is checked the
+# same way whether it is installed or not.
+module = ["anki", "anki.*"]
+ignore_missing_imports = true
+follow_imports = "skip"

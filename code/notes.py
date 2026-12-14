@@ -1,210 +1,229 @@
-"""D8 to D10: the numbering table, the sense notes and the inflection notes.
+#!/usr/bin/env python3
+"""The numbering table, the sense notes and the inflection notes.
 
-Usage: notes.py       -> build/numbering.tsv, build/sense-notes.tsv,
-                         build/inflection-notes.tsv, build/deck-order.tsv
-       notes.py lock  -> .work/incoming/numbering/numbering.tsv
+    notes.py       -> build/numbering.tsv, build/sense-notes.tsv,
+                      build/inflection-notes.tsv, build/deck-order.tsv
+    notes.py lock  -> .work/incoming/numbering/numbering.tsv
 
-Reads judgements/definitions.tsv (one row per sense, in the order of the
-deck, S3.2), judgements/examples.tsv (code/examples.py), judgements/
-example-translations.tsv (code/example_translations.py; both sentences keep
-their marks, which the deck shows as bold) and the senses with their paradigms
-(code/alt_units.py).
+Ids and numbers (S6.4). The locked numbering table,
+`data/numbering/numbering.tsv`, holds every sense that a released deck has
+had, by its key, with its id (`S` and a running number), the id of its
+lexical unit (`U`), the id of its inflection note (`F`) and its number within
+the lemma. A sense that is in the locked table keeps its id and its number. A
+sense that is not takes the next id that no row of the table has, and the
+next number above every number that its lemma has in the table. A lexical
+unit and an inflection note keep the id that the first of their senses, in
+the order of the deck, has in the table, unless another unit or note of this
+build holds that id already. Without a locked table the ids run in the order
+of the deck.
 
-Ids and numbers (S6.4). A sense is known by its key (`lemma | part of speech
-| number of the sense in the source tables`). The locked numbering table
-holds every sense that a released deck has had, with its id (`S` and a
-running number), the id of its lexical unit (`U`), the id of its inflection
-note (`F`) and its number within the lemma. A sense that is in the locked
-table keeps all four. A sense that is not takes the next id that no row of
-the locked table has, and the next number above every number that its lemma
-has in the locked table; so an id or a number is never used again, also not
-the ones of a sense that is gone. A lexical unit and an inflection note keep
-the id that the first of their senses, in the order of the deck, has in the
-locked table, unless another unit or note of this build holds that id
-already. Without a locked table the ids run in the order of the deck, and
-the sense notes of a lemma take 1, 2, 3, ...
-
-The locked table is data/numbering/numbering.tsv. `lock` writes its next
-version, the rows of this build and the rows of the locked table that are
-gone from the deck, to .work/incoming/numbering/numbering.tsv, to be moved
-to data/numbering/ by the user; while a file waits there, it is the locked
-table. `lock` is run when a deck is released, after the build.
+`lock` writes the next version of the locked table: the rows of this build
+and the rows of the locked table whose senses are gone. The file is moved to
+`data/numbering/` by hand; while it waits, it is the locked table. `lock` is
+run when a deck is released, after the build.
 
 An inflection note (S7.3) covers the senses of one lemma with the same part
-of speech and paradigm; it exists where code/alt_units.py gives a line. Two
-paradigms of a lemma that give the same line (they differ in a property that
-the line does not show) share one note; its `paradigm` is the first of them.
+of speech and paradigm that have an inflection line. Two paradigms of a lemma
+that give the same line share one note; its `paradigm` is the first of them.
 
-build/deck-order.tsv lists the notes in the order of the deck: `kind`
-(`sense` or `inflection`) and `id`; an inflection note stands directly after
-the first sense note it covers.
+`build/deck-order.tsv` lists the notes in the order of the deck (S3.2):
+`kind` (`sense` or `inflection`) and `id`.
 """
-import csv
+
 import sys
 from collections import defaultdict
-from pathlib import Path
+from dataclasses import dataclass, field
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-import alt_units  # noqa: E402
+import tables
+import units
 
-ROOT = Path(__file__).resolve().parents[1]
-BUILD = ROOT / "build"
-J = ROOT / "judgements"
-LOCKED = ROOT / "data/numbering/numbering.tsv"
-WAITING = ROOT / ".work/incoming/numbering/numbering.tsv"
-HEAD = ["id", "unit_id", "inflection_id", "key", "lemma", "lexical_unit",
-        "number"]
-
-
-def tsv(path):
-    return list(csv.DictReader(open(path), delimiter="\t",
-                               quoting=csv.QUOTE_NONE))
-
-
-def out(path, head, rows):
-    with open(path, "w") as f:
-        f.write("\t".join(head) + "\n")
-        for r in rows:
-            f.write("\t".join(r) + "\n")
-
-
-def locked_rows():
-    """The rows of the locked numbering table, or []."""
-    for p in (WAITING, LOCKED):
-        if p.exists():
-            return tsv(p)
-    return []
+NUMBERING = [
+    "id",
+    "unit_id",
+    "inflection_id",
+    "key",
+    "lemma",
+    "lexical_unit",
+    "number",
+]
+SENSE_NOTES = [
+    "id",
+    "numbered_lemma",
+    "numbered_unit",
+    "definition",
+    "synonym_number",
+    "helper",
+    "usage",
+    "example",
+    "example_english",
+]
+INFLECTION_NOTES = [
+    "inflection_id",
+    "lemma",
+    "pos",
+    "paradigm",
+    "lemma_with_numbers",
+    "inflection_line",
+]
 
 
 class Ids:
     """Ids of one kind (`S`, `U` or `F`): those of the locked table are
     never given to something new."""
 
-    def __init__(self, letter, taken):
+    def __init__(self, letter: str, taken: list[str]) -> None:
         self.letter = letter
-        self.last = max((int(x[1:]) for x in taken if x), default=0)
-        self.used = set()               # ids held by something in this build
+        self.last = max((int(i[1:]) for i in taken if i), default=0)
+        self.used: set[str] = set()  # ids held by something in this build
 
-    def new(self):
+    def new(self) -> str:
         self.last += 1
         return self.keep(f"{self.letter}{self.last:05d}")
 
-    def keep(self, i):
+    def keep(self, i: str) -> str:
         self.used.add(i)
         return i
 
 
-def number(defs, rs, locked, examples):
-    """The four tables of a build. defs: the rows of the definitions, in the
-    order of the deck; rs: {key: sense} (alt_units.senses); locked: the rows
-    of the locked numbering table; examples: {key: (sentence, its
-    translation)}."""
+@dataclass
+class Group:
+    """A lexical unit or an inflection note: what shares one id."""
+
+    id: str = ""
+    was: list[str] = field(default_factory=list)  # ids of its locked senses
+    lemma: str = ""
+    pos: str = ""
+    paradigm: str = ""
+    line: str = ""
+    numbers: list[str] = field(default_factory=list)
+
+
+@dataclass
+class Tables:
+    """The four tables of a build, as rows."""
+
+    numbering: list[list[str]] = field(default_factory=list)
+    senses: list[list[str]] = field(default_factory=list)
+    inflections: list[list[str]] = field(default_factory=list)
+    order: list[list[str]] = field(default_factory=list)
+
+
+def locked_rows() -> list[tables.Row]:
+    """The rows of the locked numbering table, or []."""
+    for path in (tables.WAITING, tables.LOCKED):
+        if path.exists():
+            return tables.read(path)
+    return []
+
+
+def give_ids(kind: Ids, groups: list[Group]) -> None:
+    """Each group keeps the id of its first locked sense, if that id is
+    free; the others take new ids."""
+    for g in groups:
+        was = next((i for i in g.was if i and i not in kind.used), "")
+        g.id = kind.keep(was) if was else ""
+    for g in groups:
+        g.id = g.id or kind.new()
+
+
+def number(senses: list[units.Sense], locked: list[tables.Row]) -> Tables:
+    """The tables of a build from the senses, in the order of the deck, and
+    the rows of the locked numbering table."""
     lock = {r["key"]: r for r in locked}
-    sid = Ids("S", [r["id"] for r in locked])
-    uid = Ids("U", [r["unit_id"] for r in locked])
-    fid = Ids("F", [r["inflection_id"] for r in locked])
-    top = defaultdict(int)              # lemma -> its highest locked number
+    sense_ids = Ids("S", [r["id"] for r in locked])
+    top: dict[str, int] = defaultdict(int)  # lemma -> its highest locked number
     for r in locked:
         top[r["lemma"]] = max(top[r["lemma"]], int(r["number"]))
-    for d in defs:                      # the locked senses hold their ids
-        if d["key"] in lock:
-            sid.keep(lock[d["key"]]["id"])
-    # first the senses, the units and the inflection notes with their senses
-    rows, units, infl, by_line = [], {}, {}, {}
-    for d in defs:
-        r, old = rs[d["key"]], lock.get(d["key"])
-        lemma = r["lemma"]
+    for s in senses:  # the locked senses hold their ids
+        if s.key in lock:
+            sense_ids.keep(lock[s.key]["id"])
+    unit_of: dict[str, Group] = {}
+    note_of: dict[tuple[str, str, str], Group] = {}  # by paradigm
+    by_line: dict[tuple[str, str, str], Group] = {}
+    placed = []
+    for s in senses:
+        old = lock.get(s.key)
         if old:
-            s, n = old["id"], old["number"]
+            sid, n = old["id"], old["number"]
         else:
-            top[lemma] += 1
-            s, n = sid.new(), str(top[lemma])
-        unit = units.setdefault(r["unit"], {"id": "", "was": []})
-        key = (lemma, r["pos"], r["paradigm"])
+            top[s.lemma] += 1
+            sid, n = sense_ids.new(), str(top[s.lemma])
+        unit = unit_of.setdefault(s.unit, Group())
+        key = (s.lemma, s.pos, s.paradigm)
         first = False
-        if key not in infl:
-            line = alt_units.line(r)
-            same = by_line.get((lemma, r["pos"], line)) if line else None
-            infl[key] = same or {"id": "", "line": line, "numbers": [],
-                                 "key": key, "was": []}
+        if key not in note_of:
+            line = s.line
+            same = by_line.get((s.lemma, s.pos, line)) if line else None
+            note_of[key] = same or Group(
+                lemma=s.lemma, pos=s.pos, paradigm=s.paradigm, line=line
+            )
             if line and not same:
-                by_line[(lemma, r["pos"], line)] = infl[key]
+                by_line[(s.lemma, s.pos, line)] = note_of[key]
                 first = True
-        note = infl[key]
-        note["numbers"].append(n)
+        note = note_of[key]
+        note.numbers.append(n)
         if old:
-            unit["was"].append(old["unit_id"])
-            note["was"].append(old["inflection_id"])
-        rows.append((d, r, s, n, unit, note, first))
-    # then their ids: the one of the first locked sense, if it is free
-    for kind, things in ((uid, units.values()), (fid, by_line.values())):
-        for t in things:
-            was = next((i for i in t["was"] if i and i not in kind.used), "")
-            t["id"] = kind.keep(was) if was else ""
-        for t in things:
-            t["id"] = t["id"] or kind.new()
-    numbering, senses, order = [], [], []
-    for d, r, s, n, unit, note, first in rows:
-        numbering.append([s, unit["id"], note["id"], d["key"], r["lemma"],
-                          r["notation"], n])
-        senses.append([s, f"{r['lemma']} - {n}", f"{r['notation']} - {n}",
-                       d["definition"], d["synonym_number"], d["helper"],
-                       d["usage"], *examples[d["key"]]])
-        order.append(("sense", s))
+            unit.was.append(old["unit_id"])
+            note.was.append(old["inflection_id"])
+        placed.append((s, sid, n, unit, note, first))
+    give_ids(Ids("U", [r["unit_id"] for r in locked]), list(unit_of.values()))
+    give_ids(Ids("F", [r["inflection_id"] for r in locked]), list(by_line.values()))
+    out = Tables()
+    for s, sid, n, unit, note, first in placed:
+        out.numbering.append([sid, unit.id, note.id, s.key, s.lemma, s.notation, n])
+        out.senses.append(
+            [
+                sid,
+                f"{s.lemma} - {n}",
+                f"{s.notation} - {n}",
+                s.definition,
+                s.synonym_number,
+                s.helper,
+                s.usage,
+                s.example,
+                s.example_english,
+            ]
+        )
+        out.order.append(["sense", sid])
         if first:
-            order.append(("inflection", note["id"]))
-    notes = [[v["id"], v["key"][0], v["key"][1], v["key"][2],
-              f"{v['key'][0]} - "
-              + ", ".join(sorted(v["numbers"], key=int)), v["line"]]
-             for v in by_line.values()]
-    return numbering, senses, notes, order
+            out.order.append(["inflection", note.id])
+    for g in by_line.values():
+        numbers = ", ".join(sorted(g.numbers, key=int))
+        out.inflections.append(
+            [g.id, g.lemma, g.pos, g.paradigm, f"{g.lemma} - {numbers}", g.line]
+        )
+    return out
 
 
-def main():
-    rs = {r["key"]: r for r in alt_units.senses()}
-    defs = tsv(J / "definitions.tsv")
+def main() -> None:
     locked = locked_rows()
-    english = {r["key"]: r["english"]
-               for r in tsv(J / "example-translations.tsv")
-               if r["example"]}
-    examples = {r["key"]: (r["example"], english.get(r["key"], ""))
-                for r in tsv(J / "examples.tsv")}
-    stale = {r["key"] for r in tsv(J / "example-translations.tsv")
-             if examples.get(r["key"], ("",))[0] != r["example"]}
-    missing = [d["key"] for d in defs
-               if not all(examples.get(d["key"], ("", "")))
-               or d["key"] in stale]
-    if missing:
-        sys.exit(f"{len(missing)} senses without an example or without a "
-                 f"translation of it: {missing[:5]}")
-    numbering, senses, notes, order = number(defs, rs, locked, examples)
-    out(BUILD / "numbering.tsv", HEAD, numbering)
-    out(BUILD / "sense-notes.tsv",
-        ["id", "numbered_lemma", "numbered_unit", "definition",
-         "synonym_number", "helper", "usage", "example",
-         "example_english"], senses)
-    out(BUILD / "inflection-notes.tsv",
-        ["inflection_id", "lemma", "pos", "paradigm", "lemma_with_numbers",
-         "inflection_line"], notes)
-    out(BUILD / "deck-order.tsv", ["kind", "id"], order)
+    out = number(units.senses(), locked)
+    build = tables.BUILD
+    tables.write(build / "numbering.tsv", NUMBERING, out.numbering)
+    tables.write(build / "sense-notes.tsv", SENSE_NOTES, out.senses)
+    tables.write(build / "inflection-notes.tsv", INFLECTION_NOTES, out.inflections)
+    tables.write(build / "deck-order.tsv", ["kind", "id"], out.order)
     held = {r["key"] for r in locked}
-    print(len(senses), "sense notes,", len(notes), "inflection notes;",
-          f"{sum(r[3] in held for r in numbering)} senses of the locked "
-          f"table, {sum(r[3] not in held for r in numbering)} new"
-          if locked else "no locked numbering table: ids by position")
+    old = sum(r[3] in held for r in out.numbering)
+    print(
+        f"{len(out.senses)} sense notes, {len(out.inflections)} inflection "
+        f"notes; {old} senses of the locked table, "
+        f"{len(out.numbering) - old} new"
+    )
 
 
-def lock():
-    now = tsv(BUILD / "numbering.tsv")
+def lock() -> None:
+    now = tables.read(tables.BUILD / "numbering.tsv")
     keys = {r["key"] for r in now}
     gone = [r for r in locked_rows() if r["key"] not in keys]
     rows = sorted(now + gone, key=lambda r: r["id"])
     if len({r["id"] for r in rows}) != len(rows):
         sys.exit("an id stands twice")
-    WAITING.parent.mkdir(parents=True, exist_ok=True)
-    out(WAITING, HEAD, [[r[h] for h in HEAD] for r in rows])
-    print(f"{len(rows)} rows ({len(gone)} of senses that are gone) in "
-          f"{WAITING.relative_to(ROOT)}")
+    tables.write(tables.WAITING, NUMBERING, [[r[h] for h in NUMBERING] for r in rows])
+    print(
+        f"{len(rows)} rows ({len(gone)} of senses that are gone) in "
+        f"{tables.WAITING.relative_to(tables.ROOT)}"
+    )
 
 
 if __name__ == "__main__":

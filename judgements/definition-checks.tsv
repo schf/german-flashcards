@@ -1,3 +1,0 @@
-key	check	definition	finding	proposal
-klingeln | Verb | 1	german	als Telefon oder Wecker einen Ton machen; an der Tür den Knopf drücken	The UNIT line has "es klingeln", which is wrong German. With "es" the verb must be third person singular. (The DEF itself is correct.)	UNIT: klingeln | es klingelt
-Pronomen | Substantiv | 1	stem	Wort wie „er“, „dieser“, „mein“ oder „wer“, das statt eines Nomens steht	The definition uses „Nomens“, the same stem that „Pronomen“ is built on.	Wort wie „er“, „dieser“, „mein“ oder „wer“, das statt eines Substantivs steht

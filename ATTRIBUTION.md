@@ -5,14 +5,10 @@
 The senses of the words, their grammar patterns, their forms, the definitions in
 simple German, the English glosses, the example sentences and their English
 translations were written by language models (Claude Sonnet 5.5, Claude Opus 5.5
-and Claude Fable 5.2) from their own knowledge of German. They were then checked
-against the works below (the example sentences only in the words that they may
-use), by further runs of the models, and in a last reading by a model. No person
-who speaks German as a first language has read the deck. `docs/PLAN.md` (D6, D7
-and D13) describes every step. No text of a dictionary or of another reference
-stands on a card.
-
-The deck and the tables under `judgements/` build on the following works.
+and Claude Fable 5.2) from their own knowledge of German. They were checked by
+further runs of the models, against the works below, and in a last reading by a
+model. No person who speaks German as a first language has read the deck. No
+text of a dictionary or of another reference work stands on a card.
 
 ## Word list
 
@@ -64,56 +60,59 @@ Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA
 4.0), https://creativecommons.org/licenses/by-sa/4.0/. The history of each
 entry, with its authors, is on its page in the Wiktionary it comes from.
 
-Two forms of each were used: the page dumps of the Wikimedia Foundation
-(https://dumps.wikimedia.org), and the machine-readable extracts of kaikki.org,
-made with Wiktextract:
+What was made of it:
+
+- `tables/simple-german.txt` is an adaptation of Wiktionary: most of its words
+  are the inflected forms that the entries of the two Wiktionaries list for the
+  words of the word list.
+- The forms of every sense were compared with the paradigms of Wiktionary, and
+  the senses with its entries. No definition, gloss or example of Wiktionary is
+  on a card.
+
+Two forms of each Wiktionary were used: the page dumps of the Wikimedia
+Foundation, and the machine-readable extracts of kaikki.org, made with
+Wiktextract:
 
 Tatu Ylonen: Wiktextract: Wiktionary as Machine-Readable Structured Data.
 Proceedings of the 13th Conference on Language Resources and Evaluation (LREC),
 pp. 1317-1325, Marseille, 20-25 June 2022. https://kaikki.org
 
-The exact files, with their dates and checksums, are listed in
-`data/SOURCES.md`.
+| File                                                                                             | Dump of    | SHA-1                                      |
+| ------------------------------------------------------------------------------------------------ | ---------- | ------------------------------------------ |
+| `https://kaikki.org/dewiktionary/Deutsch/kaikki.org-dictionary-Deutsch.jsonl.gz`                 | 2026-11-01 | `cff838460d5aa4aae16c655f88e788ec88722965` |
+| `https://kaikki.org/dictionary/German/kaikki.org-dictionary-German.jsonl.gz`                     | 2026-10-01 | `f9813c57c7ce8cfcdb50309b9275474ef0a0cd2c` |
+| `https://dumps.wikimedia.org/dewiktionary/20261101/dewiktionary-20261101-pages-articles.xml.bz2` | 2026-11-01 | `81ba2bd8b624c71c9242026555f5bc011070faa4` |
+| `https://dumps.wikimedia.org/enwiktionary/20261001/enwiktionary-20261001-pages-articles.xml.bz2` | 2026-10-01 | `f9ed426c69c6b21d026613bd0f200c2aaa1145e9` |
 
-What was made of it:
-
-- The tables of the reference (`docs/PLAN.md`, D3 and D4; `docs/SPEC.md`, S9)
-  are adaptations of Wiktionary. Changes made: entries were selected for the
-  words of the word list; their definitions were merged into senses, and English
-  wordings were written where one was missing; grammar patterns were written for
-  the senses; forms were assigned to senses. Language models did most of these
-  steps.
-- Three tables of the check of the deck hold values of its paradigms or
-  statements about its entries: `forms-status.tsv`, `forms-vs-wiktionary.tsv`
-  and `wiktionary-flags.tsv` in `judgements/alt/`.
-- For the deck, the forms of every sense were compared with the paradigms of
-  Wiktionary and the senses with its entries, and the forms that its entries
-  list are a part of the list of words that a definition or an example may use.
-  No definition, gloss or example of Wiktionary is on a card.
+The extracts were downloaded on 4 December 2026, the dumps on 6 December 2026.
+kaikki.org serves only its latest extract under these addresses and publishes no
+checksums; those of the extracts were computed on the files as downloaded.
 
 ## OpenThesaurus
 
 OpenThesaurus (https://www.openthesaurus.de), by its contributors, is offered
 under the GNU Lesser General Public License 2.1 or under CC BY-SA 4.0; it is
-used here under CC BY-SA 4.0. The rows of `judgements/synonyms.tsv` whose column
-`found_by` is `source` are pairs of words of the deck that stand in one of its
-sets of synonyms. Such a pair was only a candidate: whether two senses share a
-text on their cards was decided by a language model and then in the last
+used here under CC BY-SA 4.0. Pairs of words of the deck that stand in one of
+its sets of synonyms (text version, downloaded on 12 December 2026) were
+candidates for the groups of synonyms of the deck. Which senses share a
+definition was decided by a language model for each pair and then in the last
 reading.
 
-## References used for comparison only
+## Works used for comparison only
 
 The forms were also compared with:
 
 - the word lists of the Goethe-Institut for the examinations A1, A2 and B1
-  (copyright of the Goethe-Institut);
-- Ding, the German-English dictionary of TU Chemnitz, by Frank Richter (GNU
-  General Public License, version 2 or later);
+  (https://www.goethe.de; copyright of the Goethe-Institut);
+- Ding, the German-English dictionary of TU Chemnitz, by Frank Richter, as
+  packaged by Debian (`trans-de-en` 1.9-10; GNU General Public License, version
+  2 or later);
 - E-VALBU, the valency dictionary of the Leibniz-Institut für Deutsche Sprache
   (https://grammis.ids-mannheim.de/verbvalenz).
 
-Nothing of them is on a card or in a table. Their addresses, the dates of
-download and their licences are in `judgements/alt/REFERENCES.md`.
+They were fetched on 13 December 2026. Nothing of them is on a card or in a
+table: the column `basis` of `tables/forms.tsv` says only whether these works
+and Wiktionary hold a value (`README.md`).
 
 Neither Wiktionary, kaikki.org, the author and the publisher of "Deutsch im
 Blick", the author of wordfreq, OpenThesaurus, the Goethe-Institut, the authors

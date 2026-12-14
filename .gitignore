@@ -1,9 +1,9 @@
-# large read-only inputs (see docs/PLAN.md, D2)
-data/kaikki/*.jsonl.gz
-data/wiktionary/*.xml.bz2
-
-# reproducible build outputs (see docs/PLAN.md, "Where things are")
+# what `make` writes; every file in it can be made again
 build/
 
-# Python
+# the virtual environment, with every cache in .venv/cache (see Makefile)
+.venv/
 __pycache__/
+
+# where `code/notes.py lock` puts the next numbering table (see README.md)
+.work/
