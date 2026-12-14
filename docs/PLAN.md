@@ -654,6 +654,27 @@ unit of its own now. The checks of D7 and D13 read the changed texts and
 found nothing. `Abend` and `Nacht` have no sense as a greeting, so *Guten
 Abend* and *Gute Nacht* are not in the deck.
 
+### D13.2 translations of the examples
+
+- **Needs:** D13.
+- **Makes:** `judgements/example-translations.tsv` (`key`, `example`,
+  `english`; `code/example_translations.py`, prompts `ex-translate.md` and
+  `ex-translate-check.md`).
+
+A worker (Opus 5.5, low effort, 40 cards a message) translated every
+sentence and marked the English words that render the marked German word;
+in a trial of two messages, low and medium effort gave translations of the
+same quality. A second worker (Opus 5.5, medium effort) read every
+translation beside its sentence and named 97. The reader judged each: 82
+were corrected (`judgements/alt/example-translation-fixes.tsv`, each row
+with its reason), and 15 were kept, where the finding was only that an
+auxiliary verb stands outside the marks. A second pass read the 82
+corrected ones and named two; one was corrected. A translation is kept
+with the sentence it was made for: when a sentence changes, `code/notes.py`
+stops until `messages`, the run and `collect` have given the new one its
+translation. Five translations have no mark, because English has no word
+for the marked one. The checks and the reader are models.
+
 ## D8 numbering table
 
 needs: D6
@@ -813,11 +834,11 @@ taken; their outcome is in the spec or in the deliverables above.
 
 ## O22 the place of the example and the layout of the cards (S6.2)
 
-- **Decide:** on which side of which card the example stands, and whether
-  the example gets an English translation.
+- **Decide:** on which side of which card the example stands.
 - **Stands:** the layout of S6.2 is the user's: the front repeated on the
   back above a faint line, the example in italics, the English helper
-  behind a button and the key `h`. The place of the example is not: it
+  behind a button and the key `h`, and with it the translation of the
+  example, the word of the card in bold in both sentences. The place of the example is not: it
   stands on the back of both cards, where the assistant put it, and the
   user has changed its look and not its place. The key and the button were
   tried in a browser, not in Anki and not in AnkiDroid.
@@ -1066,13 +1087,16 @@ patterns)
 **Notes and package** (`build/german-v1.apkg`)
 
 - 4,056 sense notes with two cards each and 2,407 inflection notes with one:
-  6,463 notes, 10,519 cards, 909,826 bytes. The sense notes show 3,877
+  6,463 notes, 10,519 cards, 1,014,212 bytes. The sense notes show 3,877
   distinct definitions.
 - Two builds from the same tables give the same file. The package with the
-  examples and the layout of S6.2 has the SHA-256
-  `fcf9ebd0121b34386b1b58b0755dcc3c0006e6187b2dc14d72798a4b4d1e9f39`; a copy
-  is `build/release/german-v1-2026-12-14-layout.apkg`. The package before
-  it, with the examples in the first layout
+  sayings of D13.1 and the translations of D13.2 has the SHA-256
+  `ccac16127a9ea69dc6a7796d1165f2a5a47907cd1ac5c20698542517d20250a3`; a copy
+  is `build/release/german-v1-2026-12-14-translations.apkg`. The package
+  with the examples and the layout of S6.2
+  (`build/release/german-v1-2026-12-14-layout.apkg`) has
+  `fcf9ebd0121b34386b1b58b0755dcc3c0006e6187b2dc14d72798a4b4d1e9f39`, and
+  the one before it, with the examples in the first layout
   (`build/release/german-v1-2026-12-14-examples.apkg`), has
   `11af9ea0870e04e9b2e057854f01355876aa81de85b788e4f7e91ae3d7dc5a38`.
 - Over a collection that holds the package of the examples, the package of
@@ -1081,6 +1105,13 @@ patterns)
   answered card kept, the schema time unchanged. Over the released package
   it needs "Merge note types"; "Update notes" may then stay at "If newer",
   because its notes are newer than those of the release.
+- The package with the translations has one field more than every package
+  before it. Over the released package and over the package of the layout
+  it imports with "Merge note types" on, "Update notes" at "If newer" or
+  "Always": 6,463 notes updated, none added, all equal to those of the new
+  package, the note type `Bedeutung` with eight fields, the review state
+  kept. With Anki's defaults the sense notes are left as they were and an
+  empty note type `Bedeutung+` appears.
 - Inflection notes: 1,803 of nouns, 575 of verbs, 24 of adjectives, 5 of
   adverbs. 3,039 senses have one; 446 notes cover more than one sense. 46
   pairs of lemma and part of speech have more than one inflection note
