@@ -735,16 +735,21 @@ file, byte for byte; the package of the first release was built before
 that, and a build of its commit gives its tables, not its bytes.
 
 The import was tested with the library of Anki, version 26.11, and not in
-the windows of the program: that the two settings carry the names "Merge
-note types" and "Update notes" there is taken from the names of the options
-in the library. The import that adds the field changes the schema time of
-the collection (measured). The manual of Anki ("Syncing", under
-"Conflicts", read on 14 December 2026) says that a new field is a change
-that a sync cannot merge: at the next sync the user chooses whether the
-collection of the device or that of AnkiWeb is kept, and the other devices
-then download it. The sync itself was not tried. A collection that is
-studied on more than one device is therefore synced on all of them before
-the import, and uploaded after it from the device of the import.
+the windows of the program. The names of the settings are those of the
+library's own texts for the import dialogue: "Merge note types"; "Update
+notes" with "If newer", "Always" and "Never"; "Update note types"; "Import
+any learning progress"; "Import any deck presets". The text that Anki shows
+for "Merge note types" says what was measured here: "This will require a
+one-way sync, and may mark existing notes as modified."
+
+The import that adds the field changes the schema time of the collection
+(measured). The manual of Anki ("Syncing", under "Conflicts", read on 14
+December 2026) says that a new field is a change that a sync cannot merge:
+at the next sync the user chooses whether the collection of the device or
+that of AnkiWeb is kept, and the other devices then download it. The sync
+itself was not tried. A collection that is studied on more than one device
+is therefore synced on all of them before the import, and uploaded after it
+from the device of the import.
 
 "Update notes: always" replaces a note whole: a change that the user made
 to a field of a note of the deck, and a tag that the user put on one, are
@@ -800,8 +805,10 @@ taken; their outcome is in the spec or in the deliverables above.
 - **See first:** the cards with the examples in Anki, in the user's study.
 - **Blocks:** nothing. Before the place is changed, the import of a package
   that differs from the collection only in its card types is to be tested.
-  By the manual of Anki a card type that is removed, like a field that is
-  added, cannot be merged in a sync (D12).
+  Anki's text for "Update note types" says that changes to the text of a
+  card type and to the styling "can always be imported", and that a change
+  of the number or the order of the fields or card types needs "Merge note
+  types"; by its manual such a change cannot be merged in a sync (D12).
 
 # Measured so far
 
