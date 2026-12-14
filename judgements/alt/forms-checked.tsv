@@ -4276,8 +4276,10 @@ Jobcenter	Jobcenter	Substantiv	1	gender	n	confirmed
 Jobcenter	Jobcenter	Substantiv	1	genitive	Jobcenters	confirmed
 Jobcenter	Jobcenter	Substantiv	1	plural	Jobcenter	confirmed
 Jobcenter	Jobcenter	Substantiv	1	class	strong	confirmed
-Agentur für Arbeit	Agentur für Arbeit	Eigenname	1	gender	f	unconfirmed
-Agentur für Arbeit	Agentur für Arbeit	Eigenname	1	article	yes	unconfirmed
+Agentur für Arbeit	Agentur für Arbeit	Substantiv	1	gender	f	unconfirmed
+Agentur für Arbeit	Agentur für Arbeit	Substantiv	1	genitive	Agentur für Arbeit	reader
+Agentur für Arbeit	Agentur für Arbeit	Substantiv	1	plural	Agenturen für Arbeit	reader
+Agentur für Arbeit	Agentur für Arbeit	Substantiv	1	class	strong	reader
 ändern	ändern	Verb	1	present	ändert	confirmed
 ändern	ändern	Verb	1	preterite	änderte	confirmed
 ändern	ändern	Verb	1	participle	geändert	confirmed

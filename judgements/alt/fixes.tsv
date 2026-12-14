@@ -1129,3 +1129,8 @@ joggen	Verb	1	form:auxiliary	sein | haben	Goethe: ist/hat gejoggt
 nee	Adverb	1	add	1 ;; nee ;; colloquial ;; no, nope ;; umgangssprachlich für „nein“ ;; Nee, das mache ich nicht.	everyday word; ja, nein and doch stand in the deck as the same kind of word
 nee	Adverb	1	form:comparative	-	
 nee	Adverb	1	form:superlative	-	
+Agentur für Arbeit	Eigenname	1	pos	Substantiv	a kind of office, of which there are many (die Agenturen für Arbeit), like Jobcenter and Finanzamt; S2.3
+Agentur für Arbeit	Substantiv	1	english	employment agency (local office of the Federal Employment Agency)	the Federal Employment Agency is the Bundesagentur für Arbeit; this is its local office
+Agentur für Arbeit	Substantiv	1	form:genitive	Agentur für Arbeit	
+Agentur für Arbeit	Substantiv	1	form:plural	Agenturen für Arbeit	
+Agentur für Arbeit	Substantiv	1	form:class	strong	
