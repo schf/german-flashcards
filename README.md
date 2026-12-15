@@ -26,7 +26,7 @@ It needs `python3` (3.11 or later) and nothing else. It writes the tables of the
 notes and the package `build/german-v1.apkg`, and tests both. The same tables
 give the same package, byte for byte, with the same Python and zlib; with Python
 3.14.10 the package of this version has the SHA-256
-`7145459252123675b160b2ed69f27d8755fb770993c644e38a97992c26ac53d5`.
+`e7ba26f8e02dff13abd501b54d3c2aebc0e4de4d5cf312bc8abcf88faa82d727`.
 
 `make review` also writes `build/review/notes.md`: every note in the order of
 the deck, one field per line.

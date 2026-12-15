@@ -992,12 +992,14 @@ A sense note has two cards:
 
 The back of a card repeats its front, unchanged and in the same place, so that
 nothing moves when the back is revealed; a faint line follows, and the back
-stands under it. The example is in italics, a little apart from the line above
-it and in a very dark grey, so that it is told from the definition at a glance.
-The English helper is hidden: it appears when the button `Englisch` is pressed
-or the key `h`, so that the German definition is read first. The translation of
-the example appears with it, under it. They are the last lines, so that nothing
-moves when they appear.
+stands under it. The example is in italics and a little apart from the line
+above it, so that it is told from the definition at a glance. A card sets no
+colour, neither of its text nor of its background: Anki gives both, in the light
+and in the dark mode, and the texts of a card differ in italics, bold and size
+only. The English helper is hidden: it appears when the button `Englisch` is
+pressed or the key `h`, so that the German definition is read first. The
+translation of the example appears with it, under it. They are the last lines,
+so that nothing moves when they appear.
 
 A lexical unit that differs from another one of its lemma only in its paradigm
 (`die Mutter`, *Mütter* against *Muttern*; `die Bank`, *Banken* against *Bänke*)

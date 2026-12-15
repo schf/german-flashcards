@@ -52,20 +52,16 @@ DESCRIPTION = (
     "github.com/schf/german-flashcards</a>"
 )
 
-RELEASED = 1797260400  # 14 December 2026, 15:00 UTC
+RELEASED = 1797336000  # 15 December 2026, 12:00 UTC
 SOURCE = "german-2"
-CSS = """.card { font-family: sans-serif; font-size: 22px; text-align: center;
-  color: black; background-color: white; }
-hr { border: 0; border-top: 1px solid #ddd; margin: 14px 0; }
+CSS = """.card { font-family: sans-serif; font-size: 22px; text-align: center; }
+hr { border: 0; border-top: 1px solid; opacity: 0.25; margin: 14px 0; }
 .einheit { font-weight: bold; }
-.beispiel { font-size: 20px; font-style: italic; color: #333;
-  margin-top: 18px; }
+.beispiel { font-size: 20px; font-style: italic; margin-top: 18px; }
 .hinweis { font-size: 18px; margin-top: 8px; }
-.hilfe { color: #555; font-size: 18px; margin-top: 18px; }
+.hilfe { font-size: 18px; margin-top: 18px; }
 .satz { font-style: italic; margin-top: 8px; }
-.knopf { margin-top: 18px; font-size: 16px; color: #555;
-  background-color: white; border: 1px solid #ccc; border-radius: 4px;
-  padding: 4px 14px; }
+.knopf { margin-top: 18px; font-size: 16px; padding: 4px 14px; }
 """
 SENSE_FIELDS = [
     "Lemma",
